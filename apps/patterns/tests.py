@@ -1275,6 +1275,11 @@ class RegionPhotosTests(TestCase):
             return og, article["image"]
 
         self.assertTrue(og_and_schema()[0].endswith("/static/og/fallback.png"))
+        from apps.blog.models import Author
+
+        author = Author.objects.create(name="Автор Тест", slug="avtor-test")
+        html = self.client.get(f"/regions/{region.slug}/").content.decode()
+        self.assertIn(f'"@id": "http://testserver/blog/author/{author.slug}/#person"', html)
         RegionPhoto.objects.create(
             region=region,
             image_url="/static/regions/x/a.webp",

@@ -67,6 +67,30 @@ def _citations(sources):
     return items
 
 
+def _person_or_site(request, author):
+    """Автор як Person з тим самим @id, що й на сторінці автора, або сайт."""
+    if not author:
+        return {"@type": "Organization", "name": SITE_NAME, "url": _home(request)}
+    url = request.build_absolute_uri(reverse("blog:author_detail", args=[author.slug]))
+    return {"@type": "Person", "name": author.name, "url": url, "@id": f"{url}#person"}
+
+
+_SOURCES_RE = re.compile(r"<h2[^>]*>\s*(?:Джерела|Sources)\s*</h2>\s*<ul>(.*?)</ul>", re.S)
+
+
+def _body_citations(html):
+    """Пункти розділу «Джерела» статті як citation, без підписів до фото."""
+    match = _SOURCES_RE.search(html or "")
+    if not match:
+        return []
+    items = []
+    for li in re.findall(r"<li>(.*?)</li>", match.group(1), re.S):
+        name = " ".join(strip_tags(li).split())
+        if name and not name.startswith(("Фото", "Photos", "Обкладинка", "Cover")):
+            items.append({"@type": "CreativeWork", "name": name[:300]})
+    return items
+
+
 @register.simple_tag(takes_context=True)
 def jsonld_site(context):
     """Organization + WebSite - на кожній сторінці, з base.html."""
@@ -166,10 +190,10 @@ def jsonld_article(context, post):
         data["author"]["@id"] = f"{author_url}#person"
 
     sources = getattr(post, "sources", None)
-    if sources is not None:
-        citations = _citations(sources.all())
-        if citations:
-            data["citation"] = citations
+    citations = _citations(sources.all()) if sources is not None else []
+    citations = citations or _body_citations(context.get("body") or getattr(post, "body", ""))
+    if citations:
+        data["citation"] = citations
 
     return _script(data)
 
@@ -210,7 +234,7 @@ def jsonld_region(context, region):
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "inLanguage": context.get("LANGUAGE_CODE", "uk"),
         "image": context.get("og_image") or request.build_absolute_uri(static("og/fallback.png")),
-        "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+        "author": _person_or_site(request, context.get("site_author")),
         "publisher": _publisher(request),
         "about": {
             "@type": "Place",

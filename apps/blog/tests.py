@@ -552,6 +552,20 @@ class FirstArticleSeoTests(TestCase):
         self.assertIn(f'"@id": "{profile["mainEntity"]["@id"]}"', article)
         self.assertNotIn("vd-author-box", article)
 
+    def test_article_sources_section_becomes_citation(self):
+        import json
+
+        BlogPost.objects.filter(pk=self.post.pk).update(
+            body="<p>Текст.</p><h2>Джерела</h2><ul><li>Кара-Васильєва Т. <i>Історія</i>.</li>"
+            "<li>Фото: Commons.</li></ul>"
+        )
+        page = self.client.get(f"/blog/{self.post.slug}/").content.decode()
+        blocks = [json.loads(b) for b in re.findall(r'ld\+json">(.*?)</script>', page, re.S)]
+        article = next(b for b in blocks if b.get("@type") == "BlogPosting")
+        self.assertEqual(
+            article["citation"], [{"@type": "CreativeWork", "name": "Кара-Васильєва Т. Історія."}]
+        )
+
     def test_author_page_description_and_og_image_without_bio(self):
         author = self.post.blog_author
         author.bio = author.bio_uk = author.bio_en = ""

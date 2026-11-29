@@ -5340,7 +5340,7 @@ msgid "%(name)s - автор описів регіонів на VyshyvankaDaily.
 msgstr "%(name)s is the author of the region descriptions on VyshyvankaDaily. The texts about the vyshyvanka of Ukraine's regions are based on museum collections, academic works and interviews with ethnographers, and each region page lists its sources."
 
 msgid "%(name)s - автор описів регіонів і статей VyshyvankaDaily про українську вишивку, з джерелами з музейних колекцій і наукових праць."
-msgstr "%(name)s writes the region descriptions and articles on VyshyvankaDaily about Ukrainian embroidery, with sources from museum collections and academic works."
+msgstr "%(name)s writes the region descriptions and articles on VyshyvankaDaily about Ukrainian embroidery, citing museum collections and academic works."
 
 msgid "Кольорова смужка - основні кольори вишивки регіону. Повну палітру й пояснення шукайте на сторінці області."
 msgstr "The colour stripe shows the main embroidery colours of the region. The full palette and its explanation are on the region page."
