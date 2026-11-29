@@ -552,6 +552,17 @@ class FirstArticleSeoTests(TestCase):
         self.assertIn(f'"@id": "{profile["mainEntity"]["@id"]}"', article)
         self.assertNotIn("vd-author-box", article)
 
+    def test_author_page_description_and_og_image_without_bio(self):
+        author = self.post.blog_author
+        author.bio = author.bio_uk = author.bio_en = ""
+        author.save()
+        page = self.client.get(f"/blog/author/{author.slug}/").content.decode()
+        desc = re.search(r'<meta name="description" content="([^"]*)"', page).group(1)
+        self.assertGreater(len(desc), 100)
+        self.assertIn('property="og:image"', page)
+        en = self.client.get(f"/en/blog/author/{author.slug}/").content.decode()
+        self.assertIn("writes the region descriptions", en)
+
     def test_author_meta_is_article_author(self):
         html = self.client.get(f"/blog/{self.post.slug}/").content.decode()
         self.assertIn('<meta name="author" content="Владислав Замотайло">', html)

@@ -8,6 +8,7 @@ from django.core.paginator import Paginator
 from django.db.models import F
 from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.templatetags.static import static
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.formats import date_format
@@ -258,13 +259,19 @@ def region_detail_view(request, slug):
     if region.sources.exists():
         toc.append({"id": "sources", "title": _("Джерела")})
 
+    photos = [p for p in region.photos.all() if p.is_active]
+    # Прев'ю для соцмереж і schema: спершу справжнє фото, потім ілюстрація регіону
+    share = next((p for p in photos if not p.is_illustration), photos[0] if photos else None)
+    og_image = request.build_absolute_uri(share.image_url if share else static("og/fallback.png"))
+
     context = {
         "region": region,
         "body": body,
         "toc": toc,
         "region_posts": region_posts,
         "claim_type": region.get_claim_type(),
-        "photos": [p for p in region.photos.all() if p.is_active],
+        "photos": photos,
+        "og_image": og_image,
         "site_author": Author.objects.first(),
         "motif_groups": motif_groups,
         "symbols_url": reverse("patterns:symbols"),

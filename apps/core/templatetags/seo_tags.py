@@ -209,7 +209,7 @@ def jsonld_region(context, region):
         "url": url,
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "inLanguage": context.get("LANGUAGE_CODE", "uk"),
-        "image": request.build_absolute_uri(static("og/fallback.png")),
+        "image": context.get("og_image") or request.build_absolute_uri(static("og/fallback.png")),
         "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
         "publisher": _publisher(request),
         "about": {

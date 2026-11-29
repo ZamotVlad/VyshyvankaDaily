@@ -1259,6 +1259,37 @@ class RegionPhotosTests(TestCase):
             ["https://example.org/real.jpg"],
         )
 
+    def test_region_share_image_prefers_real_photo(self):
+        import json
+        import re
+
+        from apps.patterns.models import RegionPhoto
+
+        region = make_region("Регіон Прев'ю", 89)
+
+        def og_and_schema():
+            html = self.client.get(f"/regions/{region.slug}/").content.decode()
+            og = re.search(r'property="og:image" content="([^"]+)"', html).group(1)
+            blocks = [json.loads(b) for b in re.findall(r'ld\+json">(.*?)</script>', html, re.S)]
+            article = next(b for b in blocks if b.get("@type") == "Article")
+            return og, article["image"]
+
+        self.assertTrue(og_and_schema()[0].endswith("/static/og/fallback.png"))
+        RegionPhoto.objects.create(
+            region=region,
+            image_url="/static/regions/x/a.webp",
+            thumbnail_url="/static/regions/x/a-thumb.webp",
+            source_note="Ілюстрація VyshyvankaDaily",
+        )
+        self.assertEqual(og_and_schema(), ("http://testserver/static/regions/x/a.webp",) * 2)
+        RegionPhoto.objects.create(
+            region=region,
+            image_url="https://example.org/real.jpg",
+            thumbnail_url="https://example.org/t.jpg",
+            order=5,
+        )
+        self.assertEqual(og_and_schema(), ("https://example.org/real.jpg",) * 2)
+
     def test_repo_photos_file_points_to_existing_files(self):
         import json
         from pathlib import Path

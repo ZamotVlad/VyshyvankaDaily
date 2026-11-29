@@ -12,7 +12,7 @@
 {% if region.target_keyword %}<meta name="keywords" content="{{ region.target_keyword }}">{% endif %}
 <meta property="og:title" content="{{ region.seo_title|default:region.name }}">
 <meta property="og:description" content="{{ region.seo_description|default:region.symbolism_description|striptags|truncatewords:25 }}">
-<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
+<meta property="og:image" content="{{ og_image }}">
 <meta property="og:type" content="article">
 {% endblock %}
 

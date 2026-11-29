@@ -1,12 +1,13 @@
 {% extends "base.html" %}
-{% load i18n seo_tags assets_tags %}
+{% load i18n static seo_tags assets_tags %}
 
 {% block title %}{% filter brand_title %}{{ author.name }}{% endfilter %}{% endblock %}
 
-{% block meta_description %}{{ author.bio|striptags|truncatechars:130 }}{% endblock %}
+{% block meta_description %}{% if author.bio %}{{ author.bio|striptags|truncatechars:155 }}{% else %}{% blocktranslate with name=author.name %}{{ name }} - автор описів регіонів і статей VyshyvankaDaily про українську вишивку, з джерелами з музейних колекцій і наукових праць.{% endblocktranslate %}{% endif %}{% endblock %}
 
 {% block extra_head %}
 {% jsonld_person author %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
 {% endblock %}
 
 {% block content %}
