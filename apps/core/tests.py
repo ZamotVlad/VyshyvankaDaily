@@ -1153,3 +1153,29 @@ class LinkCheckTests(TestCase):
         call_command("check_links", stdout=out)
         self.assertIn("/blog/missing/", out.getvalue())
         self.assertIn("Битих посилань: 1", out.getvalue())
+
+    def test_external_status_encodes_cyrillic_urls(self):
+        from unittest import mock
+
+        from apps.core import links
+
+        seen = {}
+
+        class Response:
+            status = 200
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+        def fake_open(request, timeout):
+            seen["url"] = request.full_url
+            return Response()
+
+        with mock.patch.object(links.urllib.request, "urlopen", fake_open):
+            status = links.external_status("https://uk.wikipedia.org/wiki/День_вишиванки")
+        self.assertEqual(status, 200)
+        self.assertTrue(seen["url"].isascii())
+        self.assertIn("%D0%94", seen["url"])

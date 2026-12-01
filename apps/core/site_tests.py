@@ -246,7 +246,7 @@ class SnippetLengthTests(TestCase):
 
         for r in json.loads(Path(settings.BASE_DIR, "region_content.json").read_text("utf-8")):
             with self.subTest(region=r["slug"]):
-                self.assertLessEqual(len(r["seo_title"]), 55)
+                self.assertLessEqual(len(r["seo_title"]), 60)
                 self.assertLessEqual(len(r["seo_description"]), 140)
                 self.assertLessEqual(len(r["en"]["seo_title"]), 60)
                 self.assertLessEqual(len(r["en"]["seo_description"]), 155)

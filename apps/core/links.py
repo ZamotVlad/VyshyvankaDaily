@@ -2,6 +2,7 @@
 
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -40,6 +41,7 @@ def internal_problem(url, blog_slugs, region_slugs):
 
 def external_status(url, timeout=10):
     """HTTP-статус зовнішньої адреси; None, якщо не відповіла."""
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     request = urllib.request.Request(url, headers={"User-Agent": "VyshyvankaDaily link check"})
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
