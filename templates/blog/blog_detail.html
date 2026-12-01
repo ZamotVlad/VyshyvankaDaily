@@ -84,17 +84,5 @@
 {% if toc|length > 1 %}<aside class="vd-with-toc__aside">{% include "includes/toc.html" %}</aside>{% endif %}
 </div>
 
-{% if related_posts %}
-  <h2 class="vd-section-title">{% translate "Читайте також" %}</h2>
-  <div class="vd-grid vd-grid--wide">
-    {% for related in related_posts %}
-      <a href="{% url 'blog:detail' related.slug %}" class="vd-card">
-        <div class="vd-card__body">
-          <h3 class="vd-card__title">{{ related.title }}</h3>
-          <div class="vd-card__meta">{{ related.published_at|date:"d.m.Y" }}</div>
-        </div>
-      </a>
-    {% endfor %}
-  </div>
-{% endif %}
+{% if related_posts %}{% include "includes/related_posts.html" %}{% endif %}
 {% endblock %}

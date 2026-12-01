@@ -3,6 +3,7 @@ import re
 from django.contrib import messages
 from django.core.paginator import Paginator
 from django.db import models
+from django.db.models import F
 from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils.translation import gettext as _
@@ -71,19 +72,36 @@ def _mentioned_regions(post, body):
     return [regions[slug] for slug in slugs if slug in regions]
 
 
+RELATED_POSTS = 3
+
+
+def _related_posts(post):
+    """Статті, на які посилається текст, потім тієї ж категорії, потім найновіші."""
+    candidates = list(
+        BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED)
+        .exclude(pk=post.pk)
+        .order_by(F("published_at").desc(nulls_last=True), "-pk")
+        .values_list("pk", "slug", "category_id")[:50]
+    )
+    text = post.body or ""
+
+    def score(item):
+        _, slug, category_id = item
+        return (f"/blog/{slug}/" in text) * 2 + (category_id == post.category_id)
+
+    picked = [pk for pk, *_ in sorted(candidates, key=score, reverse=True)[:RELATED_POSTS]]
+    posts = BlogPost.objects.select_related("category").in_bulk(picked)
+    return [posts[pk] for pk in picked]
+
+
 def blog_detail_view(request, slug):
     post = get_object_or_404(BlogPost.objects.select_related("category"), slug=slug)
 
     if post.status == BlogPost.Status.DRAFT and not request.user.is_staff:
         raise Http404
 
-    related_posts = (
-        BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED, category=post.category)
-        .exclude(pk=post.pk)
-        .order_by("-published_at")[:3]
-    )
-
     body, toc = build_toc(post.localized_body, reserved=("sources", "regions"))
+    related_posts = _related_posts(post)
     body = hash_static_srcs(body)
     if post.sources.exists():
         toc.append({"id": "sources", "title": _("Джерела")})

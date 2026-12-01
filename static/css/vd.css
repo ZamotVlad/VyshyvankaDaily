@@ -2503,6 +2503,51 @@ main:focus {
   }
 }
 
+/* Читайте також (стаття): ті самі картки, що й «Останні статті», рівна сітка */
+.vd-related__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.vd-related__grid--n1 {
+  grid-template-columns: minmax(0, 560px);
+}
+.vd-related__grid--n2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.vd-related .vd-post__link {
+  flex-direction: column;
+}
+.vd-related .vd-post__media {
+  flex: 0 0 auto;
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 991.98px) {
+  .vd-related__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .vd-related .vd-post__link {
+    flex-direction: row;
+  }
+  .vd-related .vd-post__media {
+    flex: 0 0 132px;
+    aspect-ratio: auto;
+  }
+  .vd-related .vd-post__body {
+    padding: 14px 16px;
+    gap: 6px;
+  }
+}
+@media (max-width: 479.98px) {
+  .vd-related .vd-post__media {
+    flex-basis: 104px;
+  }
+  .vd-related .vd-post__title {
+    font-size: 14px;
+  }
+}
+
 /* Мотиви вишивки на сторінці регіону */
 .vd-motifs__title {
   font-family: var(--vd-font-display);

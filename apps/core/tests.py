@@ -1100,3 +1100,56 @@ class NotFoundPageTests(TestCase):
     def test_typo_in_region_slug_suggests_region(self):
         response = self.client.get("/regions/poltavska-oblst/")
         self.assertContains(response, 'href="/regions/poltavska-oblast/"', status_code=404)
+
+
+class LinkCheckTests(TestCase):
+    def test_internal_problem_detects_missing_targets(self):
+        from apps.core.links import internal_problem
+
+        blogs, regions = {"didukh"}, {"lvivska-oblast"}
+        ok = ["/blog/didukh/", "/en/blog/didukh/", "/regions/lvivska-oblast/", "/en/contacts/"]
+        for url in ok:
+            self.assertIsNone(internal_problem(url, blogs, regions), url)
+        self.assertEqual(internal_problem("/blog/nope/", blogs, regions), "немає такої статті")
+        self.assertEqual(
+            internal_problem("/en/regions/nope/", blogs, regions), "немає такого регіону"
+        )
+        self.assertEqual(internal_problem("/static/nope.webp", blogs, regions), "немає файлу")
+        self.assertEqual(internal_problem("/kontakty/", blogs, regions), "сторінки не існує")
+
+    def test_repo_content_has_no_broken_internal_links(self):
+        from pathlib import Path
+
+        from apps.core.links import hrefs, internal_problem
+
+        root = Path(settings.BASE_DIR)
+        posts = json.loads((root / "blog_posts.json").read_text("utf-8"))
+        regions = json.loads((root / "region_content.json").read_text("utf-8"))
+        blogs = {p["slug"] for p in posts}
+        slugs = {r["slug"] for r in regions}
+        bodies = [(p["slug"], p[lang]["body"]) for p in posts for lang in ("uk", "en")]
+        bodies += [(r["slug"], r["symbolism_description_html"]) for r in regions]
+        bodies += [(r["slug"], r["en"]["symbolism_description_html"]) for r in regions]
+        for where, body in bodies:
+            for url in hrefs(body):
+                if url.startswith("/"):
+                    with self.subTest(page=where, url=url):
+                        self.assertIsNone(internal_problem(url, blogs, slugs))
+
+    def test_check_links_command_reports_broken_link(self):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        BlogPost.objects.create(
+            title_uk="Т",
+            slug="t",
+            body='<p><a href="/blog/missing/">x</a></p>',
+            category=BlogCategory.objects.create(name="К"),
+            status="published",
+            published_at=timezone.now(),
+        )
+        out = StringIO()
+        call_command("check_links", stdout=out)
+        self.assertIn("/blog/missing/", out.getvalue())
+        self.assertIn("Битих посилань: 1", out.getvalue())

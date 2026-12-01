@@ -1,0 +1,23 @@
+{% load i18n assets_tags %}
+<section class="vd-latest vd-related" aria-labelledby="related-posts-title" data-reveal>
+  <h2 class="vd-section-title" id="related-posts-title">{% translate "Читайте також" %}</h2>
+  <div class="vd-related__grid vd-related__grid--n{{ related_posts|length }}">
+    {% for related in related_posts %}
+    <article class="vd-post" style="--i:{{ forloop.counter0 }}">
+      <a href="{{ related.get_absolute_url }}" class="vd-post__link">
+        <div class="vd-post__media{% if not related.cover_image_url %} vd-post__media--empty{% endif %}">
+          {% if related.cover_image_url %}<img src="{{ related.cover_image_url|asset }}" alt="{{ related.cover_image_alt|default:related.title }}" width="1200" height="675" loading="lazy" decoding="async">{% endif %}
+        </div>
+        <div class="vd-post__body">
+          {% if related.category %}<span class="vd-post__cat">{{ related.category.name }}</span>{% endif %}
+          <h3 class="vd-post__title">{{ related.title }}</h3>
+          <span class="vd-post__meta">
+            {% blocktranslate with n=related.reading_minutes %}{{ n }} хв читання{% endblocktranslate %}
+            <span class="vd-post__go" aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+    </article>
+    {% endfor %}
+  </div>
+</section>

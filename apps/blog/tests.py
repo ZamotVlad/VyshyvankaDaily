@@ -690,3 +690,43 @@ class BlogMetaVsH1Tests(TestCase):
                     self.assertIn(data["target_keyword"].lower(), data["seo_title"].lower())
                     self.assertLessEqual(len(data["seo_title"]), 60)
                     self.assertLessEqual(len(data["seo_description"]), 155)
+
+
+class RelatedPostsTests(TestCase):
+    def setUp(self):
+        from datetime import timedelta
+
+        now = timezone.now()
+        cat_a = BlogCategory.objects.create(name_uk="Традиції", slug="traditions")
+        cat_b = BlogCategory.objects.create(name_uk="Гіди", slug="guides")
+
+        def make(slug, category, days, body="<p>x</p>"):
+            return BlogPost.objects.create(
+                title_uk=slug,
+                slug=slug,
+                body=body,
+                category=category,
+                status="published",
+                published_at=now - timedelta(days=days),
+            )
+
+        self.linked = make("linked", cat_b, 30)
+        self.same_cat = make("same-cat", cat_a, 20)
+        self.newest = make("newest", cat_b, 1)
+        self.older = make("older", cat_b, 40)
+        BlogPost.objects.filter(pk=make("draft-one", cat_a, 0).pk).update(status="draft")
+        self.post = make("main", cat_a, 5, body='<p><a href="/blog/linked/">x</a></p>')
+
+    def test_linked_first_then_category_then_newest(self):
+        html = self.client.get("/blog/main/").content.decode()
+        block = html.split('id="related-posts-title"', 1)[1]
+        order = re.findall(r'href="/blog/([\w-]+)/" class="vd-post__link"', block)
+        self.assertEqual(order, ["linked", "same-cat", "newest"])
+        self.assertNotIn("draft-one", block)
+
+    def test_related_posts_use_two_queries(self):
+        from apps.blog.views import _related_posts
+
+        with self.assertNumQueries(2):
+            posts = _related_posts(self.post)
+            [p.category.name for p in posts]
