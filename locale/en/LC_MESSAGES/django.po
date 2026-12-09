@@ -5915,9 +5915,6 @@ msgstr ""
 msgid "Грати"
 msgstr "Play"
 
-msgid "Свайп по полотну або стрілки на клавіатурі"
-msgstr "Swipe on the canvas or use the arrow keys"
-
 msgid "Твій орнамент"
 msgstr "Your ornament"
 
@@ -5983,16 +5980,6 @@ msgstr "Game canvas"
 
 msgid "Картка з твоїм орнаментом"
 msgstr "Card with your ornament"
-
-msgid "Ігри з вишивкою: безкоштовні онлайн-ігри"
-msgstr "Embroidery games: free online games"
-
-msgid ""
-"Безкоштовні онлайн-ігри VyshyvankaDaily про українську вишивку: грай на "
-"телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти."
-msgstr ""
-"Free online games about Ukrainian embroidery from VyshyvankaDaily: play on "
-"your phone or computer with no sign-up and stitch your own ornaments."
 
 msgid "Ігри"
 msgstr "Games"
@@ -6111,19 +6098,6 @@ msgstr "My ornament"
 msgid "вишитий у грі «Нитка» · хрестики: {total}"
 msgstr "stitched in the Nytka game · stitches: {total}"
 
-msgid "Мій орнамент із гри «Нитка». Спробуй вишити свій: {url}"
-msgstr "My ornament from the Nytka game. Try stitching yours: {url}"
-
-msgid ""
-"Посилання скопійовано. Картинку збережи довгим натисканням або правою "
-"кнопкою миші й додай до повідомлення."
-msgstr ""
-"Link copied. Save the picture with a long press or right-click and add it to"
-" your message."
-
-msgid "Картинку збережи довгим натисканням або правою кнопкою миші."
-msgstr "Save the picture with a long press or right-click."
-
 msgid "Нитка"
 msgstr "Nytka"
 
@@ -6149,6 +6123,56 @@ msgstr "Mute sound"
 
 msgid "Увімкнути звук"
 msgstr "Turn sound on"
+
+msgid "Завантажити"
+msgstr "Download"
+
+msgid "Картинку скопійовано. Встав її в повідомлення чи пост."
+msgstr "Image copied. Paste it into a message or post."
+
+msgid "Цей браузер не дозволяє копіювати картинку. Натисни «Завантажити»."
+msgstr "This browser does not allow copying images. Use \"Download\" instead."
+
+msgid "Ігри про українську вишивку: грати онлайн безкоштовно"
+msgstr "Ukrainian embroidery games: play free online"
+
+msgid ""
+"Безкоштовні браузерні ігри про українську вишивку: грай на телефоні чи "
+"комп'ютері без реєстрації й вишивай власні орнаменти хрестиком."
+msgstr ""
+"Free browser games about Ukrainian embroidery: play on your phone or "
+"computer with no sign-up and cross-stitch your own ornaments."
+
+msgid "Ігри про українську вишивку"
+msgstr "Games about Ukrainian embroidery"
+
+msgid ""
+"Ігри VyshyvankaDaily - безкоштовні браузерні ігри, у яких головний матеріал "
+"- вишивка: нитка, голка, полотно й хрестик. Вони працюють на телефоні й "
+"комп'ютері без встановлення та реєстрації."
+msgstr ""
+"VyshyvankaDaily games are free browser games built from embroidery itself: "
+"thread, a needle, linen and the cross stitch. They run on phones and "
+"computers with nothing to install and no sign-up."
+
+#, python-format
+msgid ""
+"Справжні орнаменти, з яких виросли ці ігри, описані на сторінках <a "
+"href=\"%(regions)s\">вишиванок регіонів України</a> і <a "
+"href=\"%(symbols)s\">символів на вишиванці</a>."
+msgstr ""
+"The real ornaments behind these games are described on our pages about <a "
+"href=\"%(regions)s\">vyshyvankas of Ukraine's regions</a> and <a "
+"href=\"%(symbols)s\">symbols on the vyshyvanka</a>."
+
+msgid "Копіювати"
+msgstr "Copy"
+
+msgid "Стрілки, WASD або свайп"
+msgstr "Arrow keys, WASD or swipe"
+
+msgid "Свайп по полотну в будь-який бік"
+msgstr "Swipe the canvas in any direction"
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

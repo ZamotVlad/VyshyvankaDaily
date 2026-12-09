@@ -1,13 +1,14 @@
 {% extends "base.html" %}
 {% load i18n static seo_tags assets_tags %}
 
-{% block title %}{% filter brand_title %}{% translate "Ігри з вишивкою: безкоштовні онлайн-ігри" %}{% endfilter %}{% endblock %}
-{% block meta_description %}{% translate "Безкоштовні онлайн-ігри VyshyvankaDaily про українську вишивку: грай на телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти." %}{% endblock %}
+{% block title %}{% filter brand_title %}{% translate "Ігри про українську вишивку: грати онлайн безкоштовно" %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% translate "Безкоштовні браузерні ігри про українську вишивку: грай на телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти хрестиком." %}{% endblock %}
 
 {% block extra_head %}
 {% include "games/_og.html" %}
 {% inline_css "games/games.css" %}
 {% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_games games %}
 {% endblock %}
 
 {% block content %}
@@ -39,5 +40,13 @@
       <a class="vd-game-card__link" href="{% url 'pages:contact' %}">{% translate "Запропонувати ідею" %}</a>
     </span>
   </div>
+</div>
+
+<div class="vd-doc vd-games-about">
+  <section>
+    <h2>{% translate "Ігри про українську вишивку" %}</h2>
+    <p>{% translate "Ігри VyshyvankaDaily - безкоштовні браузерні ігри, у яких головний матеріал - вишивка: нитка, голка, полотно й хрестик. Вони працюють на телефоні й комп'ютері без встановлення та реєстрації." %}</p>
+    <p>{% blocktranslate with regions=regions_url symbols=symbols_url %}Справжні орнаменти, з яких виросли ці ігри, описані на сторінках <a href="{{ regions }}">вишиванок регіонів України</a> і <a href="{{ symbols }}">символів на вишиванці</a>.{% endblocktranslate %}</p>
+  </section>
 </div>
 {% endblock %}

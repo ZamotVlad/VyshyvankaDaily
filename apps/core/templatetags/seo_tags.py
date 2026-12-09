@@ -342,3 +342,49 @@ def brand_title(title):
     if "VyshyvankaDaily" in title or len(title) + len(BRAND_SUFFIX) > limit:
         return title
     return title + BRAND_SUFFIX
+
+
+def _video_game(request, game):
+    return {
+        "@type": "VideoGame",
+        "name": game["name"],
+        "alternateName": game["alt_name"],
+        "description": game["description"],
+        "url": request.build_absolute_uri(game["url"]),
+        "image": request.build_absolute_uri(static(game["preview"])),
+        "genre": ["Arcade", "Casual"],
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": True,
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+    }
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_games(context, games):
+    """Каталог ігор: CollectionPage зі списком VideoGame."""
+    request = context["request"]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "url": request.build_absolute_uri(request.path),
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "item": _video_game(request, g)}
+                for i, g in enumerate(games, start=1)
+            ],
+        },
+    }
+    return _script(data)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_game(context, game):
+    request = context["request"]
+    data = {"@context": "https://schema.org", **_video_game(request, game)}
+    data["inLanguage"] = context.get("LANGUAGE_CODE", "uk")
+    return _script(data)

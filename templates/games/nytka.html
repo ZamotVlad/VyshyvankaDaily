@@ -8,6 +8,7 @@
 {% include "games/_og.html" %}
 {% inline_css "games/nytka/nytka.css" "games/games.css" %}
 {% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_game game %}
 {% endblock %}
 
 {% block content %}
@@ -16,7 +17,7 @@
   <div class="nytka__bar">
     <h1 class="vd-game-title">{% if LANGUAGE_CODE == "en" %}<span>Ny</span>tka{% else %}<span>Ни</span>тка{% endif %}</h1>
     <div class="nytka__nums">
-      <button type="button" class="nytka__snd" id="nytka-snd" aria-pressed="false" aria-label="{% translate 'Вимкнути звук' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="nytka-snd-on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path id="nytka-snd-off" d="m16 9 5 6m0-6-5 6" style="display:none"/></svg></button>
+      <button type="button" class="nytka__snd" id="nytka-snd" aria-pressed="false" aria-label="{% translate 'Вимкнути звук' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="nytka-snd-on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="nytka-snd-off" d="m16 9 5 6m0-6-5 6" style="display:none"/></svg></button>
       <div aria-live="polite"><span id="nytka-th">40</span><small>{% translate "нитки" %}</small></div>
       <div><span id="nytka-sc">0</span><small>{% translate "бісер" %}</small></div>
     </div>
@@ -27,21 +28,41 @@
       <h2>{% translate "Виший орнамент" %}</h2>
       <p>{% translate "Веди голку й вишивай. Кожен хрестик забирає нитку, бісер її додає. Не врізайся в нитку." %}</p>
       <button type="button" class="nytka-btn" id="nytka-go">{% translate "Грати" %}</button>
+      <div class="nytka__controls">
+        <div class="nytka__ctl">
+          <span class="nytka__keys nytka__ctl--keys" aria-hidden="true"><kbd class="nytka__k--up">↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></span>
+          <span class="nytka__or nytka__ctl--keys">{% translate "або" %}</span>
+          <span class="nytka__keys nytka__ctl--keys" aria-hidden="true"><kbd class="nytka__k--up">W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>
+          <span class="nytka__or nytka__ctl--keys">{% translate "або" %}</span>
+          <svg class="nytka__swipe" viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".45"><path d="M30 8v44M8 30h44"/><path d="M25 13l5-5 5 5M25 47l5 5 5-5M13 25l-5 5 5 5M47 25l5 5-5 5"/></g><circle class="nytka__finger" cx="30" cy="30" r="6.5" fill="currentColor"/></svg>
+        </div>
+        <span class="nytka__ctl-text nytka__ctl--keys">{% translate "Стрілки, WASD або свайп" %}</span>
+        <span class="nytka__ctl-text nytka__ctl--touch">{% translate "Свайп по полотну в будь-який бік" %}</span>
+      </div>
     </div>
     <div class="nytka__flash" id="nytka-flash" hidden></div>
   </div>
-  <p class="nytka__hint">{% translate "Свайп по полотну або стрілки на клавіатурі" %}</p>
 
   <div class="nytka__sheet" id="nytka-sheet" hidden>
     <div class="nytka__card" role="dialog" aria-labelledby="nytka-rTitle">
-      <button type="button" class="nytka__close" id="nytka-close" aria-label="{% translate 'Закрити' %}">✕</button>
+      <div class="nytka__card-tools">
+        <button type="button" class="nytka__snd" id="nytka-snd2" aria-pressed="false" aria-label="{% translate 'Вимкнути звук' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="nytka-snd-on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="nytka-snd-off" d="m16 9 5 6m0-6-5 6" style="display:none"/></svg></button>
+        <button type="button" class="nytka__close" id="nytka-close" aria-label="{% translate 'Закрити' %}">✕</button>
+      </div>
       <h2 id="nytka-rTitle">{% translate "Твій орнамент" %}</h2>
       <div class="nytka__pair">
         <figure><canvas id="nytka-orn" width="480" height="480"></canvas><figcaption>{% translate "орнамент із твоєї нитки" %}</figcaption></figure>
         <figure><div class="nytka__shirt" id="nytka-shirt"></div><figcaption>{% translate "на вишиванці" %}</figcaption></figure>
       </div>
       <p class="nytka__stat" id="nytka-rText"></p>
-      <div class="nytka__share" id="nytka-shareBox" hidden><img id="nytka-cardImg" alt="{% translate 'Картка з твоїм орнаментом' %}" width="1080" height="1350"><p id="nytka-shareNote"></p></div>
+      <div class="nytka__share" id="nytka-shareBox" hidden>
+        <img id="nytka-cardImg" alt="{% translate 'Картка з твоїм орнаментом' %}" width="1080" height="1350">
+        <div class="nytka__row nytka__row--share">
+          <button type="button" class="nytka-btn nytka-btn--ghost" id="nytka-copyImg">{% translate "Копіювати" %}</button>
+          <a class="nytka-btn nytka-btn--ghost" id="nytka-download" href="#" download="nytka-ornament.png">{% translate "Завантажити" %}</a>
+        </div>
+        <p id="nytka-shareNote" aria-live="polite"></p>
+      </div>
       <div class="nytka__row"><button type="button" class="nytka-btn" id="nytka-again">{% translate "Ще раз" %}</button><button type="button" class="nytka-btn nytka-btn--ghost" id="nytka-share">{% translate "Поділитися" %}</button></div>
     </div>
   </div>

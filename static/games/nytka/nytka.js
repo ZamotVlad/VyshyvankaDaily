@@ -164,7 +164,7 @@ function tick(){
 function flash(t){const f=$("flash");f.textContent=t;f.hidden=false;clearTimeout(flash.t);flash.t=setTimeout(()=>f.hidden=true,450)}
 function countdown(){state="ready";let k=3;flash(k);kick();
   const iv=setInterval(()=>{k--;if(k)flash(k);else{clearInterval(iv);$("flash").hidden=true;state="play";clearInterval(timer);timer=setInterval(tick,speed)}},380)}
-function start(){Music.start();loadShirt();reset();root.classList.remove("is-over");cardBlob=null;$("shareBox").hidden=true;$("share").textContent=T.share;$("start").hidden=true;$("sheet").hidden=true;countdown()}
+function start(){Music.start();loadShirt();reset();root.classList.remove("is-over");cardBlob=null;$("shareBox").hidden=true;$("share").hidden=false;$("start").hidden=true;$("sheet").hidden=true;countdown()}
 // вкладку сховали - пауза, повернулись - відлік і далі
 document.addEventListener("visibilitychange",()=>{document.hidden?Music.pause():Music.resume();if(document.hidden&&state==="play"){clearInterval(timer);state="paused"}else if(!document.hidden&&state==="paused")countdown()});
 function end(done){
@@ -224,15 +224,16 @@ async function makeCard(){
   g.fillStyle="#EDE6DC";g.font="700 40px Unbounded, sans-serif";g.fillText(T.cardUrl,80,1290);
   return new Promise(r=>c.toBlob(r,"image/png"));
 }
-$("share").onclick=async e=>{
-  const btn=e.currentTarget,text=fill(T.shareText,{url:location.origin+location.pathname});
-  cardBlob=cardBlob||await makeCard();
-  const file=new File([cardBlob],"nytka.png",{type:"image/png"});
-  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text});return}}catch(_){}
-  $("cardImg").src=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(cardBlob)});$("shareBox").hidden=false;
-  try{await navigator.clipboard.writeText(text);$("shareNote").textContent=T.copied}
-  catch(_){$("shareNote").textContent=T.saveHint}
-  btn.textContent=T.done;
+// «Поділитися»: картка під орнаментом, копіювання картинки й завантаження файлом
+$("share").onclick=async()=>{
+  cardBlob=cardBlob||await makeCard();if(!cardBlob)return;
+  const url=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(cardBlob)});
+  $("cardImg").src=url;$("download").href=url;$("shareNote").textContent="";$("shareBox").hidden=false;$("share").hidden=true;
+  $("shareBox").scrollIntoView({behavior:"smooth",block:"nearest"});
+};
+$("copyImg").onclick=async()=>{
+  try{await navigator.clipboard.write([new ClipboardItem({"image/png":cardBlob})]);$("shareNote").textContent=T.imgCopied}
+  catch(_){$("shareNote").textContent=T.copyFail}
 };
 function turn(d){if(state!=="play"&&state!=="ready")return;const last=queue[queue.length-1]||dir;if(queue.length>=2||(d[0]===-last[0]&&d[1]===-last[1])||(d[0]===last[0]&&d[1]===last[1]))return;queue.push(d)}
 addEventListener("keydown",e=>{
@@ -244,8 +245,9 @@ board.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;sw
 board.addEventListener("pointermove",e=>{if(!sw)return;const dx=e.clientX-sw[0],dy=e.clientY-sw[1];if(Math.max(Math.abs(dx),Math.abs(dy))>24){turn(Math.abs(dx)>Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]);sw=[e.clientX,e.clientY]}});
 board.addEventListener("pointerup",()=>sw=null);board.addEventListener("pointercancel",()=>sw=null);
 $("close").onclick=()=>{$("sheet").hidden=true;$("start").hidden=false;root.classList.remove("is-over")};
-const snd=$("snd"),paintSnd=on=>{snd.setAttribute("aria-pressed",String(!on));snd.setAttribute("aria-label",on?T.soundOff:T.soundOn);$("snd-on").style.display=on?"":"none";$("snd-off").style.display=on?"none":""};
-paintSnd(Music.on);snd.onclick=()=>paintSnd(Music.toggle());
+// дві кнопки звуку (над полотном і у вікні результату) показують один стан
+const snds=[$("snd"),$("snd2")],paintSnd=on=>snds.forEach(b=>{b.setAttribute("aria-pressed",String(!on));b.setAttribute("aria-label",on?T.soundOff:T.soundOn);b.querySelector(".nytka-snd-on").style.display=on?"":"none";b.querySelector(".nytka-snd-off").style.display=on?"none":""});
+paintSnd(Music.on);snds.forEach(b=>b.onclick=()=>paintSnd(Music.toggle()));
 $("go").onclick=start;$("again").onclick=start;
 // стартовий кадр: нитка, що вже вишиває
 reset();

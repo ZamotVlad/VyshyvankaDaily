@@ -180,6 +180,8 @@ def llms_txt(request):
         f"- [Символи на вишиванці]({base}/symbols/) / [Ukrainian embroidery symbols]"
         f"({base}/en/symbols/): значення ромба, хреста, зірки, дерева життя й інших мотивів",
         f"- [Блог]({base}/blog/) / [Blog]({base}/en/blog/)",
+        f"- [Ігри]({base}/games/) / [Games]({base}/en/games/): безкоштовні браузерні ігри; "
+        f"[«Нитка»]({base}/games/nytka/) - нитка вишиває хрестиками, слід стає орнаментом",
         f"- [Як ми працюємо з джерелами]({base}/sources/) / [How we work with sources]"
         f"({base}/en/sources/): рівні джерел, тлумачення, кольори, зображення, виправлення",
         f"- [Повні тексти для AI / Full texts]({base}/llms-full.txt)",

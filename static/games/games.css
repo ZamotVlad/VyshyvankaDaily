@@ -19,3 +19,6 @@ a.vd-game-card:hover .vd-hoop img{transform:rotate(8deg) scale(1.04)}
 .vd-game-about ol li{counter-increment:step;padding-left:30px}
 .vd-game-about ol li::before{content:counter(step);font-family:var(--vd-font-display);font-size:13px;top:3px;left:0;color:var(--vd-red-text)}
 @media (prefers-reduced-motion:reduce){.vd-game-card,.vd-hoop img{transition:none}}
+
+.vd-games-about{margin-top:40px}
+.vd-games-about p{color:var(--vd-muted)}

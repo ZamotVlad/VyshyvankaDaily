@@ -4,7 +4,6 @@
 .nytka__nums{display:flex;align-items:center;gap:18px;font-family:var(--vd-font-display);font-size:18px;line-height:1;font-variant-numeric:tabular-nums}
 .nytka__snd{width:38px;height:38px;border-radius:50%;border:1px solid var(--vd-border);background:transparent;color:var(--vd-cream);display:grid;place-items:center;cursor:pointer}
 .nytka__snd svg{width:18px;height:18px}.nytka__snd:hover{border-color:var(--vd-red)}.nytka__snd[aria-pressed="true"]{color:var(--vd-muted)}
-.nytka.is-over .nytka__bar{position:relative;z-index:1060}
 .nytka__nums small{display:block;font-family:var(--vd-font-body);font-size:12px;line-height:1.4;color:var(--vd-muted);text-align:right}
 .nytka__board{position:relative;width:min(100%,560px,calc(100svh - 190px));min-width:280px;aspect-ratio:1;border-radius:14px;padding:10px;background:linear-gradient(145deg,#8f653c,#6a4626);box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.15);touch-action:none;-webkit-user-select:none;user-select:none}
 .nytka__board canvas{width:100%;height:100%;display:block;border-radius:6px}
@@ -12,15 +11,15 @@
 .nytka__start h2{font-family:var(--vd-font-display);font-size:clamp(20px,5.5vw,30px);line-height:1.15;margin:0;color:#2b221c}
 .nytka__start p{margin:0;font-size:16px;max-width:30ch}
 .nytka__flash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--vd-font-display);font-size:44px;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.4);pointer-events:none}
-.nytka__hint{color:var(--vd-muted);font-size:14px;text-align:center;margin:0}
 .nytka-btn{font-family:var(--vd-font-display);font-size:15px;min-height:50px;padding:0 26px;border-radius:999px;border:0;background:var(--vd-red);color:#fff;cursor:pointer;box-shadow:0 5px 0 #7e221a}
 .nytka-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7e221a}
 .nytka-btn--ghost{background:transparent;color:var(--vd-cream);box-shadow:none;border:1px solid var(--vd-border)}
 .nytka__sheet{position:fixed;inset:0;z-index:1050;display:flex;flex-direction:column;align-items:center;background:rgba(15,12,10,.6);padding:16px;padding-bottom:max(16px,env(safe-area-inset-bottom,0px));overflow:auto;overscroll-behavior:contain}
 .nytka__card{margin-top:auto;width:100%;max-width:560px;background:var(--vd-surface-2);border:1px solid var(--vd-border);border-radius:20px;padding:18px;display:grid;gap:14px;animation:nytka-up .35s ease-out;position:relative}
 @keyframes nytka-up{from{transform:translateY(40px);opacity:0}}
-.nytka__card h2{font-family:var(--vd-font-display);font-size:19px;line-height:1.25;margin:0;padding-right:36px}
-.nytka__close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid var(--vd-border);background:transparent;color:var(--vd-muted);font-size:16px;cursor:pointer}
+.nytka__card h2{font-family:var(--vd-font-display);font-size:19px;line-height:1.25;margin:0;padding-right:84px}
+.nytka__card-tools{position:absolute;top:10px;right:10px;display:flex;gap:8px}.nytka__card-tools .nytka__snd{width:36px;height:36px}
+.nytka__close{width:36px;height:36px;border-radius:50%;border:1px solid var(--vd-border);background:transparent;color:var(--vd-muted);font-size:16px;cursor:pointer}
 .nytka__pair{display:grid;grid-template-columns:1fr 1.15fr;gap:10px}
 .nytka__pair figure{margin:0;background:#211b16;border-radius:14px;padding:8px;display:flex;flex-direction:column;justify-content:center}
 .nytka__pair figcaption{font-size:13px;color:var(--vd-muted);text-align:center;margin-top:6px}
@@ -30,6 +29,22 @@
 .nytka__stat{margin:0;color:var(--vd-muted);font-size:15px}
 .nytka__share{display:grid;gap:8px;justify-items:center}
 .nytka__share img{width:min(100%,260px);height:auto;border-radius:12px;border:1px solid var(--vd-border)}
+.nytka__row--share{width:100%}.nytka__row--share .nytka-btn{min-height:44px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .nytka__share p{margin:0;font-size:13px;color:var(--vd-muted);text-align:center}
+.nytka__controls{display:grid;justify-items:center;gap:8px;margin-top:6px;color:#2b221c}
+.nytka__ctl{display:flex;align-items:center;gap:12px}
+.nytka__keys{display:grid;grid-template-columns:repeat(3,28px);grid-template-rows:repeat(2,28px);gap:3px}
+.nytka__keys kbd{display:grid;place-items:center;font:600 12px/1 var(--vd-font-display);color:#2b221c;background:rgba(255,255,255,.7);border:1px solid rgba(43,34,28,.25);border-radius:6px;box-shadow:0 2px 0 rgba(43,34,28,.25);padding:0}
+.nytka__keys kbd:nth-child(2){grid-column:1;grid-row:2}.nytka__keys kbd:nth-child(3){grid-column:2;grid-row:2}.nytka__keys kbd:nth-child(4){grid-column:3;grid-row:2}
+.nytka__k--up{grid-column:2;grid-row:1}
+.nytka__or{font-size:14px;color:#6b5d50}
+.nytka__swipe{width:58px;height:58px;color:#2b221c}
+.nytka__finger{animation:nytka-swipe 4.4s ease-in-out infinite}
+@keyframes nytka-swipe{0%,100%{transform:none}10%,15%{transform:translateX(14px)}25%,40%{transform:none}50%,55%{transform:translateY(14px)}65%,70%{transform:none}75%,80%{transform:translateX(-14px)}85%,88%{transform:none}92%,95%{transform:translateY(-14px)}}
+.nytka__ctl-text{font:600 11px/1 var(--vd-font-display);letter-spacing:.08em;text-transform:uppercase;color:#6b5d50}
+.nytka__ctl--touch{display:none}
+@media (hover:none),(pointer:coarse){.nytka__ctl--keys{display:none}.nytka__ctl--touch{display:block}}
+@media (max-width:420px){.nytka__start{gap:10px;padding:14px}.nytka__start p{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.nytka__finger{animation:none}}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){.nytka__card{animation:none}}

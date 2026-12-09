@@ -39,8 +39,27 @@ class NytkaPageTests(TestCase):
         pattern = r'<script id="nytka-i18n" type="application/json">(.*?)</script>'
         data = re.search(pattern, html, re.S)
         strings = json.loads(data.group(1))
-        self.assertEqual(strings["share"], "Поділитися")
-        self.assertIn("{url}", strings["shareText"])
+        self.assertIn("imgCopied", strings)
+        self.assertEqual(strings["cardUrl"], "vyshyvankadaily.live/games/nytka")
+        self.assertIn('download="nytka-ornament.png"', html)
+        js = (Path(settings.BASE_DIR) / "static/games/nytka/nytka.js").read_text()
+        self.assertNotIn("navigator.share", js)
+
+    def test_controls_hint_for_keys_and_touch(self):
+        html = self.client.get("/games/nytka/").content.decode()
+        self.assertIn("nytka__ctl--keys", html)
+        self.assertIn("nytka__ctl--touch", html)
+        en = self.client.get("/en/games/nytka/").content.decode()
+        self.assertIn("Arrow keys, WASD or swipe", en)
+
+    def test_video_game_structured_data(self):
+        for path in ("/games/", "/games/nytka/"):
+            html = self.client.get(path).content.decode()
+            blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+            data = [json.loads(b) for b in blocks]
+            text = json.dumps(data, ensure_ascii=False)
+            self.assertIn('"VideoGame"', text, path)
+            self.assertIn('"isAccessibleForFree": true', text, path)
 
     def test_sound_button_and_labels(self):
         html = self.client.get("/games/nytka/").content.decode()
@@ -51,7 +70,7 @@ class NytkaPageTests(TestCase):
 
     def test_english_strings_and_meta(self):
         html = self.client.get("/en/games/nytka/").content.decode()
-        self.assertIn('"share": "Share"', html)
+        self.assertIn(">Download<", html)
         title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
         self.assertIsNone(re.search("[А-Яа-яІіЇїЄєҐґ]", title))
         self.assertIn("games/og-en", html)
@@ -85,3 +104,15 @@ class HomeGamePromoTests(TestCase):
         menu = html.split('class="vd-lang-dd"', 1)[1].split("</details>", 1)[0]
         self.assertIn('hreflang="uk"', menu)
         self.assertIn('href="/en/games/"', menu)
+
+
+class GamesSeoTests(TestCase):
+    def test_list_title_and_text_with_internal_links(self):
+        html = self.client.get("/games/").content.decode()
+        title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
+        self.assertIn("Ігри про українську вишивку", title)
+        self.assertIn('href="/regions/"', html.split("vd-games-about", 1)[1])
+        self.assertIn('href="/en/symbols/"', self.client.get("/en/games/").content.decode())
+
+    def test_llms_txt_mentions_games(self):
+        self.assertContains(self.client.get("/llms.txt"), "/games/nytka/")
