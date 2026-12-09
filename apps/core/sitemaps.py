@@ -103,6 +103,9 @@ class StaticViewSitemap(Sitemap):
             "pages:terms",
             "pages:privacy",
             "blog:propose",
+            "games:list",
+            "games:nytka",
+            "pages:support",
         ]
 
     def changefreq(self, item):

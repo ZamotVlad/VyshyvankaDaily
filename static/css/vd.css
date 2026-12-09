@@ -1005,8 +1005,8 @@ html.vd-menu-open body {
   font-size: 16px;
 }
 
-/* До 900px - ховаємо десктопну навігацію, показуємо бургер */
-@media (max-width: 1060px) {
+/* До 1199px - бургер: на вужчих екранах меню не влазить без стискання логотипа */
+@media (max-width: 1199px) {
   .vd-burger {
     display: block;
   }
@@ -1015,9 +1015,9 @@ html.vd-menu-open body {
   }
 }
 
-/* Від 1061px - ховаємо мобільну панель повністю, незалежно від того,
+/* Від 1200px - ховаємо мобільну панель повністю, незалежно від того,
    розгорнута вона Bootstrap-класом collapse чи ні */
-@media (min-width: 1061px) {
+@media (min-width: 1200px) {
   .vd-mobile-panel {
     display: none !important;
   }
@@ -2601,5 +2601,294 @@ main:focus {
 @media (prefers-reduced-motion: reduce) {
   .vd-motif__tile {
     transition: none;
+  }
+}
+
+/* ---------- Підтримати ---------- */
+
+.vd-support {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 22px;
+  max-width: 880px;
+  margin-bottom: 44px;
+}
+.vd-support__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 28px 24px 24px;
+  background: var(--vd-surface);
+  border: 1px solid var(--vd-border);
+  border-radius: 14px;
+}
+.vd-support__card::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 2px dashed rgba(194, 59, 46, 0.28);
+  border-radius: 9px;
+  pointer-events: none;
+}
+.vd-support__card h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.vd-support__card p {
+  margin: 0;
+  color: var(--vd-muted);
+  flex-grow: 1;
+}
+.vd-support__badge {
+  font-family: var(--vd-font-display);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vd-red-text);
+}
+.vd-support__btn {
+  position: relative;
+  font-family: var(--vd-font-display);
+  font-size: 14px;
+  background: var(--vd-red);
+  color: #fff;
+  border-radius: 999px;
+  padding: 12px 26px;
+  box-shadow: 0 4px 0 #7e221a;
+  margin-top: 6px;
+}
+.vd-support__btn:hover {
+  color: #fff;
+  background: #d0473a;
+}
+.vd-support__btn--off {
+  background: var(--vd-surface-2);
+  color: var(--vd-muted);
+  box-shadow: none;
+}
+
+/* ---------- Ігри: назва в кольорах бренду і п'яльця ---------- */
+
+.vd-game-title{font-family:var(--vd-font-display);font-size:clamp(26px,6vw,34px);line-height:1;letter-spacing:-.02em;color:var(--vd-cream);margin:0}
+.vd-game-title>span{color:var(--vd-red)}
+.vd-hoop{position:relative;width:min(100%,230px);aspect-ratio:1;border-radius:50%;padding:11px;background:radial-gradient(circle at 30% 25%,#b98a55,#7a5230 60%,#5c3c20);box-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 2px 2px rgba(255,255,255,.25)}
+.vd-hoop::before{content:"";position:absolute;top:-9px;left:50%;width:22px;height:16px;transform:translateX(-50%);border-radius:4px;background:linear-gradient(#d9b46a,#8d6a2c);box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.vd-hoop img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(0,0,0,.25);transition:transform .5s ease}
+.vd-hoop--empty::after{content:"";position:absolute;inset:11px;border-radius:50%;background-color:#ede6dc;background-image:repeating-linear-gradient(0deg,transparent 0 13px,#e0d6c7 13px 14px),repeating-linear-gradient(90deg,transparent 0 13px,#e0d6c7 13px 14px);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+
+/* Гра на головній */
+.vd-game-promo {
+  margin: 40px 0 48px;
+}
+.vd-game-promo__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 26px 30px;
+  background: var(--vd-surface);
+  border: 1px solid var(--vd-border);
+  border-radius: 14px;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.vd-game-promo__link::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 2px dashed rgba(194, 59, 46, 0.28);
+  border-radius: 9px;
+  pointer-events: none;
+}
+.vd-game-promo__link:hover {
+  border-color: var(--vd-red);
+  transform: translateY(-2px);
+  color: inherit;
+}
+.vd-game-promo__link:hover .vd-hoop img {
+  transform: rotate(8deg) scale(1.04);
+}
+.vd-game-promo__hoop {
+  flex: 0 0 150px;
+  width: 150px;
+  padding: 8px;
+}
+.vd-game-promo__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.vd-game-promo__eyebrow {
+  font-family: var(--vd-font-display);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vd-red-text);
+}
+.vd-game-promo__text {
+  color: var(--vd-muted);
+  max-width: 52ch;
+}
+.vd-game-promo__cta {
+  font-family: var(--vd-font-display);
+  font-size: 14px;
+  background: var(--vd-red);
+  color: #fff;
+  border-radius: 999px;
+  padding: 11px 28px;
+  box-shadow: 0 4px 0 #7e221a;
+}
+@media (max-width: 575px) {
+  .vd-game-promo__link {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    padding: 26px 20px;
+  }
+  .vd-game-promo__body {
+    align-items: center;
+  }
+}
+
+/* Перемикач мови на ПК: компактне меню */
+.vd-lang-dd {
+  position: relative;
+}
+.vd-lang-dd summary {
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--vd-font-display);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--vd-cream);
+  padding: 8px 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.vd-lang-dd summary::-webkit-details-marker {
+  display: none;
+}
+.vd-lang-dd summary:hover {
+  color: var(--vd-red);
+}
+.vd-lang-dd__arrow {
+  font-size: 9px;
+  color: var(--vd-muted);
+  transition: transform 0.2s;
+}
+.vd-lang-dd[open] .vd-lang-dd__arrow {
+  transform: rotate(180deg);
+}
+.vd-lang-dd__menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 1060;
+  min-width: 160px;
+  padding: 6px;
+  background: var(--vd-surface-2);
+  border: 1px solid var(--vd-border);
+  border-radius: var(--vd-radius);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  display: grid;
+}
+.vd-auth .vd-lang-dd__menu a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+.vd-lang-dd__menu a span {
+  font-family: var(--vd-font-body);
+  letter-spacing: 0;
+  color: var(--vd-muted);
+}
+.vd-lang-dd__menu a:hover {
+  background: var(--vd-surface);
+}
+.vd-lang-dd__menu a.is-active {
+  color: var(--vd-red-text);
+}
+
+/* Номер картки банки */
+.vd-support__card-no {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--vd-muted);
+}
+.vd-support__card-no span {
+  width: 100%;
+}
+.vd-support__card-no code {
+  font-family: var(--vd-font-display);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  color: var(--vd-cream);
+  background: none;
+  padding: 0;
+}
+.vd-support__copy {
+  font-family: var(--vd-font-display);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--vd-cream);
+  background: transparent;
+  border: 1px solid var(--vd-border);
+  border-radius: 999px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+.vd-support__copy:hover {
+  border-color: var(--vd-red);
+  color: var(--vd-red);
+}
+
+/* Хедер на ПК: логотип не стискається, меню щільніше до 1400px */
+@media (min-width: 1200px) {
+  .vd-header .site-logo {
+    flex-shrink: 0;
+  }
+  .vd-auth a,
+  .vd-auth button {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .vd-header .site-logo__svg {
+    height: 30px;
+  }
+  .vd-header .dropdown-toggle {
+    max-width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .vd-nav a {
+    padding: 8px 10px;
+  }
+  .vd-nav a::after {
+    left: 10px;
+    right: 10px;
+  }
+  .vd-header > .container {
+    gap: 8px;
+  }
+  .vd-auth {
+    gap: 2px;
+  }
+  .vd-header .vd-sep {
+    font-size: 7px;
+  }
+  .vd-header .vd-nav a {
+    padding: 8px 8px;
+    letter-spacing: 0.05em;
   }
 }

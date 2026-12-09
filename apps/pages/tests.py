@@ -43,3 +43,26 @@ class FaqViewTests(TestCase):
         response = self.client.get("/faq/")
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Питання?")
+
+
+class SupportPageTests(TestCase):
+    def test_kofi_link_and_jar_in_both_languages(self):
+        for prefix in ("", "/en"):
+            html = self.client.get(f"{prefix}/support/").content.decode()
+            self.assertIn('href="https://ko-fi.com/vyshyvankadaily"', html)
+            self.assertIn("Monobank", html)
+
+    def test_jar_button_appears_when_url_set(self):
+        from apps.pages import views
+
+        url = "https://send.monobank.ua/jar/test"
+        old, views.MONOBANK_JAR_URL = views.MONOBANK_JAR_URL, url
+        try:
+            self.assertContains(self.client.get("/support/"), f'href="{url}"')
+        finally:
+            views.MONOBANK_JAR_URL = old
+
+    def test_jar_card_number_with_copy_button(self):
+        html = self.client.get("/support/").content.decode()
+        self.assertIn('data-copy="4874100023589925"', html)
+        self.assertNotIn("без реклами", html)

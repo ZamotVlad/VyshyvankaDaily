@@ -1,0 +1,12 @@
+{% load i18n static %}
+<section class="vd-game-promo" aria-labelledby="game-promo-title" data-reveal>
+  <a class="vd-game-promo__link" href="{% url 'games:nytka' %}">
+    <span class="vd-hoop vd-game-promo__hoop" aria-hidden="true"><img src="{% static 'games/nytka/preview.webp' %}" alt="" width="480" height="480" loading="lazy" decoding="async"></span>
+    <span class="vd-game-promo__body">
+      <span class="vd-game-promo__eyebrow">{% translate "Гра" %}</span>
+      <span class="vd-game-title" id="game-promo-title">{% if LANGUAGE_CODE == "en" %}<span>Ny</span>tka{% else %}<span>Ни</span>тка{% endif %}</span>
+      <span class="vd-game-promo__text">{% translate "Веди голку, вишивай хрестиками й збирай бісер. Наприкінці твій слід стане орнаментом на вишиванці." %}</span>
+      <span class="vd-game-promo__cta">{% translate "Грати" %} <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+</section>

@@ -1,7 +1,17 @@
 {% load i18n %}
 {% get_current_language as CURRENT_LANGUAGE %}
+{% if compact %}
+<details class="vd-lang-dd">
+  <summary aria-label="{% translate 'Мова' %}">{% if CURRENT_LANGUAGE == 'en' %}EN{% else %}UA{% endif %}<span class="vd-lang-dd__arrow" aria-hidden="true">▾</span></summary>
+  <div class="vd-lang-dd__menu">
+    <a href="{{ lang_paths.uk|default:'/' }}" hreflang="uk" lang="uk"{% if CURRENT_LANGUAGE == 'uk' %} class="is-active" aria-current="true"{% endif %}>UA <span>Українська</span></a>
+    <a href="{{ lang_paths.en|default:'/en/' }}" hreflang="en" lang="en"{% if CURRENT_LANGUAGE == 'en' %} class="is-active" aria-current="true"{% endif %}>EN <span>English</span></a>
+  </div>
+</details>
+{% else %}
 <div class="vd-lang mb-0">
   <a href="{{ lang_paths.uk|default:'/' }}" hreflang="uk" lang="uk" class="vd-lang__btn{% if CURRENT_LANGUAGE == 'uk' %} is-active{% endif %}"{% if CURRENT_LANGUAGE == 'uk' %} aria-current="true"{% endif %}>UA</a>
   <span class="vd-lang__sep" aria-hidden="true">/</span>
   <a href="{{ lang_paths.en|default:'/en/' }}" hreflang="en" lang="en" class="vd-lang__btn{% if CURRENT_LANGUAGE == 'en' %} is-active{% endif %}"{% if CURRENT_LANGUAGE == 'en' %} aria-current="true"{% endif %}>EN</a>
 </div>
+{% endif %}

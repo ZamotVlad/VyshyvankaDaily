@@ -640,8 +640,12 @@ msgstr ""
 msgid "Розділ поки наповнюється."
 msgstr "This section is still being filled in."
 
-msgid "Як VyshyvankaDaily обробляє персональні дані: що збираємо, навіщо, скільки зберігаємо, кому передаємо і які у вас права."
-msgstr "How VyshyvankaDaily handles personal data: what we collect and why, how long we keep it, who we share it with and your rights."
+msgid ""
+"Як VyshyvankaDaily обробляє персональні дані: що збираємо, навіщо, скільки "
+"зберігаємо, кому передаємо і які у вас права."
+msgstr ""
+"How VyshyvankaDaily handles personal data: what we collect and why, how long"
+" we keep it, who we share it with and your rights."
 
 #: .\templates\pages\privacy.html:14 .\templates\pages\terms.html:14
 msgid "Зміст сторінки"
@@ -993,8 +997,12 @@ msgstr "Write to Us"
 msgid "Останнє оновлення: 5 серпня 2026 року."
 msgstr "Last updated: August 5, 2026."
 
-msgid "Умови використання VyshyvankaDaily: що робить сайт, характер контенту, обліковий запис, права на контент і відповідальність."
-msgstr "VyshyvankaDaily terms of use: what the site does, the nature of its content, accounts, rights to content and limits of liability."
+msgid ""
+"Умови використання VyshyvankaDaily: що робить сайт, характер контенту, "
+"обліковий запис, права на контент і відповідальність."
+msgstr ""
+"VyshyvankaDaily terms of use: what the site does, the nature of its content,"
+" accounts, rights to content and limits of liability."
 
 #: .\templates\pages\terms.html:17
 msgid "1. Про ці умови"
@@ -5042,6 +5050,1109 @@ msgstr "Thank you! Your proposal has been received."
 msgid "Профіль оновлено."
 msgstr "Profile updated."
 
+msgid "Орнамент вишиванки різних регіонів України"
+msgstr "Ukrainian Embroidery Patterns from Every Region"
+
+msgid ""
+"Орнамент вишиванки кожної області України: значення візерунків, кольори й "
+"історія з джерел. Новий орнамент щодня - зберіть колекцію!"
+msgstr ""
+"Find your region's vyshyvanka pattern: the meaning and history of Ukrainian "
+"embroidery ornaments. A new pattern every day for your collection."
+
+msgid ""
+"Щоденний генератор орнаменту української вишиванки з реальними джерелами "
+"символіки й традицій усіх 27 регіонів."
+msgstr ""
+"A daily Ukrainian embroidery pattern generator with real sources on the "
+"symbolism and traditions of all 27 regions."
+
+#, python-format
+msgid "Орнамент: %(region)s, %(date)s"
+msgstr "Pattern: %(region)s, %(date)s"
+
+msgid "Повний текст:"
+msgstr "Full text:"
+
+msgid "Режим доступу:"
+msgstr "Available at:"
+
+msgid "Доступно:"
+msgstr "Available at:"
+
+msgid "Карта вишиванок України: орнаменти по регіонах"
+msgstr "Map of Ukrainian Vyshyvankas: Patterns by Region"
+
+msgid ""
+"Карта вишиванок України: орнамент кожної з 27 областей - символіка, кольори "
+"й техніки з музейними та науковими джерелами."
+msgstr ""
+"Map of Ukrainian vyshyvankas: the embroidery of all 27 regions, with "
+"symbolism, colours and techniques from museum and academic sources."
+
+msgid ""
+"Статті про українську вишивку: техніки, символіка орнаментів, історії "
+"майстринь і музейних колекцій з різних регіонів України."
+msgstr ""
+"Articles on Ukrainian embroidery: techniques, ornament symbolism and the "
+"stories of craftswomen and museum collections from across Ukraine."
+
+msgid ""
+"Архів орнаментів вишиванки: кожен згенерований день від запуску проєкту з "
+"регіоном і датою. Фільтр за регіоном і періодом."
+msgstr ""
+"An archive of vyshyvanka patterns: every generated day since the project "
+"began, with its region and date. Filter by region and period."
+
+msgid ""
+"Часті запитання про VyshyvankaDaily: як обирається орнамент дня, звідки "
+"описи символіки, навіщо акаунт і колекція."
+msgstr ""
+"Frequently asked questions about VyshyvankaDaily: how the pattern of the day"
+" is chosen, where descriptions come from and what the account is for."
+
+msgid "Також трапляються"
+msgstr "Also found"
+
+msgid ""
+"Щодня - нова вишиванка з одного з 27 регіонів України, з описом символіки за"
+" музейними й науковими джерелами."
+msgstr ""
+"Every day, a new vyshyvanka from one of Ukraine's 27 regions, with its "
+"symbolism described from museum and academic sources."
+
+msgid "Щодня сайт обирає новий регіон"
+msgstr "Every day the site picks a new region"
+
+msgid "Показує орнамент його вишиванки на сорочці"
+msgstr "It shows that region's embroidery pattern on a shirt"
+
+msgid "Читайте історію регіону: символіку, кольори й джерела"
+msgstr "Read the region's story: symbolism, colours and sources"
+
+msgid "Підтверджено джерелами"
+msgstr "Backed by sources"
+
+msgid "Опис спирається на музейні колекції та наукові праці."
+msgstr "The description is based on museum collections and academic works."
+
+msgid "Частина опису спирається на усну традицію регіону."
+msgstr "Part of the description relies on the region's oral tradition."
+
+msgid "Читати про регіон"
+msgstr "Read about the region"
+
+msgid "Зберегти орнамент"
+msgstr "Save the pattern"
+
+msgid ""
+"Реєстрація не обов'язкова: усі орнаменти, архів і сторінки регіонів відкриті"
+" для всіх. Акаунт потрібен лише, щоб за бажанням зберігати улюблені "
+"орнаменти у власну колекцію."
+msgstr ""
+"No sign-up needed: every pattern, the archive and all region pages are open "
+"to everyone. An account is only for saving your favourite patterns to your "
+"own collection, if you wish."
+
+msgid "Вишиванки регіонів України"
+msgstr "Vyshyvanka of Ukraine's Regions"
+
+msgid "Оберіть область, щоб прочитати про її орнамент, кольори й символіку."
+msgstr "Choose a region to read about its patterns, colours and symbolism."
+
+msgid "Заходьте щодня й збирайте власну колекцію орнаментів"
+msgstr "Come back every day and build your own pattern collection"
+
+msgid "Створити акаунт"
+msgstr "Create an account"
+
+msgid "Захід"
+msgstr "West"
+
+msgid "Центр"
+msgstr "Centre"
+
+msgid "Північ"
+msgstr "North"
+
+msgid "Схід"
+msgstr "East"
+
+msgid "Південь"
+msgstr "South"
+
+msgid "Вишиванка: %(name)s"
+msgstr "Vyshyvanka: %(name)s"
+
+msgid ""
+"Про VyshyvankaDaily: щоденний орнамент вишиванки з 27 регіонів України, "
+"місія проєкту, принципи роботи з джерелами і хто його веде."
+msgstr ""
+"About VyshyvankaDaily: a daily vyshyvanka pattern from Ukraine's 27 regions,"
+" the project's mission, how we work with sources and who runs it."
+
+msgid ""
+"Контакти VyshyvankaDaily: напишіть про неточність в описі регіону, співпрацю"
+" з музеєм чи майстринею або технічну помилку."
+msgstr ""
+"Contact VyshyvankaDaily: tell us about an error in a region description, a "
+"museum or craftswoman collaboration or a technical issue."
+
+msgid ""
+"Запропонуйте статтю про вишивку свого краю для блогу VyshyvankaDaily: "
+"історії сорочок і майстринь, музейні колекції, локальні техніки."
+msgstr ""
+"Propose an article about the embroidery of your region for the "
+"VyshyvankaDaily blog: stories of shirts and craftswomen, museum collections,"
+" local techniques."
+
+msgid ""
+"Про вишивку кожної області можна прочитати на сторінках регіонів: там "
+"описані орнаменти, кольори й техніки з переліком музейних і наукових джерел."
+msgstr ""
+"You can read about the embroidery of every region on the region pages: they "
+"describe patterns, colours and techniques with a list of museum and academic"
+" sources."
+
+msgid "Вишиванки по регіонах"
+msgstr "Vyshyvanka by region"
+
+msgid "Маєте тему, історію сорочки чи майстрині свого краю?"
+msgstr ""
+"Have a topic, or the story of a shirt or craftswoman from your region?"
+
+msgid ""
+"В архіві зібрано орнаменти вишиванки за кожен день від запуску "
+"VyshyvankaDaily. Кожен день прив'язаний до одного з 27 регіонів України, а "
+"та сама дата завжди показує той самий орнамент, тож до будь-якого дня можна "
+"повернутися."
+msgstr ""
+"The archive holds the vyshyvanka pattern for every day since VyshyvankaDaily"
+" launched. Each day is tied to one of Ukraine's 27 regions, and the same "
+"date always shows the same pattern, so you can return to any day."
+
+msgid ""
+"Фільтр допоможе знайти всі дні конкретної області. Про саму традицію - "
+"символіку, кольори й джерела - читайте на сторінці регіону."
+msgstr ""
+"The filter helps you find all the days of a particular region. For the "
+"tradition itself - symbolism, colours and sources - read the region page."
+
+msgid "Співпраця"
+msgstr "Collaboration"
+
+msgid ""
+"Ми відкриті до співпраці з музеями, дослідниками, майстринями й "
+"етнобрендами: фото автентичних сорочок з дозволом на публікацію, "
+"консультації щодо символіки, спільні матеріали для блогу."
+msgstr ""
+"We are open to working with museums, researchers, craftswomen and ethno "
+"brands: photos of authentic shirts with permission to publish, advice on "
+"symbolism, joint articles for the blog."
+
+msgid ""
+"Якщо ви працюєте з музейною колекцією чи науковою працею про вишивку свого "
+"регіону, напишіть нам. Нові факти ми додаємо лише з перевірених джерел і "
+"вказуємо їх на сторінці регіону."
+msgstr ""
+"If you work with a museum collection or an academic study of your region's "
+"embroidery, write to us. We add new facts only from verified sources and "
+"list them on the region page."
+
+msgid "Які матеріали ми шукаємо"
+msgstr "What we are looking for"
+
+msgid "Історії конкретних сорочок, рушників чи майстринь вашого краю."
+msgstr ""
+"Stories of particular shirts, rushnyky or craftswomen from your region."
+
+msgid "Огляди музейних колекцій і виставок вишивки."
+msgstr "Reviews of museum collections and embroidery exhibitions."
+
+msgid "Пояснення технік і локальних назв візерунків."
+msgstr "Explanations of techniques and local names of patterns."
+
+msgid "Вимоги до матеріалу"
+msgstr "Requirements"
+
+msgid "Оригінальний текст, раніше не опублікований."
+msgstr "An original text that has not been published before."
+
+msgid ""
+"Факти з джерелами: музей, архів, наукова праця або записаний спогад з іменем"
+" і згодою людини."
+msgstr ""
+"Facts with sources: a museum, an archive, an academic work or a recorded "
+"memory with the person's name and consent."
+
+msgid "Фото - лише власні або з дозволом автора."
+msgstr "Photos: only your own or with the author's permission."
+
+msgid ""
+"%(name)s - автор описів регіонів на VyshyvankaDaily. Тексти про вишиванки "
+"регіонів України спираються на музейні колекції, наукові праці та інтерв'ю з"
+" етнографами, а перелік джерел є на сторінці кожного регіону."
+msgstr ""
+"%(name)s is the author of the region descriptions on VyshyvankaDaily. The "
+"texts about the vyshyvanka of Ukraine's regions are based on museum "
+"collections, academic works and interviews with ethnographers, and each "
+"region page lists its sources."
+
+msgid ""
+"%(name)s - автор описів регіонів і статей VyshyvankaDaily про українську "
+"вишивку, з джерелами з музейних колекцій і наукових праць."
+msgstr ""
+"%(name)s writes the region descriptions and articles on VyshyvankaDaily "
+"about Ukrainian embroidery, citing museum collections and academic works."
+
+msgid ""
+"Кольорова смужка - основні кольори вишивки регіону. Повну палітру й "
+"пояснення шукайте на сторінці області."
+msgstr ""
+"The colour stripe shows the main embroidery colours of the region. The full "
+"palette and its explanation are on the region page."
+
+msgid "Перейти до вмісту"
+msgstr "Skip to content"
+
+msgid "Нагору"
+msgstr "Back to top"
+
+msgid "Регіони в цій статті"
+msgstr "Regions in this article"
+
+msgid ""
+"Umami - знеособлена статистика відвідувань без кукі: які сторінки "
+"відкривають, з якої країни й пристрою. IP-адреси не зберігаються."
+msgstr ""
+"Umami - anonymous visit statistics without cookies: which pages are opened, "
+"from which country and device. IP addresses are not stored."
+
+msgid ""
+"Sentry - звіти про технічні помилки сайту, без IP-адрес і даних акаунта."
+msgstr ""
+"Sentry - reports about technical errors on the site, without IP addresses or"
+" account data."
+
+#: apps/core/templatetags/seo_tags.py
+msgid "Україна"
+msgstr "Ukraine"
+
+#: apps/core/templatetags/seo_tags.py
+#, python-format
+msgid "Орнамент дня: %(region)s, %(date)s"
+msgstr "Pattern of the day: %(region)s, %(date)s"
+
+msgid "Оновлено"
+msgstr "Updated"
+
+msgid "Як ми працюємо з джерелами"
+msgstr "How we work with sources"
+
+msgid ""
+"Звідки VyshyvankaDaily бере факти про вишивку: рівні джерел, музеї й наукові"
+" видання, тлумачення символів і виправлення помилок."
+msgstr ""
+"Where VyshyvankaDaily gets its facts on embroidery: source levels, museums "
+"and academic works, symbol interpretations and corrections."
+
+msgid ""
+"Усе, що ви читаєте на сторінках регіонів і в статтях, має джерело. Тут "
+"пояснюємо, які джерела ми використовуємо, як перевіряємо факти і що робимо з"
+" помилками."
+msgstr ""
+"Everything you read on the region pages and in the articles has a source. "
+"This page explains which sources we use, how we check facts and what we do "
+"about mistakes."
+
+msgid "Звідки ми беремо факти"
+msgstr "Where our facts come from"
+
+msgid "Кожне джерело ми відносимо до одного з трьох рівнів надійності."
+msgstr "We assign every source to one of three levels of reliability."
+
+msgid ""
+"Рівень А - музеї та їхні каталоги, наукові видання, державні установи, "
+"ЮНЕСКО і Національний перелік елементів нематеріальної культурної спадщини "
+"України."
+msgstr ""
+"Level A: museums and their catalogues, academic publications, state "
+"institutions, UNESCO and Ukraine's National List of Intangible Cultural "
+"Heritage."
+
+msgid ""
+"Рівень Б - Суспільне й регіональні медіа, коли в матеріалі говорить названий"
+" фахівець: музейник, етнограф, дослідниця чи майстриня."
+msgstr ""
+"Level B: Suspilne and regional media, when a named specialist speaks in the "
+"piece: a museum curator, an ethnographer, a researcher or a craftswoman."
+
+msgid ""
+"Рівень В - медіа без названого фахівця, блоги, магазини вишиванок. Нових "
+"фактів звідси ми не беремо, лише звіряємо з ними вже знайдене."
+msgstr ""
+"Level C: media without a named specialist, blogs and vyshyvanka shops. We "
+"take no new facts from them and only use them to cross-check what we have "
+"already found."
+
+msgid "Що показує розділ «Джерела»"
+msgstr "What the Sources section shows"
+
+msgid ""
+"Під текстом регіону чи статті є розділ «Джерела». На сторінках регіонів там "
+"лише джерела рівня А: назва праці, автор або установа, рік. У статтях блогу "
+"до них можуть додаватися матеріали рівня Б з названим фахівцем. В інших "
+"випадках джерела рівня Б допомагають перевірити факти й додати подробиці, а "
+"в тексті ми прямо називаємо, хто це сказав і де."
+msgstr ""
+"Below each region text or article there is a Sources section. On region "
+"pages it lists only level A sources: the title of the work, the author or "
+"institution and the year. Blog articles may also list level B pieces with a "
+"named specialist. Otherwise level B sources help us check facts and add "
+"detail, and the text names who said it and where."
+
+msgid ""
+"Джерела подаємо текстом, без посилань. У статтях блогу можуть бути посилання"
+" на авторитетні ресурси: Вікіпедію, музеї, державні установи. На соцмережі й"
+" комерційні сайти ми не посилаємось."
+msgstr ""
+"Sources are given as text, without links. Blog articles may link to "
+"authoritative resources such as Wikipedia, museums and state institutions. "
+"We do not link to social networks or commercial sites."
+
+msgid "Факт, тлумачення і переказ"
+msgstr "Fact, interpretation and folk account"
+
+msgid ""
+"Символіка орнаменту - здебільшого тлумачення, і різні дослідники пояснюють "
+"той самий знак по-різному. Тому тлумачення ми подаємо з указанням, кому воно"
+" належить: «за поясненням музею», «на думку дослідниці». Легенди й повір'я "
+"позначаємо як переказ і не видаємо за встановлений факт."
+msgstr ""
+"The symbolism of an ornament is mostly a matter of interpretation, and "
+"researchers explain the same sign in different ways. So we always say whose "
+"interpretation it is: \"according to the museum\", \"in the researcher's "
+"view\". Legends and beliefs are marked as folk accounts and never presented "
+"as established fact."
+
+msgid ""
+"Коли джерела розходяться, наприклад у датуванні, ми пишемо про розбіжність "
+"або тримаємось версії надійнішого джерела. Те, що підтвердити не вдалося, до"
+" тексту не потрапляє."
+msgstr ""
+"When sources disagree, for example on a date, we either mention the "
+"disagreement or follow the more reliable source. Anything we could not "
+"confirm stays out of the text."
+
+msgid "Кольори на сторінках регіонів"
+msgstr "Colours on the region pages"
+
+msgid ""
+"Основні кольори регіону - це палітра, з якої будується орнамент дня. У блоці"
+" «Також трапляються» - кольори, які джерела згадують для регіону, але які не"
+" є головними. Обидва переліки неповні: справжня вишивка знає більше "
+"відтінків, ніж можна звести до кількох зразків."
+msgstr ""
+"A region's main colours are the palette used to build the ornament of the "
+"day. The \"Also found\" block shows colours that sources mention for the "
+"region but that are not the main ones. Neither list is complete: real "
+"embroidery uses more shades than a few swatches can capture."
+
+msgid ""
+"Орнамент дня створює алгоритм. Він будує візерунок з мотивів, описаних для "
+"регіону, і фарбує його в палітру регіону. Це стилізація за мотивами, а не "
+"копія конкретної сорочки з музею. Для однієї дати результат завжди той "
+"самий."
+msgstr ""
+"The ornament of the day is created by an algorithm. It builds a pattern from"
+" motifs described for the region and colours it in the region's palette. It "
+"is a stylisation based on those motifs, not a copy of a particular museum "
+"shirt. The same date always gives the same result."
+
+msgid "Зображення"
+msgstr "Images"
+
+msgid "Власні схеми й ілюстрації позначаємо в підписі."
+msgstr "Our own diagrams and illustrations are marked as such in the caption."
+
+msgid "Фото з Wikimedia Commons подаємо з автором і ліцензією."
+msgstr ""
+"Photos from Wikimedia Commons are credited with the author and licence."
+
+msgid ""
+"Фото з музеїв і від майстринь публікуємо лише з дозволу й з підписом автора."
+msgstr ""
+"Photos from museums and craftswomen are published only with permission and a"
+" credit."
+
+msgid ""
+"Ми не генеруємо фотореалістичних зображень «старовинних» вишиванок чи "
+"музейних експонатів."
+msgstr ""
+"We do not generate photorealistic images of \"antique\" vyshyvankas or "
+"museum objects."
+
+msgid "Перевірка перед публікацією"
+msgstr "Checks before publication"
+
+msgid ""
+"Перед публікацією кожен текст вичитуємо вручну: звіряємо імена, дати, назви "
+"сіл і музеїв із джерелом. Англійська версія спирається на ті самі джерела, "
+"що й українська. Назви джерел лишаємо мовою оригіналу."
+msgstr ""
+"Every text is proofread by hand before publication: names, dates, villages "
+"and museums are checked against the source. The English version relies on "
+"the same sources as the Ukrainian one. Source titles are kept in the "
+"original language."
+
+msgid "Якщо ви знайшли помилку"
+msgstr "If you find a mistake"
+
+#, python-format
+msgid ""
+"Напишіть нам через <a href=\"%(contact_url)s\">сторінку контактів</a>. Ми "
+"перевіримо й виправимо текст, а на сторінці з'явиться нова дата «Оновлено». "
+"Будемо вдячні, якщо додасте посилання на джерело."
+msgstr ""
+"Write to us via the <a href=\"%(contact_url)s\">contact page</a>. We will "
+"check and correct the text, and the page will show a new \"Updated\" date. A"
+" link to your source is very welcome."
+
+msgid "Карта вишиванок України"
+msgstr "Map of Ukrainian vyshyvankas"
+
+msgid ""
+"Кожна область вишита своїм мотивом у своїх кольорах. Наведіть, щоб побачити "
+"назву, натисніть, щоб відкрити картку регіону."
+msgstr ""
+"Each region is stitched with its own motif in its own colours. Hover to see "
+"the name, click to open the region card."
+
+msgid "Частини України"
+msgstr "Parts of Ukraine"
+
+msgid "Уся Україна"
+msgstr "All of Ukraine"
+
+msgid "Мапа регіонів України"
+msgstr "Map of Ukraine's regions"
+
+msgid "Регіон дня"
+msgstr "Region of the day"
+
+msgid "Як користуватись"
+msgstr "How to use"
+
+msgid "Оберіть регіон"
+msgstr "Choose a region"
+
+msgid ""
+"Наведення показує назву, клік відкриває картку регіону. Кнопки над мапою "
+"наближують частину України."
+msgstr ""
+"Hovering shows the name, a click opens the region card. The buttons above "
+"the map zoom into a part of Ukraine."
+
+msgid "Червона мітка - регіон, якому присвячено орнамент дня."
+msgstr "The red marker shows the region of today's ornament."
+
+msgid "Мотив на мапі"
+msgstr "Motif on the map"
+
+msgid "Відкрити сторінку регіону"
+msgstr "Open the region page"
+
+msgid "Галерея"
+msgstr "Gallery"
+
+msgid "Ілюстрація"
+msgstr "Illustration"
+
+msgid "Усі орнаменти дня цього регіону - в архіві"
+msgstr "All patterns of the day for this region are in the archive"
+
+msgid ""
+"Реєстрація не обов'язкова: орнамент дня, сторінки регіонів і блог відкриті "
+"для всіх. Акаунт потрібен лише, щоб за бажанням зберігати улюблені орнаменти"
+" у власну колекцію."
+msgstr ""
+"No sign-up needed: the pattern of the day, all region pages and the blog are"
+" open to everyone. An account is only for saving your favourite patterns to "
+"your own collection, if you wish."
+
+msgid ""
+"Вишиванки різних регіонів України відрізняються не лише кольором, а й самою "
+"логікою узору - на сайті зібрані різні види вишиванок по регіонах, кожен зі "
+"своєю палітрою й технікою. Полтавщина тримається техніки білим по білому, "
+"Борщівщина - щільним чорним тлом, а Крим показує кримськотатарський орнамент"
+" орьнек, який належить до окремої традиції. Ми не зводимо ці відмінності до "
+"одного узагальненого «українського орнаменту» - кожен регіон отримує "
+"власний, окремо досліджений опис, а мапа регіонів показує, як різняться "
+"орнаменти вишиванок по всій країні."
+msgstr ""
+"Vyshyvankas from different regions of Ukraine differ not just in color but "
+"in the very logic of the pattern - the site brings together different kinds "
+"of vyshyvanka by region, each with its own palette and technique. Poltava "
+"sticks to its white-on-white technique, Borshchiv to a dense black "
+"background, and Crimea shows the Crimean Tatar ornek pattern, which belongs "
+"to a separate tradition entirely. We don't flatten these differences into "
+"one generalized 'Ukrainian pattern' - each region gets its own, separately "
+"researched description, and the regions map shows how vyshyvanka patterns "
+"differ across the whole country."
+
+msgid ""
+"Орнаменти останніх 27 днів, повне коло регіонів, лишаються на сайті. "
+"Зареєстровані користувачі можуть зберігати улюблені орнаменти у власну "
+"колекцію та відстежувати, скільки регіонів вони вже 'пройшли' за час "
+"використання сайту."
+msgstr ""
+"Patterns from the last 27 days, a full cycle of regions, stay on the site. "
+"Registered users can save their favourite patterns to a personal collection "
+"and track how many regions they've 'completed' over time."
+
+msgid "Символи"
+msgstr "Symbols"
+
+msgid "Ваше ім'я"
+msgstr "Your name"
+
+msgid "Бренд або організація"
+msgstr "Brand or organisation"
+
+msgid "Тема"
+msgstr "Topic"
+
+msgid "Коротко про матеріал"
+msgstr "About your article"
+
+msgid "Ім'я на сайті"
+msgstr "Display name"
+
+msgid "Мова"
+msgstr "Language"
+
+msgid "Якщо порожнє, показуємо ім'я користувача."
+msgstr "If empty, your username is shown."
+
+msgid "Необов'язково."
+msgstr "Optional."
+
+msgid "Орнамент дня %(date)s: %(region)s."
+msgstr "Pattern of the day, %(date)s: %(region)s."
+
+msgid "Розділи"
+msgstr "Sections"
+
+msgid "Проєкт"
+msgstr "Project"
+
+msgid "Символи вишиванки"
+msgstr "Vyshyvanka symbols"
+
+msgid "Гостьова стаття"
+msgstr "Guest article"
+
+msgid "Спонсорський матеріал"
+msgstr "Sponsored article"
+
+msgid "Партнерство"
+msgstr "Partnership"
+
+msgid "Спонсорство проєкту"
+msgstr "Project sponsorship"
+
+msgid "Інше"
+msgstr "Other"
+
+msgid "Формат співпраці"
+msgstr "Type of collaboration"
+
+msgid "Тема або проєкт"
+msgstr "Topic or project"
+
+msgid "Коротко про пропозицію"
+msgstr "About your proposal"
+
+msgid "Співпраця і гостьові матеріали"
+msgstr "Collaboration and guest articles"
+
+msgid ""
+"Співпраця з VyshyvankaDaily: гостьові й спонсорські статті, тексти під ключ,"
+" партнерства з українськими брендами й музеями."
+msgstr ""
+"Collaborate with VyshyvankaDaily: guest and sponsored articles, turnkey "
+"texts, partnerships with Ukrainian brands and museums."
+
+msgid ""
+"VyshyvankaDaily читають люди в Україні й за кордоном, яким цікаві Україна та"
+" її культура: вишивка й ремесла, традиції, свята, історія. Якщо ваш текст, "
+"бренд чи проєкт пов'язаний з Україною, оберіть формат і коротко опишіть "
+"ідею. Ми відповімо на пошту."
+msgstr ""
+"VyshyvankaDaily is read by people in Ukraine and abroad who are interested "
+"in Ukraine and its culture: embroidery and crafts, traditions, holidays, "
+"history. If your text, brand or project is connected with Ukraine, choose a "
+"format and briefly describe your idea. We will reply by email."
+
+msgid "Формати співпраці"
+msgstr "Ways to collaborate"
+
+msgid "Гостьова стаття."
+msgstr "Guest article."
+
+msgid ""
+"Ваш текст про українську культуру: вишивку й ремесла, традиції та свята, "
+"історію свого краю, музеї й майстрів."
+msgstr ""
+"Your text about Ukrainian culture: embroidery and crafts, traditions and "
+"holidays, the history of your region, museums and makers."
+
+msgid "Спонсорський матеріал."
+msgstr "Sponsored article."
+
+msgid ""
+"Стаття про ваш бренд, майстерню, виставку, курс чи подію, пов'язані з "
+"Україною та її культурою. Такі матеріали ми чесно позначаємо як партнерські."
+msgstr ""
+"An article about your brand, workshop, exhibition, course or event connected"
+" with Ukraine and its culture. We clearly label such articles as partner "
+"content."
+
+msgid "Партнерство."
+msgstr "Partnership."
+
+msgid ""
+"Спільні проєкти з українськими брендами, музеями, майстрами, освітніми й "
+"культурними ініціативами."
+msgstr ""
+"Joint projects with Ukrainian brands, museums, makers, and educational and "
+"cultural initiatives."
+
+msgid "Спонсорство проєкту."
+msgstr "Project sponsorship."
+
+msgid "Підтримка сайту в обмін на згадку спонсора. Формат обговоримо окремо."
+msgstr ""
+"Support for the site in exchange for a sponsor mention. We will agree on the"
+" format separately."
+
+msgid ""
+"Тема пов'язана з Україною та її культурою. Якщо ваша пропозиція з іншої "
+"сфери, напишіть - обговоримо формат."
+msgstr ""
+"The topic is connected with Ukraine and its culture. If your proposal is "
+"from another field, write to us and we will discuss the format."
+
+msgid "До %(n)s символів."
+msgstr "Up to %(n)s characters."
+
+msgid "Текст під ключ."
+msgstr "Turnkey article."
+
+msgid ""
+"Немає готового матеріалу? Ми самі напишемо статтю про ваш бренд, проєкт чи "
+"подію: розберемося в темі, підготуємо текст українською й англійською та "
+"погодимо його з вами перед публікацією."
+msgstr ""
+"No material of your own? We will write the article about your brand, project"
+" or event ourselves: research the topic, prepare the text in Ukrainian and "
+"English and agree it with you before publication."
+
+msgid "Текст під ключ (пишемо ми)"
+msgstr "Turnkey article (we write it)"
+
+msgid "Блог про вишиванку й українську культуру"
+msgstr "Blog about the vyshyvanka and Ukrainian culture"
+
+msgid "Про нас: як створюється VyshyvankaDaily"
+msgstr "About us: how VyshyvankaDaily is made"
+
+msgid "Контакти: як зв'язатися з VyshyvankaDaily"
+msgstr "Contact VyshyvankaDaily: how to reach us"
+
+msgid "Зміст політики"
+msgstr "Policy contents"
+
+msgid "Зміст умов"
+msgstr "Terms contents"
+
+msgid "Вишиванки по регіонах України"
+msgstr "Vyshyvanka by region of Ukraine"
+
+msgid ""
+"Якщо цікавить конкретний орнамент вишиванки по областях, відкрийте картку "
+"регіону: там повний опис кольорів, мотивів і джерел, на які ми спираємось."
+msgstr ""
+"If you are interested in a specific region's embroidery pattern, open its "
+"card: it has the full description of colours, motifs and the sources we rely"
+" on."
+
+msgid "Чим відрізняються вишиванки регіонів"
+msgstr "How vyshyvankas differ from region to region"
+
+msgid ""
+"Вишиванки регіонів України відрізняються кольором, технікою й мотивами: на "
+"Полтавщині вишивають білим по білому полотну, у борщівській сорочці "
+"Тернопільщини домінує чорний і вовняні нитки, а буковинську вишивку "
+"Чернівеччини вирізняють бісер і лелітки."
+msgstr ""
+"Vyshyvankas from different regions of Ukraine differ in colour, technique "
+"and motifs: in the Poltava region they embroider white on white linen, the "
+"Borshchiv shirt of the Ternopil region is dominated by black and woollen "
+"thread, and Bukovynian embroidery from the Chernivtsi region stands out for "
+"beads and sequins."
+
+msgid ""
+"Навіть одна область рідко має одну традицію. На Київщині їх чотири: поліська"
+" геометрія занизуванням на півночі, брокарівський червоно-чорний хрестик на "
+"Правобережжі, геометрія гладдю й вирізування на лівому березі. Для "
+"гуцульської вишивки Івано-Франківщини Володимир Шухевич описав дванадцять "
+"технік, серед яких домінувала низинка, а подільську низь на Вінниччині шиють"
+" навиворіт."
+msgstr ""
+"Even a single oblast rarely has a single tradition. The Kyiv region has "
+"four: Polissian geometry in zanyzuvannia stitch in the north, red and black "
+"Brocard cross-stitch on the Right Bank, and satin-stitch geometry with "
+"cutwork on the Left Bank. For the Hutsul embroidery of the Ivano-Frankivsk "
+"region, Volodymyr Shukhevych described twelve techniques, dominated by "
+"nyzynka, while Podillia nyz in the Vinnytsia region is stitched from the "
+"reverse side."
+
+msgid ""
+"Окремо стоїть Крим: кримськотатарський орнамент орьнек у 2021 році внесли до"
+" Репрезентативного списку нематеріальної культурної спадщини людства ЮНЕСКО."
+msgstr ""
+"Crimea stands apart: in 2021 the Crimean Tatar ornament ornek was inscribed "
+"on UNESCO's Representative List of the Intangible Cultural Heritage of "
+"Humanity."
+
+msgid ""
+"На мапі вище кожна область вишита своїм мотивом у своїх кольорах. Натисніть "
+"на регіон або оберіть його зі списку нижче: на сторінці регіону - опис "
+"символіки, кольори, характерні мотиви, часті запитання й перелік музейних і "
+"наукових джерел. Що означають окремі знаки, як-от ромб чи дерево життя, "
+"пояснюємо на сторінці <a href=\"%(symbols_url)s\">символи вишиванки</a>, а "
+"крій сорочок - у статті <a href=\"%(types_url)s\">види вишиванок</a>."
+msgstr ""
+"On the map above, each oblast is embroidered with its own motif in its own "
+"colours. Click a region or choose it from the list below: each region page "
+"has the symbolism, colours, typical motifs, frequently asked questions and a"
+" list of museum and academic sources. What individual signs such as the "
+"rhombus or the tree of life mean is explained on the <a "
+"href=\"%(symbols_url)s\">vyshyvanka symbols</a> page, and shirt cuts in the "
+"article on <a href=\"%(types_url)s\">types of vyshyvanka</a>."
+
+msgid "Орнамент вишиванки різних регіонів України | VyshyvankaDaily"
+msgstr "Ukrainian Embroidery Patterns by Region | VyshyvankaDaily"
+
+msgid "Останні статті"
+msgstr "Latest articles"
+
+msgid "Усі статті"
+msgstr "All articles"
+
+#, python-format
+msgid "%(n)s хв читання"
+msgstr "%(n)s min read"
+
+msgid "Мотиви вишивки"
+msgstr "Embroidery motifs"
+
+msgid ""
+"З цих мотивів генератор складає вишиванку регіону: щодня інше поєднання."
+msgstr ""
+"The generator builds this region's vyshyvanka from these motifs, combining "
+"them differently every day."
+
+msgid "Що означають символи"
+msgstr "What the symbols mean"
+
+#: templates/patterns/home.html:16
+#, python-format
+msgid "%(counter)s день поспіль"
+msgid_plural "%(counter)s днів поспіль"
+msgstr[0] "%(counter)s-day streak"
+msgstr[1] "%(counter)s-day streak"
+
+#: templates/patterns/region_list.html
+msgid ""
+"Карта вишиванок України нижче збирає всі 27 регіонів на одному полотні, тож "
+"сусідні традиції легко порівняти між собою."
+msgstr ""
+"The map of Ukrainian vyshyvankas below brings all 27 regions together on one"
+" canvas, so neighbouring traditions are easy to compare."
+
+#: templates/404.html
+msgid "Можливо, ви шукали:"
+msgstr "Perhaps you were looking for:"
+
+msgid "Нитка: гра, де твій слід стає орнаментом вишиванки"
+msgstr "Nytka: a game where your thread becomes an ornament"
+
+msgid ""
+"Безкоштовна гра «Нитка»: веди голку, вишивай хрестиками й збирай бісер. "
+"Наприкінці слід стане орнаментом на вишиванці, яким можна поділитися."
+msgstr ""
+"Nytka is a free game: guide the needle, cross-stitch and collect beads. At "
+"the end your trail becomes an ornament on a vyshyvanka you can share."
+
+msgid "нитки"
+msgstr "thread"
+
+msgid "бісер"
+msgstr "beads"
+
+msgid "Виший орнамент"
+msgstr "Stitch an ornament"
+
+msgid ""
+"Веди голку й вишивай. Кожен хрестик забирає нитку, бісер її додає. Не "
+"врізайся в нитку."
+msgstr ""
+"Guide the needle and stitch. Every cross uses thread, beads give it back. "
+"Don't run into your thread."
+
+msgid "Грати"
+msgstr "Play"
+
+msgid "Свайп по полотну або стрілки на клавіатурі"
+msgstr "Swipe on the canvas or use the arrow keys"
+
+msgid "Твій орнамент"
+msgstr "Your ornament"
+
+msgid "орнамент із твоєї нитки"
+msgstr "ornament from your thread"
+
+msgid "на вишиванці"
+msgstr "on a vyshyvanka"
+
+msgid "Ще раз"
+msgstr "Play again"
+
+msgid "Поділитися"
+msgstr "Share"
+
+msgid "Як грати"
+msgstr "How to play"
+
+msgid "Натисни «Грати». Після відліку голка рушить сама."
+msgstr "Press \"Play\". After the countdown the needle starts moving on its own."
+
+msgid ""
+"Повертай її свайпом по полотну або стрілками. Кожен крок лишає хрестик."
+msgstr ""
+"Turn it by swiping on the canvas or with the arrow keys. Every step leaves a"
+" cross stitch."
+
+msgid ""
+"Кожен хрестик забирає одну нитку. Бісер повертає нитку на дорогу до нього і "
+"трохи зверху, але цей запас поступово меншає."
+msgstr ""
+"Every cross uses one unit of thread. A bead gives back the thread it took to"
+" reach it plus a little extra, but that extra shrinks as you go."
+
+msgid ""
+"Гра закінчується, коли нитка вичерпалась або голка врізалась у нитку чи край"
+" полотна."
+msgstr ""
+"The game ends when the thread runs out or the needle hits your thread or the"
+" edge of the canvas."
+
+msgid "Як із гри виходить орнамент"
+msgstr "How the game turns into an ornament"
+
+msgid ""
+"Усе, що ти вишив, віддзеркалюється на чотири боки, як у симетричних "
+"орнаментах вишивки. Кольори ниток щоразу інші й плавно переходять один в "
+"один, а біла нитка вишиває білим по білому."
+msgstr ""
+"Everything you stitched is mirrored four ways, like a symmetrical embroidery"
+" ornament. The thread colours change every game and blend into each other, "
+"and the white thread stitches white on white."
+
+msgid ""
+"Готовий орнамент лягає на сорочку з нашого генератора: пазуха, рукави, "
+"манжети й поділ. Картинкою можна поділитися в месенджерах чи сторіс."
+msgstr ""
+"The finished ornament is placed on a shirt from our generator: chest, "
+"sleeves, cuffs and hem. You can share the picture in messengers or stories."
+
+msgid "Полотно гри"
+msgstr "Game canvas"
+
+msgid "Картка з твоїм орнаментом"
+msgstr "Card with your ornament"
+
+msgid "Ігри з вишивкою: безкоштовні онлайн-ігри"
+msgstr "Embroidery games: free online games"
+
+msgid ""
+"Безкоштовні онлайн-ігри VyshyvankaDaily про українську вишивку: грай на "
+"телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти."
+msgstr ""
+"Free online games about Ukrainian embroidery from VyshyvankaDaily: play on "
+"your phone or computer with no sign-up and stitch your own ornaments."
+
+msgid "Ігри"
+msgstr "Games"
+
+msgid "Ігри з вишивкою"
+msgstr "Embroidery games"
+
+msgid ""
+"Короткі ігри, де замість фішок - нитка, голка й хрестики. Без реєстрації, на"
+" телефоні й комп'ютері."
+msgstr ""
+"Short games where thread, a needle and cross stitches take the place of game"
+" pieces. No sign-up, on phone and computer."
+
+msgid "Нова гра вже на п'яльцях"
+msgstr "A new game is already in the hoop"
+
+msgid ""
+"Готуємо наступну. Ідею гри можна запропонувати через сторінку контактів."
+msgstr ""
+"We are working on the next one. You can suggest a game idea through the "
+"contacts page."
+
+msgid "Запропонувати ідею"
+msgstr "Suggest an idea"
+
+msgid "Підтримати проєкт про українську вишивку"
+msgstr "Support a project about Ukrainian embroidery"
+
+msgid ""
+"Як підтримати VyshyvankaDaily: банка Monobank для українських карток або Ko-"
+"fi з-за кордону. Внески йдуть на сервер, джерела й нові матеріали."
+msgstr ""
+"How to support VyshyvankaDaily: a Monobank jar for Ukrainian cards or Ko-fi "
+"from abroad. Donations pay for the server, sources and new content."
+
+msgid "Підтримати VyshyvankaDaily"
+msgstr "Support VyshyvankaDaily"
+
+msgid "З України"
+msgstr "From Ukraine"
+
+msgid "Банка Monobank"
+msgstr "Monobank jar"
+
+msgid ""
+"Будь-якою українською карткою, Apple Pay або Google Pay. Рахунок у Monobank "
+"не потрібен."
+msgstr ""
+"With any Ukrainian bank card, Apple Pay or Google Pay. You do not need a "
+"Monobank account."
+
+msgid "Поповнити банку"
+msgstr "Donate to the jar"
+
+msgid "Банка відкривається"
+msgstr "Jar opening soon"
+
+msgid "З-за кордону"
+msgstr "From abroad"
+
+msgid ""
+"Разовий внесок карткою або через PayPal, у доларах. Зручно для діаспори й "
+"друзів з інших країн."
+msgstr ""
+"A one-time donation by card or PayPal, in US dollars. Handy for the diaspora"
+" and friends in other countries."
+
+msgid "Підтримати на Ko-fi"
+msgstr "Support on Ko-fi"
+
+msgid "Інші способи допомогти"
+msgstr "Other ways to help"
+
+msgid "Поділися сайтом або орнаментом з гри «Нитка» з друзями."
+msgstr "Share the site or your ornament from the Nytka game with friends."
+
+msgid ""
+"Напиши нам, якщо побачиш помилку чи маєш джерело про вишивку свого краю."
+msgstr ""
+"Write to us if you spot a mistake or have a source about embroidery from "
+"your region."
+
+msgid "Бренди й організації можуть стати партнерами проєкту."
+msgstr "Brands and organisations can become partners of the project."
+
+msgid ""
+"Веди голку по полотну, збирай бісер і не врізайся в нитку. Наприкінці твій "
+"слід дзеркально складається в орнамент і лягає на вишиванку."
+msgstr ""
+"Guide the needle across the canvas, collect beads and don't run into your "
+"thread. At the end your trail is mirrored into an ornament and placed on a "
+"vyshyvanka."
+
+msgid "1-3 хвилини"
+msgstr "1-3 minutes"
+
+msgid "телефон і комп'ютер"
+msgstr "phone and computer"
+
+msgid "без реєстрації"
+msgstr "no sign-up"
+
+msgid "Готово"
+msgstr "Done"
+
+msgid "Нитка закінчилась! Твій орнамент"
+msgstr "Out of thread! Your ornament"
+
+msgid "Бісер: {score} · хрестики: {count} · в орнаменті: {total}"
+msgstr "Beads: {score} · stitches: {count} · in the ornament: {total}"
+
+msgid "Мій орнамент"
+msgstr "My ornament"
+
+msgid "вишитий у грі «Нитка» · хрестики: {total}"
+msgstr "stitched in the Nytka game · stitches: {total}"
+
+msgid "Мій орнамент із гри «Нитка». Спробуй вишити свій: {url}"
+msgstr "My ornament from the Nytka game. Try stitching yours: {url}"
+
+msgid ""
+"Посилання скопійовано. Картинку збережи довгим натисканням або правою "
+"кнопкою миші й додай до повідомлення."
+msgstr ""
+"Link copied. Save the picture with a long press or right-click and add it to"
+" your message."
+
+msgid "Картинку збережи довгим натисканням або правою кнопкою миші."
+msgstr "Save the picture with a long press or right-click."
+
+msgid "Нитка"
+msgstr "Nytka"
+
+msgid "Номер картки банки"
+msgstr "Jar card number"
+
+msgid "Копіювати"
+msgstr "Copy"
+
+msgid "Скопійовано"
+msgstr "Copied"
+
+msgid "Гра"
+msgstr "Game"
+
+msgid ""
+"Веди голку, вишивай хрестиками й збирай бісер. Наприкінці твій слід стане "
+"орнаментом на вишиванці."
+msgstr ""
+"Guide the needle, cross-stitch and collect beads. At the end your trail "
+"becomes an ornament on a vyshyvanka."
+
+msgid ""
+"Усі матеріали сайту безкоштовні. Внески йдуть на сервер, пошук джерел, нові "
+"статті й ігри про українську вишивку."
+msgstr ""
+"Everything on the site is free. Donations pay for the server, research into "
+"sources, and new articles and games about Ukrainian embroidery."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
@@ -5178,516 +6289,3 @@ msgstr "Profile updated."
 #~ msgstr ""
 #~ "We may update these terms without prior notice. The current version is "
 #~ "always available on this page."
-
-msgid "Орнамент вишиванки різних регіонів України"
-msgstr "Ukrainian Embroidery Patterns from Every Region"
-
-msgid "Орнамент вишиванки кожної області України: значення візерунків, кольори й історія з джерел. Новий орнамент щодня - зберіть колекцію!"
-msgstr "Find your region's vyshyvanka pattern: the meaning and history of Ukrainian embroidery ornaments. A new pattern every day for your collection."
-
-msgid "Щоденний генератор орнаменту української вишиванки з реальними джерелами символіки й традицій усіх 27 регіонів."
-msgstr "A daily Ukrainian embroidery pattern generator with real sources on the symbolism and traditions of all 27 regions."
-
-#, python-format
-msgid "Орнамент: %(region)s, %(date)s"
-msgstr "Pattern: %(region)s, %(date)s"
-
-msgid "Повний текст:"
-msgstr "Full text:"
-
-msgid "Режим доступу:"
-msgstr "Available at:"
-
-msgid "Доступно:"
-msgstr "Available at:"
-
-msgid "Карта вишиванок України: орнаменти по регіонах"
-msgstr "Map of Ukrainian Vyshyvankas: Patterns by Region"
-
-msgid "Карта вишиванок України: орнамент кожної з 27 областей - символіка, кольори й техніки з музейними та науковими джерелами."
-msgstr "Map of Ukrainian vyshyvankas: the embroidery of all 27 regions, with symbolism, colours and techniques from museum and academic sources."
-
-msgid "Статті про українську вишивку: техніки, символіка орнаментів, історії майстринь і музейних колекцій з різних регіонів України."
-msgstr "Articles on Ukrainian embroidery: techniques, ornament symbolism and the stories of craftswomen and museum collections from across Ukraine."
-
-msgid "Архів орнаментів вишиванки: кожен згенерований день від запуску проєкту з регіоном і датою. Фільтр за регіоном і періодом."
-msgstr "An archive of vyshyvanka patterns: every generated day since the project began, with its region and date. Filter by region and period."
-
-msgid "Часті запитання про VyshyvankaDaily: як обирається орнамент дня, звідки описи символіки, навіщо акаунт і колекція."
-msgstr "Frequently asked questions about VyshyvankaDaily: how the pattern of the day is chosen, where descriptions come from and what the account is for."
-
-msgid "Також трапляються"
-msgstr "Also found"
-
-msgid "Щодня - нова вишиванка з одного з 27 регіонів України, з описом символіки за музейними й науковими джерелами."
-msgstr "Every day, a new vyshyvanka from one of Ukraine's 27 regions, with its symbolism described from museum and academic sources."
-
-msgid "Щодня сайт обирає новий регіон"
-msgstr "Every day the site picks a new region"
-
-msgid "Показує орнамент його вишиванки на сорочці"
-msgstr "It shows that region's embroidery pattern on a shirt"
-
-msgid "Читайте історію регіону: символіку, кольори й джерела"
-msgstr "Read the region's story: symbolism, colours and sources"
-
-msgid "Підтверджено джерелами"
-msgstr "Backed by sources"
-
-msgid "Опис спирається на музейні колекції та наукові праці."
-msgstr "The description is based on museum collections and academic works."
-
-msgid "Частина опису спирається на усну традицію регіону."
-msgstr "Part of the description relies on the region's oral tradition."
-
-msgid "Читати про регіон"
-msgstr "Read about the region"
-
-msgid "Зберегти орнамент"
-msgstr "Save the pattern"
-
-msgid "Реєстрація не обов'язкова: усі орнаменти, архів і сторінки регіонів відкриті для всіх. Акаунт потрібен лише, щоб за бажанням зберігати улюблені орнаменти у власну колекцію."
-msgstr "No sign-up needed: every pattern, the archive and all region pages are open to everyone. An account is only for saving your favourite patterns to your own collection, if you wish."
-
-msgid "Вишиванки регіонів України"
-msgstr "Vyshyvanka of Ukraine's Regions"
-
-msgid "Оберіть область, щоб прочитати про її орнамент, кольори й символіку."
-msgstr "Choose a region to read about its patterns, colours and symbolism."
-
-msgid "Заходьте щодня й збирайте власну колекцію орнаментів"
-msgstr "Come back every day and build your own pattern collection"
-
-msgid "Створити акаунт"
-msgstr "Create an account"
-
-msgid "Захід"
-msgstr "West"
-
-msgid "Центр"
-msgstr "Centre"
-
-msgid "Північ"
-msgstr "North"
-
-msgid "Схід"
-msgstr "East"
-
-msgid "Південь"
-msgstr "South"
-
-msgid "Вишиванка: %(name)s"
-msgstr "Vyshyvanka: %(name)s"
-
-msgid "Про VyshyvankaDaily: щоденний орнамент вишиванки з 27 регіонів України, місія проєкту, принципи роботи з джерелами і хто його веде."
-msgstr "About VyshyvankaDaily: a daily vyshyvanka pattern from Ukraine's 27 regions, the project's mission, how we work with sources and who runs it."
-
-msgid "Контакти VyshyvankaDaily: напишіть про неточність в описі регіону, співпрацю з музеєм чи майстринею або технічну помилку."
-msgstr "Contact VyshyvankaDaily: tell us about an error in a region description, a museum or craftswoman collaboration or a technical issue."
-
-msgid "Запропонуйте статтю про вишивку свого краю для блогу VyshyvankaDaily: історії сорочок і майстринь, музейні колекції, локальні техніки."
-msgstr "Propose an article about the embroidery of your region for the VyshyvankaDaily blog: stories of shirts and craftswomen, museum collections, local techniques."
-
-msgid "Про вишивку кожної області можна прочитати на сторінках регіонів: там описані орнаменти, кольори й техніки з переліком музейних і наукових джерел."
-msgstr "You can read about the embroidery of every region on the region pages: they describe patterns, colours and techniques with a list of museum and academic sources."
-
-msgid "Вишиванки по регіонах"
-msgstr "Vyshyvanka by region"
-
-msgid "Маєте тему, історію сорочки чи майстрині свого краю?"
-msgstr "Have a topic, or the story of a shirt or craftswoman from your region?"
-
-msgid "В архіві зібрано орнаменти вишиванки за кожен день від запуску VyshyvankaDaily. Кожен день прив'язаний до одного з 27 регіонів України, а та сама дата завжди показує той самий орнамент, тож до будь-якого дня можна повернутися."
-msgstr "The archive holds the vyshyvanka pattern for every day since VyshyvankaDaily launched. Each day is tied to one of Ukraine's 27 regions, and the same date always shows the same pattern, so you can return to any day."
-
-msgid "Фільтр допоможе знайти всі дні конкретної області. Про саму традицію - символіку, кольори й джерела - читайте на сторінці регіону."
-msgstr "The filter helps you find all the days of a particular region. For the tradition itself - symbolism, colours and sources - read the region page."
-
-msgid "Співпраця"
-msgstr "Collaboration"
-
-msgid "Ми відкриті до співпраці з музеями, дослідниками, майстринями й етнобрендами: фото автентичних сорочок з дозволом на публікацію, консультації щодо символіки, спільні матеріали для блогу."
-msgstr "We are open to working with museums, researchers, craftswomen and ethno brands: photos of authentic shirts with permission to publish, advice on symbolism, joint articles for the blog."
-
-msgid "Якщо ви працюєте з музейною колекцією чи науковою працею про вишивку свого регіону, напишіть нам. Нові факти ми додаємо лише з перевірених джерел і вказуємо їх на сторінці регіону."
-msgstr "If you work with a museum collection or an academic study of your region's embroidery, write to us. We add new facts only from verified sources and list them on the region page."
-
-msgid "Які матеріали ми шукаємо"
-msgstr "What we are looking for"
-
-msgid "Історії конкретних сорочок, рушників чи майстринь вашого краю."
-msgstr "Stories of particular shirts, rushnyky or craftswomen from your region."
-
-msgid "Огляди музейних колекцій і виставок вишивки."
-msgstr "Reviews of museum collections and embroidery exhibitions."
-
-msgid "Пояснення технік і локальних назв візерунків."
-msgstr "Explanations of techniques and local names of patterns."
-
-msgid "Вимоги до матеріалу"
-msgstr "Requirements"
-
-msgid "Оригінальний текст, раніше не опублікований."
-msgstr "An original text that has not been published before."
-
-msgid "Факти з джерелами: музей, архів, наукова праця або записаний спогад з іменем і згодою людини."
-msgstr "Facts with sources: a museum, an archive, an academic work or a recorded memory with the person's name and consent."
-
-msgid "Фото - лише власні або з дозволом автора."
-msgstr "Photos: only your own or with the author's permission."
-
-msgid "%(name)s - автор описів регіонів на VyshyvankaDaily. Тексти про вишиванки регіонів України спираються на музейні колекції, наукові праці та інтерв'ю з етнографами, а перелік джерел є на сторінці кожного регіону."
-msgstr "%(name)s is the author of the region descriptions on VyshyvankaDaily. The texts about the vyshyvanka of Ukraine's regions are based on museum collections, academic works and interviews with ethnographers, and each region page lists its sources."
-
-msgid "%(name)s - автор описів регіонів і статей VyshyvankaDaily про українську вишивку, з джерелами з музейних колекцій і наукових праць."
-msgstr "%(name)s writes the region descriptions and articles on VyshyvankaDaily about Ukrainian embroidery, citing museum collections and academic works."
-
-msgid "Кольорова смужка - основні кольори вишивки регіону. Повну палітру й пояснення шукайте на сторінці області."
-msgstr "The colour stripe shows the main embroidery colours of the region. The full palette and its explanation are on the region page."
-
-msgid "Перейти до вмісту"
-msgstr "Skip to content"
-
-msgid "Нагору"
-msgstr "Back to top"
-
-msgid "Регіони в цій статті"
-msgstr "Regions in this article"
-
-msgid "Umami - знеособлена статистика відвідувань без кукі: які сторінки відкривають, з якої країни й пристрою. IP-адреси не зберігаються."
-msgstr "Umami - anonymous visit statistics without cookies: which pages are opened, from which country and device. IP addresses are not stored."
-
-msgid "Sentry - звіти про технічні помилки сайту, без IP-адрес і даних акаунта."
-msgstr "Sentry - reports about technical errors on the site, without IP addresses or account data."
-
-#: apps/core/templatetags/seo_tags.py
-msgid "Україна"
-msgstr "Ukraine"
-
-#: apps/core/templatetags/seo_tags.py
-#, python-format
-msgid "Орнамент дня: %(region)s, %(date)s"
-msgstr "Pattern of the day: %(region)s, %(date)s"
-
-msgid "Оновлено"
-msgstr "Updated"
-
-msgid "Як ми працюємо з джерелами"
-msgstr "How we work with sources"
-
-msgid "Звідки VyshyvankaDaily бере факти про вишивку: рівні джерел, музеї й наукові видання, тлумачення символів і виправлення помилок."
-msgstr "Where VyshyvankaDaily gets its facts on embroidery: source levels, museums and academic works, symbol interpretations and corrections."
-
-msgid "Усе, що ви читаєте на сторінках регіонів і в статтях, має джерело. Тут пояснюємо, які джерела ми використовуємо, як перевіряємо факти і що робимо з помилками."
-msgstr "Everything you read on the region pages and in the articles has a source. This page explains which sources we use, how we check facts and what we do about mistakes."
-
-msgid "Звідки ми беремо факти"
-msgstr "Where our facts come from"
-
-msgid "Кожне джерело ми відносимо до одного з трьох рівнів надійності."
-msgstr "We assign every source to one of three levels of reliability."
-
-msgid "Рівень А - музеї та їхні каталоги, наукові видання, державні установи, ЮНЕСКО і Національний перелік елементів нематеріальної культурної спадщини України."
-msgstr "Level A: museums and their catalogues, academic publications, state institutions, UNESCO and Ukraine's National List of Intangible Cultural Heritage."
-
-msgid "Рівень Б - Суспільне й регіональні медіа, коли в матеріалі говорить названий фахівець: музейник, етнограф, дослідниця чи майстриня."
-msgstr "Level B: Suspilne and regional media, when a named specialist speaks in the piece: a museum curator, an ethnographer, a researcher or a craftswoman."
-
-msgid "Рівень В - медіа без названого фахівця, блоги, магазини вишиванок. Нових фактів звідси ми не беремо, лише звіряємо з ними вже знайдене."
-msgstr "Level C: media without a named specialist, blogs and vyshyvanka shops. We take no new facts from them and only use them to cross-check what we have already found."
-
-msgid "Що показує розділ «Джерела»"
-msgstr "What the Sources section shows"
-
-msgid "Під текстом регіону чи статті є розділ «Джерела». На сторінках регіонів там лише джерела рівня А: назва праці, автор або установа, рік. У статтях блогу до них можуть додаватися матеріали рівня Б з названим фахівцем. В інших випадках джерела рівня Б допомагають перевірити факти й додати подробиці, а в тексті ми прямо називаємо, хто це сказав і де."
-msgstr "Below each region text or article there is a Sources section. On region pages it lists only level A sources: the title of the work, the author or institution and the year. Blog articles may also list level B pieces with a named specialist. Otherwise level B sources help us check facts and add detail, and the text names who said it and where."
-
-msgid "Джерела подаємо текстом, без посилань. У статтях блогу можуть бути посилання на авторитетні ресурси: Вікіпедію, музеї, державні установи. На соцмережі й комерційні сайти ми не посилаємось."
-msgstr "Sources are given as text, without links. Blog articles may link to authoritative resources such as Wikipedia, museums and state institutions. We do not link to social networks or commercial sites."
-
-msgid "Факт, тлумачення і переказ"
-msgstr "Fact, interpretation and folk account"
-
-msgid "Символіка орнаменту - здебільшого тлумачення, і різні дослідники пояснюють той самий знак по-різному. Тому тлумачення ми подаємо з указанням, кому воно належить: «за поясненням музею», «на думку дослідниці». Легенди й повір'я позначаємо як переказ і не видаємо за встановлений факт."
-msgstr "The symbolism of an ornament is mostly a matter of interpretation, and researchers explain the same sign in different ways. So we always say whose interpretation it is: \"according to the museum\", \"in the researcher's view\". Legends and beliefs are marked as folk accounts and never presented as established fact."
-
-msgid "Коли джерела розходяться, наприклад у датуванні, ми пишемо про розбіжність або тримаємось версії надійнішого джерела. Те, що підтвердити не вдалося, до тексту не потрапляє."
-msgstr "When sources disagree, for example on a date, we either mention the disagreement or follow the more reliable source. Anything we could not confirm stays out of the text."
-
-msgid "Кольори на сторінках регіонів"
-msgstr "Colours on the region pages"
-
-msgid "Основні кольори регіону - це палітра, з якої будується орнамент дня. У блоці «Також трапляються» - кольори, які джерела згадують для регіону, але які не є головними. Обидва переліки неповні: справжня вишивка знає більше відтінків, ніж можна звести до кількох зразків."
-msgstr "A region's main colours are the palette used to build the ornament of the day. The \"Also found\" block shows colours that sources mention for the region but that are not the main ones. Neither list is complete: real embroidery uses more shades than a few swatches can capture."
-
-msgid "Орнамент дня створює алгоритм. Він будує візерунок з мотивів, описаних для регіону, і фарбує його в палітру регіону. Це стилізація за мотивами, а не копія конкретної сорочки з музею. Для однієї дати результат завжди той самий."
-msgstr "The ornament of the day is created by an algorithm. It builds a pattern from motifs described for the region and colours it in the region's palette. It is a stylisation based on those motifs, not a copy of a particular museum shirt. The same date always gives the same result."
-
-msgid "Зображення"
-msgstr "Images"
-
-msgid "Власні схеми й ілюстрації позначаємо в підписі."
-msgstr "Our own diagrams and illustrations are marked as such in the caption."
-
-msgid "Фото з Wikimedia Commons подаємо з автором і ліцензією."
-msgstr "Photos from Wikimedia Commons are credited with the author and licence."
-
-msgid "Фото з музеїв і від майстринь публікуємо лише з дозволу й з підписом автора."
-msgstr "Photos from museums and craftswomen are published only with permission and a credit."
-
-msgid "Ми не генеруємо фотореалістичних зображень «старовинних» вишиванок чи музейних експонатів."
-msgstr "We do not generate photorealistic images of \"antique\" vyshyvankas or museum objects."
-
-msgid "Перевірка перед публікацією"
-msgstr "Checks before publication"
-
-msgid "Перед публікацією кожен текст вичитуємо вручну: звіряємо імена, дати, назви сіл і музеїв із джерелом. Англійська версія спирається на ті самі джерела, що й українська. Назви джерел лишаємо мовою оригіналу."
-msgstr "Every text is proofread by hand before publication: names, dates, villages and museums are checked against the source. The English version relies on the same sources as the Ukrainian one. Source titles are kept in the original language."
-
-msgid "Якщо ви знайшли помилку"
-msgstr "If you find a mistake"
-
-#, python-format
-msgid "Напишіть нам через <a href=\"%(contact_url)s\">сторінку контактів</a>. Ми перевіримо й виправимо текст, а на сторінці з'явиться нова дата «Оновлено». Будемо вдячні, якщо додасте посилання на джерело."
-msgstr "Write to us via the <a href=\"%(contact_url)s\">contact page</a>. We will check and correct the text, and the page will show a new \"Updated\" date. A link to your source is very welcome."
-
-msgid "Карта вишиванок України"
-msgstr "Map of Ukrainian vyshyvankas"
-
-msgid "Кожна область вишита своїм мотивом у своїх кольорах. Наведіть, щоб побачити назву, натисніть, щоб відкрити картку регіону."
-msgstr "Each region is stitched with its own motif in its own colours. Hover to see the name, click to open the region card."
-
-msgid "Частини України"
-msgstr "Parts of Ukraine"
-
-msgid "Уся Україна"
-msgstr "All of Ukraine"
-
-msgid "Мапа регіонів України"
-msgstr "Map of Ukraine's regions"
-
-msgid "Регіон дня"
-msgstr "Region of the day"
-
-msgid "Як користуватись"
-msgstr "How to use"
-
-msgid "Оберіть регіон"
-msgstr "Choose a region"
-
-msgid "Наведення показує назву, клік відкриває картку регіону. Кнопки над мапою наближують частину України."
-msgstr "Hovering shows the name, a click opens the region card. The buttons above the map zoom into a part of Ukraine."
-
-msgid "Червона мітка - регіон, якому присвячено орнамент дня."
-msgstr "The red marker shows the region of today's ornament."
-
-msgid "Мотив на мапі"
-msgstr "Motif on the map"
-
-msgid "Відкрити сторінку регіону"
-msgstr "Open the region page"
-
-msgid "Галерея"
-msgstr "Gallery"
-
-msgid "Ілюстрація"
-msgstr "Illustration"
-
-msgid "Усі орнаменти дня цього регіону - в архіві"
-msgstr "All patterns of the day for this region are in the archive"
-
-msgid "Реєстрація не обов'язкова: орнамент дня, сторінки регіонів і блог відкриті для всіх. Акаунт потрібен лише, щоб за бажанням зберігати улюблені орнаменти у власну колекцію."
-msgstr "No sign-up needed: the pattern of the day, all region pages and the blog are open to everyone. An account is only for saving your favourite patterns to your own collection, if you wish."
-
-msgid "Вишиванки різних регіонів України відрізняються не лише кольором, а й самою логікою узору - на сайті зібрані різні види вишиванок по регіонах, кожен зі своєю палітрою й технікою. Полтавщина тримається техніки білим по білому, Борщівщина - щільним чорним тлом, а Крим показує кримськотатарський орнамент орьнек, який належить до окремої традиції. Ми не зводимо ці відмінності до одного узагальненого «українського орнаменту» - кожен регіон отримує власний, окремо досліджений опис, а мапа регіонів показує, як різняться орнаменти вишиванок по всій країні."
-msgstr "Vyshyvankas from different regions of Ukraine differ not just in color but in the very logic of the pattern - the site brings together different kinds of vyshyvanka by region, each with its own palette and technique. Poltava sticks to its white-on-white technique, Borshchiv to a dense black background, and Crimea shows the Crimean Tatar ornek pattern, which belongs to a separate tradition entirely. We don't flatten these differences into one generalized 'Ukrainian pattern' - each region gets its own, separately researched description, and the regions map shows how vyshyvanka patterns differ across the whole country."
-
-msgid "Орнаменти останніх 27 днів, повне коло регіонів, лишаються на сайті. Зареєстровані користувачі можуть зберігати улюблені орнаменти у власну колекцію та відстежувати, скільки регіонів вони вже 'пройшли' за час використання сайту."
-msgstr "Patterns from the last 27 days, a full cycle of regions, stay on the site. Registered users can save their favourite patterns to a personal collection and track how many regions they've 'completed' over time."
-
-msgid "Символи"
-msgstr "Symbols"
-
-msgid "Ваше ім'я"
-msgstr "Your name"
-
-msgid "Бренд або організація"
-msgstr "Brand or organisation"
-
-msgid "Тема"
-msgstr "Topic"
-
-msgid "Коротко про матеріал"
-msgstr "About your article"
-
-msgid "Ім'я на сайті"
-msgstr "Display name"
-
-msgid "Мова"
-msgstr "Language"
-
-msgid "Якщо порожнє, показуємо ім'я користувача."
-msgstr "If empty, your username is shown."
-
-msgid "Необов'язково."
-msgstr "Optional."
-
-msgid "Орнамент дня %(date)s: %(region)s."
-msgstr "Pattern of the day, %(date)s: %(region)s."
-
-msgid "Розділи"
-msgstr "Sections"
-
-msgid "Проєкт"
-msgstr "Project"
-
-msgid "Символи вишиванки"
-msgstr "Vyshyvanka symbols"
-
-msgid "Гостьова стаття"
-msgstr "Guest article"
-
-msgid "Спонсорський матеріал"
-msgstr "Sponsored article"
-
-msgid "Партнерство"
-msgstr "Partnership"
-
-msgid "Спонсорство проєкту"
-msgstr "Project sponsorship"
-
-msgid "Інше"
-msgstr "Other"
-
-msgid "Формат співпраці"
-msgstr "Type of collaboration"
-
-msgid "Тема або проєкт"
-msgstr "Topic or project"
-
-msgid "Коротко про пропозицію"
-msgstr "About your proposal"
-
-msgid "Співпраця і гостьові матеріали"
-msgstr "Collaboration and guest articles"
-
-msgid "Співпраця з VyshyvankaDaily: гостьові й спонсорські статті, тексти під ключ, партнерства з українськими брендами й музеями."
-msgstr "Collaborate with VyshyvankaDaily: guest and sponsored articles, turnkey texts, partnerships with Ukrainian brands and museums."
-
-msgid "VyshyvankaDaily читають люди в Україні й за кордоном, яким цікаві Україна та її культура: вишивка й ремесла, традиції, свята, історія. Якщо ваш текст, бренд чи проєкт пов'язаний з Україною, оберіть формат і коротко опишіть ідею. Ми відповімо на пошту."
-msgstr "VyshyvankaDaily is read by people in Ukraine and abroad who are interested in Ukraine and its culture: embroidery and crafts, traditions, holidays, history. If your text, brand or project is connected with Ukraine, choose a format and briefly describe your idea. We will reply by email."
-
-msgid "Формати співпраці"
-msgstr "Ways to collaborate"
-
-msgid "Гостьова стаття."
-msgstr "Guest article."
-
-msgid "Ваш текст про українську культуру: вишивку й ремесла, традиції та свята, історію свого краю, музеї й майстрів."
-msgstr "Your text about Ukrainian culture: embroidery and crafts, traditions and holidays, the history of your region, museums and makers."
-
-msgid "Спонсорський матеріал."
-msgstr "Sponsored article."
-
-msgid "Стаття про ваш бренд, майстерню, виставку, курс чи подію, пов'язані з Україною та її культурою. Такі матеріали ми чесно позначаємо як партнерські."
-msgstr "An article about your brand, workshop, exhibition, course or event connected with Ukraine and its culture. We clearly label such articles as partner content."
-
-msgid "Партнерство."
-msgstr "Partnership."
-
-msgid "Спільні проєкти з українськими брендами, музеями, майстрами, освітніми й культурними ініціативами."
-msgstr "Joint projects with Ukrainian brands, museums, makers, and educational and cultural initiatives."
-
-msgid "Спонсорство проєкту."
-msgstr "Project sponsorship."
-
-msgid "Підтримка сайту в обмін на згадку спонсора. Формат обговоримо окремо."
-msgstr "Support for the site in exchange for a sponsor mention. We will agree on the format separately."
-
-msgid "Тема пов'язана з Україною та її культурою. Якщо ваша пропозиція з іншої сфери, напишіть - обговоримо формат."
-msgstr "The topic is connected with Ukraine and its culture. If your proposal is from another field, write to us and we will discuss the format."
-
-msgid "До %(n)s символів."
-msgstr "Up to %(n)s characters."
-
-msgid "Текст під ключ."
-msgstr "Turnkey article."
-
-msgid "Немає готового матеріалу? Ми самі напишемо статтю про ваш бренд, проєкт чи подію: розберемося в темі, підготуємо текст українською й англійською та погодимо його з вами перед публікацією."
-msgstr "No material of your own? We will write the article about your brand, project or event ourselves: research the topic, prepare the text in Ukrainian and English and agree it with you before publication."
-
-msgid "Текст під ключ (пишемо ми)"
-msgstr "Turnkey article (we write it)"
-
-msgid "Блог про вишиванку й українську культуру"
-msgstr "Blog about the vyshyvanka and Ukrainian culture"
-
-msgid "Про нас: як створюється VyshyvankaDaily"
-msgstr "About us: how VyshyvankaDaily is made"
-
-msgid "Контакти: як зв'язатися з VyshyvankaDaily"
-msgstr "Contact VyshyvankaDaily: how to reach us"
-
-msgid "Зміст політики"
-msgstr "Policy contents"
-
-msgid "Зміст умов"
-msgstr "Terms contents"
-
-msgid "Вишиванки по регіонах України"
-msgstr "Vyshyvanka by region of Ukraine"
-
-msgid "Якщо цікавить конкретний орнамент вишиванки по областях, відкрийте картку регіону: там повний опис кольорів, мотивів і джерел, на які ми спираємось."
-msgstr "If you are interested in a specific region's embroidery pattern, open its card: it has the full description of colours, motifs and the sources we rely on."
-
-msgid "Чим відрізняються вишиванки регіонів"
-msgstr "How vyshyvankas differ from region to region"
-
-msgid "Вишиванки регіонів України відрізняються кольором, технікою й мотивами: на Полтавщині вишивають білим по білому полотну, у борщівській сорочці Тернопільщини домінує чорний і вовняні нитки, а буковинську вишивку Чернівеччини вирізняють бісер і лелітки."
-msgstr "Vyshyvankas from different regions of Ukraine differ in colour, technique and motifs: in the Poltava region they embroider white on white linen, the Borshchiv shirt of the Ternopil region is dominated by black and woollen thread, and Bukovynian embroidery from the Chernivtsi region stands out for beads and sequins."
-
-msgid "Навіть одна область рідко має одну традицію. На Київщині їх чотири: поліська геометрія занизуванням на півночі, брокарівський червоно-чорний хрестик на Правобережжі, геометрія гладдю й вирізування на лівому березі. Для гуцульської вишивки Івано-Франківщини Володимир Шухевич описав дванадцять технік, серед яких домінувала низинка, а подільську низь на Вінниччині шиють навиворіт."
-msgstr "Even a single oblast rarely has a single tradition. The Kyiv region has four: Polissian geometry in zanyzuvannia stitch in the north, red and black Brocard cross-stitch on the Right Bank, and satin-stitch geometry with cutwork on the Left Bank. For the Hutsul embroidery of the Ivano-Frankivsk region, Volodymyr Shukhevych described twelve techniques, dominated by nyzynka, while Podillia nyz in the Vinnytsia region is stitched from the reverse side."
-
-msgid "Окремо стоїть Крим: кримськотатарський орнамент орьнек у 2021 році внесли до Репрезентативного списку нематеріальної культурної спадщини людства ЮНЕСКО."
-msgstr "Crimea stands apart: in 2021 the Crimean Tatar ornament ornek was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity."
-
-msgid "На мапі вище кожна область вишита своїм мотивом у своїх кольорах. Натисніть на регіон або оберіть його зі списку нижче: на сторінці регіону - опис символіки, кольори, характерні мотиви, часті запитання й перелік музейних і наукових джерел. Що означають окремі знаки, як-от ромб чи дерево життя, пояснюємо на сторінці <a href=\"%(symbols_url)s\">символи вишиванки</a>, а крій сорочок - у статті <a href=\"%(types_url)s\">види вишиванок</a>."
-msgstr "On the map above, each oblast is embroidered with its own motif in its own colours. Click a region or choose it from the list below: each region page has the symbolism, colours, typical motifs, frequently asked questions and a list of museum and academic sources. What individual signs such as the rhombus or the tree of life mean is explained on the <a href=\"%(symbols_url)s\">vyshyvanka symbols</a> page, and shirt cuts in the article on <a href=\"%(types_url)s\">types of vyshyvanka</a>."
-
-msgid "Орнамент вишиванки різних регіонів України | VyshyvankaDaily"
-msgstr "Ukrainian Embroidery Patterns by Region | VyshyvankaDaily"
-
-msgid "Останні статті"
-msgstr "Latest articles"
-
-msgid "Усі статті"
-msgstr "All articles"
-
-#, python-format
-msgid "%(n)s хв читання"
-msgstr "%(n)s min read"
-
-msgid "Мотиви вишивки"
-msgstr "Embroidery motifs"
-
-msgid "З цих мотивів генератор складає вишиванку регіону: щодня інше поєднання."
-msgstr "The generator builds this region's vyshyvanka from these motifs, combining them differently every day."
-
-msgid "Що означають символи"
-msgstr "What the symbols mean"
-
-#: templates/patterns/home.html:16
-#, python-format
-msgid "%(counter)s день поспіль"
-msgid_plural "%(counter)s днів поспіль"
-msgstr[0] "%(counter)s-day streak"
-msgstr[1] "%(counter)s-day streak"
-
-#: templates/patterns/region_list.html
-msgid "Карта вишиванок України нижче збирає всі 27 регіонів на одному полотні, тож сусідні традиції легко порівняти між собою."
-msgstr "The map of Ukrainian vyshyvankas below brings all 27 regions together on one canvas, so neighbouring traditions are easy to compare."
-
-#: templates/404.html
-msgid "Можливо, ви шукали:"
-msgstr "Perhaps you were looking for:"

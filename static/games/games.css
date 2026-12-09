@@ -1,0 +1,21 @@
+/* Ігри: каталог і назви ігор. Сигнатура - п'яльця з полотном */
+.vd-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;margin-bottom:24px}
+.vd-game-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;padding:26px 22px 22px;background:var(--vd-surface);border:1px solid var(--vd-border);border-radius:14px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+.vd-game-card::before{content:"";position:absolute;inset:7px;border:2px dashed rgba(194,59,46,.28);border-radius:9px;pointer-events:none}
+a.vd-game-card:hover{border-color:var(--vd-red);transform:translateY(-3px);color:inherit}
+a.vd-game-card:hover .vd-hoop img{transform:rotate(8deg) scale(1.04)}
+.vd-game-card__body{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.vd-game-title--card{font-size:30px}
+.vd-game-card__text{color:var(--vd-muted);font-size:16px;line-height:1.6;max-width:36ch}
+.vd-game-card__tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.vd-game-card__tags span{font-family:var(--vd-font-display);font-size:11px;letter-spacing:.04em;color:var(--vd-cream);border:1px solid var(--vd-border);border-radius:999px;padding:5px 11px}
+.vd-game-card__cta{font-family:var(--vd-font-display);font-size:14px;background:var(--vd-red);color:#fff;border-radius:999px;padding:12px 30px;box-shadow:0 4px 0 #7e221a;margin-top:4px}
+.vd-game-card--soon{opacity:.85}
+.vd-game-card--soon .vd-hoop{filter:saturate(.7)}
+.vd-game-card__soon-title{font-family:var(--vd-font-display);font-size:17px;color:var(--vd-cream)}
+.vd-game-card__link{font-family:var(--vd-font-display);font-size:13px;color:var(--vd-red-text)}
+.vd-game-about{margin:48px auto 0}
+.vd-game-about ol{list-style:none;padding-left:0;counter-reset:step}
+.vd-game-about ol li{counter-increment:step;padding-left:30px}
+.vd-game-about ol li::before{content:counter(step);font-family:var(--vd-font-display);font-size:13px;top:3px;left:0;color:var(--vd-red-text)}
+@media (prefers-reduced-motion:reduce){.vd-game-card,.vd-hoop img{transition:none}}

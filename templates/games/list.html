@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{% translate "Ігри з вишивкою: безкоштовні онлайн-ігри" %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% translate "Безкоштовні онлайн-ігри VyshyvankaDaily про українську вишивку: грай на телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти." %}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'games/nytka/og.jpg' %}">
+{% inline_css "games/games.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<div class="vd-page-head">
+  <span class="vd-page-head__eyebrow">{% translate "Ігри" %}</span>
+  <h1>{% translate "Ігри з вишивкою" %}</h1>
+  <p class="vd-page-head__lede">{% translate "Короткі ігри, де замість фішок - нитка, голка й хрестики. Без реєстрації, на телефоні й комп'ютері." %}</p>
+  <div class="vd-stitch-rule vd-stitch-rule--short"></div>
+</div>
+
+<div class="vd-games">
+  {% for game in games %}
+  <a class="vd-game-card" href="{{ game.url }}">
+    <span class="vd-hoop" aria-hidden="true"><img src="{% static game.preview %}" alt="" width="480" height="480" loading="lazy"></span>
+    <span class="vd-game-card__body">
+      <span class="vd-game-title vd-game-title--card">{% if LANGUAGE_CODE == "en" %}<span>Ny</span>tka{% else %}<span>Ни</span>тка{% endif %}</span>
+      <span class="vd-game-card__text">{{ game.text }}</span>
+      <span class="vd-game-card__tags">{% for tag in game.tags %}<span>{{ tag }}</span>{% endfor %}</span>
+      <span class="vd-game-card__cta">{% translate "Грати" %} <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  {% endfor %}
+  <div class="vd-game-card vd-game-card--soon">
+    <span class="vd-hoop vd-hoop--empty" aria-hidden="true"></span>
+    <span class="vd-game-card__body">
+      <span class="vd-game-card__soon-title">{% translate "Нова гра вже на п'яльцях" %}</span>
+      <span class="vd-game-card__text">{% translate "Готуємо наступну. Ідею гри можна запропонувати через сторінку контактів." %}</span>
+      <a class="vd-game-card__link" href="{% url 'pages:contact' %}">{% translate "Запропонувати ідею" %}</a>
+    </span>
+  </div>
+</div>
+{% endblock %}

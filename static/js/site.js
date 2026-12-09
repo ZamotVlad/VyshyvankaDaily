@@ -70,6 +70,29 @@ document.addEventListener("DOMContentLoaded", function () {
     update();
   }
 
+  // Меню мови: закривається кліком поза ним або Escape
+  document.querySelectorAll(".vd-lang-dd").forEach(function (dd) {
+    document.addEventListener("click", function (e) {
+      if (dd.open && !dd.contains(e.target)) dd.open = false;
+    });
+    dd.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") dd.open = false;
+    });
+  });
+
+  // Кнопка «Копіювати» (номер картки банки)
+  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var label = btn.textContent;
+      navigator.clipboard.writeText(btn.dataset.copy).then(function () {
+        btn.textContent = btn.dataset.done;
+        setTimeout(function () {
+          btn.textContent = label;
+        }, 1800);
+      });
+    });
+  });
+
   // Посилання всередині сторінки: прокрутка без зміни адреси
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href^='#']");
@@ -135,7 +158,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (e.key === "Escape" && !panel.hidden) setMenu(false);
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 1060 && !panel.hidden) setMenu(false);
+      if (window.innerWidth >= 1200 && !panel.hidden) setMenu(false);
     });
   }
 

@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% load i18n seo_tags %}
+
+{% block title %}{% filter brand_title %}{% translate "Підтримати проєкт про українську вишивку" %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% translate "Як підтримати VyshyvankaDaily: банка Monobank для українських карток або Ko-fi з-за кордону. Внески йдуть на сервер, джерела й нові матеріали." %}{% endblock %}
+
+{% block content %}
+<div class="vd-page-head">
+  <span class="vd-page-head__eyebrow">{% translate "Підтримати" %}</span>
+  <h1>{% translate "Підтримати VyshyvankaDaily" %}</h1>
+  <p class="vd-page-head__lede">{% translate "Усі матеріали сайту безкоштовні. Внески йдуть на сервер, пошук джерел, нові статті й ігри про українську вишивку." %}</p>
+  <div class="vd-stitch-rule vd-stitch-rule--short"></div>
+</div>
+
+<div class="vd-support">
+  <div class="vd-support__card">
+    <span class="vd-support__badge">{% translate "З України" %}</span>
+    <h2>{% translate "Банка Monobank" %}</h2>
+    <p>{% translate "Будь-якою українською карткою, Apple Pay або Google Pay. Рахунок у Monobank не потрібен." %}</p>
+    {% if monobank_url %}
+      <a class="vd-support__btn" href="{{ monobank_url }}" target="_blank" rel="noopener">{% translate "Поповнити банку" %} <span aria-hidden="true">→</span></a>
+      {% if monobank_card %}
+      <div class="vd-support__card-no">
+        <span>{% translate "Номер картки банки" %}</span>
+        <code>{{ monobank_card }}</code>
+        <button type="button" class="vd-support__copy" data-copy="{{ monobank_card|cut:' ' }}" data-done="{% translate 'Скопійовано' %}">{% translate "Копіювати" %}</button>
+      </div>
+      {% endif %}
+    {% else %}
+      <span class="vd-support__btn vd-support__btn--off">{% translate "Банка відкривається" %}</span>
+    {% endif %}
+  </div>
+  <div class="vd-support__card">
+    <span class="vd-support__badge">{% translate "З-за кордону" %}</span>
+    <h2>Ko-fi</h2>
+    <p>{% translate "Разовий внесок карткою або через PayPal, у доларах. Зручно для діаспори й друзів з інших країн." %}</p>
+    <a class="vd-support__btn" href="{{ kofi_url }}" target="_blank" rel="noopener">{% translate "Підтримати на Ko-fi" %} <span aria-hidden="true">→</span></a>
+  </div>
+</div>
+
+<div class="vd-doc vd-support__more">
+  <section>
+    <h2>{% translate "Інші способи допомогти" %}</h2>
+    <ul>
+      <li>{% translate "Поділися сайтом або орнаментом з гри «Нитка» з друзями." %}</li>
+      <li>{% translate "Напиши нам, якщо побачиш помилку чи маєш джерело про вишивку свого краю." %}</li>
+      <li>{% translate "Бренди й організації можуть стати партнерами проєкту." %} <a href="{% url 'pages:contact' %}">{% translate "Написати нам" %}</a></li>
+    </ul>
+  </section>
+</div>
+{% endblock %}

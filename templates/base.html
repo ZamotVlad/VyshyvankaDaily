@@ -52,6 +52,8 @@
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
         <li><a href="{% url 'blog:list' %}">{% translate "Блог" %}</a></li>
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
+        <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
+        <li><span class="vd-sep" aria-hidden="true">◇</span></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
         <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
@@ -59,10 +61,10 @@
     </nav>
 
     <div class="vd-auth vd-header__desktop">
-      <a href="https://ko-fi.com/vyshyvankadaily" target="_blank" rel="noopener" class="vd-kofi-link">
+      <a href="{% url 'pages:support' %}" class="vd-kofi-link">
         <svg class="vd-kofi-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>{% translate "Підтримати" %}
       </a>
-      {% include "includes/lang_switcher.html" %}
+      {% include "includes/lang_switcher.html" with compact=True %}
 
       {% if user.is_authenticated %}
         <div class="dropdown">
@@ -94,11 +96,12 @@
         <li><a href="{% url 'patterns:region_list' %}">{% translate "Регіони" %}</a></li>
         <li><a href="{% url 'patterns:symbols' %}">{% translate "Символи" %}</a></li>
         <li><a href="{% url 'blog:list' %}">{% translate "Блог" %}</a></li>
+        <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
       </ul>
       <div class="vd-auth">
-        <a href="https://ko-fi.com/vyshyvankadaily" target="_blank" rel="noopener" class="vd-kofi-link">
+        <a href="{% url 'pages:support' %}" class="vd-kofi-link">
           <svg class="vd-kofi-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>{% translate "Підтримати" %}
         </a>
         {% include "includes/lang_switcher.html" %}
@@ -146,6 +149,8 @@
       <p class="vd-footer__title">{% translate "Проєкт" %}</p>
       <ul>
         <li><a href="{% url 'pages:faq' %}">FAQ</a></li>
+        <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
+        <li><a href="{% url 'pages:support' %}">{% translate "Підтримати" %}</a></li>
         <li><a href="{% url 'blog:propose' %}">{% translate "Співпраця" %}</a></li>
         <li><a href="{% url 'pages:sources' %}">{% translate "Як ми працюємо з джерелами" %}</a></li>
       </ul>

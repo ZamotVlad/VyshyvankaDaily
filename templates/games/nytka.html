@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{% translate "Нитка: гра, де твій слід стає орнаментом вишиванки" %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% translate "Безкоштовна гра «Нитка»: веди голку, вишивай хрестиками й збирай бісер. Наприкінці слід стане орнаментом на вишиванці, яким можна поділитися." %}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'games/nytka/og.jpg' %}">
+{% inline_css "games/nytka/nytka.css" "games/games.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<section class="nytka" data-nytka data-shirt="{% static 'games/nytka/shirt.svg' %}">
+  <div class="nytka__bar">
+    <h1 class="vd-game-title">{% if LANGUAGE_CODE == "en" %}<span>Ny</span>tka{% else %}<span>Ни</span>тка{% endif %}</h1>
+    <div class="nytka__nums" aria-live="polite">
+      <div><span id="nytka-th">40</span><small>{% translate "нитки" %}</small></div>
+      <div><span id="nytka-sc">0</span><small>{% translate "бісер" %}</small></div>
+    </div>
+  </div>
+  <div class="nytka__board" id="nytka-board">
+    <canvas id="nytka-cv" width="630" height="630" aria-label="{% translate 'Полотно гри' %}"></canvas>
+    <div class="nytka__start" id="nytka-start">
+      <h2>{% translate "Виший орнамент" %}</h2>
+      <p>{% translate "Веди голку й вишивай. Кожен хрестик забирає нитку, бісер її додає. Не врізайся в нитку." %}</p>
+      <button type="button" class="nytka-btn" id="nytka-go">{% translate "Грати" %}</button>
+    </div>
+    <div class="nytka__flash" id="nytka-flash" hidden></div>
+  </div>
+  <p class="nytka__hint">{% translate "Свайп по полотну або стрілки на клавіатурі" %}</p>
+
+  <div class="nytka__sheet" id="nytka-sheet" hidden>
+    <div class="nytka__card" role="dialog" aria-labelledby="nytka-rTitle">
+      <button type="button" class="nytka__close" id="nytka-close" aria-label="{% translate 'Закрити' %}">✕</button>
+      <h2 id="nytka-rTitle">{% translate "Твій орнамент" %}</h2>
+      <div class="nytka__pair">
+        <figure><canvas id="nytka-orn" width="480" height="480"></canvas><figcaption>{% translate "орнамент із твоєї нитки" %}</figcaption></figure>
+        <figure><div class="nytka__shirt" id="nytka-shirt"></div><figcaption>{% translate "на вишиванці" %}</figcaption></figure>
+      </div>
+      <p class="nytka__stat" id="nytka-rText"></p>
+      <div class="nytka__share" id="nytka-shareBox" hidden><img id="nytka-cardImg" alt="{% translate 'Картка з твоїм орнаментом' %}" width="1080" height="1350"><p id="nytka-shareNote"></p></div>
+      <div class="nytka__row"><button type="button" class="nytka-btn" id="nytka-again">{% translate "Ще раз" %}</button><button type="button" class="nytka-btn nytka-btn--ghost" id="nytka-share">{% translate "Поділитися" %}</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="vd-doc vd-game-about">
+  <section>
+    <h2>{% translate "Як грати" %}</h2>
+    <ol>
+      <li>{% translate "Натисни «Грати». Після відліку голка рушить сама." %}</li>
+      <li>{% translate "Повертай її свайпом по полотну або стрілками. Кожен крок лишає хрестик." %}</li>
+      <li>{% translate "Кожен хрестик забирає одну нитку. Бісер повертає нитку на дорогу до нього і трохи зверху, але цей запас поступово меншає." %}</li>
+      <li>{% translate "Гра закінчується, коли нитка вичерпалась або голка врізалась у нитку чи край полотна." %}</li>
+    </ol>
+  </section>
+  <section>
+    <h2>{% translate "Як із гри виходить орнамент" %}</h2>
+    <p>{% translate "Усе, що ти вишив, віддзеркалюється на чотири боки, як у симетричних орнаментах вишивки. Кольори ниток щоразу інші й плавно переходять один в один, а біла нитка вишиває білим по білому." %}</p>
+    <p>{% translate "Готовий орнамент лягає на сорочку з нашого генератора: пазуха, рукави, манжети й поділ. Картинкою можна поділитися в месенджерах чи сторіс." %}</p>
+  </section>
+</div>
+{{ strings|json_script:"nytka-i18n" }}
+<script src="{% static 'games/nytka/nytka.js' %}" defer></script>
+{% endblock %}

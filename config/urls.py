@@ -58,6 +58,7 @@ urlpatterns += i18n_patterns(
     path("blog/", include("apps.blog.urls")),
     path("", include("apps.accounts.urls")),
     path("", include("apps.patterns.urls")),
+    path("games/", include("apps.games.urls")),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )
