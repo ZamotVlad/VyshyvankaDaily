@@ -5,7 +5,7 @@
 {% block meta_description %}{% translate "Безкоштовна гра «Нитка»: веди голку, вишивай хрестиками й збирай бісер. Наприкінці слід стане орнаментом на вишиванці, яким можна поділитися." %}{% endblock %}
 
 {% block extra_head %}
-<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'games/nytka/og.jpg' %}">
+{% include "games/_og.html" %}
 {% inline_css "games/nytka/nytka.css" "games/games.css" %}
 {% jsonld_breadcrumbs breadcrumbs %}
 {% endblock %}

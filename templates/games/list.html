@@ -5,7 +5,7 @@
 {% block meta_description %}{% translate "Безкоштовні онлайн-ігри VyshyvankaDaily про українську вишивку: грай на телефоні чи комп'ютері без реєстрації й вишивай власні орнаменти." %}{% endblock %}
 
 {% block extra_head %}
-<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'games/nytka/og.jpg' %}">
+{% include "games/_og.html" %}
 {% inline_css "games/games.css" %}
 {% jsonld_breadcrumbs breadcrumbs %}
 {% endblock %}

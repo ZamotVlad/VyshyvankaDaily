@@ -24,6 +24,13 @@ class GameListTests(TestCase):
         self.assertNotIn('href="https://ko-fi.com', html.split("<main", 1)[0])
 
 
+class GamesOgImageTests(TestCase):
+    def test_one_shared_image_per_language(self):
+        for path in ("/games/", "/games/nytka/"):
+            self.assertContains(self.client.get(path), "games/og-uk")
+            self.assertContains(self.client.get("/en" + path), "games/og-en")
+
+
 class NytkaPageTests(TestCase):
     def test_page_loads_game_with_strings(self):
         html = self.client.get("/games/nytka/").content.decode()
@@ -40,7 +47,7 @@ class NytkaPageTests(TestCase):
         self.assertIn('"share": "Share"', html)
         title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
         self.assertIsNone(re.search("[А-Яа-яІіЇїЄєҐґ]", title))
-        self.assertIn("games/nytka/og.jpg", html)
+        self.assertIn("games/og-en", html)
 
     def test_no_inline_scripts_for_csp(self):
         html = self.client.get("/games/nytka/").content.decode()
@@ -49,7 +56,8 @@ class NytkaPageTests(TestCase):
 
     def test_game_assets_exist_and_are_light(self):
         base = Path(settings.BASE_DIR) / "static" / "games" / "nytka"
-        limits = {"nytka.js": 30, "shirt.svg": 40, "preview.webp": 100, "og.jpg": 100}
+        limits = {"nytka.js": 30, "shirt.svg": 40, "preview.webp": 100, "../og-uk.jpg": 100}
+        limits["../og-en.jpg"] = 100
         for name, limit in limits.items():
             self.assertLessEqual((base / name).stat().st_size, limit * 1024, name)
 
