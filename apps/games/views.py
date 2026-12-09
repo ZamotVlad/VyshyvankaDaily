@@ -25,6 +25,8 @@ def game_list_view(request):
 def nytka_view(request):
     strings = {
         "share": _("Поділитися"),
+        "soundOff": _("Вимкнути звук"),
+        "soundOn": _("Увімкнути звук"),
         "done": _("Готово"),
         "over": _("Твій орнамент"),
         "overDone": _("Нитка закінчилась! Твій орнамент"),

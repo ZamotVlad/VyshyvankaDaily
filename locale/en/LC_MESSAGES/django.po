@@ -6144,6 +6144,12 @@ msgstr ""
 "Everything on the site is free. Donations pay for the server, research into "
 "sources, and new articles and games about Ukrainian embroidery."
 
+msgid "Вимкнути звук"
+msgstr "Mute sound"
+
+msgid "Увімкнути звук"
+msgstr "Turn sound on"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

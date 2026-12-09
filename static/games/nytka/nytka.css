@@ -1,7 +1,10 @@
 /* «Нитка»: поле гри, фінальний лист, картка */
 .nytka{display:flex;flex-direction:column;align-items:center;gap:12px}
 .nytka__bar{width:100%;max-width:560px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
-.nytka__nums{display:flex;gap:18px;font-family:var(--vd-font-display);font-size:18px;line-height:1;font-variant-numeric:tabular-nums}
+.nytka__nums{display:flex;align-items:center;gap:18px;font-family:var(--vd-font-display);font-size:18px;line-height:1;font-variant-numeric:tabular-nums}
+.nytka__snd{width:38px;height:38px;border-radius:50%;border:1px solid var(--vd-border);background:transparent;color:var(--vd-cream);display:grid;place-items:center;cursor:pointer}
+.nytka__snd svg{width:18px;height:18px}.nytka__snd:hover{border-color:var(--vd-red)}.nytka__snd[aria-pressed="true"]{color:var(--vd-muted)}
+.nytka.is-over .nytka__bar{position:relative;z-index:1060}
 .nytka__nums small{display:block;font-family:var(--vd-font-body);font-size:12px;line-height:1.4;color:var(--vd-muted);text-align:right}
 .nytka__board{position:relative;width:min(100%,560px,calc(100svh - 190px));min-width:280px;aspect-ratio:1;border-radius:14px;padding:10px;background:linear-gradient(145deg,#8f653c,#6a4626);box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.15);touch-action:none;-webkit-user-select:none;user-select:none}
 .nytka__board canvas{width:100%;height:100%;display:block;border-radius:6px}

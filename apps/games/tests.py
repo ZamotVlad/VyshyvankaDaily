@@ -42,6 +42,13 @@ class NytkaPageTests(TestCase):
         self.assertEqual(strings["share"], "Поділитися")
         self.assertIn("{url}", strings["shareText"])
 
+    def test_sound_button_and_labels(self):
+        html = self.client.get("/games/nytka/").content.decode()
+        self.assertIn('id="nytka-snd"', html)
+        self.assertIn(json.dumps({"soundOn": "Увімкнути звук"})[1:-1], html)
+        en = self.client.get("/en/games/nytka/").content.decode()
+        self.assertIn('"soundOff": "Mute sound"', en)
+
     def test_english_strings_and_meta(self):
         html = self.client.get("/en/games/nytka/").content.decode()
         self.assertIn('"share": "Share"', html)

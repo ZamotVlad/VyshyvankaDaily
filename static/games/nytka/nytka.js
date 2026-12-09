@@ -1,5 +1,65 @@
 // «Нитка»: змійка-нитка вишиває хрестиками, слід дзеркалиться в орнамент
 (()=>{
+// тиха генеративна музика: пентатоніка ре мажор, м'які «скринькові» ноти над повільними акордами
+const Music=(()=>{
+  let ctx,master,bus,timer,next=0,beat=0,last=4,on=true,level=1;
+  try{on=sessionStorage.getItem("nytka-sound")!=="off"}catch(e){}
+  const VOL=.7,BPM=68,SPB=60/BPM;
+  const hz=m=>440*Math.pow(2,(m-69)/12);
+  const SCALE=[62,64,66,69,71,74,76,78,81];
+  const CHORDS=[[50,57,64,66],[47,54,57,62],[43,50,54,59],[45,52,57,64]];
+  function init(){
+    const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
+    ctx=new AC();master=ctx.createGain();master.gain.value=0;
+    const soft=ctx.createBiquadFilter();soft.type="lowpass";soft.frequency.value=2400;soft.Q.value=.3;
+    bus=ctx.createGain();bus.connect(soft);soft.connect(master);master.connect(ctx.destination);
+    // м'яке відлуння
+    const d=ctx.createDelay(1),fb=ctx.createGain(),wet=ctx.createGain(),dl=ctx.createBiquadFilter();
+    d.delayTime.value=SPB*1.5;fb.gain.value=.3;wet.gain.value=.28;dl.type="lowpass";dl.frequency.value=1400;
+    bus.connect(d);d.connect(dl);dl.connect(fb);fb.connect(d);dl.connect(wet);wet.connect(soft);
+    return true;
+  }
+  function pluck(m,t,v,len=2.4){
+    const f=hz(m),g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.035);g.gain.exponentialRampToValueAtTime(.0001,t+len);
+    for(const [mul,amp] of [[1,1],[2,.12],[3,.03]]){const o=ctx.createOscillator(),a=ctx.createGain();o.type="sine";o.frequency.value=f*mul;a.gain.value=amp;o.connect(a);a.connect(g);o.start(t);o.stop(t+len+.05)}
+    g.connect(bus);
+  }
+  function pad(ch,t,dur){
+    const g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type="lowpass";lp.frequency.value=700;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.022,t+2.5);g.gain.setValueAtTime(.022,t+dur-1);g.gain.linearRampToValueAtTime(0,t+dur+2);
+    for(const m of ch)for(const c of [-5,5]){const o=ctx.createOscillator();o.type="triangle";o.frequency.value=hz(m);o.detune.value=c;o.connect(lp);o.start(t);o.stop(t+dur+2.1)}
+    lp.connect(g);g.connect(bus);
+  }
+  function schedule(){
+    while(next<ctx.currentTime+.4){
+      const bar=Math.floor(beat/4),pos=beat%4,ch=CHORDS[Math.floor(bar/2)%CHORDS.length];
+      if(beat%8===0)pad(ch,next,SPB*8);
+      // мелодія: блукає гамою, на сильну долю тяжіє до звуків акорду
+      if(Math.random()<(pos===0?.75:.45)){
+        let i=Math.max(0,Math.min(SCALE.length-1,last+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));
+        if(pos===0){const tones=SCALE.map((m,k)=>[m,k]).filter(([m])=>ch.some(c=>(c-m)%12===0));if(tones.length){const near=tones.sort((a,b)=>Math.abs(a[1]-i)-Math.abs(b[1]-i))[0];i=near[1]}}
+        last=i;pluck(SCALE[i],next+(Math.random()-.5)*.02,.05+Math.random()*.025);
+        if(Math.random()<.18){const j=Math.max(0,Math.min(SCALE.length-1,i+(Math.random()<.5?-1:1)));pluck(SCALE[j],next+SPB/2,.035);last=j}
+      }
+      next+=SPB;beat++;
+    }
+  }
+  function fade(to,sec){const t=ctx.currentTime;master.gain.cancelScheduledValues(t);master.gain.setValueAtTime(master.gain.value,t);master.gain.linearRampToValueAtTime(to,t+sec)}
+  return{
+    start(){ // викликати з кліку: браузер дозволяє звук лише після дії людини
+      if(!ctx&&!init())return;
+      if(ctx.state==="suspended"&&on)ctx.resume();
+      level=1;if(!timer){next=ctx.currentTime+.1;beat=0;timer=setInterval(schedule,60)}
+      if(on)fade(VOL,5);
+    },
+    bead(){if(!ctx||!on)return;const t=ctx.currentTime+.01;pluck(SCALE[Math.min(SCALE.length-1,last+2)]+12,t,.045,1.6)},
+    end(){if(!ctx||!on)return;const t=ctx.currentTime+.05;[78,74,71,66].forEach((m,k)=>pluck(m,t+k*.38,.05,2.6));level=.6;fade(VOL*level,3)},
+    toggle(){on=!on;try{sessionStorage.setItem("nytka-sound",on?"on":"off")}catch(e){}if(!ctx)return on;if(on){ctx.resume();fade(VOL*level,1.5)}else{fade(0,.4);setTimeout(()=>{if(!on)ctx.suspend()},450)}return on},
+    pause(){if(ctx&&on)ctx.suspend()},resume(){if(ctx&&on&&timer)ctx.resume()},
+    get on(){return on}
+  };
+})();
+
 const SETS=[
   ["#B8322A","#7A1F1A","#2B2522","#D0603F"],
   ["#C4472A","#C98F2A","#2F6B4F","#7B3F8C"],
@@ -96,7 +156,7 @@ function tick(){
   const [hx,hy]=snake[0],x=hx+dir[0],y=hy+dir[1],tail=snake[snake.length-1],eat=bead&&x===bead[0]&&y===bead[1];
   if(x<0||y<0||x>=N||y>=N||(at(x,y)&&!(x===tail[0]&&y===tail[1]&&!eat)))return end(false);
   snake.unshift([x,y]);const i=y*N+x;if(!cols[i])count++;cols[i]=thread();paintCell(i);left--;
-  if(eat){score++;left+=beadVal;floats.push({x,y,t:performance.now(),txt:"+"+beadVal});$("sc").textContent=score;
+  if(eat){Music.bead();score++;left+=beadVal;floats.push({x,y,t:performance.now(),txt:"+"+beadVal});$("sc").textContent=score;
     speed=Math.max(85,speed-2);placeBead();clearInterval(timer);timer=setInterval(tick,speed);if(!bead)return end(true)}
   else snake.pop();
   setThread();if(left<=0)end(true);
@@ -104,10 +164,11 @@ function tick(){
 function flash(t){const f=$("flash");f.textContent=t;f.hidden=false;clearTimeout(flash.t);flash.t=setTimeout(()=>f.hidden=true,450)}
 function countdown(){state="ready";let k=3;flash(k);kick();
   const iv=setInterval(()=>{k--;if(k)flash(k);else{clearInterval(iv);$("flash").hidden=true;state="play";clearInterval(timer);timer=setInterval(tick,speed)}},380)}
-function start(){loadShirt();reset();cardBlob=null;$("shareBox").hidden=true;$("share").textContent=T.share;$("start").hidden=true;$("sheet").hidden=true;countdown()}
+function start(){Music.start();loadShirt();reset();root.classList.remove("is-over");cardBlob=null;$("shareBox").hidden=true;$("share").textContent=T.share;$("start").hidden=true;$("sheet").hidden=true;countdown()}
 // вкладку сховали - пауза, повернулись - відлік і далі
-document.addEventListener("visibilitychange",()=>{if(document.hidden&&state==="play"){clearInterval(timer);state="paused"}else if(!document.hidden&&state==="paused")countdown()});
+document.addEventListener("visibilitychange",()=>{document.hidden?Music.pause():Music.resume();if(document.hidden&&state==="play"){clearInterval(timer);state="paused"}else if(!document.hidden&&state==="paused")countdown()});
 function end(done){
+  Music.end();root.classList.add("is-over");
   state="over";endAt=Date.now();clearInterval(timer);
   $("rTitle").textContent=done?T.overDone:T.over;
   $("rText").textContent=fill(T.stats,{score,count,total:count*4});
@@ -182,7 +243,9 @@ const board=$("board");let sw=null;
 board.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;sw=[e.clientX,e.clientY];board.setPointerCapture?.(e.pointerId)});
 board.addEventListener("pointermove",e=>{if(!sw)return;const dx=e.clientX-sw[0],dy=e.clientY-sw[1];if(Math.max(Math.abs(dx),Math.abs(dy))>24){turn(Math.abs(dx)>Math.abs(dy)?[Math.sign(dx),0]:[0,Math.sign(dy)]);sw=[e.clientX,e.clientY]}});
 board.addEventListener("pointerup",()=>sw=null);board.addEventListener("pointercancel",()=>sw=null);
-$("close").onclick=()=>{$("sheet").hidden=true;$("start").hidden=false};
+$("close").onclick=()=>{$("sheet").hidden=true;$("start").hidden=false;root.classList.remove("is-over")};
+const snd=$("snd"),paintSnd=on=>{snd.setAttribute("aria-pressed",String(!on));snd.setAttribute("aria-label",on?T.soundOff:T.soundOn);$("snd-on").style.display=on?"":"none";$("snd-off").style.display=on?"none":""};
+paintSnd(Music.on);snd.onclick=()=>paintSnd(Music.toggle());
 $("go").onclick=start;$("again").onclick=start;
 // стартовий кадр: нитка, що вже вишиває
 reset();
