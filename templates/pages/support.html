@@ -19,13 +19,6 @@
     <p>{% translate "Будь-якою українською карткою, Apple Pay або Google Pay. Рахунок у Monobank не потрібен." %}</p>
     {% if monobank_url %}
       <a class="vd-support__btn" href="{{ monobank_url }}" target="_blank" rel="noopener">{% translate "Поповнити банку" %} <span aria-hidden="true">→</span></a>
-      {% if monobank_card %}
-      <div class="vd-support__card-no">
-        <span>{% translate "Номер картки банки" %}</span>
-        <code>{{ monobank_card }}</code>
-        <button type="button" class="vd-support__copy" data-copy="{{ monobank_card|cut:' ' }}" data-done="{% translate 'Скопійовано' %}">{% translate "Копіювати" %}</button>
-      </div>
-      {% endif %}
     {% else %}
       <span class="vd-support__btn vd-support__btn--off">{% translate "Банка відкривається" %}</span>
     {% endif %}

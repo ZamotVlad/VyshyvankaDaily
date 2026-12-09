@@ -6127,15 +6127,6 @@ msgstr "Save the picture with a long press or right-click."
 msgid "Нитка"
 msgstr "Nytka"
 
-msgid "Номер картки банки"
-msgstr "Jar card number"
-
-msgid "Копіювати"
-msgstr "Copy"
-
-msgid "Скопійовано"
-msgstr "Copied"
-
 msgid "Гра"
 msgstr "Game"
 

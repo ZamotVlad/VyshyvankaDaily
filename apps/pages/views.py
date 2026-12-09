@@ -4,7 +4,6 @@ from .models import FAQCategory, StaticPage
 
 # Посилання на банку Monobank: порожнє - кнопка «Банка відкривається»
 MONOBANK_JAR_URL = "https://send.monobank.ua/jar/3BmXna4HJa"
-MONOBANK_JAR_CARD = "4874 1000 2358 9925"
 KOFI_URL = "https://ko-fi.com/vyshyvankadaily"
 
 
@@ -14,7 +13,6 @@ def support_view(request):
         "pages/support.html",
         {
             "monobank_url": MONOBANK_JAR_URL,
-            "monobank_card": MONOBANK_JAR_CARD,
             "kofi_url": KOFI_URL,
         },
     )

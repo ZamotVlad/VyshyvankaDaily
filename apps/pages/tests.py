@@ -62,7 +62,8 @@ class SupportPageTests(TestCase):
         finally:
             views.MONOBANK_JAR_URL = old
 
-    def test_jar_card_number_with_copy_button(self):
+    def test_jar_link_without_card_number(self):
         html = self.client.get("/support/").content.decode()
-        self.assertIn('data-copy="4874100023589925"', html)
+        self.assertIn('href="https://send.monobank.ua/jar/3BmXna4HJa"', html)
+        self.assertNotIn("4874", html)
         self.assertNotIn("без реклами", html)

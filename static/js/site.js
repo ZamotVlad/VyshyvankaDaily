@@ -80,19 +80,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Кнопка «Копіювати» (номер картки банки)
-  document.querySelectorAll("[data-copy]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var label = btn.textContent;
-      navigator.clipboard.writeText(btn.dataset.copy).then(function () {
-        btn.textContent = btn.dataset.done;
-        setTimeout(function () {
-          btn.textContent = label;
-        }, 1800);
-      });
-    });
-  });
-
   // Посилання всередині сторінки: прокрутка без зміни адреси
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href^='#']");
