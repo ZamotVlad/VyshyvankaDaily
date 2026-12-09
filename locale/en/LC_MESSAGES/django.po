@@ -6171,8 +6171,8 @@ msgstr "Copy"
 msgid "Стрілки, WASD або свайп"
 msgstr "Arrow keys, WASD or swipe"
 
-msgid "Свайп по полотну в будь-який бік"
-msgstr "Swipe the canvas in any direction"
+msgid "Свайп по полотну"
+msgstr "Swipe on the canvas"
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
