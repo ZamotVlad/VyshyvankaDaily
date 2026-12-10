@@ -7616,6 +7616,20 @@ msgstr "The Christmas spider: history and meaning"
 msgid "Вишитий у грі «Нитка» · хрестики: {total}"
 msgstr "Stitched in the Nytka game · stitches: {total}"
 
+msgid "Розмальовка вишиванка онлайн: розфарбуй сорочку безкоштовно"
+msgstr "Vyshyvanka coloring page online: colour a shirt for free"
+
+msgid ""
+"Розмальовка вишиванка онлайн: фарбуй справжні візерунки сорочок з генератора"
+" VyshyvankaDaily на телефоні чи комп'ютері. Безкоштовно, без реєстрації."
+msgstr ""
+"Vyshyvanka coloring page online: colour real shirt patterns from the "
+"VyshyvankaDaily generator on a phone or computer. Free, no sign-up."
+
+msgid ""
+"Розмальовуй справжні візерунки з генератора й дивись, як змінюється сорочка."
+msgstr "Colour real patterns from our generator and watch the shirt change."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

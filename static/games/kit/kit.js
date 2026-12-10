@@ -32,14 +32,5 @@ $("share").onclick=async()=>{blob=blob||await card();url=await new Promise(r=>{c
  $("cardImg").src=url;$("dl").href=url;$("shareNote").textContent="";$("shareBox").hidden=false;$("share").hidden=true;$("shareBox").scrollIntoView({behavior:"smooth",block:"nearest"})};
 $("copy").onclick=async()=>{try{await navigator.clipboard.write([new ClipboardItem({"image/png":blob})]);$("shareNote").textContent=T._copied}catch(e){$("shareNote").textContent=T._copyFail}};
 $("again").onclick=()=>{$("sheet").hidden=true;GAME.restart()};$("close").onclick=()=>{$("sheet").hidden=true};
-// один аркуш A4 у PDF: канвас -> JPEG -> мінімальний PDF
-async function pdf(c,name){const jpg=await new Promise(r=>c.toBlob(b=>b.arrayBuffer().then(a=>r(new Uint8Array(a))),"image/jpeg",.9));
- const enc=new TextEncoder(),parts=[],offs=[];let len=0;const put=v=>{const b=typeof v==="string"?enc.encode(v):v;parts.push(b);len+=b.length};const obj=(n,f)=>{offs[n]=len;put(`${n} 0 obj\n`);f();put("\nendobj\n")};
- put("%PDF-1.4\n");obj(1,()=>put("<< /Type /Catalog /Pages 2 0 R >>"));obj(2,()=>put("<< /Type /Pages /Kids [3 0 R] /Count 1 >>"));
- obj(3,()=>put("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /I0 5 0 R >> >> /Contents 4 0 R >>"));
- const cs="q 595.28 0 0 841.89 0 0 cm /I0 Do Q";obj(4,()=>put(`<< /Length ${cs.length} >>\nstream\n${cs}\nendstream`));
- obj(5,()=>{put(`<< /Type /XObject /Subtype /Image /Width ${c.width} /Height ${c.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.length} >>\nstream\n`);put(jpg);put("\nendstream")});
- const x=len;put("xref\n0 6\n0000000000 65535 f \n");for(let n=1;n<6;n++)put(String(offs[n]).padStart(10,"0")+" 00000 n \n");put(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${x}\n%%EOF`);
- const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(parts,{type:"application/pdf"}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let x=Math.imul(s^s>>>15,1|s);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296};
-return{cv,ctx,pos,snd,toast,nums,end,rnd,pdf,$}})();
+return{cv,ctx,pos,snd,toast,nums,end,rnd,$}})();
