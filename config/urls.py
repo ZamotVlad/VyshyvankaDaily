@@ -10,6 +10,7 @@ from apps.blog.feeds import BlogFeed
 from apps.core.sitemaps import (
     AuthorSitemap,
     BlogPostSitemap,
+    GameSitemap,
     RegionSchemeSitemap,
     RegionSitemap,
     StaticViewSitemap,
@@ -31,6 +32,7 @@ sitemaps = {
     "static": StaticViewSitemap,
     "authors": AuthorSitemap,
     "schemes": RegionSchemeSitemap,
+    "games": GameSitemap,
 }
 
 admin_login = ratelimit(key="ip", rate="5/5m", method="POST", block=True)(admin.site.login)

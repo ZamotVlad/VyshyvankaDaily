@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{{ g.title|brand_title }}{% endblock %}
+{% block meta_description %}{{ g.meta }}{% endblock %}
+
+{% block extra_head %}
+{% include "games/_og.html" %}
+{% inline_css "games/kit/kit.css" "games/games.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_game game %}
+{% endblock %}
+
+{% block content %}
+{% include "games/_splash.html" %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<section class="g" data-game="{{ slug }}" data-card-url="{{ card_url }}"{% if slug == "rozmalovka" %} data-shirt="{% static 'games/nytka/shirt.svg' %}"{% endif %}>
+  <div class="g__bar">
+    <div>
+      <h1 class="vd-game-title"><span>{{ game.a }}</span>{{ game.b }}</h1>
+      <span class="vd-game-by"><svg viewBox="0 0 260 260" aria-hidden="true">{% include "includes/logo_sign.html" %}</svg>{% translate "гра від VyshyvankaDaily" %}</span>
+    </div>
+    <div class="g__nums">
+      <div class="g__count" id="g-nums" aria-live="polite"></div>
+      <button type="button" class="g__snd" id="g-help" aria-label="{% translate 'Як грати' %}">?</button>
+      <button type="button" class="g__snd" id="g-snd" aria-pressed="false" aria-label="{% translate 'Вимкнути звук' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="on" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="off" d="m16 9 5 6m0-6-5 6" style="display:none"/></svg></button>
+    </div>
+  </div>
+  <div class="g__board">
+    <canvas id="g-cv" width="600" height="600" aria-label="{% translate 'Поле гри' %}"></canvas>
+    <div class="g__start" id="g-start">
+      <h2>{{ g.h2 }}</h2>
+      <p>{{ g.p }}</p>
+      <button type="button" class="g-btn" id="g-go">{% translate "Грати" %}</button>
+      <div class="g__ctl">
+        {% if g.icon == "tap" %}<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="20" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".35"/><circle cx="30" cy="30" r="7" fill="currentColor"/></svg>
+        {% elif g.icon == "swipe" %}<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 30h44M13 25l-5 5 5 5M47 25l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".45"/><circle cx="30" cy="30" r="6.5" fill="currentColor"/></svg>
+        {% else %}<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M10 44 C22 14 38 46 50 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 5" opacity=".45"/><circle cx="50" cy="16" r="6.5" fill="currentColor"/></svg>{% endif %}
+        <span>{{ g.ctl }}</span>
+      </div>
+    </div>
+    <div class="g__toast" id="g-toast" aria-live="polite"></div>
+  </div>
+  {% if slug == "rozmalovka" %}
+  <div class="g__tools" id="rz-parts"></div>
+  <figure class="g__figure"><div id="rz-shirt"></div><figcaption class="g__hint">{% translate "Так виглядає на сорочці" %}</figcaption></figure>
+  {% endif %}
+  <div class="g__tools" id="g-tools"></div>
+  <p class="g__hint" id="g-hint"></p>
+
+  <div class="g__sheet" id="g-sheet" hidden>
+    <div class="g__card" role="dialog" aria-labelledby="g-rTitle">
+      <button type="button" class="g__close" id="g-close" aria-label="{% translate 'Закрити' %}">✕</button>
+      <h2 id="g-rTitle"></h2>
+      <figure class="g__res"><canvas id="g-res"></canvas></figure>
+      <p class="g__stat" id="g-rText"></p>
+      <div class="g__share" id="g-shareBox" hidden>
+        <img id="g-cardImg" alt="{% translate 'Картка з результатом гри' %}" width="1080" height="1350">
+        <div class="g__row g__row--share" style="width:100%">
+          <button type="button" class="g-btn g-btn--ghost" id="g-copy">{% translate "Копіювати" %}</button>
+          <a class="g-btn g-btn--ghost" id="g-dl" href="#" download="vyshyvankadaily-{{ slug }}.png">{% translate "Завантажити" %}</a>
+        </div>
+        <p id="g-shareNote" aria-live="polite"></p>
+      </div>
+      <div class="g__row"><button type="button" class="g-btn" id="g-again">{% translate "Ще раз" %}</button><button type="button" class="g-btn g-btn--ghost" id="g-share">{% translate "Поділитися" %}</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="vd-doc vd-game-about">
+  <section>
+    <h2>{% translate "Як грати" %}</h2>
+    <ol>{% for s in g.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+  </section>
+  <section>
+    <h2>{{ g.about_h2 }}</h2>
+    {% for p in g.about %}<p>{{ p }}</p>{% endfor %}
+    <p><a href="{{ link_url }}">{{ g.link.1 }}</a> · <a href="{% url 'games:list' %}">{% translate "Усі ігри про вишиванку" %}</a></p>
+  </section>
+</div>
+{{ strings|json_script:"g-i18n" }}
+{% if data %}{{ data|json_script:"g-data" }}{% endif %}
+<script src="{% static 'games/kit/kit.js' %}" defer></script>
+<script src="{% static 'games/'|add:slug|add:'/'|add:slug|add:'.js' %}" defer></script>
+{% endblock %}

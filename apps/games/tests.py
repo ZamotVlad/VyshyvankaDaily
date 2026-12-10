@@ -131,3 +131,67 @@ class GameSplashTests(TestCase):
     def test_header_logo_keeps_sign(self):
         header = self.client.get("/").content.decode().split("</header>", 1)[0]
         self.assertEqual(header.count("<rect"), 41)
+
+
+def _json_block(html, name):
+    m = re.search(rf'<script id="{name}" type="application/json">(.*?)</script>', html, re.S)
+    return json.loads(m.group(1))
+
+
+class CatalogGamesTests(TestCase):
+    """Вісім ігор зі спільним набором: усе, що вимагає правило для кожної гри."""
+
+    def test_every_game_page_has_required_parts(self):
+        from apps.games.catalog import GAMES
+
+        for slug, g in GAMES.items():
+            for prefix in ("", "/en"):
+                resp = self.client.get(f"{prefix}/games/{slug}/")
+                self.assertEqual(resp.status_code, 200, slug)
+                html = resp.content.decode()
+                a, b = g["split"][2:] if prefix else g["split"][:2]
+                self.assertIn(f'<h1 class="vd-game-title"><span>{a}</span>{b}</h1>', html)
+                self.assertIn("data-game-splash", html)
+                self.assertIn("vd-game-by", html)
+                self.assertIn("games/og-", html)
+                self.assertIn('"@type": "VideoGame"', html)
+                self.assertIn('id="g-snd"', html)
+                self.assertIn('id="g-copy"', html)
+                self.assertIn('id="g-dl"', html)
+                self.assertIn(f"games/{slug}/{slug}.js", html)
+                for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
+                    self.assertRegex(tag, r'type="application/(ld\+)?json"')
+                title = re.search(r"<title>(.*?)</title>", html, re.S).group(1).strip()
+                self.assertLessEqual(len(title), 70, title)
+
+    def test_en_strings_are_translated(self):
+        html = self.client.get("/en/games/pysanka/").content.decode()
+        data = _json_block(html, "g-i18n")
+        self.assertEqual(data["Зняти віск"], "Remove the wax")
+        self.assertEqual(data["_resume"], "Continue")
+
+    def test_list_shows_all_games_with_previews(self):
+        from apps.games.catalog import GAMES
+
+        html = self.client.get("/games/").content.decode()
+        for slug in ["nytka", *GAMES]:
+            self.assertIn(f'href="/games/{slug}/"', html)
+            preview = Path(settings.BASE_DIR) / f"static/games/{slug}/preview.webp"
+            self.assertTrue(preview.exists())
+
+    def test_sitemap_and_llms_list_games(self):
+        xml = self.client.get("/sitemap.xml").content.decode()
+        self.assertIn("/games/rozmalovka/</loc>", xml)
+        self.assertContains(self.client.get("/llms.txt"), "/games/pavuk/")
+
+    def test_rozmalovka_gets_real_shirt_parts(self):
+        html = self.client.get("/games/rozmalovka/").content.decode()
+        data = _json_block(html, "g-data")
+        self.assertTrue(data)
+        for s in data:
+            for k in "puc":
+                self.assertEqual(len(s[k]["g"]), s[k]["h"])
+                self.assertLessEqual(max(s[k]["w"], s[k]["h"]), 40)
+
+    def test_unknown_game_404(self):
+        self.assertEqual(self.client.get("/games/nemaye/").status_code, 404)

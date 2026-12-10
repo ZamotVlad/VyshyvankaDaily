@@ -6809,6 +6809,813 @@ msgstr ""
 "Use our free vyshyvanka cross-stitch patterns: ornaments of 27 regions, DMC "
 "threads, skein counts and a printable PDF."
 
+msgid "{d} фарба: під воском колір лишився"
+msgstr "{d} dye: the colour under the wax stayed"
+
+msgid "Інша задачка"
+msgstr "Another puzzle"
+
+msgid "Біла поливна"
+msgstr "White glaze"
+
+msgid "Бісеринка"
+msgstr "Bead"
+
+msgid "Виліплений у грі «Глечик»"
+msgstr "Shaped in the game «Hlechyk»"
+
+msgid "Випалити"
+msgstr "Fire it"
+
+msgid "Витканий у грі «Верстат»"
+msgstr "Woven in the game «Verstat»"
+
+msgid "Влучно: {a} з {b}. Не той колір: {c}."
+msgstr "On target: {a} of {b}. Wrong colour: {c}."
+
+msgid "Візерунок з генератора VyshyvankaDaily: {r}."
+msgstr "Pattern from the VyshyvankaDaily generator: {r}."
+
+msgid "Гілочка"
+msgstr "Sprig"
+
+msgid "Жовта"
+msgstr "Yellow"
+
+msgid "Жодна квітка не відскочила!"
+msgstr "Not a single flower bounced off!"
+
+msgid "Зняти віск"
+msgstr "Remove the wax"
+
+msgid "Зібраний у грі «Павук»"
+msgstr "Balanced in the game «Pavuk»"
+
+msgid "Калина"
+msgstr "Viburnum"
+
+msgid "Квітка"
+msgstr "Flower"
+
+msgid ""
+"Квітка падає на місце під червоним трикутником. Порожні місця позначені "
+"крапками."
+msgstr ""
+"A flower lands on the spot under the red triangle. Empty spots are marked "
+"with dots."
+
+msgid "Квітів, що відскочили: {n}."
+msgstr "Flowers that bounced off: {n}."
+
+msgid "Колір"
+msgstr "Colour"
+
+msgid "Манжет і поділ"
+msgstr "Cuff and hem"
+
+msgid "Моя вишиванка"
+msgstr "My vyshyvanka"
+
+msgid "Моя петриківка"
+msgstr "My Petrykivka painting"
+
+msgid "Моя писанка"
+msgstr "My pysanka"
+
+msgid "Мій віночок"
+msgstr "My flower crown"
+
+msgid "Мій гердан"
+msgstr "My herdan"
+
+msgid "Мій глечик"
+msgstr "My jug"
+
+msgid "Мій павук"
+msgstr "My straw spider"
+
+msgid "Мій рушник"
+msgstr "My rushnyk"
+
+msgid "Намальована в грі «Петриківка»"
+msgstr "Painted in the game «Petrykivka»"
+
+msgid "Нанизаний у грі «Гердан»"
+msgstr "Beaded in the game «Herdan»"
+
+msgid "Не той колір - візерунок трохи змінився"
+msgstr "Wrong colour - the pattern changed a little"
+
+msgid "Нова глина"
+msgstr "New clay"
+
+msgid "Новий візерунок"
+msgstr "New pattern"
+
+msgid "Обери поливу й орнамент"
+msgstr "Choose a glaze and an ornament"
+
+msgid "Перетягни на гачок:"
+msgstr "Drag onto a hook:"
+
+msgid "Повернути вліво"
+msgstr "Turn left"
+
+msgid "Повернути вправо"
+msgstr "Turn right"
+
+msgid "Полива: {g}. Форму такого глечика ніхто не повторить."
+msgstr "Glaze: {g}. Nobody will repeat this shape."
+
+msgid "Пройдено рівнів: {n}. «Ще раз» - нові павуки й нові задачки."
+msgstr ""
+"Levels completed: {n}. «Play again» brings new spiders and new puzzles."
+
+msgid ""
+"Підсвічені колонки - ті, де бісеринка пасує. Не встиг - вона ляже сама, але "
+"без очка."
+msgstr ""
+"Highlighted columns are where the bead fits. Too slow - it drops by itself, "
+"but without a point."
+
+msgid "Роздрукувати"
+msgstr "Print"
+
+msgid "Розмальована в грі «Розмальовка»"
+msgstr "Coloured in the game «Rozmalovka»"
+
+msgid "Розмальовка: вишиванка"
+msgstr "Coloring page: vyshyvanka"
+
+msgid "Розписана воском у грі «Писанка»"
+msgstr "Painted with wax in the game «Pysanka»"
+
+msgid "Ромби"
+msgstr "Diamonds"
+
+msgid "Рукав"
+msgstr "Sleeve"
+
+msgid "Рівних рядів: {a} з {b}. Узор щоразу новий."
+msgstr "Straight rows: {a} of {b}. The pattern is new every time."
+
+msgid "Рівно!"
+msgstr "Balanced!"
+
+msgid "Симетрія ×4"
+msgstr "Symmetry ×4"
+
+msgid "Сорочка повторює кожну частину по колу. Рукави фарбуються разом."
+msgstr ""
+"The shirt repeats each part along the band. Both sleeves are coloured "
+"together."
+
+msgid "Спершу опусти яйце у фарбу"
+msgstr "Dip the egg into a dye first"
+
+msgid "Сплетений у грі «Віночок»"
+msgstr "Woven in the game «Vinochok»"
+
+msgid "Так цю частину розфарбував генератор"
+msgstr "This is how the generator coloured this part"
+
+msgid "Твоя вишиванка"
+msgstr "Your vyshyvanka"
+
+msgid "Твоя петриківка"
+msgstr "Your Petrykivka painting"
+
+msgid "Твоя писанка"
+msgstr "Your pysanka"
+
+msgid "Твій віночок"
+msgstr "Your flower crown"
+
+msgid "Твій гердан"
+msgstr "Your herdan"
+
+msgid "Твій глечик"
+msgstr "Your jug"
+
+msgid "Твій павук висить рівно"
+msgstr "Your spider hangs level"
+
+msgid "Твій рушник"
+msgstr "Your rushnyk"
+
+msgid "Теракота"
+msgstr "Terracotta"
+
+msgid "Ткати"
+msgstr "Weave"
+
+msgid ""
+"Торкнись, коли човник у жовтій зоні, - рядок ляже рівно. Промах зсуває "
+"рядок, як у живому ручному ткацтві."
+msgstr ""
+"Tap when the shuttle is in the yellow zone and the row lies straight. A miss"
+" shifts the row, like real hand weaving."
+
+msgid "Тюльпан"
+msgstr "Tulip"
+
+msgid ""
+"Тягни пальцем по боку глини: ближче до центру - вужче, далі - ширше. Над "
+"верхом - витягуєш угору."
+msgstr ""
+"Drag along the side of the clay: closer to the centre makes it narrower, "
+"further out makes it wider. Drag above the top to pull it up."
+
+msgid "Усі павучки на гачках"
+msgstr "All spiders are on hooks"
+
+msgid "Фарбувань: {n}. Під кожним шаром воску лишився свій колір."
+msgstr "Dye baths: {n}. Each layer of wax kept its own colour."
+
+msgid "Хвилі"
+msgstr "Waves"
+
+msgid "Хрестики"
+msgstr "Crosses"
+
+msgid "Частини візерунка великим планом"
+msgstr "Pattern parts close up"
+
+msgid "Червона"
+msgstr "Red"
+
+msgid ""
+"Червона крапка - звідки почати мазок. Кружечки - ягідки: просто торкнись. "
+"Можна малювати й поза підказками."
+msgstr ""
+"The red dot is where a stroke starts. Circles are berries: just tap them. "
+"You can paint outside the hints too."
+
+msgid ""
+"Число над павучком - його вага. Вага × відстань зліва має дорівнювати тому "
+"самому справа. Торкнись свого павучка на гачку, щоб зняти."
+msgstr ""
+"The number above a spider is its weight. Weight × distance on the left must "
+"equal the same on the right. Tap your spider on a hook to take it off."
+
+msgid "Чорна"
+msgstr "Black"
+
+msgid "Чорнодимлена"
+msgstr "Smoke-fired black"
+
+msgid "Шаблон «{p}». Мазків: {n}."
+msgstr "Template «{p}». Strokes: {n}."
+
+msgid "Ще хилиться - переставляй"
+msgstr "Still tilting - move them around"
+
+msgid ""
+"Порада: віск на білому - жовта фарба - віск - червона - чорна. Тримай палець"
+" на місці, і яйце саме намалює кільце."
+msgstr ""
+"Tip: wax on white - yellow dye - wax - red - black. Hold your finger still "
+"and the egg draws a ring by itself."
+
+msgid "Як у генератора"
+msgstr "Generator colours"
+
+msgid "барвінок"
+msgstr "periwinkle"
+
+msgid "влучно"
+msgstr "on target"
+
+msgid "волошка"
+msgstr "cornflower"
+
+msgid "відскочило"
+msgstr "bounced"
+
+msgid "готово"
+msgstr "done"
+
+msgid "закріплений"
+msgstr "fixed"
+
+msgid "зафарбовано"
+msgstr "coloured"
+
+msgid "квітів"
+msgstr "flowers"
+
+msgid "криво"
+msgstr "tilted"
+
+msgid "ліпимо"
+msgstr "shaping"
+
+msgid "мазків"
+msgstr "strokes"
+
+msgid "мак"
+msgstr "poppy"
+
+msgid "мальва"
+msgstr "mallow"
+
+msgid "павук"
+msgstr "spider"
+
+msgid "ромашка"
+msgstr "daisy"
+
+msgid "рядів"
+msgstr "rows"
+
+msgid "рівень"
+msgstr "level"
+
+msgid "рівно"
+msgstr "level"
+
+msgid "фарбувань"
+msgstr "dye baths"
+
+msgid "час"
+msgstr "time"
+
+msgid "Так виглядає на сорочці"
+msgstr "This is how it looks on the shirt"
+
+msgid "Картка з результатом гри"
+msgstr "Card with your game result"
+
+msgid "Усі ігри про вишиванку"
+msgstr "All vyshyvanka games"
+
+msgid "Продовжити"
+msgstr "Continue"
+
+msgid "Поле гри"
+msgstr "Game board"
+
+msgid "Розмальовка"
+msgstr "Rozmalovka"
+
+msgid "Розмальовка вишиванка онлайн і для друку - безкоштовно"
+msgstr "Vyshyvanka coloring page: online and printable, free"
+
+msgid ""
+"Розмальовка вишиванка онлайн: фарбуй справжні візерунки сорочок з генератора"
+" VyshyvankaDaily або роздрукуй аркуш A4 для дітей. Безкоштовно."
+msgstr ""
+"Vyshyvanka coloring page online: colour real shirt patterns from the "
+"VyshyvankaDaily generator or print an A4 sheet for kids. Free."
+
+msgid ""
+"Розмальовуй справжні візерунки з генератора й дивись, як змінюється сорочка."
+" Є аркуш для друку."
+msgstr ""
+"Colour real patterns from our generator and watch the shirt change. There is"
+" a printable sheet too."
+
+msgid "Розмалюй вишиванку"
+msgstr "Colour a vyshyvanka"
+
+msgid ""
+"Обери колір і торкайся візерунка - він зафарбується. Сорочка під полем "
+"змінюється разом із тобою."
+msgstr ""
+"Pick a colour and tap the pattern to fill it. The shirt below the board "
+"changes as you go."
+
+msgid "Торкнись або веди пальцем"
+msgstr "Tap or drag your finger"
+
+msgid "Розмальовка вишиванки для дітей і дорослих"
+msgstr "A vyshyvanka coloring page for kids and adults"
+
+msgid "Обери частину сорочки: пазуху, рукав або манжет і поділ."
+msgstr "Choose a part of the shirt: chest panel, sleeve, or cuff and hem."
+
+msgid ""
+"Обери колір і торкайся візерунка - зафарбується вся його частина. Можна "
+"вести пальцем."
+msgstr ""
+"Pick a colour and tap the pattern to fill a whole area. You can also drag "
+"your finger."
+
+msgid "«Як у генератора» показує, як цю частину розфарбував наш генератор."
+msgstr "«Generator colours» shows how our generator coloured this part."
+
+msgid ""
+"«Роздрукувати» завантажує аркуш A4 з сорочкою й частинами візерунка, щоб "
+"розфарбувати олівцями."
+msgstr ""
+"«Print» downloads an A4 sheet with the shirt and the pattern parts to colour"
+" with pencils."
+
+msgid ""
+"Візерунки в розмальовці не намальовані вручну: це частини сорочок, які щодня"
+" створює генератор VyshyvankaDaily для різних регіонів України. Тому кожна "
+"розмальовка - справжній орнамент вишиванки, а не випадковий малюнок."
+msgstr ""
+"The patterns are not drawn by hand: they are parts of the shirts that the "
+"VyshyvankaDaily generator creates every day for different regions of "
+"Ukraine. So every coloring page is a real vyshyvanka ornament, not a random "
+"drawing."
+
+msgid ""
+"Аркуш для друку підходить для уроку, гуртка чи вечора вдома: сорочка вгорі, "
+"а частини візерунка великим планом унизу."
+msgstr ""
+"The printable sheet works for a lesson, a club or an evening at home: the "
+"shirt at the top and the pattern parts close up below."
+
+msgid "Віночок"
+msgstr "Vinochok"
+
+msgid "Гра «Віночок»: сплети український віночок онлайн"
+msgstr "Vinochok: weave a Ukrainian flower crown online"
+
+msgid ""
+"Безкоштовна гра «Віночок»: обертай віночок і лови маки, волошки й ромашки у "
+"вільні місця. Грай онлайн на телефоні чи комп'ютері."
+msgstr ""
+"Free game Vinochok: turn the flower crown and catch poppies, cornflowers and"
+" daisies in the empty spots. Play online on a phone or computer."
+
+msgid ""
+"Обертай віночок і лови квіти у вільні місця, поки не заповниш усе коло."
+msgstr ""
+"Turn the crown and catch flowers in the empty spots until the whole circle "
+"is full."
+
+msgid "Сплети віночок"
+msgstr "Weave a flower crown"
+
+msgid "Квіти падають згори. Обертай віночок, щоб кожна впала на вільне місце."
+msgstr ""
+"Flowers fall from above. Turn the crown so each one lands on an empty spot."
+
+msgid "Свайп, стрілки або кнопки"
+msgstr "Swipe, arrow keys or buttons"
+
+msgid "Квіти у віночку"
+msgstr "Flowers in the crown"
+
+msgid "Квітка падає на місце під червоним трикутником."
+msgstr "A flower lands on the spot under the red triangle."
+
+msgid ""
+"Обертай віночок свайпом, стрілками або кнопками, щоб під трикутником було "
+"вільне місце."
+msgstr ""
+"Turn the crown with a swipe, arrow keys or buttons so there is an empty spot"
+" under the triangle."
+
+msgid "Квітка, що впала на зайняте місце, відскакує. Заповни всі 12 місць."
+msgstr "A flower that lands on a taken spot bounces off. Fill all 12 spots."
+
+msgid ""
+"У грі є мак, волошка, ромашка, барвінок і мальва. Коли коло заповнене, до "
+"віночка додаються стрічки, і готовий віночок можна зберегти картинкою."
+msgstr ""
+"The game has poppies, cornflowers, daisies, periwinkles and mallows. When "
+"the circle is full, ribbons are added and you can save the finished crown as"
+" an image."
+
+msgid "Символи на вишиванці"
+msgstr "Symbols on the vyshyvanka"
+
+msgid "Писанка"
+msgstr "Pysanka"
+
+msgid "Розпиши писанку онлайн: гра «Писанка» безкоштовно"
+msgstr "Paint a pysanka online: free game Pysanka"
+
+msgid ""
+"Безкоштовна гра «Писанка»: малюй воском, опускай яйце у фарбу й знімай віск,"
+" щоб відкрити свій візерунок. Онлайн, без реєстрації."
+msgstr ""
+"Free game Pysanka: draw with wax, dip the egg into dye and remove the wax to"
+" reveal your pattern. Online, no sign-up."
+
+msgid "Віск, фарба, ще віск - і наприкінці відкривається твій візерунок."
+msgstr "Wax, dye, more wax - and at the end your pattern is revealed."
+
+msgid "Розпиши писанку"
+msgstr "Paint a pysanka"
+
+msgid ""
+"Малюй воском, опускай яйце у фарбу, а наприкінці зніми віск. Під воском "
+"колір лишається."
+msgstr ""
+"Draw with wax, dip the egg into dye and remove the wax at the end. The "
+"colour under the wax stays."
+
+msgid "Веди пальцем по яйцю"
+msgstr "Drag your finger over the egg"
+
+msgid "Як віск і фарба складаються у візерунок"
+msgstr "How wax and dye make a pattern"
+
+msgid ""
+"Веди пальцем по яйцю - писачок кладе віск. Тримай палець на місці, і яйце "
+"намалює кільце."
+msgstr ""
+"Drag your finger over the egg and the stylus lays wax. Hold your finger "
+"still and the egg draws a ring."
+
+msgid ""
+"Опусти яйце у фарбу. Усе, що під воском, лишається попереднього кольору."
+msgstr ""
+"Dip the egg into a dye. Everything under the wax keeps its previous colour."
+
+msgid "Повтори віск і фарбу кілька разів, а потім натисни «Зняти віск»."
+msgstr "Repeat wax and dye a few times, then press «Remove the wax»."
+
+msgid "«Симетрія ×4» повторює кожен мазок чотири рази навколо яйця."
+msgstr "«Symmetry ×4» repeats every stroke four times around the egg."
+
+msgid ""
+"У грі кожен шар воску зберігає колір, який був під ним, а нова фарба лягає "
+"лише на відкрите місце. Тому порядок має значення: спершу світлі кольори, "
+"потім темніші."
+msgstr ""
+"In the game every layer of wax keeps the colour that was under it, and new "
+"dye only covers the open surface. So the order matters: light colours first,"
+" darker ones later."
+
+msgid "Верстат"
+msgstr "Verstat"
+
+msgid "Гра «Верстат»: витчи український рушник онлайн"
+msgstr "Verstat: weave a Ukrainian rushnyk online"
+
+msgid ""
+"Безкоштовна гра «Верстат»: торкайся в такт човнику, і рядок за рядком "
+"тчеться рушник з орнаментом. Узор щоразу новий."
+msgstr ""
+"Free game Verstat: tap in time with the shuttle and weave an ornamental "
+"rushnyk row by row. The pattern is new every time."
+
+msgid ""
+"Торкайся, коли човник у світлій зоні, - і рядок за рядком тчеться рушник."
+msgstr ""
+"Tap when the shuttle is in the light zone and the rushnyk is woven row by "
+"row."
+
+msgid "Витчи рушник"
+msgstr "Weave a rushnyk"
+
+msgid ""
+"Човник бігає по рядку. Торкнись, коли він у жовтій зоні, - і рядок візерунка"
+" ляже рівно."
+msgstr ""
+"The shuttle runs along the row. Tap when it is in the yellow zone and the "
+"row lies straight."
+
+msgid "Торкнись поля або пробіл"
+msgstr "Tap the board or press Space"
+
+msgid "Рушник щоразу інший"
+msgstr "A different rushnyk every time"
+
+msgid "Човник бігає по рядку туди й назад."
+msgstr "The shuttle runs back and forth along the row."
+
+msgid "Торкнись, коли він у жовтій зоні, - рядок ляже рівно."
+msgstr "Tap when it is in the yellow zone and the row lies straight."
+
+msgid ""
+"Промах зсуває рядок, як у живому ручному ткацтві. Через 30 рядів рушник "
+"готовий."
+msgstr ""
+"A miss shifts the row, like real hand weaving. After 30 rows the rushnyk is "
+"ready."
+
+msgid ""
+"Узор рушника складається з ромбів, хрестів і смуг і щоразу генерується "
+"заново, так само як і кольори. Що рівніше ти тчеш, то чистіший виходить "
+"орнамент."
+msgstr ""
+"The rushnyk pattern is made of diamonds, crosses and stripes and is "
+"generated anew each time, along with the colours. The straighter you weave, "
+"the cleaner the ornament."
+
+msgid "Блог про вишивку й рушники"
+msgstr "Blog about embroidery and rushnyky"
+
+msgid "Гердан"
+msgstr "Herdan"
+
+msgid "Гра «Гердан»: нанижи гердан з бісеру онлайн"
+msgstr "Herdan: string a beaded herdan necklace online"
+
+msgid ""
+"Безкоштовна гра «Гердан»: кидай бісеринки в колонки за візерунком, поки йде "
+"час, і склади власний гердан. Онлайн, без реєстрації."
+msgstr ""
+"Free game Herdan: drop beads into columns to match the pattern before time "
+"runs out and make your own herdan. Online, no sign-up."
+
+msgid "Кидай бісер туди, де той самий колір, і склади гердан за візерунком."
+msgstr "Drop beads where the colour matches and make a herdan by the pattern."
+
+msgid "Нанижи гердан"
+msgstr "String a herdan"
+
+msgid ""
+"Торкнись колонки, де під бісеринкою той самий колір. Світлі кружечки - "
+"візерунок."
+msgstr ""
+"Tap a column where the colour under the bead matches. The light circles are "
+"the pattern."
+
+msgid "Торкнись колонки або 1-6"
+msgstr "Tap a column or press 1-6"
+
+msgid "Гердан з бісеру"
+msgstr "A beaded herdan"
+
+msgid "Кружечки в колонках показують, який колір де має бути."
+msgstr "The circles in the columns show which colour goes where."
+
+msgid ""
+"Торкнись колонки, щоб кинути туди бісеринку. Колонки, де вона пасує, "
+"підсвічені."
+msgstr ""
+"Tap a column to drop the bead there. Columns where it fits are highlighted."
+
+msgid ""
+"Не встиг - бісеринка ляже сама, але без очка. 12 рядів - і гердан готовий."
+msgstr ""
+"Too slow - the bead drops by itself, but without a point. After 12 rows the "
+"herdan is ready."
+
+msgid ""
+"Візерунок гердана в грі дзеркальний і щоразу новий. Наприкінці бісеринки "
+"з'єднуються нитками, а знизу з'являються китиці."
+msgstr ""
+"The herdan pattern in the game is mirrored and new every time. At the end "
+"the beads are joined with threads and tassels appear at the bottom."
+
+msgid "Петриківка"
+msgstr "Petrykivka"
+
+msgid "Петриківський розпис онлайн: гра «Петриківка»"
+msgstr "Petrykivka painting online: the game Petrykivka"
+
+msgid ""
+"Безкоштовна гра «Петриківка»: малюй мазки-«зернятка» за підказками й склади "
+"квітку, тюльпан, калину чи гілочку. Онлайн, без реєстрації."
+msgstr ""
+"Free game Petrykivka: paint seed-shaped strokes along the hints and make a "
+"flower, a tulip, viburnum or a sprig. Online, no sign-up."
+
+msgid ""
+"Чотири шаблони: квітка, тюльпан, калина, гілочка. Мазки-«зернятка» за "
+"підказками."
+msgstr ""
+"Four templates: flower, tulip, viburnum, sprig. Seed-shaped strokes along "
+"the hints."
+
+msgid "Намалюй петриківку"
+msgstr "Paint Petrykivka"
+
+msgid "Веди від червоної крапки вздовж підказки - ляже мазок-«зернятко»."
+msgstr "Drag from the red dot along the hint to lay a seed-shaped stroke."
+
+msgid "Веди пальцем по підказці"
+msgstr "Drag along the hint"
+
+msgid "Мазок-«зернятко»"
+msgstr "The seed-shaped stroke"
+
+msgid "Обери шаблон: квітку, тюльпан, калину або гілочку."
+msgstr "Choose a template: flower, tulip, viburnum or sprig."
+
+msgid ""
+"Натисни на червону крапку й веди вздовж пунктиру - ляже мазок, що звужується"
+" в хвостик."
+msgstr ""
+"Press the red dot and drag along the dotted line to lay a stroke that tapers"
+" into a tail."
+
+msgid "Кружечки - ягідки: на них досить торкнутися. Колір обираєш унизу."
+msgstr "Circles are berries: just tap them. Choose the colour below."
+
+msgid ""
+"Мазок у грі починається круглою голівкою й звужується в хвостик. Підказки "
+"допомагають скласти квітку, але малювати можна й поза ними."
+msgstr ""
+"A stroke in the game starts with a round head and tapers into a tail. The "
+"hints help you build the flower, but you can paint outside them too."
+
+msgid "Глечик"
+msgstr "Hlechyk"
+
+msgid "Гра «Глечик»: виліпи глечик на гончарному крузі"
+msgstr "Hlechyk: shape a clay jug on a potter's wheel"
+
+msgid ""
+"Безкоштовна гра «Глечик»: ліпи глечик пальцем на гончарному крузі, обери "
+"поливу й орнамент. Онлайн на телефоні чи комп'ютері."
+msgstr ""
+"Free game Hlechyk: shape a jug with your finger on a potter's wheel, then "
+"choose a glaze and an ornament. Online on a phone or computer."
+
+msgid "Виліпи глечик на гончарному крузі, обери поливу й орнамент."
+msgstr "Shape a jug on a potter's wheel and choose a glaze and an ornament."
+
+msgid "Виліпи глечик"
+msgstr "Shape a jug"
+
+msgid ""
+"Веди пальцем по краю глини: до центру - вужче, назовні - ширше, над верхом -"
+" вище."
+msgstr ""
+"Drag along the edge of the clay: towards the centre is narrower, outwards is"
+" wider, above the top is taller."
+
+msgid "Веди пальцем по глині"
+msgstr "Drag over the clay"
+
+msgid "Полива й орнамент"
+msgstr "Glaze and ornament"
+
+msgid "Веди пальцем по боку глини: ближче до центру - вужче, далі - ширше."
+msgstr ""
+"Drag along the side of the clay: closer to the centre is narrower, further "
+"out is wider."
+
+msgid "Тягни пальцем над верхом глечика, щоб витягнути його вгору."
+msgstr "Drag above the top of the jug to pull it up."
+
+msgid "«Випалити» - і обери поливу та орнамент, потім «Готово»."
+msgstr "Press «Fire it», choose a glaze and an ornament, then «Done»."
+
+msgid ""
+"Після випалу в грі можна обрати теракоту, чорнодимлену або білу поливу й "
+"один із трьох орнаментів: ромби, хрестики чи хвилі."
+msgstr ""
+"After firing you can choose terracotta, smoke-fired black or white glaze and"
+" one of three ornaments: diamonds, crosses or waves."
+
+msgid "Павук"
+msgstr "Pavuk"
+
+msgid "Гра «Павук»: головоломка з солом'яним павуком"
+msgstr "Pavuk: a puzzle with a straw Christmas spider"
+
+msgid ""
+"Безкоштовна гра-головоломка «Павук»: вирівняй солом'яного павука, щоб висів "
+"рівно. Щоразу нові задачки, онлайн без реєстрації."
+msgstr ""
+"Free puzzle game Pavuk: balance the straw spider so it hangs level. New "
+"puzzles every time, online with no sign-up."
+
+msgid "Вирівняй солом'яного павука: вага × відстань. Щоразу нові задачки."
+msgstr "Balance the straw spider: weight × distance. New puzzles every time."
+
+msgid "Вирівняй павука"
+msgstr "Balance the spider"
+
+msgid "Перетягни павучків на гачки так, щоб обидва боки важили однаково."
+msgstr "Drag the little spiders onto the hooks so both sides weigh the same."
+
+msgid "Перетягни на гачок"
+msgstr "Drag onto a hook"
+
+msgid "Солом'яний павук"
+msgstr "The straw spider"
+
+msgid "Число над павучком - його вага."
+msgstr "The number above a spider is its weight."
+
+msgid ""
+"Перетягни павучків на гачки: вага × відстань зліва має дорівнювати тому "
+"самому справа."
+msgstr ""
+"Drag the spiders onto the hooks: weight × distance on the left must equal "
+"the same on the right."
+
+msgid ""
+"Торкнись свого павучка на гачку, щоб зняти. 5 рівнів, і щоразу нові задачки."
+msgstr ""
+"Tap your spider on a hook to take it off. 5 levels, with new puzzles every "
+"time."
+
+msgid ""
+"Гра навіяна різдвяним павуком - солом'яною прикрасою, про яку ми докладно "
+"розповідаємо в блозі."
+msgstr ""
+"The game is inspired by the Christmas spider, a straw decoration we cover in"
+" detail on our blog."
+
+msgid "Різдвяний павук: історія і значення"
+msgstr "The Christmas spider: history and meaning"
+
+msgid "Вишитий у грі «Нитка» · хрестики: {total}"
+msgstr "Stitched in the Nytka game · stitches: {total}"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

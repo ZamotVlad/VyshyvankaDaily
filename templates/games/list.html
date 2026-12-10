@@ -25,7 +25,7 @@
   <a class="vd-game-card" href="{{ game.url }}">
     <span class="vd-hoop" aria-hidden="true"><img src="{% static game.preview %}" alt="" width="480" height="480" loading="lazy"></span>
     <span class="vd-game-card__body">
-      <span class="vd-game-title vd-game-title--card">{% if LANGUAGE_CODE == "en" %}<span>Ny</span>tka{% else %}<span>Ни</span>тка{% endif %}</span>
+      <span class="vd-game-title vd-game-title--card"><span>{{ game.a }}</span>{{ game.b }}</span>
       <span class="vd-game-card__text">{{ game.text }}</span>
       <span class="vd-game-card__tags">{% for tag in game.tags %}<span>{{ tag }}</span>{% endfor %}</span>
       <span class="vd-game-card__cta">{% translate "Грати" %} <span aria-hidden="true">→</span></span>

@@ -98,6 +98,23 @@ class RegionSchemeSitemap(Sitemap):
         return reverse("schemes:region", args=[obj.slug])
 
 
+class GameSitemap(Sitemap):
+    """Ігри, крім «Нитки» (вона в StaticViewSitemap)."""
+
+    i18n = True
+    alternates = True
+    changefreq = "monthly"
+    priority = 0.5
+
+    def items(self):
+        from apps.games.catalog import GAMES
+
+        return list(GAMES)
+
+    def location(self, item):
+        return reverse("games:game", args=[item])
+
+
 class StaticViewSitemap(Sitemap):
     """Сторінки без моделі - фіксований список іменованих URL."""
 
