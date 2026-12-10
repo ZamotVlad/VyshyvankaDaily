@@ -96,7 +96,7 @@ class DmcTableTests(TestCase):
         rows = json.loads((Path(settings.BASE_DIR) / "static/schemes/dmc.json").read_text())
         self.assertEqual(len(rows), 454)
         self.assertEqual(len({r[0] for r in rows}), 454)
-        for num, name, hex_ in rows:
+        for _num, name, hex_ in rows:
             self.assertRegex(hex_, r"^#[0-9A-F]{6}$")
             self.assertTrue(name)
         self.assertIn("310", {r[0] for r in rows})

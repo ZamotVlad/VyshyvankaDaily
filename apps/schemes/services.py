@@ -10,7 +10,6 @@ from apps.patterns.services.gen2.shirt import Shirt
 from apps.patterns.services.rotation import get_region_for_date, region_cycle
 from apps.patterns.services.seed import get_rng
 
-PARTS = ("pazukha", "ustavka", "cuff")
 MAX_SIDE = 120
 
 

@@ -38,9 +38,9 @@ def _crop(part, vertical):
 
 @lru_cache(maxsize=4)
 def coloring_sets(day: date):
-    """До 12 сорочок за останні 60 днів: частини, що влазять у поле гри."""
+    """До 12 сорочок за останні 30 днів (коло ротації): частини, що влазять у поле гри."""
     out, seen = [], set()
-    for i in range(60):
+    for i in range(30):
         slug, parts = parts_for_date(day - timedelta(days=i))
         need = {"pazukha", "ustavka", "cuff"}
         if slug in seen or slug.startswith("test") or not need <= set(parts):

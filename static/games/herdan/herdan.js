@@ -1,7 +1,7 @@
 const {ctx,pos,snd,toast,nums,end,rnd,$}=VD;
 // гердан: світлі кружечки - візерунок; бісеринка завжди комусь пасує
 const CL=6,RW=12,B=40,X0=(600-CL*B)/2-70,Y0=56;const PAL=["#C23B2E","#f2ede4","#1d1916","#2a4f8a","#d9a628"];
-let target,stack,cur,timer,limit,ok,miss,run=false,last=0,flash=[];
+let target,stack,cur,timer,limit,ok,miss,run=false,last=0;
 function mkTarget(){const r=rnd(Date.now()%1e6),cs=[0,1,2,3,4].sort(()=>r()-.5).slice(0,3),t=[];const motif=[[0,1,2],[1,2,1],[2,1,0],[1,0,1]];
  for(let y=0;y<RW;y++){const m=motif[(y+((r()*4)|0)*0)%4],row=[];for(let c=0;c<3;c++){const v=(m[c]+(y>>2))%3;row.push(cs[v])}t.push([...row,...row.slice().reverse()])}return t}
 function reset(){target=mkTarget();stack=Array.from({length:CL},()=>[]);ok=0;miss=0;limit=5200;run=true;next();hud()}
@@ -9,7 +9,7 @@ const fits=c=>stack[c].length<RW&&target[stack[c].length][c]===cur;
 function next(){const need=[];for(let c=0;c<CL;c++)if(stack[c].length<RW)need.push(target[stack[c].length][c]);if(!need.length)return;cur=need[Math.random()*need.length|0];timer=limit}
 function hud(){nums([[`${Math.min(...stack.map(s=>s.length))}/${RW}`,t("рядів")],[ok,t("влучно")]])}
 function drop(c,auto){if(!run)return;if(stack[c].length>=RW)return;const good=fits(c);stack[c].push(cur);if(good&&!auto){ok++;snd.note([0,2,4,7,9,12][c],.22,.09)}else if(!good){miss++;snd.bad();toast(t("Не той колір - візерунок трохи змінився"))}else snd.tap();
- flash.push({c,t:1});limit=Math.max(2400,limit-60);hud();if(stack.every(s=>s.length>=RW)){run=false;setTimeout(fin,500);return}next()}
+ limit=Math.max(2400,limit-60);hud();if(stack.every(s=>s.length>=RW)){run=false;setTimeout(fin,500);return}next()}
 function bead(x,px,py,c,s=1,a=1){x.globalAlpha=a;const g=x.createRadialGradient(px-4*s,py-5*s,2,px,py,15*s);g.addColorStop(0,"rgba(255,255,255,.55)");g.addColorStop(.25,PAL[c]);g.addColorStop(1,PAL[c]);x.fillStyle=g;x.beginPath();x.arc(px,py,15*s,0,7);x.fill();x.globalAlpha=1}
 function drawG(x,final){x.fillStyle="#2a2420";x.fillRect(0,-40,600,720);const ox=final?(600-CL*B)/2:X0;
  // нитки: вертикальні основи й горизонтальні проходи, згори - зав'язки
