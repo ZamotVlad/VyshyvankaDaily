@@ -110,7 +110,7 @@ class GamesSeoTests(TestCase):
     def test_list_title_and_text_with_internal_links(self):
         html = self.client.get("/games/").content.decode()
         title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
-        self.assertIn("Ігри про українську вишивку", title)
+        self.assertIn("Ігри про вишиванку", title)
         self.assertIn('href="/regions/"', html.split("vd-games-about", 1)[1])
         self.assertIn('href="/en/symbols/"', self.client.get("/en/games/").content.decode())
 

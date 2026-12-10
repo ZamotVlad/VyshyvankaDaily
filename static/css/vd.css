@@ -1226,6 +1226,12 @@ html.vd-menu-open body {
   font-size: 8px;
   color: var(--vd-red);
 }
+.vd-doc ol li {
+  padding-left: 4px;
+}
+.vd-doc ol li::before {
+  content: none;
+}
 .vd-doc .vd-list--forbidden li::before {
   content: "\2715";
   top: 1px;

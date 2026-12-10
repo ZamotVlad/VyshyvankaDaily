@@ -6750,6 +6750,65 @@ msgstr ""
 " check the summary for the number of stitches and colours; fewer colours are"
 " easier to stitch."
 
+msgid "Ігри про вишиванку онлайн: безкоштовно, без реєстрації"
+msgstr "Vyshyvanka games online: free Ukrainian embroidery games"
+
+msgid ""
+"Безкоштовні ігри про вишиванку й українську вишивку для дітей і дорослих: "
+"грай онлайн на телефоні чи комп'ютері без реєстрації."
+msgstr ""
+"Free games about the vyshyvanka and Ukrainian embroidery for kids and "
+"adults: play online on your phone or computer, no sign-up."
+
+msgid "Ігри про вишиванку і вишивку"
+msgstr "Vyshyvanka and embroidery games"
+
+msgid "Ігри про вишиванку для дітей, уроків і дорослих"
+msgstr "Vyshyvanka games for kids, classrooms and adults"
+
+msgid "Чи безкоштовні ігри і чи потрібна реєстрація?"
+msgstr "Are the games free, and do I need an account?"
+
+msgid "Чи підходять ігри для дітей і уроків?"
+msgstr "Are the games suitable for kids and lessons?"
+
+msgid "Що лишається після гри?"
+msgstr "What do I keep after a game?"
+
+msgid "Де взяти схему, щоб вишити орнамент по-справжньому?"
+msgstr "Where can I get a pattern to stitch the ornament for real?"
+
+msgid ""
+"Так, усі ігри безкоштовні й працюють без реєстрації. Їх не треба "
+"встановлювати: гра відкривається в браузері на телефоні, планшеті чи "
+"комп'ютері."
+msgstr ""
+"Yes, all games are free and need no sign-up. Nothing to install: the game "
+"opens in the browser on a phone, tablet or computer."
+
+msgid ""
+"Так, у них немає реклами, жорстокості й покупок, а правила вміщаються в "
+"одне-два речення. Гру можна показати на уроці про вишиванку чи українську "
+"культуру і поговорити з дітьми про орнаменти, з яких вона виросла."
+msgstr ""
+"Yes: there are no ads, violence or purchases, and the rules fit in a "
+"sentence or two. You can show a game in a lesson about the vyshyvanka or "
+"Ukrainian culture and talk with kids about the ornaments behind it."
+
+msgid ""
+"Кожна гра закінчується орнаментом, який ти створив сам. Його можна "
+"скопіювати картинкою в повідомлення або завантажити."
+msgstr ""
+"Every game ends with an ornament you made yourself. You can copy it as an "
+"image into a message or download it."
+
+msgid ""
+"Для цього є безкоштовні схеми вишиванок хрестиком: орнаменти 27 регіонів, "
+"нитки DMC, кількість мотків і PDF для друку."
+msgstr ""
+"Use our free vyshyvanka cross-stitch patterns: ornaments of 27 regions, DMC "
+"threads, skein counts and a printable PDF."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
