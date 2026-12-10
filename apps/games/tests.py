@@ -116,3 +116,18 @@ class GamesSeoTests(TestCase):
 
     def test_llms_txt_mentions_games(self):
         self.assertContains(self.client.get("/llms.txt"), "/games/nytka/")
+
+
+class GameSplashTests(TestCase):
+    def test_every_game_page_has_brand_splash(self):
+        html = self.client.get("/games/nytka/").content.decode()
+        self.assertIn("data-game-splash", html)
+        self.assertIn('games/splash.js" defer>', html)
+        splash = html.split("data-game-splash", 1)[1].split("</div>", 1)[0]
+        self.assertEqual(splash.count("<rect"), 41)
+        en = self.client.get("/en/games/nytka/").content.decode()
+        self.assertIn("a game by VyshyvankaDaily", en)
+
+    def test_header_logo_keeps_sign(self):
+        header = self.client.get("/").content.decode().split("</header>", 1)[0]
+        self.assertEqual(header.count("<rect"), 41)

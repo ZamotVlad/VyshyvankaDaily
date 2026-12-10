@@ -22,3 +22,17 @@ a.vd-game-card:hover .vd-hoop img{transform:rotate(8deg) scale(1.04)}
 
 .vd-games-about{margin-top:40px}
 .vd-games-about p{color:var(--vd-muted)}
+/* Заставка гри */
+.vd-splash{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:var(--vd-bg);transition:opacity .5s;cursor:pointer}
+.vd-splash.is-gone{opacity:0;pointer-events:none}
+.vd-splash__sign{width:min(34vw,170px);height:auto}
+.vd-splash__sign rect{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.3)}
+.vd-splash.is-run .vd-splash__sign rect{animation:vd-stitch .28s ease-out forwards}
+@keyframes vd-stitch{to{opacity:1;transform:none}}
+.vd-splash__name{font-family:var(--vd-font-display);font-size:clamp(22px,6vw,34px);color:var(--vd-cream);letter-spacing:-.01em;opacity:0;transition:opacity .6s 1s}
+.vd-splash__name span{color:var(--vd-red)}
+.vd-splash__rule{width:110px;height:5px;background:repeating-linear-gradient(90deg,var(--vd-red) 0 5px,transparent 5px 12px);opacity:0;transition:opacity .5s 1.3s}
+.vd-splash__pres{font-family:var(--vd-font-display);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--vd-muted);opacity:0;transition:opacity .5s 1.3s}
+.vd-splash.is-run .vd-splash__name{opacity:1}.vd-splash.is-run .vd-splash__rule{opacity:.8}.vd-splash.is-run .vd-splash__pres{opacity:1}
+.vd-game-by{display:flex;align-items:center;gap:6px;margin-top:6px;font-family:var(--vd-font-display);font-size:10px;letter-spacing:.08em;color:var(--vd-muted)}
+.vd-game-by svg{width:12px;height:12px}

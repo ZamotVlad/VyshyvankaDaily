@@ -6174,6 +6174,12 @@ msgstr "Arrow keys, WASD or swipe"
 msgid "Свайп по полотну"
 msgstr "Swipe on the canvas"
 
+msgid "представляє"
+msgstr "presents"
+
+msgid "гра від VyshyvankaDaily"
+msgstr "a game by VyshyvankaDaily"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

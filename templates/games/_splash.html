@@ -1,0 +1,9 @@
+{% load i18n static %}
+{# Заставка VyshyvankaDaily: підключати в кожну гру (див. static/games/splash.js) #}
+<div class="vd-splash" data-game-splash aria-hidden="true">
+  <svg class="vd-splash__sign" viewBox="0 0 260 260">{% include "includes/logo_sign.html" %}</svg>
+  <span class="vd-splash__name"><span>Vyshyvanka</span>Daily</span>
+  <span class="vd-splash__rule"></span>
+  <span class="vd-splash__pres">{% translate "представляє" %}</span>
+</div>
+<script src="{% static 'games/splash.js' %}" defer></script>
