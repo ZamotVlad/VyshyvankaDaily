@@ -182,6 +182,9 @@ def llms_txt(request):
         f"- [Блог]({base}/blog/) / [Blog]({base}/en/blog/)",
         f"- [Ігри]({base}/games/) / [Games]({base}/en/games/): безкоштовні браузерні ігри; "
         f"[«Нитка»]({base}/games/nytka/) - нитка вишиває хрестиками, слід стає орнаментом",
+        f"- [Схеми для вишивки]({base}/schemes/) / [Cross-stitch patterns]({base}/en/schemes/): "
+        "безкоштовні схеми хрестиком з орнаментів регіонів, фото чи власного малюнка; "
+        "нитки DMC, мотки, розмір на канві, PDF",
         f"- [Як ми працюємо з джерелами]({base}/sources/) / [How we work with sources]"
         f"({base}/en/sources/): рівні джерел, тлумачення, кольори, зображення, виправлення",
         f"- [Повні тексти для AI / Full texts]({base}/llms-full.txt)",

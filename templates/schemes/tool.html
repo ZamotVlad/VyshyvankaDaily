@@ -1,0 +1,174 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{% if region %}{% blocktranslate with name=region.name %}Схема вишивки: {{ name }} - хрестиком{% endblocktranslate %}{% else %}{% translate "Схеми для вишивки хрестиком онлайн - безкоштовно" %}{% endif %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% if region %}{% blocktranslate with name=region.name %}Безкоштовна схема вишивки хрестиком: {{ name }}. Нитки DMC, мотки, розмір на канві й PDF для друку.{% endblocktranslate %}{% else %}{% translate "Безкоштовний генератор схем для вишивки хрестиком: орнаменти регіонів України, схема з фото, нитки DMC, мотки, розмір на канві й PDF без реєстрації." %}{% endif %}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
+{% inline_css "schemes/schemes.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_scheme_tool %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<header class="vd-page-head sch-head">
+  <span class="vd-page-head__eyebrow">{% translate "Схеми для вишивки" %}</span>
+  <h1>{% if region %}{% blocktranslate with name=region.name %}Схема вишивки хрестиком: {{ name }}{% endblocktranslate %}{% else %}{% translate "Схема для вишивки хрестиком" %}{% endif %}</h1>
+  <p class="vd-page-head__lede">{% translate "Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і без реєстрації." %}</p>
+</header>
+
+<div class="sch" data-scheme data-dmc="{% static 'schemes/dmc.json' %}" data-region-url="{% url 'schemes:region' 'SLUG' %}data.json" data-preselect="{{ preselect }}">
+  <nav class="sch-steps" aria-label="{% translate 'Кроки' %}">
+    <button type="button" data-step="1" aria-current="step"><b>1</b>{% translate "Звідки" %}</button>
+    <button type="button" data-step="2"><b>2</b>{% translate "Розмір" %}</button>
+    <button type="button" data-step="3"><b>3</b>{% translate "Кольори" %}</button>
+    <button type="button" data-step="4"><b>4</b>{% translate "Готово" %}</button>
+  </nav>
+  <div class="sch-layout">
+    <section class="sch-side">
+      <div class="sch-panel" data-panel="1">
+        <h2>{% translate "Звідки взяти схему?" %}</h2>
+        <div class="sch-tiles">
+          <button type="button" class="sch-tile" data-src="day"><i aria-hidden="true">☀</i><b>{% translate "Схема дня" %}</b><span>{% translate "орнамент дня з нашого генератора" %}</span></button>
+          <button type="button" class="sch-tile" data-src="region"><i aria-hidden="true">◇</i><b>{% translate "Орнамент регіону" %}</b><span>{% translate "вишивка 27 регіонів України" %}</span></button>
+          <button type="button" class="sch-tile" data-src="photo"><i aria-hidden="true">▣</i><b>{% translate "Своє фото" %}</b><span>{% translate "малюнок, логотип чи фото" %}</span></button>
+          <button type="button" class="sch-tile" data-src="blank"><i aria-hidden="true">✚</i><b>{% translate "Чисте полотно" %}</b><span>{% translate "намалюй свій орнамент" %}</span></button>
+        </div>
+        <label class="sch-field" data-for="region" hidden>{% translate "Регіон" %}
+          <select id="sch-region">{% for r in regions %}<option value="{{ r.slug }}"{% if r.slug == data.slug %} selected{% endif %}>{{ r.name }}</option>{% endfor %}</select>
+        </label>
+        <div class="sch-field" data-for="day region">
+          <span>{% translate "Частина сорочки" %}</span>
+          <div class="sch-chips" id="sch-parts"></div>
+        </div>
+        <div data-for="photo" hidden>
+          <label class="sch-drop" for="sch-file">{% translate "Обери картинку або перетягни її сюди" %}<small>{% translate "Фото не завантажується на сервер, усе рахується в браузері." %}</small></label>
+          <p class="sch-hint">{% translate "Найкраще виходять малюнки й логотипи з кількома кольорами. Дрібний текст і складні фото дають рябу схему." %}</p>
+          <input type="file" id="sch-file" accept="image/*" hidden>
+          <div class="sch-crop" id="sch-crop" hidden><canvas id="sch-cropcv"></canvas><p class="sch-hint">{% translate "Потягни по картинці, щоб обрати частину для схеми." %}</p></div>
+        </div>
+        <button type="button" class="sch-next" data-go="2">{% translate "Далі: розмір" %}</button>
+      </div>
+
+      <div class="sch-panel" data-panel="2" hidden>
+        <h2>{% translate "Розмір і канва" %}</h2>
+        <span class="sch-label">{% translate "Канва" %}</span>
+        <div class="sch-chips" id="sch-fabric"></div>
+        <div class="sch-field" data-size="motif"><span>{% translate "Скільки разів повторити візерунок" %}</span><div class="sch-chips" id="sch-reps"></div></div>
+        <label class="sch-field" data-size="photo" hidden>{% translate "Ширина, хрестиків" %}: <b id="sch-pwv">80</b><input type="range" id="sch-pw" min="20" max="200" value="80"></label>
+        <div class="sch-grid2" data-size="blank" hidden>
+          <label class="sch-field">{% translate "Ширина, хрестиків" %}<input type="number" id="sch-bw" min="10" max="200" value="41"></label>
+          <label class="sch-field">{% translate "Висота, хрестиків" %}<input type="number" id="sch-bh" min="10" max="200" value="41"></label>
+        </div>
+        <label class="sch-field">{% translate "Запас канви на краях, см" %}<input type="number" id="sch-margin" min="0" max="15" step="0.5" value="5"></label>
+        <table class="sch-table" id="sch-mat"></table>
+        <div class="sch-row"><button type="button" class="sch-ghost" data-go="1">{% translate "Назад" %}</button><button type="button" class="sch-next" data-go="3">{% translate "Далі: кольори" %}</button></div>
+      </div>
+
+      <div class="sch-panel" data-panel="3" hidden>
+        <h2>{% translate "Кольори ниток" %}</h2>
+        <label class="sch-field" data-size="photo" hidden>{% translate "Кольорів" %}: <b id="sch-ncv">8</b><input type="range" id="sch-nc" min="2" max="30" value="8"></label>
+        <label class="sch-check" data-size="photo" hidden><input type="checkbox" id="sch-nobg" checked> {% translate "Не вишивати фон" %}</label>
+        <label class="sch-check" data-size="photo" hidden><input type="checkbox" id="sch-clean" checked> {% translate "Прибрати поодинокі хрестики" %}</label>
+        <p class="sch-hint">{% translate "Натисни на нитку, щоб замінити її на іншу DMC. Хрестик праворуч - не вишивати цей колір." %}</p>
+        <div class="sch-leg" id="sch-leg"></div>
+        <div id="sch-swap" hidden>
+          <label class="sch-field">{% translate "Пошук нитки за номером або назвою" %}<input type="search" id="sch-find" placeholder="321, red…"></label>
+          <div class="sch-pal" id="sch-pal"></div>
+        </div>
+        <div class="sch-row"><button type="button" class="sch-ghost" data-go="2">{% translate "Назад" %}</button><button type="button" class="sch-next" data-go="4">{% translate "Готово" %}</button></div>
+      </div>
+
+      <div class="sch-panel" data-panel="4" hidden>
+        <h2>{% translate "Схема готова" %}</h2>
+        <div class="sch-row"><button type="button" class="sch-next" id="sch-pdf">{% translate "PDF для друку" %}</button><button type="button" class="sch-ghost" id="sch-png">PNG</button></div>
+        <label class="sch-check"><input type="checkbox" id="sch-bw-pdf"> {% translate "Чорно-білий PDF (лише символи)" %}</label>
+        <p class="sch-hint" id="sch-pdfinfo"></p>
+        <div>
+          <div class="sch-prog"><span class="sch-hint">{% translate "Вишито" %}</span><b id="sch-pct">0%</b></div>
+          <div class="sch-bar"><i id="sch-pbar"></i></div>
+          <p class="sch-hint">{% translate "Натискай на клітинки, які вже вишито. Прогрес зберігається в цьому браузері." %}</p>
+        </div>
+        <button type="button" class="sch-ghost" id="sch-edit">{% translate "Редагувати схему" %}</button>
+        <div id="sch-tools" hidden>
+          <div class="sch-tools">
+            <button type="button" class="sch-ib" data-tool="pen" aria-pressed="true">{% translate "Олівець" %}</button>
+            <button type="button" class="sch-ib" data-tool="erase" aria-pressed="false">{% translate "Гумка" %}</button>
+            <button type="button" class="sch-ib" data-tool="fill" aria-pressed="false">{% translate "Заливка" %}</button>
+            <button type="button" class="sch-ib" id="sch-undo">{% translate "Скасувати" %}</button>
+          </div>
+          <div class="sch-tools"><span class="sch-hint">{% translate "Дзеркало" %}:</span><button type="button" class="sch-ib" data-mir="x" aria-pressed="true" aria-label="{% translate 'Дзеркало ліво-право' %}">↔</button><button type="button" class="sch-ib" data-mir="y" aria-pressed="false" aria-label="{% translate 'Дзеркало верх-низ' %}">↕</button></div>
+          <div class="sch-pal" id="sch-pen"></div>
+        </div>
+        <button type="button" class="sch-ghost" data-go="1">{% translate "Нова схема" %}</button>
+      </div>
+    </section>
+
+    <section class="sch-main">
+      <div class="sch-viewbar">
+        <div class="sch-seg" role="group" aria-label="{% translate 'Вигляд схеми' %}">
+          <button type="button" data-mode="mix" aria-pressed="true">{% translate "Колір + символ" %}</button>
+          <button type="button" data-mode="sym" aria-pressed="false">{% translate "Для друку" %}</button>
+          <button type="button" data-mode="real" aria-pressed="false">{% translate "Як вишито" %}</button>
+        </div>
+        <div class="sch-tools"><button type="button" class="sch-ib" id="sch-zout" aria-label="{% translate 'Зменшити' %}">−</button><button type="button" class="sch-ib" id="sch-zin" aria-label="{% translate 'Збільшити' %}">+</button></div>
+      </div>
+      <div class="sch-sheet"><div class="sch-scroller"><canvas id="sch-cv" aria-label="{% translate 'Схема вишивки' %}"></canvas></div></div>
+      <div class="sch-summary" id="sch-sum"></div>
+      <p class="sch-note">{% translate "Номери ниток DMC наведено для зручності, кольори - найближчі відтінки. VyshyvankaDaily не пов'язаний з DMC. Таблиця кольорів: dmc © Sharla Gelfand, MIT." %}</p>
+    </section>
+  </div>
+</div>
+
+<div class="vd-doc sch-about">
+  {% if region %}
+  <section>
+    <h2>{% blocktranslate with name=region.name %}Звідки ця схема: {{ name }}{% endblocktranslate %}</h2>
+    <p>{% blocktranslate with name=region.name date=data.date %}Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону {{ name }} ({{ date }}), у кольорах палітри цього регіону. Обери частину сорочки - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що й на сорочці.{% endblocktranslate %}</p>
+    <p><a href="{{ region.get_absolute_url }}">{% blocktranslate with name=region.name %}Орнамент і символіка вишиванки: {{ name }}{% endblocktranslate %}</a></p>
+  </section>
+  {% endif %}
+  <section>
+    <h2>{% translate "Як користуватися схемою" %}</h2>
+    <ol>
+      <li>{% translate "Обери джерело: схему дня, орнамент регіону, своє фото або чисте полотно." %}</li>
+      <li>{% translate "Обери канву. Сервіс сам порахує розмір вишивки, відріз канви з запасом, кількість ниток у голці й номер голки." %}</li>
+      <li>{% translate "Перевір нитки: кожен колір має номер DMC і кількість мотків. Нитку можна замінити або прибрати." %}</li>
+      <li>{% translate "Завантаж PDF для друку: обкладинка з легендою і схема на сторінках A4 з нумерацією рядків і стовпців." %}</li>
+    </ol>
+  </section>
+  <section>
+    <h2>{% translate "Що є в PDF-схемі" %}</h2>
+    <ul>
+      <li>{% translate "Символ і колір для кожної нитки, номер DMC і кількість хрестиків." %}</li>
+      <li>{% translate "Кількість мотків: моток муліне DMC - 8 м із 6 ниток, плюс запас 15% на закріплення." %}</li>
+      <li>{% translate "Сітка з жирною кожною 10-ю лінією, номери рядків і стовпців, стрілки до центру." %}</li>
+      <li>{% translate "Карта сторінок, щоб зібрати велику схему з кількох аркушів." %}</li>
+    </ul>
+  </section>
+  <section>
+    <h2>{% translate "Питання про схеми вишивки" %}</h2>
+    <h3>{% translate "Як зробити схему для вишивки з фото?" %}</h3>
+    <p>{% translate "Обери «Своє фото», завантаж картинку і виділи потрібну частину. Сервіс зменшить її до обраної кількості хрестиків, підбере найближчі нитки DMC і прибере фон. Найкраще виходять малюнки й логотипи з кількома кольорами, а дрібний текст і складні фото дають рябу схему." %}</p>
+    <h3>{% translate "Скільки мотків муліне потрібно на вишивку?" %}</h3>
+    <p>{% translate "Сервіс рахує мотки для кожного кольору окремо. Розрахунок виходить з того, що моток муліне DMC - це 8 м із 6 ниток: довжина нитки на хрестик залежить від канви й кількості ниток у голці, а зверху додається 15% на закріплення." %}</p>
+    <h3>{% translate "Яку канву обрати для схеми?" %}</h3>
+    <p>{% translate "Число в назві Aida - це кількість хрестиків на дюйм (2,54 см), тож на Aida 14 виходить приблизно 5,5 хрестика на сантиметр. Чим більше число, тим дрібніша вишивка: сервіс сам підкаже розмір, відріз канви, кількість ниток у голці, номер голки й п'яльця." %}</p>
+    <h3>{% translate "Чи є схеми орнаментів регіонів України?" %}</h3>
+    <p>{% translate "Так, у розділі «Орнамент регіону» є схеми для всіх 27 регіонів. Їх зібрано з вишиванок, які малює наш генератор у кольорах палітри кожного регіону: можна взяти пазуху, уставку рукава чи манжет і повторити візерунок до чотирьох разів." %}</p>
+    <h3>{% translate "Чи безкоштовні схеми і чи потрібна реєстрація?" %}</h3>
+    <p>{% translate "Так, схеми безкоштовні, а PDF і PNG завантажуються без реєстрації. Фото не передається на сервер, а позначки «вишито» зберігаються лише в цьому браузері." %}</p>
+    <h3>{% translate "Як роздрукувати схему вишивки?" %}</h3>
+    <p>{% translate "Натисни «PDF для друку» на останньому кроці. У файлі - обкладинка з прев'ю й матеріалами, легенда ниток із мотками і схема на аркушах A4 з нумерацією рядків і стовпців; для чорно-білого принтера є варіант лише із символами." %}</p>
+  </section>
+  <section>
+    <h2>{% translate "Схеми орнаментів регіонів" %}</h2>
+    <ul class="sch-regions">{% for r in regions %}<li><a href="{% url 'schemes:region' r.slug %}">{{ r.name }}</a></li>{% endfor %}</ul>
+  </section>
+</div>
+{{ data|json_script:"sch-data" }}
+{{ strings|json_script:"sch-i18n" }}
+<script src="{% static 'schemes/schemes.js' %}" defer></script>
+{% endblock %}

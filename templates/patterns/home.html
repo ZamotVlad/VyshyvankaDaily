@@ -53,6 +53,7 @@
       <a href="{% url 'patterns:region_detail' pattern.region.slug %}" class="vd-btn vd-btn--primary">
         {% translate "Читати про регіон" %} →
       </a>
+      <a href="{% url 'schemes:tool' %}" class="vd-btn vd-btn--ghost">{% translate "Схема для вишивки" %}</a>
       {% include "patterns/_save_button.html" with save_class="vd-btn--ghost" %}
     </div>
     {% if not user.is_authenticated %}

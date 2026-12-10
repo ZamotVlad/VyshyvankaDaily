@@ -83,6 +83,21 @@ class AuthorSitemap(Sitemap):
         return obj.updated_at
 
 
+class RegionSchemeSitemap(Sitemap):
+    """Схеми вишивки регіонів."""
+
+    i18n = True
+    alternates = True
+    changefreq = "monthly"
+    priority = 0.6
+
+    def items(self):
+        return Region.objects.verified().exclude(slug__startswith="test").order_by("name")
+
+    def location(self, obj):
+        return reverse("schemes:region", args=[obj.slug])
+
+
 class StaticViewSitemap(Sitemap):
     """Сторінки без моделі - фіксований список іменованих URL."""
 
@@ -105,6 +120,7 @@ class StaticViewSitemap(Sitemap):
             "blog:propose",
             "games:list",
             "games:nytka",
+            "schemes:tool",
             "pages:support",
         ]
 

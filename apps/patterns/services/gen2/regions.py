@@ -1029,14 +1029,18 @@ GENERIC_PALETTE = ["#c41f2b", BL, "#e2b12a", "#26397f", "#2e6b3a"]
 
 
 def build_shirt(
-    slug: str, rng: random.Random, fallback_colors: list[str] | None = None, cycle: int = 0
+    slug: str,
+    rng: random.Random,
+    fallback_colors: list[str] | None = None,
+    cycle: int = 0,
+    shirt_cls: type[Shirt] = Shirt,
 ) -> Shirt:
     if slug in REGIONS:
         code, palette, linen, ties, recipe = REGIONS[slug]
     else:
         palette = _fallback_palette(fallback_colors)
         code, linen, ties, recipe = "gn", "#F7F4EE", [palette[0]], generic
-    sh = Shirt(list(palette), linen, rng.choice(ties), pid=f"v{code}{rng.getrandbits(20):x}")
+    sh = shirt_cls(list(palette), linen, rng.choice(ties), pid=f"v{code}{rng.getrandbits(20):x}")
     sh.cycle = cycle
     recipe(sh, rng)
     if not sh.has_hem and sh.cuff_spec and rng.random() < 0.45:

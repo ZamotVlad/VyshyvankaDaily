@@ -6180,6 +6180,525 @@ msgstr "presents"
 msgid "гра від VyshyvankaDaily"
 msgstr "a game by VyshyvankaDaily"
 
+msgid "Схеми для вишивки хрестиком онлайн - безкоштовно"
+msgstr "Free cross-stitch pattern maker online"
+
+msgid ""
+"Безкоштовний генератор схем для вишивки хрестиком: орнаменти регіонів "
+"України, схема з фото, нитки DMC, мотки, розмір на канві й PDF без "
+"реєстрації."
+msgstr ""
+"Free cross-stitch pattern maker: Ukrainian regional ornaments, patterns from"
+" photos, DMC threads, skeins, fabric size and a printable PDF. No sign-up."
+
+msgid "Схеми для вишивки"
+msgstr "Cross-stitch patterns"
+
+msgid "Схема для вишивки хрестиком"
+msgstr "Cross-stitch pattern maker"
+
+msgid ""
+"Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і "
+"розміром на канві. Безкоштовно і без реєстрації."
+msgstr ""
+"Four steps to a ready pattern with symbols, DMC threads, skein counts and "
+"fabric size. Free, no sign-up."
+
+msgid "Кроки"
+msgstr "Steps"
+
+msgid "Звідки"
+msgstr "Source"
+
+msgid "Розмір"
+msgstr "Size"
+
+msgid "Кольори"
+msgstr "Colours"
+
+msgid "Звідки взяти схему?"
+msgstr "Where should the pattern come from?"
+
+msgid "Схема дня"
+msgstr "Pattern of the day"
+
+msgid "орнамент дня з нашого генератора"
+msgstr "today's ornament from our generator"
+
+msgid "Орнамент регіону"
+msgstr "Regional ornament"
+
+msgid "вишивка 27 регіонів України"
+msgstr "embroidery of 27 Ukrainian regions"
+
+msgid "Своє фото"
+msgstr "Your photo"
+
+msgid "малюнок, логотип чи фото"
+msgstr "a drawing, logo or photo"
+
+msgid "Чисте полотно"
+msgstr "Blank canvas"
+
+msgid "намалюй свій орнамент"
+msgstr "draw your own ornament"
+
+msgid "Частина сорочки"
+msgstr "Part of the shirt"
+
+msgid "Обери картинку або перетягни її сюди"
+msgstr "Choose an image or drop it here"
+
+msgid "Фото не завантажується на сервер, усе рахується в браузері."
+msgstr "The photo never leaves your device: everything runs in the browser."
+
+msgid "Потягни по картинці, щоб обрати частину для схеми."
+msgstr "Drag across the image to pick the area for the pattern."
+
+msgid "Далі: розмір"
+msgstr "Next: size"
+
+msgid "Розмір і канва"
+msgstr "Size and fabric"
+
+msgid "Канва"
+msgstr "Fabric"
+
+msgid "Скільки разів повторити візерунок"
+msgstr "How many times to repeat the pattern"
+
+msgid "Ширина, хрестиків"
+msgstr "Width, stitches"
+
+msgid "Висота, хрестиків"
+msgstr "Height, stitches"
+
+msgid "Запас канви на краях, см"
+msgstr "Fabric margin on each side, cm"
+
+msgid "Назад"
+msgstr "Back"
+
+msgid "Далі: кольори"
+msgstr "Next: colours"
+
+msgid "Кольори ниток"
+msgstr "Thread colours"
+
+msgid "Кольорів"
+msgstr "Colours"
+
+msgid ""
+"Натисни на нитку, щоб замінити її на іншу DMC. Хрестик праворуч - не "
+"вишивати цей колір."
+msgstr ""
+"Tap a thread to swap it for another DMC colour. The cross on the right "
+"removes that colour."
+
+msgid "Пошук нитки за номером або назвою"
+msgstr "Find a thread by number or name"
+
+msgid "Схема готова"
+msgstr "Your pattern is ready"
+
+msgid "PDF для друку"
+msgstr "Printable PDF"
+
+msgid "Чорно-білий PDF (лише символи)"
+msgstr "Black-and-white PDF (symbols only)"
+
+msgid "Вишито"
+msgstr "Stitched"
+
+msgid ""
+"Натискай на клітинки, які вже вишито. Прогрес зберігається в цьому браузері."
+msgstr ""
+"Tap the cells you have already stitched. Progress is saved in this browser."
+
+msgid "Редагувати схему"
+msgstr "Edit pattern"
+
+msgid "Олівець"
+msgstr "Pencil"
+
+msgid "Гумка"
+msgstr "Eraser"
+
+msgid "Заливка"
+msgstr "Fill"
+
+msgid "Дзеркало"
+msgstr "Mirror"
+
+msgid "Дзеркало ліво-право"
+msgstr "Mirror left-right"
+
+msgid "Дзеркало верх-низ"
+msgstr "Mirror top-bottom"
+
+msgid "Нова схема"
+msgstr "New pattern"
+
+msgid "Вигляд схеми"
+msgstr "Pattern view"
+
+msgid "Колір + символ"
+msgstr "Colour + symbol"
+
+msgid "Для друку"
+msgstr "For print"
+
+msgid "Як вишито"
+msgstr "Stitched look"
+
+msgid "Зменшити"
+msgstr "Zoom out"
+
+msgid "Збільшити"
+msgstr "Zoom in"
+
+msgid "Схема вишивки"
+msgstr "Embroidery pattern"
+
+msgid ""
+"Номери ниток DMC наведено для зручності, кольори - найближчі відтінки. "
+"VyshyvankaDaily не пов'язаний з DMC. Таблиця кольорів: dmc © Sharla Gelfand,"
+" MIT."
+msgstr ""
+"DMC thread numbers are given for convenience; colours are the closest "
+"matches. VyshyvankaDaily is not affiliated with DMC. Colour table: dmc © "
+"Sharla Gelfand, MIT."
+
+msgid "Як користуватися схемою"
+msgstr "How to use the pattern maker"
+
+msgid ""
+"Обери джерело: схему дня, орнамент регіону, своє фото або чисте полотно."
+msgstr ""
+"Pick a source: the pattern of the day, a regional ornament, your own photo "
+"or a blank canvas."
+
+msgid ""
+"Обери канву. Сервіс сам порахує розмір вишивки, відріз канви з запасом, "
+"кількість ниток у голці й номер голки."
+msgstr ""
+"Pick a fabric. The tool works out the finished size, the fabric cut with "
+"margins, the number of strands and the needle size."
+
+msgid ""
+"Перевір нитки: кожен колір має номер DMC і кількість мотків. Нитку можна "
+"замінити або прибрати."
+msgstr ""
+"Check the threads: every colour has a DMC number and a skein count. You can "
+"swap or remove any thread."
+
+msgid ""
+"Завантаж PDF для друку: обкладинка з легендою і схема на сторінках A4 з "
+"нумерацією рядків і стовпців."
+msgstr ""
+"Download the printable PDF: a cover, a thread key and the chart on A4 pages "
+"with numbered rows and columns."
+
+msgid "Що є в PDF-схемі"
+msgstr "What's in the PDF"
+
+msgid "Символ і колір для кожної нитки, номер DMC і кількість хрестиків."
+msgstr ""
+"A symbol and colour for every thread, its DMC number and stitch count."
+
+msgid ""
+"Кількість мотків: моток муліне DMC - 8 м із 6 ниток, плюс запас 15% на "
+"закріплення."
+msgstr ""
+"Skein counts: a DMC stranded cotton skein is 8 m of 6 strands, plus 15% for "
+"securing the thread."
+
+msgid ""
+"Сітка з жирною кожною 10-ю лінією, номери рядків і стовпців, стрілки до "
+"центру."
+msgstr ""
+"A grid with every 10th line in bold, numbered rows and columns and arrows to"
+" the centre."
+
+msgid "Карта сторінок, щоб зібрати велику схему з кількох аркушів."
+msgstr "A page map for assembling a large chart from several sheets."
+
+msgid "Схеми орнаментів регіонів"
+msgstr "Regional ornament patterns"
+
+#, python-format
+msgid "Схема вишивки: %(name)s - хрестиком"
+msgstr "%(name)s cross-stitch pattern"
+
+#, python-format
+msgid ""
+"Безкоштовна схема вишивки хрестиком: %(name)s. Нитки DMC, мотки, розмір на "
+"канві й PDF для друку."
+msgstr ""
+"Free cross-stitch pattern from %(name)s: DMC threads, skein counts, fabric "
+"size and a printable PDF."
+
+#, python-format
+msgid "Схема вишивки хрестиком: %(name)s"
+msgstr "Cross-stitch pattern: %(name)s"
+
+#, python-format
+msgid "Звідки ця схема: %(name)s"
+msgstr "Where this pattern comes from: %(name)s"
+
+#, python-format
+msgid ""
+"Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону "
+"%(name)s (%(date)s), у кольорах палітри цього регіону. Обери частину сорочки"
+" - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що"
+" й на сорочці."
+msgstr ""
+"The pattern comes from the embroidery of a shirt our generator made for "
+"%(name)s (%(date)s), in the colours of that region's palette. Pick a part of"
+" the shirt - the chest panel, sleeve band or cuff - to get the same ornament"
+" band as on the shirt."
+
+#, python-format
+msgid "Орнамент і символіка вишиванки: %(name)s"
+msgstr "Vyshyvanka ornament and symbols: %(name)s"
+
+msgid "Пазуха"
+msgstr "Chest panel"
+
+msgid "Уставка рукава"
+msgstr "Sleeve band"
+
+msgid "Манжет"
+msgstr "Cuff"
+
+msgid "хрест."
+msgstr "st."
+
+msgid "мотка"
+msgstr "skeins"
+
+msgid "Тут з'являться нитки, щойно на схемі буде хоч один хрестик."
+msgstr ""
+"Threads will appear here as soon as the pattern has at least one stitch."
+
+msgid "Не вишивати цей колір"
+msgstr "Don't stitch this colour"
+
+msgid "Розмір вишивки"
+msgstr "Finished size"
+
+msgid "Відріз канви"
+msgstr "Fabric cut"
+
+msgid "Ниток муліне в голці"
+msgstr "Strands in the needle"
+
+msgid "Голка"
+msgstr "Needle"
+
+msgid "П'яльця"
+msgstr "Hoop"
+
+msgid "від {n} см"
+msgstr "{n} cm or larger"
+
+msgid "рамка або переставляти п'яльця"
+msgstr "a frame, or move the hoop as you go"
+
+msgid "см"
+msgstr "cm"
+
+msgid "Нитки"
+msgstr "Threads"
+
+msgid "Матеріали"
+msgstr "Materials"
+
+msgid "Карта сторінок"
+msgstr "Page map"
+
+msgid ""
+"Номери ниток DMC наведено для зручності, кольори - найближчі відтінки. "
+"VyshyvankaDaily не пов'язаний з DMC."
+msgstr ""
+"DMC thread numbers are given for convenience; colours are the closest "
+"matches. VyshyvankaDaily is not affiliated with DMC."
+
+msgid "Таблиця кольорів: dmc © Sharla Gelfand, MIT"
+msgstr "Colour table: dmc © Sharla Gelfand, MIT"
+
+msgid ""
+"У PDF: обкладинка з прев'ю й матеріалами, легенда ниток з мотками і {n} "
+"стор. схеми A4 з нумерацією."
+msgstr ""
+"The PDF has a cover with a preview and materials, a thread key with skeins "
+"and {n} numbered A4 chart page(s)."
+
+msgid "Готуємо PDF…"
+msgstr "Preparing PDF…"
+
+msgid "Рівномірка"
+msgstr "Evenweave"
+
+msgid "Закінчити редагування"
+msgstr "Finish editing"
+
+msgid "Символ"
+msgstr "Symbol"
+
+msgid "Назва"
+msgstr "Name"
+
+msgid "Мотків"
+msgstr "Skeins"
+
+msgid ""
+"Мотки пораховано для муліне DMC (8 м, 6 ниток) з запасом 15% на закріплення."
+msgstr ""
+"Skeins are counted for DMC stranded cotton (8 m, 6 strands) with 15% extra "
+"for securing the thread."
+
+msgid "Стовпці {c1}-{c2}, рядки {r1}-{r2}"
+msgstr "Columns {c1}-{c2}, rows {r1}-{r2}"
+
+msgid "Схеми"
+msgstr "Patterns"
+
+msgid "Схема для вишивки"
+msgstr "Cross-stitch pattern"
+
+#, python-format
+msgid "Схема вишивки: %(name)s"
+msgstr "Cross-stitch pattern: %(name)s"
+
+msgid "Схеми для вишивки хрестиком"
+msgstr "Cross-stitch pattern maker"
+
+msgid "Не вишивати фон"
+msgstr "Don't stitch the background"
+
+msgid "Прибрати поодинокі хрестики"
+msgstr "Remove stray single stitches"
+
+msgid "Питання про схеми вишивки"
+msgstr "Cross-stitch pattern FAQ"
+
+msgid ""
+"Найкраще виходять малюнки й логотипи з кількома кольорами. Дрібний текст і "
+"складні фото дають рябу схему."
+msgstr ""
+"Drawings and logos with a few colours work best. Small text and busy photos "
+"give a noisy pattern."
+
+msgid ""
+"Безкоштовний генератор схем для вишивки хрестиком: орнаменти 27 регіонів "
+"України, схема з фото, нитки DMC, мотки, розмір на канві й PDF."
+msgstr ""
+"Free cross-stitch pattern maker: ornaments of 27 Ukrainian regions, patterns"
+" from photos, DMC threads, skeins, fabric size and PDF."
+
+msgid "Схеми орнаментів 27 регіонів України"
+msgstr "Patterns of ornaments from 27 Ukrainian regions"
+
+msgid "Схема з фото чи малюнка"
+msgstr "Pattern from a photo or drawing"
+
+msgid "Нитки DMC і кількість мотків"
+msgstr "DMC threads and skein counts"
+
+msgid "Розмір вишивки, відріз канви, голка й п'яльця"
+msgstr "Finished size, fabric cut, needle and hoop"
+
+msgid "Редактор схеми з дзеркалами"
+msgstr "Pattern editor with mirroring"
+
+msgid "PDF для друку і PNG"
+msgstr "Printable PDF and PNG"
+
+msgid "Позначки вишитого без реєстрації"
+msgstr "Progress tracking without an account"
+
+msgid "Як зробити схему для вишивки з фото?"
+msgstr "How do I make a cross-stitch pattern from a photo?"
+
+msgid ""
+"Обери «Своє фото», завантаж картинку і виділи потрібну частину. Сервіс "
+"зменшить її до обраної кількості хрестиків, підбере найближчі нитки DMC і "
+"прибере фон. Найкраще виходять малюнки й логотипи з кількома кольорами, а "
+"дрібний текст і складні фото дають рябу схему."
+msgstr ""
+"Choose «Your photo», upload an image and select the area you want. The tool "
+"scales it down to the chosen number of stitches, matches the nearest DMC "
+"threads and removes the background. Drawings and logos with a few colours "
+"work best; small text and busy photos give a noisy pattern."
+
+msgid "Скільки мотків муліне потрібно на вишивку?"
+msgstr "How many skeins of floss do I need?"
+
+msgid ""
+"Сервіс рахує мотки для кожного кольору окремо. Розрахунок виходить з того, "
+"що моток муліне DMC - це 8 м із 6 ниток: довжина нитки на хрестик залежить "
+"від канви й кількості ниток у голці, а зверху додається 15% на закріплення."
+msgstr ""
+"The tool counts skeins for each colour separately. It assumes a DMC stranded"
+" cotton skein is 8 m of 6 strands: thread length per stitch depends on the "
+"fabric and the number of strands, and 15% is added for securing the thread."
+
+msgid "Яку канву обрати для схеми?"
+msgstr "Which fabric should I choose?"
+
+msgid ""
+"Число в назві Aida - це кількість хрестиків на дюйм (2,54 см), тож на Aida "
+"14 виходить приблизно 5,5 хрестика на сантиметр. Чим більше число, тим "
+"дрібніша вишивка: сервіс сам підкаже розмір, відріз канви, кількість ниток у"
+" голці, номер голки й п'яльця."
+msgstr ""
+"The number in an Aida name is stitches per inch (2.54 cm), so Aida 14 gives "
+"about 5.5 stitches per centimetre. The higher the number, the smaller the "
+"embroidery: the tool suggests the size, fabric cut, strands, needle and hoop"
+" for you."
+
+msgid "Чи є схеми орнаментів регіонів України?"
+msgstr "Are there patterns of Ukrainian regional ornaments?"
+
+msgid ""
+"Так, у розділі «Орнамент регіону» є схеми для всіх 27 регіонів. Їх зібрано з"
+" вишиванок, які малює наш генератор у кольорах палітри кожного регіону: "
+"можна взяти пазуху, уставку рукава чи манжет і повторити візерунок до "
+"чотирьох разів."
+msgstr ""
+"Yes, «Regional ornament» has patterns for all 27 regions. They come from the"
+" vyshyvanka shirts our generator draws in each region's palette: pick the "
+"chest panel, sleeve band or cuff and repeat the pattern up to four times."
+
+msgid "Чи безкоштовні схеми і чи потрібна реєстрація?"
+msgstr "Are the patterns free, and do I need an account?"
+
+msgid ""
+"Так, схеми безкоштовні, а PDF і PNG завантажуються без реєстрації. Фото не "
+"передається на сервер, а позначки «вишито» зберігаються лише в цьому "
+"браузері."
+msgstr ""
+"Yes, the patterns are free, and the PDF and PNG download without signing up."
+" Your photo is never sent to the server, and your stitched marks stay in "
+"this browser only."
+
+msgid "Як роздрукувати схему вишивки?"
+msgstr "How do I print the pattern?"
+
+msgid ""
+"Натисни «PDF для друку» на останньому кроці. У файлі - обкладинка з прев'ю й"
+" матеріалами, легенда ниток із мотками і схема на аркушах A4 з нумерацією "
+"рядків і стовпців; для чорно-білого принтера є варіант лише із символами."
+msgstr ""
+"Press «Printable PDF» on the last step. The file has a cover with a preview "
+"and materials, a thread key with skeins and the chart on A4 pages with "
+"numbered rows and columns; for a black-and-white printer there is a symbols-"
+"only version."
+
+msgid "Хрестиків"
+msgstr "Stitches"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

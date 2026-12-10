@@ -1,0 +1,107 @@
+from django.http import JsonResponse
+from django.shortcuts import get_object_or_404, render
+from django.urls import reverse
+from django.utils import timezone
+from django.utils.translation import gettext as _
+
+from apps.patterns.models import Region
+
+from .services import last_date_for_region, parts_for_date
+
+
+def _regions():
+    return [
+        {"slug": r.slug, "name": r.name}
+        for r in Region.objects.verified().order_by("name_uk")
+        if not r.slug.startswith("test")
+    ]
+
+
+def _payload(day, region):
+    slug, parts = parts_for_date(day)
+    return {"date": day.isoformat(), "region": region.name, "slug": slug, "parts": parts}
+
+
+def _strings():
+    return {
+        "parts": {"pazukha": _("Пазуха"), "ustavka": _("Уставка рукава"), "cuff": _("Манжет")},
+        "crosses": _("хрест."),
+        "skein": _("мотка"),
+        "empty": _("Тут з'являться нитки, щойно на схемі буде хоч один хрестик."),
+        "remove": _("Не вишивати цей колір"),
+        "sizeTitle": _("Розмір вишивки"),
+        "fabricCut": _("Відріз канви"),
+        "strands": _("Ниток муліне в голці"),
+        "needle": _("Голка"),
+        "hoop": _("П'яльця"),
+        "hoopFrom": _("від {n} см"),
+        "hoopNone": _("рамка або переставляти п'яльця"),
+        "cm": _("см"),
+        "colors": _("Кольорів"),
+        "stitchesTotal": _("Хрестиків"),
+        "legend": _("Нитки"),
+        "materials": _("Матеріали"),
+        "map": _("Карта сторінок"),
+        "disclaimer": _(
+            "Номери ниток DMC наведено для зручності, кольори - найближчі відтінки. "
+            "VyshyvankaDaily не пов'язаний з DMC."
+        ),
+        "credit": _("Таблиця кольорів: dmc © Sharla Gelfand, MIT"),
+        "pdfTitle": _("Схема для вишивки хрестиком"),
+        "pdfInfo": _(
+            "У PDF: обкладинка з прев'ю й матеріалами, легенда ниток з мотками "
+            "і {n} стор. схеми A4 з нумерацією."
+        ),
+        "pdfBusy": _("Готуємо PDF…"),
+        "even": _("Рівномірка"),
+        "editStart": _("Редагувати схему"),
+        "editStop": _("Закінчити редагування"),
+        "symbol": _("Символ"),
+        "name": _("Назва"),
+        "skeinsHead": _("Мотків"),
+        "skeinNote": _(
+            "Мотки пораховано для муліне DMC (8 м, 6 ниток) з запасом 15% на закріплення."
+        ),
+        "pageRange": _("Стовпці {c1}-{c2}, рядки {r1}-{r2}"),
+        "site": "vyshyvankadaily.live",
+    }
+
+
+def scheme_tool_view(request):
+    today = timezone.localdate()
+    region_slug, _parts = parts_for_date(today)
+    region = Region.objects.get(slug=region_slug)
+    context = {
+        "data": _payload(today, region),
+        "regions": _regions(),
+        "strings": _strings(),
+        "preselect": "day",
+        "breadcrumbs": [{"label": _("Схеми для вишивки")}],
+        "today_region": region,
+    }
+    return render(request, "schemes/tool.html", context)
+
+
+def region_scheme_view(request, slug):
+    region = get_object_or_404(Region, slug=slug)
+    day = last_date_for_region(region, timezone.localdate())
+    context = {
+        "data": _payload(day, region),
+        "regions": _regions(),
+        "strings": _strings(),
+        "preselect": "region",
+        "region": region,
+        "breadcrumbs": [
+            {"label": _("Схеми для вишивки"), "url": reverse("schemes:tool")},
+            {"label": region.name},
+        ],
+    }
+    return render(request, "schemes/tool.html", context)
+
+
+def region_data_view(request, slug):
+    region = get_object_or_404(Region, slug=slug)
+    day = last_date_for_region(region, timezone.localdate())
+    response = JsonResponse(_payload(day, region))
+    response["Cache-Control"] = "public, max-age=3600"
+    return response

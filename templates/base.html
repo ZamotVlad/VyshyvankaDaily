@@ -56,7 +56,7 @@
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
-        <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
+        <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми" %}</a></li>
       </ul>
     </nav>
 
@@ -96,6 +96,7 @@
         <li><a href="{% url 'patterns:region_list' %}">{% translate "Регіони" %}</a></li>
         <li><a href="{% url 'patterns:symbols' %}">{% translate "Символи" %}</a></li>
         <li><a href="{% url 'blog:list' %}">{% translate "Блог" %}</a></li>
+        <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми" %}</a></li>
         <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
@@ -149,8 +150,10 @@
       <p class="vd-footer__title">{% translate "Проєкт" %}</p>
       <ul>
         <li><a href="{% url 'pages:faq' %}">FAQ</a></li>
+        <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми для вишивки" %}</a></li>
         <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
         <li><a href="{% url 'pages:support' %}">{% translate "Підтримати" %}</a></li>
+        <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
         <li><a href="{% url 'blog:propose' %}">{% translate "Співпраця" %}</a></li>
         <li><a href="{% url 'pages:sources' %}">{% translate "Як ми працюємо з джерелами" %}</a></li>
       </ul>

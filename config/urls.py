@@ -10,6 +10,7 @@ from apps.blog.feeds import BlogFeed
 from apps.core.sitemaps import (
     AuthorSitemap,
     BlogPostSitemap,
+    RegionSchemeSitemap,
     RegionSitemap,
     StaticViewSitemap,
 )
@@ -29,6 +30,7 @@ sitemaps = {
     "blog": BlogPostSitemap,
     "static": StaticViewSitemap,
     "authors": AuthorSitemap,
+    "schemes": RegionSchemeSitemap,
 }
 
 admin_login = ratelimit(key="ip", rate="5/5m", method="POST", block=True)(admin.site.login)
@@ -59,6 +61,7 @@ urlpatterns += i18n_patterns(
     path("", include("apps.accounts.urls")),
     path("", include("apps.patterns.urls")),
     path("games/", include("apps.games.urls")),
+    path("schemes/", include("apps.schemes.urls")),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )

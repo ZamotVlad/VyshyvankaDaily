@@ -53,6 +53,7 @@ INSTALLED_APPS = [
     "apps.blog",
     "apps.pages",
     "apps.games",
+    "apps.schemes",
     "django_ckeditor_5",
 ]
 

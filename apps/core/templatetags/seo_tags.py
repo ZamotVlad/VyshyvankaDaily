@@ -388,3 +388,36 @@ def jsonld_game(context, game):
     data = {"@context": "https://schema.org", **_video_game(request, game)}
     data["inLanguage"] = context.get("LANGUAGE_CODE", "uk")
     return _script(data)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_scheme_tool(context):
+    """Генератор схем: WebApplication."""
+    request = context["request"]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": context.get("scheme_name") or _("Схеми для вишивки хрестиком"),
+        "url": request.build_absolute_uri(request.path),
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "description": _(
+            "Безкоштовний генератор схем для вишивки хрестиком: орнаменти 27 регіонів "
+            "України, схема з фото, нитки DMC, мотки, розмір на канві й PDF."
+        ),
+        "featureList": [
+            _("Схеми орнаментів 27 регіонів України"),
+            _("Схема з фото чи малюнка"),
+            _("Нитки DMC і кількість мотків"),
+            _("Розмір вишивки, відріз канви, голка й п'яльця"),
+            _("Редактор схеми з дзеркалами"),
+            _("PDF для друку і PNG"),
+            _("Позначки вишитого без реєстрації"),
+        ],
+        "isAccessibleForFree": True,
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+    }
+    return _script(data)
