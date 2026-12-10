@@ -2,19 +2,29 @@ from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, render
 from django.urls import reverse
 from django.utils import timezone
+from django.utils.translation import get_language
 from django.utils.translation import gettext as _
 
 from apps.patterns.models import Region
 
+from .seo import PHRASES, parts_summary, seo_texts
 from .services import last_date_for_region, parts_for_date
 
 
 def _regions():
+    lang = get_language()
     return [
-        {"slug": r.slug, "name": r.name}
+        {"slug": r.slug, "name": r.name, "anchor": _anchor(r, lang)}
         for r in Region.objects.verified().order_by("name_uk")
         if not r.slug.startswith("test")
     ]
+
+
+def _anchor(region, lang):
+    uk, en = PHRASES.get(region.slug, (None, None))
+    if not uk:
+        return region.name
+    return f"{en} vyshyvanka pattern" if lang == "en" else f"Схема {uk}"
 
 
 def _payload(day, region):
@@ -91,6 +101,9 @@ def region_scheme_view(request, slug):
         "strings": _strings(),
         "preselect": "region",
         "region": region,
+        "seo": seo_texts(region, get_language()),
+        "day": day,
+        "summary": parts_summary(parts_for_date(day)[1]),
         "breadcrumbs": [
             {"label": _("Схеми для вишивки"), "url": reverse("schemes:tool")},
             {"label": region.name},

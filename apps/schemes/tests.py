@@ -100,3 +100,27 @@ class DmcTableTests(TestCase):
             self.assertRegex(hex_, r"^#[0-9A-F]{6}$")
             self.assertTrue(name)
         self.assertIn("310", {r[0] for r in rows})
+
+
+class SchemeSeoTests(TestCase):
+    def test_every_region_has_phrase_and_short_snippets(self):
+        from .seo import PHRASES, seo_texts
+
+        for region in Region.objects.verified().exclude(slug__startswith="test"):
+            self.assertIn(region.slug, PHRASES)
+            for lang, limit in (("uk", 140), ("en", 155)):
+                t = seo_texts(region, lang)
+                self.assertLessEqual(len(t["title"]), 60, t["title"])
+                self.assertLessEqual(len(t["description"]), limit, t["description"])
+
+    def test_region_page_has_unique_parts_table(self):
+        html = self.client.get("/schemes/chernivetska-oblast/").content.decode()
+        self.assertIn("<title>Схема буковинської вишиванки хрестиком", html)
+        self.assertIn("sch-parts", html)
+        self.assertIn("DMC", html)
+        en = self.client.get("/en/schemes/chernivetska-oblast/").content.decode()
+        self.assertIn("Bukovina vyshyvanka cross-stitch pattern", en)
+
+    def test_tool_links_regions_with_query_anchors(self):
+        html = self.client.get("/schemes/").content.decode()
+        self.assertIn(">Схема полтавської вишиванки</a>", html)

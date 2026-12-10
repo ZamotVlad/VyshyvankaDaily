@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 {% load i18n static seo_tags assets_tags %}
 
-{% block title %}{% filter brand_title %}{% if region %}{% blocktranslate with name=region.name %}Схема вишивки: {{ name }} - хрестиком{% endblocktranslate %}{% else %}{% translate "Схеми для вишивки хрестиком онлайн - безкоштовно" %}{% endif %}{% endfilter %}{% endblock %}
-{% block meta_description %}{% if region %}{% blocktranslate with name=region.name %}Безкоштовна схема вишивки хрестиком: {{ name }}. Нитки DMC, мотки, розмір на канві й PDF для друку.{% endblocktranslate %}{% else %}{% translate "Безкоштовний генератор схем для вишивки хрестиком: орнаменти регіонів України, схема з фото, нитки DMC, мотки, розмір на канві й PDF без реєстрації." %}{% endif %}{% endblock %}
+{% block title %}{% filter brand_title %}{% if region %}{{ seo.title }}{% else %}{% translate "Схеми вишиванок хрестиком безкоштовно: 27 регіонів і PDF" %}{% endif %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% if region %}{{ seo.description }}{% else %}{% translate "Безкоштовні схеми вишиванок для вишивки хрестиком: орнаменти 27 регіонів України, схема з фото, нитки DMC, мотки й PDF без реєстрації." %}{% endif %}{% endblock %}
 
 {% block extra_head %}
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
@@ -15,8 +15,8 @@
 {% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
 <header class="vd-page-head sch-head">
   <span class="vd-page-head__eyebrow">{% translate "Схеми для вишивки" %}</span>
-  <h1>{% if region %}{% blocktranslate with name=region.name %}Схема вишивки хрестиком: {{ name }}{% endblocktranslate %}{% else %}{% translate "Схема для вишивки хрестиком" %}{% endif %}</h1>
-  <p class="vd-page-head__lede">{% translate "Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і без реєстрації." %}</p>
+  <h1>{% if region %}{% blocktranslate with name=region.name %}Схема вишивки хрестиком: {{ name }}{% endblocktranslate %}{% else %}{% translate "Схеми вишиванок для вишивки хрестиком" %}{% endif %}</h1>
+  <p class="vd-page-head__lede">{% translate "Схеми орнаментів вишиванок 27 регіонів України, схема з власного фото чи малюнка і чисте полотно для свого візерунка. Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і без реєстрації." %}</p>
 </header>
 
 <div class="sch" data-scheme data-dmc="{% static 'schemes/dmc.json' %}" data-region-url="{% url 'schemes:region' 'SLUG' %}data.json" data-preselect="{{ preselect }}">
@@ -126,7 +126,12 @@
   {% if region %}
   <section>
     <h2>{% blocktranslate with name=region.name %}Звідки ця схема: {{ name }}{% endblocktranslate %}</h2>
-    <p>{% blocktranslate with name=region.name date=data.date %}Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону {{ name }} ({{ date }}), у кольорах палітри цього регіону. Обери частину сорочки - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що й на сорочці.{% endblocktranslate %}</p>
+    <p>{% blocktranslate with name=region.name date=day|date:"j E Y" %}Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону {{ name }} ({{ date }}), у кольорах палітри цього регіону. Обери частину сорочки - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що й на сорочці.{% endblocktranslate %}</p>
+    <h3>{{ seo.h2 }}</h3>
+    <div class="sch-tablewrap"><table class="sch-table sch-parts">
+      <thead><tr><th>{% translate "Частина" %}</th><th>{% translate "Хрестиків" %}</th><th>{% translate "На Aida 14" %}</th><th>{% translate "Нитки DMC" %}</th></tr></thead>
+      <tbody>{% for p in summary %}<tr><td>{% if p.key == "pazukha" %}{% translate "Пазуха" %}{% elif p.key == "ustavka" %}{% translate "Уставка рукава" %}{% else %}{% translate "Манжет" %}{% endif %}<br><small>{{ p.w }} × {{ p.h }}</small></td><td>{{ p.stitches }}</td><td>{{ p.cm_w|floatformat:1 }} × {{ p.cm_h|floatformat:1 }} {% translate "см" %}</td><td>{% for n, name in p.threads %}{{ n }} <small>{{ name }}</small>{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>{% endfor %}</tbody>
+    </table></div>
     <p><a href="{{ region.get_absolute_url }}">{% blocktranslate with name=region.name %}Орнамент і символіка вишиванки: {{ name }}{% endblocktranslate %}</a></p>
   </section>
   {% endif %}
@@ -158,14 +163,16 @@
     <p>{% translate "Число в назві Aida - це кількість хрестиків на дюйм (2,54 см), тож на Aida 14 виходить приблизно 5,5 хрестика на сантиметр. Чим більше число, тим дрібніша вишивка: сервіс сам підкаже розмір, відріз канви, кількість ниток у голці, номер голки й п'яльця." %}</p>
     <h3>{% translate "Чи є схеми орнаментів регіонів України?" %}</h3>
     <p>{% translate "Так, у розділі «Орнамент регіону» є схеми для всіх 27 регіонів. Їх зібрано з вишиванок, які малює наш генератор у кольорах палітри кожного регіону: можна взяти пазуху, уставку рукава чи манжет і повторити візерунок до чотирьох разів." %}</p>
+    <h3>{% translate "Де взяти простий орнамент вишиванки для початківців?" %}</h3>
+    <p>{% translate "Найпростіше почати з манжета: це вузька смуга орнаменту з кількох кольорів, яку легко повторити. Обери «Орнамент регіону», частину «Манжет» і подивись у підсумку, скільки хрестиків і кольорів у схемі; менше кольорів - легше вишивати." %}</p>
     <h3>{% translate "Чи безкоштовні схеми і чи потрібна реєстрація?" %}</h3>
     <p>{% translate "Так, схеми безкоштовні, а PDF і PNG завантажуються без реєстрації. Фото не передається на сервер, а позначки «вишито» зберігаються лише в цьому браузері." %}</p>
     <h3>{% translate "Як роздрукувати схему вишивки?" %}</h3>
     <p>{% translate "Натисни «PDF для друку» на останньому кроці. У файлі - обкладинка з прев'ю й матеріалами, легенда ниток із мотками і схема на аркушах A4 з нумерацією рядків і стовпців; для чорно-білого принтера є варіант лише із символами." %}</p>
   </section>
   <section>
-    <h2>{% translate "Схеми орнаментів регіонів" %}</h2>
-    <ul class="sch-regions">{% for r in regions %}<li><a href="{% url 'schemes:region' r.slug %}">{{ r.name }}</a></li>{% endfor %}</ul>
+    <h2>{% translate "Схеми орнаментів вишиванок за регіонами" %}</h2>
+    <ul class="sch-regions">{% for r in regions %}<li><a href="{% url 'schemes:region' r.slug %}">{{ r.anchor }}</a></li>{% endfor %}</ul>
   </section>
 </div>
 {{ data|json_script:"sch-data" }}

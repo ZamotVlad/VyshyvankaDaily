@@ -75,3 +75,7 @@
 .sch [hidden]{display:none!important}
 .sch-about h3{font-size:16px;margin:22px 0 6px}
 .sch-about h2{margin-top:32px}
+.sch-tablewrap{overflow-x:auto}
+.sch-parts th{font:500 12px/1.3 var(--vd-font-display);color:var(--vd-muted);text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--vd-border)}
+.sch-parts td{padding:8px 8px 8px 0;text-align:left!important}
+.sch-parts small{color:var(--vd-muted)}

@@ -6699,6 +6699,57 @@ msgstr ""
 msgid "Хрестиків"
 msgstr "Stitches"
 
+msgid "Схеми вишиванок хрестиком безкоштовно: 27 регіонів і PDF"
+msgstr "Free Ukrainian cross-stitch patterns: vyshyvanka ornaments"
+
+msgid ""
+"Безкоштовні схеми вишиванок для вишивки хрестиком: орнаменти 27 регіонів "
+"України, схема з фото, нитки DMC, мотки й PDF без реєстрації."
+msgstr ""
+"Free vyshyvanka cross-stitch patterns: ornaments of 27 Ukrainian regions, "
+"patterns from your photo, DMC threads, skeins and a printable PDF. No sign-"
+"up."
+
+msgid "Схеми вишиванок для вишивки хрестиком"
+msgstr "Ukrainian cross-stitch patterns for vyshyvanka embroidery"
+
+msgid ""
+"Схеми орнаментів вишиванок 27 регіонів України, схема з власного фото чи "
+"малюнка і чисте полотно для свого візерунка. Чотири кроки - і готова схема з"
+" символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і"
+" без реєстрації."
+msgstr ""
+"Vyshyvanka ornament patterns from 27 Ukrainian regions, a pattern from your "
+"own photo or drawing, and a blank canvas for your own design. Four steps to "
+"a ready chart with symbols, DMC threads, skein counts and fabric size. Free,"
+" no sign-up."
+
+msgid "Частина"
+msgstr "Part"
+
+msgid "На Aida 14"
+msgstr "On Aida 14"
+
+msgid "Нитки DMC"
+msgstr "DMC threads"
+
+msgid "Схеми орнаментів вишиванок за регіонами"
+msgstr "Vyshyvanka ornament patterns by region"
+
+msgid "Де взяти простий орнамент вишиванки для початківців?"
+msgstr "Where can I find a simple vyshyvanka ornament for beginners?"
+
+msgid ""
+"Найпростіше почати з манжета: це вузька смуга орнаменту з кількох кольорів, "
+"яку легко повторити. Обери «Орнамент регіону», частину «Манжет» і подивись у"
+" підсумку, скільки хрестиків і кольорів у схемі; менше кольорів - легше "
+"вишивати."
+msgstr ""
+"The cuff is the easiest place to start: a narrow ornament band in a few "
+"colours that is easy to repeat. Choose «Regional ornament», then «Cuff», and"
+" check the summary for the number of stitches and colours; fewer colours are"
+" easier to stitch."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
