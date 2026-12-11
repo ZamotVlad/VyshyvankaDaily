@@ -7630,6 +7630,24 @@ msgid ""
 "Розмальовуй справжні візерунки з генератора й дивись, як змінюється сорочка."
 msgstr "Colour real patterns from our generator and watch the shirt change."
 
+msgid "Помаранчева"
+msgstr "Orange"
+
+msgid "Зелена"
+msgstr "Green"
+
+msgid "Бордова"
+msgstr "Burgundy"
+
+msgid ""
+"Порада: малюй віском від світлого до темного - на білому, потім жовта фарба,"
+" віск, червона, віск, бордова. Тримай палець на місці, і яйце саме намалює "
+"кільце."
+msgstr ""
+"Tip: work in wax from light to dark - on white, then yellow dye, wax, red, "
+"wax, burgundy. Hold your finger still and the egg will draw a ring by "
+"itself."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

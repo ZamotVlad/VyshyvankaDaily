@@ -14,7 +14,7 @@
 {% block content %}
 {% include "games/_splash.html" %}
 {% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
-<section class="g" data-game="{{ slug }}" data-card-url="{{ card_url }}"{% if slug == "rozmalovka" %} data-shirt="{% static 'games/nytka/shirt.svg' %}"{% endif %}>
+<section class="g" data-game="{{ slug }}" data-card-url="{{ card_url }}">
   <div class="g__bar">
     <div>
       <h1 class="vd-game-title"><span>{{ game.a }}</span>{{ game.b }}</h1>
@@ -41,10 +41,6 @@
     </div>
     <div class="g__toast" id="g-toast" aria-live="polite"></div>
   </div>
-  {% if slug == "rozmalovka" %}
-  <div class="g__tools" id="rz-parts"></div>
-  <figure class="g__figure"><div id="rz-shirt"></div><figcaption class="g__hint">{% translate "Так виглядає на сорочці" %}</figcaption></figure>
-  {% endif %}
   <div class="g__tools" id="g-tools"></div>
   <p class="g__hint" id="g-hint"></p>
 
@@ -79,7 +75,6 @@
   </section>
 </div>
 {{ strings|json_script:"g-i18n" }}
-{% if data %}{{ data|json_script:"g-data" }}{% endif %}
 <script src="{% static 'games/kit/kit.js' %}" defer></script>
 <script src="{% static 'games/'|add:slug|add:'/'|add:slug|add:'.js' %}" defer></script>
 {% endblock %}

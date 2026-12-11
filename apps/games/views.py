@@ -6,12 +6,10 @@ from django.conf import settings
 from django.http import Http404
 from django.shortcuts import render
 from django.urls import reverse
-from django.utils import timezone
 from django.utils.translation import get_language
 from django.utils.translation import gettext as _
 
 from .catalog import GAMES
-from .services import coloring_data
 
 
 def _nytka():
@@ -127,8 +125,6 @@ def game_view(request, slug):
             {"label": game["name"]},
         ],
     }
-    if slug == "rozmalovka":
-        context["data"] = coloring_data(timezone.localdate())
     if len(g["link"]) == 3:
         context["link_url"] = reverse(g["link"][0], args=[g["link"][2]])
     else:

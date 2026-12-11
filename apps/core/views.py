@@ -182,10 +182,8 @@ def llms_txt(request):
         f"- [Блог]({base}/blog/) / [Blog]({base}/en/blog/)",
         f"- [Ігри]({base}/games/) / [Games]({base}/en/games/): безкоштовні браузерні ігри; "
         f"[«Нитка»]({base}/games/nytka/) - нитка вишиває хрестиками, слід стає орнаментом; "
-        f"[«Розмальовка»]({base}/games/rozmalovka/) - розмальовка вишиванки онлайн і для друку; "
         f"[«Писанка»]({base}/games/pysanka/), [«Віночок»]({base}/games/vinochok/), "
-        f"[«Верстат»]({base}/games/verstat/), [«Гердан»]({base}/games/herdan/), "
-        f"[«Петриківка»]({base}/games/petrykivka/), [«Глечик»]({base}/games/hlechyk/), "
+        f"[«Глечик»]({base}/games/hlechyk/), "
         f"[«Павук»]({base}/games/pavuk/)",
         f"- [Схеми вишиванок для вишивки хрестиком]({base}/schemes/) / "
         f"[Cross-stitch patterns]({base}/en/schemes/): "

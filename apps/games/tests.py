@@ -181,17 +181,17 @@ class CatalogGamesTests(TestCase):
 
     def test_sitemap_and_llms_list_games(self):
         xml = self.client.get("/sitemap.xml").content.decode()
-        self.assertIn("/games/rozmalovka/</loc>", xml)
+        self.assertIn("/games/pysanka/</loc>", xml)
         self.assertContains(self.client.get("/llms.txt"), "/games/pavuk/")
 
-    def test_rozmalovka_gets_real_shirt_parts(self):
-        html = self.client.get("/games/rozmalovka/").content.decode()
-        data = _json_block(html, "g-data")
-        self.assertTrue(data)
-        for s in data:
-            for k in "puc":
-                self.assertEqual(len(s[k]["g"]), s[k]["h"])
-                self.assertLessEqual(max(s[k]["w"], s[k]["h"]), 40)
+    def test_removed_games_redirect_to_list(self):
+        for slug in ("rozmalovka", "verstat", "herdan", "petrykivka"):
+            r = self.client.get(f"/games/{slug}/")
+            self.assertEqual(r.status_code, 301)
+            self.assertEqual(r["Location"], "/games/")
+        self.assertEqual(self.client.get("/en/games/herdan/")["Location"], "/en/games/")
+        xml = self.client.get("/sitemap.xml").content.decode()
+        self.assertNotIn("/games/rozmalovka/", xml)
 
     def test_unknown_game_404(self):
         self.assertEqual(self.client.get("/games/nemaye/").status_code, 404)
