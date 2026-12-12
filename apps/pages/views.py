@@ -1,4 +1,5 @@
 from django.shortcuts import get_object_or_404, render
+from django.urls import reverse
 
 from .models import FAQCategory, StaticPage
 
@@ -19,7 +20,16 @@ def support_view(request):
 
 
 def about_view(request):
-    return render(request, "pages/about.html")
+    urls = {
+        "regions_url": "patterns:region_list",
+        "symbols_url": "patterns:symbols",
+        "blog_url": "blog:list",
+        "schemes_url": "schemes:tool",
+        "games_url": "games:list",
+        "support_url": "pages:support",
+        "contact_url": "pages:contact",
+    }
+    return render(request, "pages/about.html", {k: reverse(v) for k, v in urls.items()})
 
 
 def sources_view(request):

@@ -1,5 +1,3 @@
-# Тестів наразі немає — форма контактів видалена (Частина 2 DECISIONS.md),
-# FAQ/about/terms/privacy без окремих тестових сценаріїв на цьому етапі.
 from django.test import TestCase
 
 from apps.pages.models import FAQCategory, FAQItem, StaticPage
@@ -67,3 +65,28 @@ class SupportPageTests(TestCase):
         self.assertIn('href="https://send.monobank.ua/jar/3BmXna4HJa"', html)
         self.assertNotIn("4874", html)
         self.assertNotIn("без реклами", html)
+
+
+class LegalPagesContentTests(TestCase):
+    def test_privacy_matches_site(self):
+        html = self.client.get("/privacy-policy/").content.decode()
+        self.assertNotIn("не призначений для дітей", html)
+        self.assertIn("на сервер не завантажується", html)
+        self.assertIn("Ko-fi", html)
+        self.assertIn("12 грудня 2026", html)
+        en = self.client.get("/en/privacy-policy/").content.decode()
+        self.assertIn("never uploaded to the server", en)
+
+    def test_terms_cover_patterns_and_games(self):
+        html = self.client.get("/terms-of-use/").content.decode()
+        self.assertIn("Схеми в PDF і PNG", html)
+        self.assertIn("12 грудня 2026", html)
+
+    def test_about_links_to_sections(self):
+        html = self.client.get("/about/").content.decode()
+        for url in ("/regions/", "/symbols/", "/blog/", "/schemes/", "/games/", "/support/"):
+            self.assertIn(f'href="{url}"', html)
+        self.assertNotIn("з'являться матеріали", html)
+        en = self.client.get("/en/about/").content.decode()
+        self.assertIn('href="/en/games/"', en)
+        self.assertIn("The games", en)
