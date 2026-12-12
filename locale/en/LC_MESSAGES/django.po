@@ -8059,6 +8059,20 @@ msgstr ""
 "href=\"%(support)s\">support the project</a> or <a "
 "href=\"%(contact)s\">write to us</a> about partnership."
 
+msgid ""
+"Часті запитання про VyshyvankaDaily: орнамент дня, описи символіки, акаунт і"
+" колекція, безкоштовні ігри та схеми для вишивки хрестиком."
+msgstr ""
+"VyshyvankaDaily FAQ: the ornament of the day, symbol descriptions, accounts "
+"and collections, free games and cross-stitch patterns."
+
+msgid ""
+"Як працює орнамент дня, звідки беруться описи символіки, навіщо тут акаунт і"
+" як користуватися іграми й схемами."
+msgstr ""
+"How the ornament of the day works, where the symbol descriptions come from, "
+"why there is an account, and how to use the games and patterns."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

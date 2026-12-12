@@ -90,3 +90,14 @@ class LegalPagesContentTests(TestCase):
         en = self.client.get("/en/about/").content.decode()
         self.assertIn('href="/en/games/"', en)
         self.assertIn("The games", en)
+
+
+class FaqGamesSchemesTests(TestCase):
+    def test_games_and_schemes_faq_in_both_languages(self):
+        html = self.client.get("/faq/").content.decode()
+        self.assertIn("Ігри й схеми", html)
+        self.assertIn("Чи є на сайті ігри?", html)
+        self.assertIn("Де взяти безкоштовну схему вишиванки?", html)
+        en = self.client.get("/en/faq/").content.decode()
+        self.assertIn("Games and cross-stitch patterns", en)
+        self.assertIn("Is my photo uploaded to the server", en)

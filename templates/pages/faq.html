@@ -3,7 +3,7 @@
 {% load seo_tags %}
 
 {% block title %}{% filter brand_title %}{% translate "Часті запитання" %}{% endfilter %}{% endblock %}
-{% block meta_description %}{% translate "Часті запитання про VyshyvankaDaily: як обирається орнамент дня, звідки описи символіки, навіщо акаунт і колекція." %}{% endblock %}
+{% block meta_description %}{% translate "Часті запитання про VyshyvankaDaily: орнамент дня, описи символіки, акаунт і колекція, безкоштовні ігри та схеми для вишивки хрестиком." %}{% endblock %}
 
 {% block extra_head %}
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
@@ -13,7 +13,7 @@
 <div class="vd-page-head">
   <span class="vd-page-head__eyebrow">{% translate "Довідка" %}</span>
   <h1>{% translate "Часті запитання" %}</h1>
-  <p class="vd-page-head__lede">{% translate "Як працює орнамент дня, звідки беруться описи символіки й навіщо тут акаунт." %}</p>
+  <p class="vd-page-head__lede">{% translate "Як працює орнамент дня, звідки беруться описи символіки, навіщо тут акаунт і як користуватися іграми й схемами." %}</p>
   <div class="vd-stitch-rule vd-stitch-rule--short"></div>
 </div>
 
