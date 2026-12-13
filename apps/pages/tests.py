@@ -87,6 +87,7 @@ class LegalPagesContentTests(TestCase):
         for url in ("/regions/", "/symbols/", "/blog/", "/schemes/", "/games/", "/support/"):
             self.assertIn(f'href="{url}"', html)
         self.assertNotIn("з'являться матеріали", html)
+        self.assertIn('href="https://dou.ua/forums/topic/63986/"', html)
         en = self.client.get("/en/about/").content.decode()
         self.assertIn('href="/en/games/"', en)
         self.assertIn("The games", en)

@@ -8073,6 +8073,15 @@ msgstr ""
 "How the ornament of the day works, where the symbol descriptions come from, "
 "why there is an account, and how to use the games and patterns."
 
+#, python-format
+msgid ""
+"Як працює генератор: детермінований random від дати, лінива генерація й "
+"хрестик у SVG - <a href=\"%(url)s\" rel=\"noopener\">у статті на DOU</a>."
+msgstr ""
+"How the generator works, with date-seeded randomness, lazy generation and "
+"cross-stitch in SVG, is explained <a href=\"%(url)s\" rel=\"noopener\">in an"
+" article on DOU</a> (in Ukrainian)."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
