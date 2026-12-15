@@ -7,14 +7,7 @@ from django.urls import include, path, re_path
 from django_ratelimit.decorators import ratelimit
 
 from apps.blog.feeds import BlogFeed
-from apps.core.sitemaps import (
-    AuthorSitemap,
-    BlogPostSitemap,
-    GameSitemap,
-    RegionSchemeSitemap,
-    RegionSitemap,
-    StaticViewSitemap,
-)
+from apps.core.sitemaps import SITEMAPS
 from apps.core.views import (
     favicon,
     google_site_verification,
@@ -26,14 +19,7 @@ from apps.core.views import (
     set_language_view,
 )
 
-sitemaps = {
-    "regions": RegionSitemap,
-    "blog": BlogPostSitemap,
-    "static": StaticViewSitemap,
-    "authors": AuthorSitemap,
-    "schemes": RegionSchemeSitemap,
-    "games": GameSitemap,
-}
+sitemaps = SITEMAPS
 
 admin_login = ratelimit(key="ip", rate="5/5m", method="POST", block=True)(admin.site.login)
 

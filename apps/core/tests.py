@@ -1205,3 +1205,31 @@ class SocialMetaMiddlewareTests(TestCase):
             head = self._head(path)
             desc = re.search(r'<meta name="description" content="([^"]*)"', head).group(1)
             self.assertLessEqual(len(desc), 155, path)
+
+
+@override_settings(CANONICAL_HOST="vyshyvankadaily.live")
+class IndexNowSitemapUrlsTests(TestCase):
+    def test_all_takes_exactly_sitemap_pages(self):
+        from apps.core.indexnow import sitemap_urls
+
+        urls = sitemap_urls()
+        xml = self.client.get("/sitemap.xml").content.decode()
+        locs = {re.sub(r"^https?://[^/]+", "", u) for u in re.findall(r"<loc>(.*?)</loc>", xml)}
+        self.assertEqual({u.replace("https://vyshyvankadaily.live", "") for u in urls}, locs)
+        self.assertTrue(all(u.startswith("https://vyshyvankadaily.live/") for u in urls))
+        self.assertFalse([u for u in urls if "/pattern/" in u])
+        for path in ("/games/nytka/", "/en/games/nytka/", "/schemes/", "/faq/"):
+            self.assertIn(f"https://vyshyvankadaily.live{path}", urls)
+
+    @override_settings(INDEXNOW_KEY="abc123def456")
+    def test_command_sends_sitemap_urls(self):
+        import io
+        from unittest import mock
+
+        from django.core.management import call_command
+
+        with mock.patch("apps.core.management.commands.indexnow.submit") as submit:
+            submit.return_value = 200
+            call_command("indexnow", "--all", stdout=io.StringIO())
+        sent = submit.call_args[0][0]
+        self.assertIn("https://vyshyvankadaily.live/games/pysanka/", sent)

@@ -152,3 +152,13 @@ class StaticViewSitemap(Sitemap):
 
     def location(self, item):
         return reverse(item)
+
+
+SITEMAPS = {
+    "regions": RegionSitemap,
+    "blog": BlogPostSitemap,
+    "static": StaticViewSitemap,
+    "authors": AuthorSitemap,
+    "schemes": RegionSchemeSitemap,
+    "games": GameSitemap,
+}

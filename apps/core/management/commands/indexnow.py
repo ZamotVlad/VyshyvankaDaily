@@ -1,31 +1,19 @@
 from django.core.management.base import BaseCommand
 
-from apps.core.indexnow import bilingual_urls, submit
-from apps.core.sitemaps import StaticViewSitemap
+from apps.core.indexnow import sitemap_urls, submit
 
 
 class Command(BaseCommand):
-    help = "Надсилає адреси в IndexNow: усі сторінки сайту (--all) або передані адреси."
+    help = "Надсилає адреси в IndexNow: усі сторінки з мапи сайту (--all) або передані адреси."
 
     def add_arguments(self, parser):
         parser.add_argument("urls", nargs="*")
-        parser.add_argument("--all", action="store_true", help="Усі публічні сторінки UA і EN.")
+        parser.add_argument("--all", action="store_true", help="Усі адреси з sitemap.xml.")
 
     def handle(self, *args, **options):
-        from apps.blog.models import BlogPost
-        from apps.patterns.models import Region
-
         urls = list(options["urls"])
         if options["all"]:
-            for name in StaticViewSitemap().items():
-                urls += bilingual_urls(name)
-            for slug in Region.objects.values_list("slug", flat=True):
-                urls += bilingual_urls("patterns:region_detail", slug)
-            posts = BlogPost.objects.filter(
-                status=BlogPost.Status.PUBLISHED, published_at__isnull=False
-            )
-            for slug in posts.values_list("slug", flat=True):
-                urls += bilingual_urls("blog:detail", slug)
+            urls += sitemap_urls()
         if not urls:
             self.stdout.write("Немає адрес: передайте їх або --all.")
             return
