@@ -1179,3 +1179,29 @@ class LinkCheckTests(TestCase):
         self.assertEqual(status, 200)
         self.assertTrue(seen["url"].isascii())
         self.assertIn("%D0%94", seen["url"])
+
+
+class SocialMetaMiddlewareTests(TestCase):
+    def _head(self, path):
+        html = self.client.get(path).content.decode()
+        return html[: html.index("</head>")]
+
+    def test_static_pages_get_og_and_twitter_tags(self):
+        for path in ("/faq/", "/about/", "/en/games/", "/schemes/"):
+            head = self._head(path)
+            for tag in ('property="og:title"', 'property="og:description"', 'property="og:type"'):
+                self.assertEqual(head.count(tag), 1, (path, tag))
+            for name in ("title", "description", "image"):
+                tag = f'name="twitter:{name}"'
+                self.assertEqual(head.count(tag), 1, (path, tag))
+
+    def test_og_title_matches_page_title(self):
+        head = self._head("/faq/")
+        title = re.search(r"<title>(.*?)</title>", head, re.S).group(1).strip()
+        self.assertIn(f'<meta property="og:title" content="{title}">', head)
+
+    def test_about_description_fits_snippet(self):
+        for path in ("/about/", "/en/about/"):
+            head = self._head(path)
+            desc = re.search(r'<meta name="description" content="([^"]*)"', head).group(1)
+            self.assertLessEqual(len(desc), 155, path)

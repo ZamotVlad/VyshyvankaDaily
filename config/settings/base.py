@@ -73,6 +73,8 @@ MIDDLEWARE = [
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "allauth.account.middleware.AccountMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
+    # останнім: дописує OG/X-теги до gzip
+    "apps.core.middleware.SocialMetaMiddleware",
 ]
 
 ROOT_URLCONF = "config.urls"

@@ -7973,14 +7973,6 @@ msgstr ""
 "Photos from other sources, such as Wikimedia Commons, are used under their "
 "authors' licences stated in the captions."
 
-msgid ""
-"Про VyshyvankaDaily: орнамент вишиванки щодня з 27 регіонів України, статті "
-"з джерелами, схеми для вишивки й ігри. Місія і принципи проєкту."
-msgstr ""
-"About VyshyvankaDaily: a vyshyvanka ornament every day from Ukraine's 27 "
-"regions, articles with sources, cross-stitch patterns and games. The "
-"project's mission and principles."
-
 msgid "Що є на сайті"
 msgstr "What you will find here"
 
@@ -8081,6 +8073,13 @@ msgstr ""
 "How the generator works, with date-seeded randomness, lazy generation and "
 "cross-stitch in SVG, is explained <a href=\"%(url)s\" rel=\"noopener\">in an"
 " article on DOU</a> (in Ukrainian)."
+
+msgid ""
+"Про VyshyvankaDaily: орнамент вишиванки щодня з 27 регіонів, статті з "
+"джерелами, схеми й ігри. Місія і принципи проєкту."
+msgstr ""
+"About VyshyvankaDaily: a daily vyshyvanka ornament from 27 regions of "
+"Ukraine, sourced articles, cross-stitch patterns and games."
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

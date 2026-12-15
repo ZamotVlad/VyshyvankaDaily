@@ -101,3 +101,61 @@ class ContentSecurityPolicyMiddleware:
             "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
         )
         return response
+
+
+class SocialMetaMiddleware:
+    """
+    Доповнює <head> тегами Open Graph і X, яких сторінка сама не задала:
+    og:title і og:description беруться з <title> і meta description.
+    """
+
+    HEAD_RE = re.compile(r"</head>", re.I)
+    TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+    DESC_RE = re.compile(r'<meta name="description" content="([^"]*)"')
+    OG_IMAGE_RE = re.compile(r'<meta property="og:image" content="([^"]*)"')
+
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        response = self.get_response(request)
+        if (
+            response.status_code != 200
+            or response.streaming
+            or "text/html" not in response.get("Content-Type", "")
+            or request.path.startswith("/vd/")
+        ):
+            return response
+        html = response.content.decode(response.charset or "utf-8")
+        head_end = self.HEAD_RE.search(html)
+        if not head_end:
+            return response
+        head = html[: head_end.start()]
+        title = self.TITLE_RE.search(head)
+        desc = self.DESC_RE.search(head)
+        image = self.OG_IMAGE_RE.search(head)
+        values = {
+            "og:title": " ".join(title.group(1).split()).replace('"', "&quot;") if title else "",
+            "og:description": desc.group(1) if desc else "",
+        }
+        tags = []
+        for prop in ("og:title", "og:description"):
+            if values[prop] and f'property="{prop}"' not in head:
+                tags.append(f'<meta property="{prop}" content="{values[prop]}">')
+        if 'property="og:type"' not in head:
+            tags.append('<meta property="og:type" content="website">')
+        for name, prop in (("title", "og:title"), ("description", "og:description")):
+            if f'name="twitter:{name}"' not in head:
+                found = re.search(rf'<meta property="{prop}" content="([^"]*)"', head)
+                value = found.group(1) if found else values[prop]
+                if value:
+                    tags.append(f'<meta name="twitter:{name}" content="{value}">')
+        if image and 'name="twitter:image"' not in head:
+            tags.append(f'<meta name="twitter:image" content="{image.group(1)}">')
+        if not tags:
+            return response
+        html = head + "\n".join(tags) + "\n" + html[head_end.start() :]
+        response.content = html.encode(response.charset or "utf-8")
+        if response.has_header("Content-Length"):
+            response["Content-Length"] = str(len(response.content))
+        return response
