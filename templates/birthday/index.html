@@ -59,7 +59,7 @@
 <section class="bd-res">
   <div class="bd-stage">
     <div>
-      <div class="bd-shirt"><img id="bd-shirt-img" src="{% static 'birthday/shirts/poltavska-oblast.webp' %}" alt="" width="820" height="797"><svg id="bd-shirt-svg" viewBox="-2 -4 451 438" aria-hidden="true"></svg></div>
+      <div class="bd-shirt"><img id="bd-shirt-img" src="{% static 'birthday/shirts/poltavska-oblast.webp' %}" alt="{% translate 'Вишиванка зі знаком дня народження на пазусі й комірі' %}" width="820" height="797"><svg id="bd-shirt-svg" viewBox="-2 -4 451 438" aria-hidden="true"></svg></div>
       <div class="bd-regrow"><span id="bd-sub"></span><select id="bd-r" aria-label="{% translate 'Регіон вишиванки' %}">{% for r in regions %}<option value="{{ forloop.counter0 }}">{{ r.1 }}</option>{% endfor %}</select></div>
     </div>
     <div class="bd-side">

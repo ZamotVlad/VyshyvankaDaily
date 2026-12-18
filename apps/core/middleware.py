@@ -98,7 +98,7 @@ class ContentSecurityPolicyMiddleware:
         )
 
         response["Permissions-Policy"] = (
-            "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+            "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
         )
         return response
 

@@ -175,8 +175,10 @@ td a:not([class]),
   transform: scaleX(1);
 }
 .vd-sep {
+  display: inline-block;
   color: var(--vd-red-text);
-  font-size: 9px;
+  font-size: 10px;
+  transform: scale(0.9);
 }
 
 .vd-auth {
@@ -2782,7 +2784,8 @@ main:focus {
   color: var(--vd-red);
 }
 .vd-lang-dd__arrow {
-  font-size: 9px;
+  display: inline-block;
+  font-size: 10px;
   color: var(--vd-muted);
   transition: transform 0.2s;
 }
@@ -2854,7 +2857,7 @@ main:focus {
     gap: 2px;
   }
   .vd-header .vd-sep {
-    font-size: 7px;
+    transform: scale(0.7);
   }
   .vd-header .vd-nav a {
     padding: 8px 8px;

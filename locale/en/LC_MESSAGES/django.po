@@ -8740,6 +8740,9 @@ msgstr ""
 msgid "Підтримати проєкт"
 msgstr "Support the project"
 
+msgid "Вишиванка зі знаком дня народження на пазусі й комірі"
+msgstr "Vyshyvanka with the birthday sign on the chest panel and collar"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
