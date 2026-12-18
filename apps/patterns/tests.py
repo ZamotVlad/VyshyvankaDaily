@@ -1374,3 +1374,20 @@ class SymbolsPageTests(TestCase):
         en_keys = {s["key"] for g in data()["en"]["groups"] for s in g["symbols"]}
         self.assertEqual(keys, en_keys)
         self.assertTrue(keys <= set(data()["art"]))
+
+
+class SymbolArticleLinkTests(TestCase):
+    def test_link_to_article_only_when_published(self):
+        from apps.blog.models import BlogCategory, BlogPost
+
+        self.assertNotIn("/blog/derevo-zhyttia/", self.client.get("/symbols/").content.decode())
+        cat = BlogCategory.objects.create(name="Символи", slug="symbols")
+        BlogPost.objects.create(
+            title="Дерево життя",
+            slug="derevo-zhyttia",
+            category=cat,
+            body="<p>x</p>",
+            status=BlogPost.Status.PUBLISHED,
+            published_at=timezone.now(),
+        )
+        self.assertIn('href="/blog/derevo-zhyttia/"', self.client.get("/symbols/").content.decode())

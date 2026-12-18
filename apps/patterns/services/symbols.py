@@ -70,6 +70,16 @@ def _regions(slugs, by_slug):
     return out
 
 
+def _article_url(article):
+    """Посилання на статтю блогу, лише якщо вона вже опублікована."""
+    from apps.blog.models import BlogPost
+
+    if not article:
+        return None
+    post = BlogPost.objects.filter(slug=article["slug"], status=BlogPost.Status.PUBLISHED).first()
+    return post.get_absolute_url() if post else None
+
+
 def build_page(lang):
     content = data()["en" if lang == "en" else "uk"]
     by_slug = {r.slug: r for r in Region.objects.verified()}
@@ -85,6 +95,7 @@ def build_page(lang):
                     "art": _art(sym["key"], sym["name"]),
                     "hero_art": _art(sym["key"], sym["name"], prefix="h"),
                     "region_links": _regions(sym["regions"], by_slug),
+                    "article_url": _article_url(sym.get("article")),
                 }
             )
         groups.append({**group, "symbols": symbols})

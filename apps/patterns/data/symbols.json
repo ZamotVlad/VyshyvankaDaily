@@ -205,7 +205,11 @@
        "kirovohradska-oblast",
        "sumska-oblast",
        "mykolaivska-oblast"
-      ]
+      ],
+      "article": {
+       "slug": "derevo-zhyttia",
+       "text": "Докладно про дерево життя у вишивці: значення, рушники, регіони й назви"
+      }
      },
      {
       "key": "vazon",
@@ -613,7 +617,11 @@
        "kirovohradska-oblast",
        "sumska-oblast",
        "mykolaivska-oblast"
-      ]
+      ],
+      "article": {
+       "slug": "derevo-zhyttia",
+       "text": "More on the tree of life in Ukrainian embroidery: meaning, rushnyky, regions and names"
+      }
      },
      {
       "key": "vazon",
