@@ -2962,3 +2962,46 @@ main:focus {
     justify-content: center;
   }
 }
+
+/* Тиха підтримка проєкту: фінал гри, схеми, кінець статті */
+.vd-support-note {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #cfc4b6;
+  text-align: left;
+}
+.vd-support-note__icon {
+  flex: none;
+  align-self: flex-start;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  fill: var(--vd-red);
+}
+.sch-panel .vd-support-note {
+  justify-content: flex-start;
+  font-size: 14px;
+}
+.vd-support-note a {
+  color: var(--vd-red-text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.vd-support-note--box {
+  justify-content: flex-start;
+  margin-top: 36px;
+  padding: 14px 18px;
+  border: 1px dashed rgba(194, 59, 46, 0.55);
+  border-radius: 12px;
+  background: rgba(194, 59, 46, 0.06);
+}
+.vd-support-note--box .vd-support-note__icon {
+  width: 22px;
+  height: 22px;
+}

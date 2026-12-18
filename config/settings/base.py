@@ -325,6 +325,36 @@ UNFOLD = {
                 ],
             },
             {
+                "title": "Інструменти сайту",
+                "items": [
+                    {
+                        "title": "Опитування",
+                        "icon": "how_to_vote",
+                        "link": reverse_lazy("admin:birthday_pollcounter_changelist"),
+                    },
+                    {
+                        "title": "Знак дня народження",
+                        "icon": "cake",
+                        "link": "/birthday/",
+                    },
+                    {
+                        "title": "Схеми для вишивки",
+                        "icon": "grid_on",
+                        "link": "/schemes/",
+                    },
+                    {
+                        "title": "Ігри",
+                        "icon": "sports_esports",
+                        "link": "/games/",
+                    },
+                    {
+                        "title": "Сторінка донатів",
+                        "icon": "favorite",
+                        "link": "/support/",
+                    },
+                ],
+            },
+            {
                 "title": "Система",
                 "collapsible": True,
                 "items": [
@@ -332,6 +362,16 @@ UNFOLD = {
                         "title": "Вхід через Google",
                         "icon": "key",
                         "link": reverse_lazy("admin:socialaccount_socialapp_changelist"),
+                    },
+                    {
+                        "title": "Акаунти Google користувачів",
+                        "icon": "account_circle",
+                        "link": reverse_lazy("admin:socialaccount_socialaccount_changelist"),
+                    },
+                    {
+                        "title": "Email-адреси користувачів",
+                        "icon": "mail",
+                        "link": reverse_lazy("admin:account_emailaddress_changelist"),
                     },
                     {
                         "title": "Групи",

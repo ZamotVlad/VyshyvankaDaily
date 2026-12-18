@@ -4,6 +4,7 @@ from django.contrib.auth import get_user_model
 from django.db.models import Count
 from django.utils import timezone
 
+from apps.birthday.models import PollCounter
 from apps.blog.models import BlogPost, GuestPostSubmission
 from apps.patterns.models import DailyPattern, Motif, Region, SavedPattern
 
@@ -42,8 +43,14 @@ def dashboard_callback(request, context):
     draft_posts = BlogPost.objects.filter(status=BlogPost.Status.DRAFT).order_by("-updated_at")[:5]
     draft_posts_count = BlogPost.objects.filter(status=BlogPost.Status.DRAFT).count()
 
+    poll = PollCounter.objects.filter(key="accessory").first()
+    poll_total = (poll.yes + poll.no) if poll else 0
+
     context.update(
         {
+            "vd_poll": poll,
+            "vd_poll_total": poll_total,
+            "vd_poll_yes_pct": round(poll.yes * 100 / poll_total) if poll_total else 0,
             "vd_total_users": total_users,
             "vd_new_users_week": new_users_week,
             "vd_pending_guest_posts": pending_guest_posts,

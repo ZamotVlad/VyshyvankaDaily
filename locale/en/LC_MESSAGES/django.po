@@ -8743,6 +8743,19 @@ msgstr "Support the project"
 msgid "Вишиванка зі знаком дня народження на пазусі й комірі"
 msgstr "Vyshyvanka with the birthday sign on the chest panel and collar"
 
+msgid "Підтримай проєкт"
+msgstr "Support the project"
+
+msgid "Сподобалась гра?"
+msgstr "Enjoyed the game?"
+
+msgid "Схема безкоштовна, а сайт тримається на донатах."
+msgstr "The pattern is free, and the site runs on donations."
+
+msgid "Ми пишемо з джерелами й без реклами, а сайт тримається на донатах."
+msgstr ""
+"We write with sources and without ads, and the site runs on donations."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

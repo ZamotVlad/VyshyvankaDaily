@@ -59,6 +59,7 @@
         <p id="g-shareNote" aria-live="polite"></p>
       </div>
       <div class="g__row"><button type="button" class="g-btn" id="g-again">{% translate "Ще раз" %}</button><button type="button" class="g-btn g-btn--ghost" id="g-share">{% translate "Поділитися" %}</button></div>
+      {% translate "Сподобалась гра?" as support_text %}{% include "includes/support_note.html" with text=support_text %}
     </div>
   </div>
 </section>

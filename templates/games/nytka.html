@@ -68,6 +68,7 @@
         <p id="nytka-shareNote" aria-live="polite"></p>
       </div>
       <div class="nytka__row"><button type="button" class="nytka-btn" id="nytka-again">{% translate "Ще раз" %}</button><button type="button" class="nytka-btn nytka-btn--ghost" id="nytka-share">{% translate "Поділитися" %}</button></div>
+      {% translate "Сподобалась гра?" as support_text %}{% include "includes/support_note.html" with text=support_text %}
     </div>
   </div>
 </section>

@@ -80,6 +80,7 @@
       {% endfor %}
     </ul>
   {% endif %}
+  {% translate "Ми пишемо з джерелами й без реклами, а сайт тримається на донатах." as support_text %}{% include "includes/support_note.html" with text=support_text box=True %}
 </article>
 {% if toc|length > 1 %}<aside class="vd-with-toc__aside">{% include "includes/toc.html" %}</aside>{% endif %}
 </div>

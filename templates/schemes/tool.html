@@ -86,6 +86,7 @@
         <div class="sch-row"><button type="button" class="sch-next" id="sch-pdf">{% translate "PDF для друку" %}</button><button type="button" class="sch-ghost" id="sch-png">PNG</button></div>
         <label class="sch-check"><input type="checkbox" id="sch-bw-pdf"> {% translate "Чорно-білий PDF (лише символи)" %}</label>
         <p class="sch-hint" id="sch-pdfinfo"></p>
+        {% translate "Схема безкоштовна, а сайт тримається на донатах." as support_text %}{% include "includes/support_note.html" with text=support_text %}
         <div>
           <div class="sch-prog"><span class="sch-hint">{% translate "Вишито" %}</span><b id="sch-pct">0%</b></div>
           <div class="sch-bar"><i id="sch-pbar"></i></div>

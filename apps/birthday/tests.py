@@ -159,3 +159,22 @@ class PollTests(TestCase):
         ]
         self.assertEqual(codes[:10], [200] * 10)
         self.assertEqual(codes[-1], 403)
+
+
+class AdminTests(TestCase):
+    def setUp(self):
+        from django.contrib.auth import get_user_model
+
+        user = get_user_model().objects.create_superuser("boss", "boss@example.com", "pw")
+        self.client.force_login(user)
+
+    def test_poll_on_dashboard_and_in_sidebar(self):
+        PollCounter.objects.create(key="accessory", yes=3, no=1)
+        html = self.client.get("/vd/").content.decode()
+        self.assertIn("75%", html)
+        self.assertIn("/vd/birthday/pollcounter/", html)
+        self.assertEqual(self.client.get("/vd/birthday/pollcounter/").status_code, 200)
+
+    def test_support_notes_on_games_schemes_and_articles(self):
+        for url in ("/games/pysanka/", "/games/nytka/", "/schemes/"):
+            self.assertIn("vd-support-note", self.client.get(url).content.decode(), url)
