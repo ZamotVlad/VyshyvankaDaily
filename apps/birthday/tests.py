@@ -1,0 +1,161 @@
+import hashlib
+import json
+import re
+from datetime import date, timedelta
+from pathlib import Path
+
+from django.conf import settings
+from django.core.cache import cache
+from django.test import TestCase
+
+from . import sign
+from .models import PollCounter
+from .views import _og_png
+
+DATA = Path(__file__).parent / "testdata"
+SIGN_JS = Path(settings.BASE_DIR) / "static" / "birthday" / "sign.js"
+
+
+def _hash(g):
+    return hashlib.sha256(json.dumps(g, separators=(",", ":")).encode()).hexdigest()[:16]
+
+
+class SignTests(TestCase):
+    def test_every_date_has_its_own_sign(self):
+        seen, day = set(), sign.EPOCH
+        while day <= sign.LAST:
+            seen.add(tuple(map(tuple, sign.grid(sign.parts(day)))))
+            day += timedelta(days=1)
+        self.assertEqual(len(seen), sign.DAYS_TOTAL)
+        self.assertEqual(sign.DAYS_TOTAL, 73414)
+        self.assertGreater(sign.TOTAL, sign.DAYS_TOTAL)
+
+    def test_parts_are_a_bijection_over_all_combinations(self):
+        combos = {sign.parts(sign.EPOCH + timedelta(days=i)) for i in range(sign.DAYS_TOTAL)}
+        self.assertEqual(len(combos), sign.DAYS_TOTAL)
+
+    def test_sign_is_stable(self):
+        # golden: зміна алгоритму змінить знаки людей, тож вона має бути свідомою
+        self.assertEqual(sign.parts(date(1998, 5, 21)), (9, 5, 0, 4, 8))
+        self.assertEqual(sign.number(date(1998, 5, 21)), 35935)
+        self.assertEqual(_hash(sign.grid(sign.parts(date(2000, 1, 1)))), "b739f61231220abb")
+
+    def test_python_matches_js(self):
+        expected = json.loads((DATA / "js_grids.json").read_text())
+        self.assertGreater(len(expected), 400)
+        for iso, h in expected.items():
+            self.assertEqual(_hash(sign.grid(sign.parts(date.fromisoformat(iso)))), h, iso)
+
+    def test_js_uses_same_constants(self):
+        js = SIGN_JS.read_text()
+        self.assertIn("48271", js)
+        self.assertIn("12345", js)
+        self.assertIn(json.dumps(sign.THIRD).replace(" ", ""), js)
+
+    def test_out_of_range_is_rejected(self):
+        with self.assertRaises(ValueError):
+            sign.parts(date(1899, 12, 31))
+        with self.assertRaises(ValueError):
+            sign.parts(date(2101, 1, 1))
+
+    def test_svg_is_decorative_without_label(self):
+        svg = sign.svg(sign.grid(sign.parts(date(2000, 1, 1))))
+        self.assertIn('aria-hidden="true"', svg)
+
+
+class BirthdayPageTests(TestCase):
+    def setUp(self):
+        cache.clear()
+
+    def test_index_is_indexable_with_hreflang(self):
+        r = self.client.get("/birthday/")
+        self.assertEqual(r.status_code, 200)
+        html = r.content.decode()
+        self.assertIn('content="index, follow"', html)
+        self.assertIn('hreflang="en"', html)
+        self.assertNotIn("X-Robots-Tag", r.headers)
+        self.assertIn('"@type": "WebApplication"', html)
+        self.assertIn('id="bd-i18n"', html)
+
+    def test_date_page_is_noindex_with_canonical_to_index(self):
+        r = self.client.get("/birthday/1998-05-21/")
+        self.assertEqual(r.status_code, 200)
+        html = r.content.decode()
+        self.assertIn('content="noindex, follow"', html)
+        self.assertEqual(r.headers["X-Robots-Tag"], "noindex, follow")
+        self.assertRegex(html, r'<link rel="canonical" href="http://testserver/birthday/">')
+        self.assertNotIn('<link rel="alternate" hreflang', html)
+        self.assertIn('og:url" content="http://testserver/birthday/1998-05-21/"', html)
+        self.assertIn("/birthday/1998-05-21/og.png", html)
+        self.assertIn("21 травня 1998", html)
+
+    def test_invalid_dates_are_404(self):
+        for bad in ("1899-12-31", "2101-01-01", "1998-5-21", "1998-02-30", "abc"):
+            self.assertEqual(self.client.get(f"/birthday/{bad}/").status_code, 404, bad)
+
+    def test_english_version(self):
+        html = self.client.get("/en/birthday/1998-05-21/").content.decode()
+        self.assertIn("21 May 1998", html)
+        self.assertIn("Stitch my sign", html)
+
+    def test_go_redirects_valid_date_and_falls_back(self):
+        r = self.client.get("/birthday/go/", {"d": 21, "m": 5, "y": 1998})
+        self.assertRedirects(r, "/birthday/1998-05-21/", fetch_redirect_response=False)
+        for q in ({"d": 30, "m": 2, "y": 2000}, {"d": 1, "m": 1, "y": 1800}, {"d": "x"}, {}):
+            r = self.client.get("/birthday/go/", q)
+            self.assertRedirects(r, "/birthday/", fetch_redirect_response=False)
+
+    def test_og_image(self):
+        r = self.client.get("/birthday/1998-05-21/og.png")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(r["Content-Type"], "image/png")
+        self.assertTrue(r.content.startswith(b"\x89PNG"))
+        self.assertNotEqual(_og_png("1998-05-21", "uk"), _og_png("1998-05-22", "uk"))
+        self.assertEqual(self.client.get("/birthday/1800-01-01/og.png").status_code, 404)
+
+    def test_shirt_exists_for_every_listed_region(self):
+        html = self.client.get("/birthday/").content.decode()
+        regions = json.loads(
+            re.search(
+                r'<script id="bd-regions" type="application/json">(.*?)</script>', html
+            ).group(1)
+        )
+        self.assertGreater(len(regions), 0)
+        shirts = Path(settings.BASE_DIR) / "static" / "birthday" / "shirts"
+        for slug, _name in regions:
+            self.assertTrue((shirts / f"{slug}.webp").exists(), slug)
+
+    def test_in_sitemap_and_llms(self):
+        self.assertIn("/birthday/", self.client.get("/sitemap.xml").content.decode())
+        self.assertIn("/birthday/", self.client.get("/llms.txt").content.decode())
+
+    def test_entry_points(self):
+        home = self.client.get("/").content.decode()
+        self.assertIn('action="/birthday/go/"', home)
+        self.assertIn('href="/birthday/"', home)
+
+
+class PollTests(TestCase):
+    def setUp(self):
+        cache.clear()
+
+    def test_counts_answers_without_personal_data(self):
+        self.client.post("/birthday/poll/", {"answer": "yes"})
+        self.client.post("/birthday/poll/", {"answer": "yes"})
+        self.client.post("/birthday/poll/", {"answer": "no"})
+        poll = PollCounter.objects.get(key="accessory")
+        self.assertEqual((poll.yes, poll.no), (2, 1))
+        self.assertEqual(
+            {f.name for f in PollCounter._meta.fields}, {"id", "key", "yes", "no", "updated_at"}
+        )
+
+    def test_rejects_bad_answer_and_get(self):
+        self.assertEqual(self.client.post("/birthday/poll/", {"answer": "maybe"}).status_code, 400)
+        self.assertEqual(self.client.get("/birthday/poll/").status_code, 405)
+
+    def test_rate_limited(self):
+        codes = [
+            self.client.post("/birthday/poll/", {"answer": "yes"}).status_code for _ in range(12)
+        ]
+        self.assertEqual(codes[:10], [200] * 10)
+        self.assertEqual(codes[-1], 403)

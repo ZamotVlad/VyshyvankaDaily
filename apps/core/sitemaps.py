@@ -138,6 +138,7 @@ class StaticViewSitemap(Sitemap):
             "games:list",
             "games:nytka",
             "schemes:tool",
+            "birthday:index",
             "pages:support",
         ]
 

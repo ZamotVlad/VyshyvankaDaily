@@ -2861,3 +2861,91 @@ main:focus {
     letter-spacing: 0.05em;
   }
 }
+
+/* Знак дня народження: блок на головній */
+.vd-bday-promo {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  margin: 36px 0 40px;
+  padding: 22px 22px 22px 24px;
+  border: 1px solid var(--vd-border);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2a211b, var(--vd-bg));
+}
+.vd-bday-promo__eyebrow {
+  font-family: var(--vd-font-display);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--vd-red-text);
+}
+.vd-bday-promo__title {
+  font-family: var(--vd-font-display);
+  font-size: clamp(19px, 2.4vw, 24px);
+  margin: 8px 0 6px;
+}
+.vd-bday-promo__text {
+  color: var(--vd-muted);
+  margin: 0 0 14px;
+}
+.vd-bday-promo__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.vd-bday-promo__form select,
+.vd-bday-promo__form input {
+  font: 15px var(--vd-font-body);
+  color: var(--vd-cream);
+  background: var(--vd-surface);
+  border: 1px solid var(--vd-border);
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 0 10px;
+}
+.vd-bday-promo__form input {
+  width: 90px;
+}
+.vd-bday-promo__fan {
+  display: flex;
+  padding-right: 6px;
+}
+.vd-bday-promo__hoop {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  padding: 6px;
+  background: radial-gradient(circle at 30% 25%, #c49a66, #6a4524);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s;
+}
+.vd-bday-promo__hoop svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #f3eee6;
+}
+.vd-bday-promo__hoop + .vd-bday-promo__hoop {
+  margin-left: -22px;
+}
+.vd-bday-promo__hoop:nth-child(2) {
+  transform: translateY(-10px);
+  z-index: 1;
+}
+.vd-bday-promo__fan:hover .vd-bday-promo__hoop:nth-child(2) {
+  transform: translateY(-14px) rotate(6deg);
+}
+@media (max-width: 640px) {
+  .vd-bday-promo {
+    grid-template-columns: 1fr;
+  }
+  .vd-bday-promo__fan {
+    order: -1;
+    justify-content: center;
+  }
+}

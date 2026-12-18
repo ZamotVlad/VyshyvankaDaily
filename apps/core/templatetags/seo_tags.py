@@ -421,3 +421,26 @@ def jsonld_scheme_tool(context):
         "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
     }
     return _script(data)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_birthday(context):
+    """Знак дня народження: WebApplication."""
+    request = context["request"]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": _("Вишиванка дня народження"),
+        "url": context.get("index_url") or request.build_absolute_uri(request.path),
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "description": _(
+            "Генератор знака дня народження: кожна дата з 1900 по 2100 рік отримує свою "
+            "розету хрестиком і вишиванку регіону з нею."
+        ),
+        "isAccessibleForFree": True,
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+    }
+    return _script(data)

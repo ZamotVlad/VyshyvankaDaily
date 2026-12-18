@@ -54,6 +54,7 @@ INSTALLED_APPS = [
     "apps.pages",
     "apps.games",
     "apps.schemes",
+    "apps.birthday",
     "django_ckeditor_5",
 ]
 

@@ -50,6 +50,7 @@ urlpatterns += i18n_patterns(
     path("", include("apps.patterns.urls")),
     path("games/", include("apps.games.urls")),
     path("schemes/", include("apps.schemes.urls")),
+    path("birthday/", include("apps.birthday.urls")),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )

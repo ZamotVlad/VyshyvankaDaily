@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% if chosen %}{% blocktranslate with date=chosen|date:"j E Y" %}{{ date }} - знак дня народження{% endblocktranslate %} - VyshyvankaDaily{% else %}{% filter brand_title %}{% translate "Вишиванка за датою народження: твій унікальний знак" %}{% endfilter %}{% endif %}{% endblock %}
+{% block meta_description %}{% if chosen %}{% blocktranslate with date=chosen|date:"j E Y" %}Знак дня народження {{ date }}: розета хрестиком, яку має лише цей день, і вишиванка з нею.{% endblocktranslate %}{% else %}{% translate "Обери дату, і генератор вишиє хрестиком знак, який має лише цей день, і вишиванку з ним. Безкоштовно, з карткою для сторіс." %}{% endif %}{% endblock %}
+{% block robots %}{% if chosen %}noindex, follow{% else %}index, follow{% endif %}{% endblock %}
+{% block og_url %}{% if chosen %}{{ request.scheme }}://{{ request.get_host }}{{ request.path }}{% else %}{{ block.super }}{% endif %}{% endblock %}
+{% block hreflang %}{% if not chosen %}{{ block.super }}{% endif %}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% if chosen %}{% url 'birthday:og' chosen|date:'Y-m-d' %}{% else %}{% url 'birthday:og' '1998-05-21' %}{% endif %}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="{% if chosen %}{% blocktranslate with date=chosen|date:'j E Y' %}Мій знак дня народження: {{ date }}{% endblocktranslate %}{% else %}{% translate "Вишиванка твого дня народження" %}{% endif %}">
+{% inline_css "birthday/birthday.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_birthday %}
+{% endblock %}
+
+{% block content %}
+<div class="bd">
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<section class="bd-top" id="bd-res">
+  <div class="bd-hero">
+    <span class="bd-eyebrow">{% translate "Знак дня народження" %}</span>
+    <h1>{% translate "Вишиванка <span>твого</span> дня народження" %}</h1>
+    <p class="bd-lede">{% translate "Обери дату, і генератор вишиє хрестиком знак, який має лише цей день: кожен день з 1900 по 2100 рік отримує свій." %}</p>
+    <form class="bd-form" id="bd-form" method="get" action="{% url 'birthday:go' %}">
+      <label class="dd">{% translate "День" %}<select id="bd-d" name="d">{% for i in "x"|rjust:31|make_list %}<option value="{{ forloop.counter }}"{% if forloop.counter == shown.day %} selected{% endif %}>{{ forloop.counter }}</option>{% endfor %}</select></label>
+      <label class="mm">{% translate "Місяць" %}<select id="bd-m" name="m">
+        <option value="1"{% if shown.month == 1 %} selected{% endif %}>{% translate "Січень" %}</option>
+        <option value="2"{% if shown.month == 2 %} selected{% endif %}>{% translate "Лютий" %}</option>
+        <option value="3"{% if shown.month == 3 %} selected{% endif %}>{% translate "Березень" %}</option>
+        <option value="4"{% if shown.month == 4 %} selected{% endif %}>{% translate "Квітень" %}</option>
+        <option value="5"{% if shown.month == 5 %} selected{% endif %}>{% translate "Травень" %}</option>
+        <option value="6"{% if shown.month == 6 %} selected{% endif %}>{% translate "Червень" %}</option>
+        <option value="7"{% if shown.month == 7 %} selected{% endif %}>{% translate "Липень" %}</option>
+        <option value="8"{% if shown.month == 8 %} selected{% endif %}>{% translate "Серпень" %}</option>
+        <option value="9"{% if shown.month == 9 %} selected{% endif %}>{% translate "Вересень" %}</option>
+        <option value="10"{% if shown.month == 10 %} selected{% endif %}>{% translate "Жовтень" %}</option>
+        <option value="11"{% if shown.month == 11 %} selected{% endif %}>{% translate "Листопад" %}</option>
+        <option value="12"{% if shown.month == 12 %} selected{% endif %}>{% translate "Грудень" %}</option>
+      </select></label>
+      <label class="yy">{% translate "Рік" %}<select id="bd-y" name="y">{% for y in years %}<option value="{{ y }}"{% if y == shown.year %} selected{% endif %}>{{ y }}</option>{% endfor %}</select></label>
+      <button class="bd-btn" type="submit">{% translate "Вишити мій знак" %}</button>
+    </form>
+    <p class="bd-note">{% translate "Підійде й інша важлива дата: весілля, народження дитини, перша зустріч. Дату ми не зберігаємо." %}</p>
+  </div>
+  <div class="bd-hoopwrap">
+    <div class="bd-hoop"><div class="bd-hoop__in" id="bd-hoop"></div></div>
+    <div class="bd-headline">
+      <span class="k" id="bd-kicker">{% blocktranslate with n=number total=total %}Знак № {{ n }} з {{ total }}{% endblocktranslate %}</span>
+      <h2 id="bd-title">{{ shown|date:"j E Y" }}</h2>
+      <div class="bd-badges" id="bd-badges"></div>
+    </div>
+  </div>
+</section>
+
+<section class="bd-res">
+  <div class="bd-stage">
+    <div>
+      <div class="bd-shirt"><img id="bd-shirt-img" src="{% static 'birthday/shirts/poltavska-oblast.webp' %}" alt="" width="820" height="797"><svg id="bd-shirt-svg" viewBox="-2 -4 451 438" aria-hidden="true"></svg></div>
+      <div class="bd-regrow"><span id="bd-sub"></span><select id="bd-r" aria-label="{% translate 'Регіон вишиванки' %}">{% for r in regions %}<option value="{{ forloop.counter0 }}">{{ r.1 }}</option>{% endfor %}</select></div>
+    </div>
+    <div class="bd-side">
+      <div class="bd-box"><h3>{% translate "З чого складається твій знак" %}</h3><ul class="bd-parts" id="bd-parts"></ul></div>
+      <div class="bd-box">
+        <div class="bd-uniq">1 <span>{% translate "з" %}</span> {{ total }}</div>
+        <p class="bd-note">{% blocktranslate with total=total %}Між 1 січня 1900 і 31 грудня 2100 року {{ total }} днів, і в кожного свій знак. Ми перевірили всі дати: двох однакових немає. Та сама дата завжди дає той самий знак.{% endblocktranslate %}</p>
+        <div class="bd-sw" id="bd-sw"></div>
+      </div>
+    </div>
+  </div>
+  <div class="bd-acts">
+    <button class="bd-btn" type="button" id="bd-story">{% translate "Картка для сторіс" %}</button>
+    <button class="bd-btn bd-btn--ghost" type="button" id="bd-square">{% translate "Квадрат для посту" %}</button>
+    <button class="bd-btn bd-btn--ghost" type="button" id="bd-copy">{% translate "Копіювати посилання" %}</button>
+  </div>
+  <div class="bd-gift"><label>{% translate "Підпис на картці (лишається у твоєму браузері)" %}<input type="text" id="bd-gift" maxlength="28" placeholder="{% translate 'Наприклад: Для Олени' %}"></label></div>
+  <p class="bd-msg" id="bd-msg" aria-live="polite"></p>
+  <div class="bd-card" id="bd-card" hidden>
+    <img id="bd-card-img" alt="{% translate 'Картка зі знаком дня народження' %}">
+    <div>
+      <h3 class="bd-card__title">{% translate "Картка готова" %}</h3>
+      <div class="bd-card__acts">
+        <a class="bd-btn" id="bd-dl" href="#" download>{% translate "Завантажити" %}</a>
+        <button class="bd-btn bd-btn--ghost" type="button" id="bd-imgcopy">{% translate "Копіювати картинку" %}</button>
+      </div>
+      <p class="bd-support">{% url 'pages:support' as support_url %}{% blocktranslate %}Сподобалось? <a href="{{ support_url }}">Підтримай проєкт</a>: банка monobank або Ko-fi. Сайт тримається на донатах.{% endblocktranslate %}</p>
+    </div>
+  </div>
+  <form class="bd-poll" id="bd-poll" method="post" action="{% url 'birthday:poll' %}">
+    {% csrf_token %}
+    <p class="bd-poll__q">{% translate "Хочеш мати річ зі своїм знаком: брелок, листівку чи вишивку?" %}</p>
+    <div class="bd-poll__a"><button type="submit" name="answer" value="yes" class="bd-btn bd-btn--ghost bd-btn--sm">{% translate "Так" %}</button><button type="submit" name="answer" value="no" class="bd-btn bd-btn--ghost bd-btn--sm">{% translate "Ні" %}</button></div>
+    <p class="bd-poll__n">{% translate "Анонімно: рахуємо лише кількість відповідей." %}</p>
+  </form>
+</section>
+
+<section class="bd-doc"><div class="col">
+  <h2>{% translate "Як працює вишиванка за датою народження" %}</h2>
+  <p>{% blocktranslate with combos=combos %}Генератор VyshyvankaDaily перетворює дату на знак-розету 21 × 21 хрестик. Розета складається з п'яти частин: серцевини, променів, скісних елементів, внутрішньої рамки й пари ниток, а навколо неї - восьмикутний медальйон. Варіантів кожної частини кілька, разом це {{ combos }} комбінацій, більше, ніж днів між 1900 і 2100 роками. Кожна дата отримує свою комбінацію, тому двох однакових знаків немає.{% endblocktranslate %}</p>
+  <p>{% translate "Знак вишитий хрестиком на пазусі вишиванки, як вишивають на справжніх сорочках, а його серцевина - на кінцях коміра. Рукави й поли сорочки малює той самий генератор, що й орнамент дня на головній, у стилі обраного регіону." %}</p>
+
+  <h2>{% translate "Чи є в українській традиції орнамент за датою народження?" %}</h2>
+  <p>{% translate "Ні, в етнографічних джерелах, з якими ми працюємо, традиції обирати орнамент за датою народження немає. Вишивка різнилася від місцевості до місцевості, і ці відмінності показують 27 регіонів на нашому сайті. Наш знак - генеративний: це сучасна гра з елементами народної вишивки, і ми так її й називаємо." %}</p>
+  <p>{% url 'patterns:symbols' as symbols_url %}{% blocktranslate %}Значення окремих символів подаємо з атрибуцією. Наприклад, за поясненням Вінницького обласного художнього музею, ромб означає союз Сонця й Землі та родючість. Більше - на сторінці <a href="{{ symbols_url }}">символів на вишиванці</a>.{% endblocktranslate %}</p>
+
+  <h2>{% translate "Як отримати свій знак" %}</h2>
+  <ol>
+    <li>{% translate "Обери день, місяць і рік народження." %}</li>
+    <li>{% translate "Натисни «Вишити мій знак»: знак з'явиться в п'яльцях і на вишиванці." %}</li>
+    <li>{% translate "За бажанням зміни регіон вишиванки, підпиши й збережи картку." %}</li>
+  </ol>
+
+  <h2>{% translate "Що можна зробити зі своїм знаком" %}</h2>
+  <ul>
+    <li>{% translate "Підписати картку й надіслати в день народження." %}</li>
+    <li>{% translate "Поставити в сторіс або на аватар." %}</li>
+    <li>{% translate "Порівняти з друзями: у кожного свій знак, а в близнюків спільний." %}</li>
+    <li>{% translate "Вишити: кожен хрестик видно в п'яльцях, тож знак можна перенести на канву." %}</li>
+  </ul>
+
+  <h2>{% translate "Часті запитання" %}</h2>
+  <h3>{% translate "Чи справді знак унікальний?" %}</h3>
+  <p>{% blocktranslate with combos=combos total=total %}Так, у кожної дати з 1900 по 2100 рік свій знак. Алгоритм дає кожному дню окрему комбінацію з {{ combos }}, і ми перевірили всі {{ total }} дат: однакових знаків серед них немає.{% endblocktranslate %}</p>
+  <h3>{% translate "Чому в мене і в друга з того самого дня однаковий знак?" %}</h3>
+  <p>{% translate "Бо знак належить даті, а не людині: той самий день завжди дає той самий знак, як і небо над містом у певну ніч. Якщо ви з другом народилися в один день і рік, це ваш спільний знак." %}</p>
+  <h3>{% translate "Чи зберігаєте ви мою дату?" %}</h3>
+  <p>{% translate "Ні. Дата є лише в адресі сторінки й технічних записах сервера, а підпис на картці взагалі не залишає твій браузер." %}</p>
+  <h3>{% translate "Чи можна обрати вишиванку свого регіону?" %}</h3>
+  <p>{% translate "Так. Під сорочкою є список із 27 регіонів: рукави, манжети й поли змінять стиль, а знак лишиться тим самим, бо він належить даті." %}</p>
+</div></section>
+</div>
+{{ regions|json_script:"bd-regions" }}
+{{ strings|json_script:"bd-i18n" }}
+{{ init|json_script:"bd-init" }}
+<script src="{% static 'birthday/sign.js' %}" defer></script>
+<script src="{% static 'birthday/birthday.js' %}" defer></script>
+{% endblock %}

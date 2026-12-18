@@ -8081,6 +8081,650 @@ msgstr ""
 "About VyshyvankaDaily: a daily vyshyvanka ornament from 27 regions of "
 "Ukraine, sourced articles, cross-stitch patterns and games."
 
+msgid "Вишиванка за датою народження: твій унікальний знак"
+msgstr "Birthday vyshyvanka: your unique embroidered sign"
+
+msgid ""
+"Обери дату, і генератор вишиє хрестиком знак, який має лише цей день, і "
+"вишиванку з ним. Безкоштовно, з карткою для сторіс."
+msgstr ""
+"Pick a date and the generator cross-stitches a sign that belongs to that day"
+" alone, plus a vyshyvanka with it. Free, with a story card."
+
+msgid "Вишиванка твого дня народження"
+msgstr "The vyshyvanka of your birthday"
+
+msgid "Знак дня народження"
+msgstr "Birthday sign"
+
+msgid "Вишиванка <span>твого</span> дня народження"
+msgstr "The vyshyvanka of <span>your</span> birthday"
+
+msgid ""
+"Обери дату, і генератор вишиє хрестиком знак, який має лише цей день: кожен "
+"день з 1900 по 2100 рік отримує свій."
+msgstr ""
+"Pick a date and the generator cross-stitches a sign that belongs to that day"
+" alone: every day from 1900 to 2100 gets its own."
+
+msgid "День"
+msgstr "Day"
+
+msgid "Місяць"
+msgstr "Month"
+
+msgid "Січень"
+msgstr "January"
+
+msgid "Лютий"
+msgstr "February"
+
+msgid "Березень"
+msgstr "March"
+
+msgid "Квітень"
+msgstr "April"
+
+msgid "Травень"
+msgstr "May"
+
+msgid "Червень"
+msgstr "June"
+
+msgid "Липень"
+msgstr "July"
+
+msgid "Серпень"
+msgstr "August"
+
+msgid "Вересень"
+msgstr "September"
+
+msgid "Жовтень"
+msgstr "October"
+
+msgid "Листопад"
+msgstr "November"
+
+msgid "Грудень"
+msgstr "December"
+
+msgid "Рік"
+msgstr "Year"
+
+msgid "Вишити мій знак"
+msgstr "Stitch my sign"
+
+msgid ""
+"Підійде й інша важлива дата: весілля, народження дитини, перша зустріч. Дату"
+" ми не зберігаємо."
+msgstr ""
+"Any other special date works too: a wedding, a child's birth, the day you "
+"met. We don't store the date."
+
+msgid "З чого складається твій знак"
+msgstr "What your sign is made of"
+
+msgid "з"
+msgstr "of"
+
+msgid "Картка для сторіс"
+msgstr "Story card"
+
+msgid "Квадрат для посту"
+msgstr "Square for a post"
+
+msgid "Копіювати посилання"
+msgstr "Copy link"
+
+msgid "Підпис на картці (лишається у твоєму браузері)"
+msgstr "Caption on the card (stays in your browser)"
+
+msgid "Картка готова"
+msgstr "Your card is ready"
+
+msgid "Копіювати картинку"
+msgstr "Copy image"
+
+msgid "Хочеш мати річ зі своїм знаком: брелок, листівку чи вишивку?"
+msgstr ""
+"Would you like something with your sign: a keychain, a postcard or "
+"embroidery?"
+
+msgid "Так"
+msgstr "Yes"
+
+msgid "Ні"
+msgstr "No"
+
+msgid "Анонімно: рахуємо лише кількість відповідей."
+msgstr "Anonymous: we only count the answers."
+
+msgid "Як працює вишиванка за датою народження"
+msgstr "How the birthday vyshyvanka works"
+
+msgid ""
+"Знак вишитий хрестиком на пазусі вишиванки, як вишивають на справжніх "
+"сорочках, а його серцевина - на кінцях коміра. Рукави й поли сорочки малює "
+"той самий генератор, що й орнамент дня на головній, у стилі обраного "
+"регіону."
+msgstr ""
+"The sign is cross-stitched on the chest panel of the vyshyvanka, the way "
+"real shirts are embroidered, and its centre goes on the collar points. The "
+"sleeves and hem come from the same generator as the ornament of the day, in "
+"the style of the chosen region."
+
+msgid "Чи є в українській традиції орнамент за датою народження?"
+msgstr "Is there a Ukrainian tradition of choosing an ornament by birth date?"
+
+msgid ""
+"Ні, в етнографічних джерелах, з якими ми працюємо, традиції обирати орнамент"
+" за датою народження немає. Вишивка різнилася від місцевості до місцевості, "
+"і ці відмінності показують 27 регіонів на нашому сайті. Наш знак - "
+"генеративний: це сучасна гра з елементами народної вишивки, і ми так її й "
+"називаємо."
+msgstr ""
+"No. The ethnographic sources we work with describe no tradition of choosing "
+"an ornament by birth date. Embroidery differed from place to place, and the "
+"27 regions on our site show those differences. Our sign is generative: a "
+"modern game built from elements of folk embroidery, and we call it exactly "
+"that."
+
+msgid "Як отримати свій знак"
+msgstr "How to get your sign"
+
+msgid "Обери день, місяць і рік народження."
+msgstr "Pick the day, month and year of birth."
+
+msgid "Натисни «Вишити мій знак»: знак з'явиться в п'яльцях і на вишиванці."
+msgstr ""
+"Press «Stitch my sign»: the sign appears in the hoop and on the vyshyvanka."
+
+msgid "За бажанням зміни регіон вишиванки, підпиши й збережи картку."
+msgstr ""
+"If you like, change the region of the vyshyvanka, add a caption and save the"
+" card."
+
+msgid "Що можна зробити зі своїм знаком"
+msgstr "What you can do with your sign"
+
+msgid "Підписати картку й надіслати в день народження."
+msgstr "Add a caption to the card and send it on the birthday."
+
+msgid "Поставити в сторіс або на аватар."
+msgstr "Post it in a story or use it as an avatar."
+
+msgid "Порівняти з друзями: у кожного свій знак, а в близнюків спільний."
+msgstr ""
+"Compare with friends: everyone has their own sign, and twins share one."
+
+msgid ""
+"Вишити: кожен хрестик видно в п'яльцях, тож знак можна перенести на канву."
+msgstr ""
+"Stitch it: every cross is visible in the hoop, so you can copy the sign onto"
+" canvas."
+
+msgid "Чи справді знак унікальний?"
+msgstr "Is the sign really unique?"
+
+msgid "Чому в мене і в друга з того самого дня однаковий знак?"
+msgstr "Why do my friend and I, born on the same day, have the same sign?"
+
+msgid ""
+"Бо знак належить даті, а не людині: той самий день завжди дає той самий "
+"знак, як і небо над містом у певну ніч. Якщо ви з другом народилися в один "
+"день і рік, це ваш спільний знак."
+msgstr ""
+"Because the sign belongs to the date, not the person: the same day always "
+"gives the same sign, just like the sky over a city on a given night. If you "
+"and a friend were born on the same day and year, it is your shared sign."
+
+msgid "Чи зберігаєте ви мою дату?"
+msgstr "Do you store my date?"
+
+msgid ""
+"Ні. Дата є лише в адресі сторінки й технічних записах сервера, а підпис на "
+"картці взагалі не залишає твій браузер."
+msgstr ""
+"No. The date is only in the page address and the server's technical logs, "
+"and the caption on the card never leaves your browser."
+
+msgid "Чи можна обрати вишиванку свого регіону?"
+msgstr "Can I choose the vyshyvanka of my region?"
+
+msgid ""
+"Так. Під сорочкою є список із 27 регіонів: рукави, манжети й поли змінять "
+"стиль, а знак лишиться тим самим, бо він належить даті."
+msgstr ""
+"Yes. Under the shirt there is a list of 27 regions: the sleeves, cuffs and "
+"hem change style, while the sign stays the same because it belongs to the "
+"date."
+
+msgid "Регіон вишиванки"
+msgstr "Region of the vyshyvanka"
+
+msgid "Наприклад: Для Олени"
+msgstr "For example: For Olena"
+
+msgid "Картка зі знаком дня народження"
+msgstr "Card with the birthday sign"
+
+#, python-format
+msgid "%(date)s - знак дня народження"
+msgstr "%(date)s - birthday sign"
+
+#, python-format
+msgid ""
+"Знак дня народження %(date)s: розета хрестиком, яку має лише цей день, і "
+"вишиванка з нею."
+msgstr ""
+"Birthday sign for %(date)s: a cross-stitch rosette that belongs to that day "
+"alone, and a vyshyvanka with it."
+
+#, python-format
+msgid "Мій знак дня народження: %(date)s"
+msgstr "My birthday sign: %(date)s"
+
+#, python-format
+msgid "Знак № %(n)s з %(total)s"
+msgstr "Sign No. %(n)s of %(total)s"
+
+#, python-format
+msgid ""
+"Між 1 січня 1900 і 31 грудня 2100 року %(total)s днів, і в кожного свій "
+"знак. Ми перевірили всі дати: двох однакових немає. Та сама дата завжди дає "
+"той самий знак."
+msgstr ""
+"There are %(total)s days between 1 January 1900 and 31 December 2100, and "
+"each has its own sign. We checked every date: no two are the same. The same "
+"date always gives the same sign."
+
+#, python-format
+msgid ""
+"Сподобалось? <a href=\"%(support_url)s\">Підтримай проєкт</a>: банка "
+"monobank або Ko-fi. Сайт тримається на донатах."
+msgstr ""
+"Like it? <a href=\"%(support_url)s\">Support the project</a>: a monobank jar"
+" or Ko-fi. The site runs on donations."
+
+#, python-format
+msgid ""
+"Генератор VyshyvankaDaily перетворює дату на знак-розету 21 × 21 хрестик. "
+"Розета складається з п'яти частин: серцевини, променів, скісних елементів, "
+"внутрішньої рамки й пари ниток, а навколо неї - восьмикутний медальйон. "
+"Варіантів кожної частини кілька, разом це %(combos)s комбінацій, більше, ніж"
+" днів між 1900 і 2100 роками. Кожна дата отримує свою комбінацію, тому двох "
+"однакових знаків немає."
+msgstr ""
+"The VyshyvankaDaily generator turns a date into a rosette sign of 21 × 21 "
+"crosses. The rosette has five parts: the centre, the rays, the diagonal "
+"elements, the inner frame and the pair of threads, surrounded by an "
+"octagonal medallion. Each part has several variants, %(combos)s combinations"
+" in total, more than the days between 1900 and 2100. Every date gets its own"
+" combination, so no two signs are the same."
+
+#, python-format
+msgid ""
+"Значення окремих символів подаємо з атрибуцією. Наприклад, за поясненням "
+"Вінницького обласного художнього музею, ромб означає союз Сонця й Землі та "
+"родючість. Більше - на сторінці <a href=\"%(symbols_url)s\">символів на "
+"вишиванці</a>."
+msgstr ""
+"We give the meanings of individual symbols with attribution. For example, "
+"according to the Vinnytsia Regional Art Museum, the rhombus stands for the "
+"union of the Sun and the Earth and for fertility. More on the page about <a "
+"href=\"%(symbols_url)s\">symbols on the vyshyvanka</a>."
+
+#, python-format
+msgid ""
+"Так, у кожної дати з 1900 по 2100 рік свій знак. Алгоритм дає кожному дню "
+"окрему комбінацію з %(combos)s, і ми перевірили всі %(total)s дат: однакових"
+" знаків серед них немає."
+msgstr ""
+"Yes, every date from 1900 to 2100 has its own sign. The algorithm gives each"
+" day a separate combination out of %(combos)s, and we checked all %(total)s "
+"dates: no two signs are the same."
+
+msgid "Новинка"
+msgstr "New"
+
+msgid "А який знак у твій день народження?"
+msgstr "What is the sign of your birthday?"
+
+msgid "Генератор вишиє знак, який має лише твій день, і вишиванку з ним."
+msgstr ""
+"The generator stitches a sign that belongs to your day alone, and a "
+"vyshyvanka with it."
+
+msgid "Вишити"
+msgstr "Stitch"
+
+msgid "Який знак у твій день народження?"
+msgstr "What is the sign of your birthday?"
+
+msgid "Серцевина: {name}"
+msgstr "Centre: {name}"
+
+msgid "Промені: {name}"
+msgstr "Rays: {name}"
+
+msgid "Скісні елементи: {name}"
+msgstr "Diagonal elements: {name}"
+
+msgid "Рамка: {name}"
+msgstr "Frame: {name}"
+
+msgid "Медальйон"
+msgstr "Medallion"
+
+msgid ""
+"За поясненням Вінницького обласного художнього музею, ромб - союз Сонця й "
+"Землі та родючість."
+msgstr ""
+"According to the Vinnytsia Regional Art Museum, the rhombus is the union of "
+"the Sun and the Earth and fertility."
+
+msgid ""
+"За поясненням Вінницького обласного художнього музею, хрест - знак гармонії "
+"й оберіг."
+msgstr ""
+"According to the Vinnytsia Regional Art Museum, the cross is a sign of "
+"harmony and a protective charm."
+
+msgid ""
+"Вінницький обласний художній музей пояснює зірку як оберіг від зла й хвороб."
+msgstr ""
+"The Vinnytsia Regional Art Museum explains the star as a charm against evil "
+"and illness."
+
+msgid "Простий геометричний елемент, з яких складаються орнаменти хрестиком."
+msgstr ""
+"A simple geometric element of the kind cross-stitch ornaments are built "
+"from."
+
+msgid ""
+"Розходяться на чотири сторони, тому знак симетричний на 8 сторін, як "
+"восьмикутна розета."
+msgstr ""
+"They spread in four directions, so the sign has eightfold symmetry, like an "
+"octagonal rosette."
+
+msgid "Лежать на діагоналях між променями й роблять розету зіркою."
+msgstr ""
+"They sit on the diagonals between the rays and turn the rosette into a star."
+
+msgid "Без внутрішньої рамки розета легша й відкритіша."
+msgstr "Without an inner frame the rosette looks lighter and more open."
+
+msgid "Тримає розету, як бордюр тримає вишивку на сорочці."
+msgstr "Holds the rosette the way a border holds the embroidery on a shirt."
+
+msgid ""
+"Восьмикутна облямівка однакова в усіх знаках: за нею знак легко впізнати."
+msgstr ""
+"The octagonal border is the same in every sign: it makes the sign easy to "
+"recognise."
+
+msgid "Знак № {n} з {total}"
+msgstr "Sign No. {n} of {total}"
+
+msgid "Третій четвер травня: тепер у цей день - День вишиванки"
+msgstr "Third Thursday of May: now the day of Vyshyvanka Day"
+
+msgid "Цього дня проголошено незалежність України"
+msgstr "Ukraine declared independence on this day"
+
+msgid "День Незалежності України"
+msgstr "Independence Day of Ukraine"
+
+msgid "{weekday} · обери регіон вишиванки"
+msgstr "{weekday} · choose the region of the vyshyvanka"
+
+msgid "Вишиванка: {region}, знак дня народження на пазусі й комірі"
+msgstr "Vyshyvanka: {region}, birthday sign on the chest panel and collar"
+
+msgid "Посилання скопійовано"
+msgstr "Link copied"
+
+msgid "Не вдалося скопіювати, ось посилання:"
+msgstr "Couldn't copy, here is the link:"
+
+msgid "Картинку скопійовано"
+msgstr "Image copied"
+
+msgid "Браузер не дав скопіювати картинку - завантаж її кнопкою поруч."
+msgstr ""
+"The browser didn't allow copying the image - download it with the button "
+"next to it."
+
+msgid "МІЙ ЗНАК ДНЯ НАРОДЖЕННЯ"
+msgstr "MY BIRTHDAY SIGN"
+
+msgid "ЗНАК ДНЯ НАРОДЖЕННЯ"
+msgstr "BIRTHDAY SIGN"
+
+msgid "знак № {n} з {total}"
+msgstr "sign No. {n} of {total}"
+
+msgid "такого знака немає в жодного іншого дня"
+msgstr "no other day has this sign"
+
+msgid "вишиванка: {region}"
+msgstr "vyshyvanka: {region}"
+
+msgid "Дякуємо! Якщо таких відповідей буде багато, зробимо."
+msgstr "Thank you! If there are many such answers, we'll make it."
+
+msgid "Дякуємо за відповідь!"
+msgstr "Thanks for your answer!"
+
+msgid "znak-dnia-narodzhennia"
+msgstr "birthday-sign"
+
+msgid "січня"
+msgstr "January"
+
+msgid "лютого"
+msgstr "February"
+
+msgid "березня"
+msgstr "March"
+
+msgid "квітня"
+msgstr "April"
+
+msgid "травня"
+msgstr "May"
+
+msgid "червня"
+msgstr "June"
+
+msgid "липня"
+msgstr "July"
+
+msgid "серпня"
+msgstr "August"
+
+msgid "вересня"
+msgstr "September"
+
+msgid "жовтня"
+msgstr "October"
+
+msgid "листопада"
+msgstr "November"
+
+msgid "грудня"
+msgstr "December"
+
+msgid "Неділя"
+msgstr "Sunday"
+
+msgid "Понеділок"
+msgstr "Monday"
+
+msgid "Вівторок"
+msgstr "Tuesday"
+
+msgid "Середа"
+msgstr "Wednesday"
+
+msgid "Четвер"
+msgstr "Thursday"
+
+msgid "П'ятниця"
+msgstr "Friday"
+
+msgid "Субота"
+msgstr "Saturday"
+
+msgid "червоний"
+msgstr "red"
+
+msgid "чорний"
+msgstr "black"
+
+msgid "золотистий"
+msgstr "golden"
+
+msgid "зелений"
+msgstr "green"
+
+msgid "бордовий"
+msgstr "burgundy"
+
+msgid "синій"
+msgstr "blue"
+
+msgid "хрест"
+msgstr "cross"
+
+msgid "ромб із серцевиною"
+msgstr "rhombus with a centre"
+
+msgid "повний ромб"
+msgstr "solid rhombus"
+
+msgid "квадрат"
+msgstr "square"
+
+msgid "хрест із кутиками"
+msgstr "cross with corners"
+
+msgid "косий хрест"
+msgstr "diagonal cross"
+
+msgid "восьмипроменева зірка"
+msgstr "eight-pointed star"
+
+msgid "квадратна рамка"
+msgstr "square frame"
+
+msgid "ромб із хрестиком"
+msgstr "rhombus with a cross"
+
+msgid "квадрат із крапок"
+msgstr "square of dots"
+
+msgid "прямі промені"
+msgstr "straight rays"
+
+msgid "промені-крапки"
+msgstr "dotted rays"
+
+msgid "промені-гілочки"
+msgstr "branch rays"
+
+msgid "подвійні промені"
+msgstr "double rays"
+
+msgid "промені з ромбиком"
+msgstr "rays with a rhombus"
+
+msgid "промені з ріжками"
+msgstr "rays with horns"
+
+msgid "короткі промені з крапкою"
+msgstr "short rays with a dot"
+
+msgid "промені з перекладинами"
+msgstr "rays with crossbars"
+
+msgid "ланцюжок ромбиків"
+msgstr "chain of rhombuses"
+
+msgid "промені-стріли"
+msgstr "arrow rays"
+
+msgid "скісні лінії"
+msgstr "diagonal lines"
+
+msgid "скісні крапки"
+msgstr "diagonal dots"
+
+msgid "гачки"
+msgstr "hooks"
+
+msgid "листочки"
+msgstr "leaves"
+
+msgid "кутики"
+msgstr "corners"
+
+msgid "довгі скісні промені"
+msgstr "long diagonal rays"
+
+msgid "скісна гілка"
+msgstr "diagonal branch"
+
+msgid "трійки хрестиків"
+msgstr "triples of crosses"
+
+msgid "без внутрішньої рамки"
+msgstr "no inner frame"
+
+msgid "пунктирна рамка"
+msgstr "dotted frame"
+
+msgid "скошені кути"
+msgstr "bevelled corners"
+
+msgid "зигзаг"
+msgstr "zigzag"
+
+msgid "ромбики в кутах"
+msgstr "rhombuses in the corners"
+
+msgid "крапки по краях"
+msgstr "dots along the edges"
+
+msgid "сходинки"
+msgstr "steps"
+
+msgid "Вишиванка дня народження"
+msgstr "Birthday vyshyvanka"
+
+msgid ""
+"Генератор знака дня народження: кожна дата з 1900 по 2100 рік отримує свою "
+"розету хрестиком і вишиванку регіону з нею."
+msgstr ""
+"Birthday sign generator: every date from 1900 to 2100 gets its own cross-"
+"stitch rosette and a regional vyshyvanka with it."
+
+msgid ""
+"У «Знаку дня народження» дата потрапляє лише в адресу сторінки, а підпис на "
+"картці не залишає браузер. В опитуванні під знаком ми рахуємо лише кількість"
+" відповідей «так» і «ні», без жодних даних про вас; браузер запам'ятовує, що"
+" ви вже відповіли, щоб не питати вдруге."
+msgstr ""
+"In the «Birthday sign» the date only goes into the page address, and the "
+"caption on the card never leaves your browser. In the poll under the sign we"
+" only count the number of «yes» and «no» answers, with no data about you; "
+"your browser remembers that you have answered so we don't ask again."
+
+msgid "Останнє оновлення: 18 грудня 2026 року."
+msgstr "Last updated: 18 December 2026."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

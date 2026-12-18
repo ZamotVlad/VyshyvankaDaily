@@ -41,6 +41,7 @@
 </div>
 
 <p class="mt-3"><a href="{% url 'schemes:region' region.slug %}" class="vd-btn vd-btn--ghost">{% blocktranslate with name=region.name %}Схема вишивки: {{ name }}{% endblocktranslate %} →</a></p>
+<p class="vd-small"><a href="{% url 'birthday:index' %}">{% translate "Який знак у твій день народження?" %} →</a></p>
 
 {% if site_author %}
   <a href="{% url 'blog:author_detail' site_author.slug %}" class="vd-author-byline">
