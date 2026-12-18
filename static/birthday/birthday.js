@@ -82,10 +82,10 @@ async function card(w,h){
  x.fillStyle="#1C1815";x.fillRect(0,0,w,h);
  x.fillStyle="rgba(237,230,220,.045)";for(let i=0;i<w;i+=14)for(let j=0;j<h;j+=14)x.fillRect(i,j,2,2);
  const story=h>w,name=$("bd-gift").value.trim(),cx=w/2,when=dateText(cur.y,cur.m,cur.d);x.textAlign="center";
- const R0=story?w*.25:w*.2,cy=story?h*.3:h*.44;
- x.fillStyle="#e85a4a";x.font=`500 ${w*.026}px Unbounded, sans-serif`;x.fillText(name?T.cardKickerGift:T.cardKicker,cx,story?h*.06:h*.08);
+ const R0=story?w*.25:w*.23,cy=story?h*.3:h*.46;
+ x.fillStyle="#e85a4a";x.font=`500 ${w*.026}px Unbounded, sans-serif`;x.fillText(name?T.cardKickerGift:T.cardKicker,cx,story?h*.06:h*.075);
  let fs=w*.062;x.font=`800 ${fs}px Unbounded, sans-serif`;const head=name||when;while(x.measureText(head).width>w*.86&&fs>20){fs-=2;x.font=`800 ${fs}px Unbounded, sans-serif`}
- x.fillStyle="#EDE6DC";x.fillText(head,cx,story?h*.1:h*.15);
+ x.fillStyle="#EDE6DC";x.fillText(head,cx,story?h*.1:h*.135);
  const gr=x.createRadialGradient(cx-R0*.4,cy-R0*.5,10,cx,cy,R0*1.15);gr.addColorStop(0,"#c49a66");gr.addColorStop(1,"#6a4524");
  x.fillStyle="rgba(0,0,0,.45)";x.beginPath();x.arc(cx,cy+18,R0*1.12,0,7);x.fill();
  x.fillStyle="#9a7444";x.fillRect(cx-R0*.12,cy-R0*1.2,R0*.24,R0*.16);
@@ -93,24 +93,25 @@ async function card(w,h){
  x.fillStyle="#F3EEE6";x.beginPath();x.arc(cx,cy,R0,0,7);x.fill();
  const hs=await loadImg("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(VDSign.svg(cur.g,800,null)));
  if(hs){const S=R0*1.46;x.save();x.beginPath();x.arc(cx,cy,R0,0,7);x.clip();x.drawImage(hs,cx-S/2,cy-S/2,S,S);x.restore()}
- let ty=cy+R0*1.12+w*.085;
+ let ty=cy+R0*1.12+(story?w*.085:w*.07);
  if(name){x.fillStyle="#EDE6DC";x.font=`700 ${w*.045}px Unbounded, sans-serif`;x.fillText(when,cx,ty);ty+=w*.055}
  x.fillStyle="#E3DACE";x.font=`400 ${w*.034}px "VD Serif", serif`;x.fillText(fmt(T.cardNumber,{n:num(VDSign.index(cur.y,cur.m,cur.d)+1),total:num(TOTAL)}),cx,ty);
  ty+=w*.045;x.fillStyle="#CFC4B6";x.font=`400 ${w*.028}px "VD Serif", serif`;x.fillText(T.cardUnique,cx,ty);
  if(story){ty+=w*.045;x.fillText(fmt(T.cardRegion,{region:cur.reg[1]}),cx,ty);
   const im=$("bd-shirt-img"),ov=await loadImg("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${VB}" width="820" height="797">${overlay(cur.g)}</svg>`));
   if(im.complete&&im.naturalWidth){const sw=w*.58,sh=sw*im.naturalHeight/im.naturalWidth,sy=ty+w*.035;x.drawImage(im,cx-sw/2,sy,sw,sh);if(ov)x.drawImage(ov,cx-sw/2,sy,sw,sh)}}
- x.fillStyle="#C23B2E";for(let i=w*.08;i<w*.92;i+=22)x.fillRect(i,h-w*.155,12,5);
- x.fillStyle="#EDE6DC";x.font=`700 ${w*.034}px Unbounded, sans-serif`;x.fillText(T.site+I.path.replace(/\/$/,""),cx,h-w*.08);
+ const ly=story?h-w*.155:h-w*.13,uy=story?h-w*.08:h-w*.07;
+ x.fillStyle="#C23B2E";for(let i=w*.08;i<w*.92;i+=22)x.fillRect(i,ly,12,5);
+ x.fillStyle="#EDE6DC";x.font=`700 ${w*.034}px Unbounded, sans-serif`;x.fillText(T.site+I.path.replace(/\/$/,""),cx,uy);
  return new Promise(r=>c.toBlob(r,"image/png"))}
 async function showCard(w,h){
  blob=await card(w,h);if(!blob)return;
  const url=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(blob)});
  $("bd-card-img").src=url;$("bd-dl").href=url;$("bd-dl").setAttribute("download",`${T.file}-${iso(cur.y,cur.m,cur.d)}.png`);
- $("bd-card").hidden=false;$("bd-msg").textContent="";$("bd-card").scrollIntoView({behavior:"smooth",block:"nearest"})}
+ $("bd-card").classList.toggle("is-square",w===h);$("bd-card-msg").textContent="";$("bd-card").hidden=false;$("bd-msg").textContent="";$("bd-card").scrollIntoView({behavior:"smooth",block:"nearest"})}
 $("bd-story").addEventListener("click",()=>showCard(1080,1920));
 $("bd-square").addEventListener("click",()=>showCard(1080,1080));
-$("bd-imgcopy").addEventListener("click",async()=>{try{await navigator.clipboard.write([new ClipboardItem({"image/png":blob})]);$("bd-msg").textContent=T.imgCopied}catch(_){$("bd-msg").textContent=T.imgCopyFail}});
+$("bd-imgcopy").addEventListener("click",async()=>{try{await navigator.clipboard.write([new ClipboardItem({"image/png":blob})]);$("bd-card-msg").textContent=T.imgCopied}catch(_){$("bd-card-msg").textContent=T.imgCopyFail}});
 $("bd-gift").addEventListener("input",()=>{$("bd-card").hidden=true});
 
 // опитування: голос раз з браузера

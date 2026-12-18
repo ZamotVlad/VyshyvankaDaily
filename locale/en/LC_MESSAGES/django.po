@@ -8725,6 +8725,21 @@ msgstr ""
 msgid "Останнє оновлення: 18 грудня 2026 року."
 msgstr "Last updated: 18 December 2026."
 
+msgid "Збережи її й постав у сторіс або надішли в месенджері."
+msgstr "Save it and post it in a story or send it in a messenger."
+
+msgid "Сподобався знак?"
+msgstr "Like your sign?"
+
+msgid ""
+"VyshyvankaDaily безкоштовний і тримається на донатах: банка monobank або Ko-"
+"fi."
+msgstr ""
+"VyshyvankaDaily is free and runs on donations: a monobank jar or Ko-fi."
+
+msgid "Підтримати проєкт"
+msgstr "Support the project"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

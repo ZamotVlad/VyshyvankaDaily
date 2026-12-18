@@ -79,14 +79,25 @@
   <div class="bd-gift"><label>{% translate "Підпис на картці (лишається у твоєму браузері)" %}<input type="text" id="bd-gift" maxlength="28" placeholder="{% translate 'Наприклад: Для Олени' %}"></label></div>
   <p class="bd-msg" id="bd-msg" aria-live="polite"></p>
   <div class="bd-card" id="bd-card" hidden>
-    <img id="bd-card-img" alt="{% translate 'Картка зі знаком дня народження' %}">
-    <div>
-      <h3 class="bd-card__title">{% translate "Картка готова" %}</h3>
-      <div class="bd-card__acts">
-        <a class="bd-btn" id="bd-dl" href="#" download>{% translate "Завантажити" %}</a>
-        <button class="bd-btn bd-btn--ghost" type="button" id="bd-imgcopy">{% translate "Копіювати картинку" %}</button>
+    <div class="bd-card__img"><img id="bd-card-img" alt="{% translate 'Картка зі знаком дня народження' %}"></div>
+    <div class="bd-card__side">
+      <div>
+        <h3 class="bd-card__title">{% translate "Картка готова" %}</h3>
+        <p class="bd-note">{% translate "Збережи її й постав у сторіс або надішли в месенджері." %}</p>
+        <div class="bd-card__acts">
+          <a class="bd-btn" id="bd-dl" href="#" download>{% translate "Завантажити" %}</a>
+          <button class="bd-btn bd-btn--ghost" type="button" id="bd-imgcopy">{% translate "Копіювати картинку" %}</button>
+        </div>
+        <p class="bd-msg bd-msg--left" id="bd-card-msg" aria-live="polite"></p>
       </div>
-      <p class="bd-support">{% url 'pages:support' as support_url %}{% blocktranslate %}Сподобалось? <a href="{{ support_url }}">Підтримай проєкт</a>: банка monobank або Ko-fi. Сайт тримається на донатах.{% endblocktranslate %}</p>
+      <div class="bd-support">
+        <svg class="bd-support__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.5 1.1 4.3 2.4.8-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
+        <div>
+          <p class="bd-support__title">{% translate "Сподобався знак?" %}</p>
+          <p class="bd-support__text">{% translate "VyshyvankaDaily безкоштовний і тримається на донатах: банка monobank або Ko-fi." %}</p>
+          <a class="bd-btn bd-btn--support bd-btn--sm" href="{% url 'pages:support' %}">{% translate "Підтримати проєкт" %}</a>
+        </div>
+      </div>
     </div>
   </div>
   <form class="bd-poll" id="bd-poll" method="post" action="{% url 'birthday:poll' %}">
