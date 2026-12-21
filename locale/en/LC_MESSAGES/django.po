@@ -8756,6 +8756,53 @@ msgid "Ми пишемо з джерелами й без реклами, а са
 msgstr ""
 "We write with sources and without ads, and the site runs on donations."
 
+msgid "Карта вишиванок України: вишиванки по регіонах"
+msgstr "Vyshyvanka patterns by region: a map of Ukraine"
+
+msgid "Часті запитання про карту вишиванок"
+msgstr "Questions about the vyshyvanka map"
+
+msgid "Скільки регіонів на карті вишиванок України?"
+msgstr "How many regions are on the vyshyvanka map of Ukraine?"
+
+msgid ""
+"На карті 27 регіонів: 24 області, Автономна Республіка Крим, Київ і "
+"Севастополь. Кожен вишитий своїм мотивом у своїх кольорах. Натисніть на "
+"регіон, і відкриється опис його орнаменту з джерелами."
+msgstr ""
+"The map has 27 regions: 24 oblasts, the Autonomous Republic of Crimea, Kyiv "
+"and Sevastopol. Each one is embroidered with its own motif in its own "
+"colours. Click a region to open a description of its ornament with sources."
+
+msgid "Чим відрізняються вишиванки різних регіонів України?"
+msgstr "How do vyshyvankas differ across the regions of Ukraine?"
+
+msgid ""
+"Кольором, технікою й мотивами. На Полтавщині вишивають білим по білому, у "
+"борщівській сорочці Тернопільщини переважає чорна вовна, а буковинську "
+"вишивку вирізняють бісер і лелітки. Навіть в одній області часто живе кілька"
+" традицій."
+msgstr ""
+"By colour, technique and motifs. In the Poltava region embroiderers work "
+"white on white, the Borshchiv shirt of the Ternopil region is dominated by "
+"black wool, and Bukovyna embroidery stands out for beads and sequins. Even "
+"one oblast often has several traditions."
+
+msgid "Де дізнатися, що означає орнамент конкретної області?"
+msgstr "Where can I find what a particular region's ornament means?"
+
+#, python-format
+msgid ""
+"На сторінці регіону: там символіка, кольори, характерні мотиви й перелік "
+"музейних і наукових джерел. Що означають окремі знаки, як-от ромб чи дерево "
+"життя, ми пояснюємо на сторінці <a href=\"%(symbols_url)s\">символи "
+"вишиванки</a>."
+msgstr ""
+"On the region's page: it covers the symbolism, colours, typical motifs and a"
+" list of museum and academic sources. We explain individual signs, such as "
+"the rhombus or the tree of life, on the <a "
+"href=\"%(symbols_url)s\">vyshyvanka symbols</a> page."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

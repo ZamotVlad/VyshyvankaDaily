@@ -11,7 +11,7 @@
 {% endblock %}
 
 {% block content %}
-<h1>{% translate "Вишиванки по регіонах України" %}</h1>
+<h1>{% translate "Карта вишиванок України: вишиванки по регіонах" %}</h1>
 <p class="vd-muted mb-4">{% translate "27 регіонів України - кожен зі своєю традицією вишивки, кольорами й символікою." %}</p>
 
 <div class="mb-4" style="max-width: none;">
@@ -49,4 +49,22 @@
     {% endfor %}
   </div>
 {% endfor %}
+
+<section class="mt-5">
+  <h2 class="vd-section-title">{% translate "Часті запитання про карту вишиванок" %}</h2>
+  <div class="vd-faq mb-3">
+    <div class="vd-faq__item" style="cursor: default;">
+      <h3 class="vd-faq__q" style="cursor: default;">{% translate "Скільки регіонів на карті вишиванок України?" %}</h3>
+      <div class="vd-faq__a" style="padding-top: 0;">{% translate "На карті 27 регіонів: 24 області, Автономна Республіка Крим, Київ і Севастополь. Кожен вишитий своїм мотивом у своїх кольорах. Натисніть на регіон, і відкриється опис його орнаменту з джерелами." %}</div>
+    </div>
+    <div class="vd-faq__item" style="cursor: default;">
+      <h3 class="vd-faq__q" style="cursor: default;">{% translate "Чим відрізняються вишиванки різних регіонів України?" %}</h3>
+      <div class="vd-faq__a" style="padding-top: 0;">{% translate "Кольором, технікою й мотивами. На Полтавщині вишивають білим по білому, у борщівській сорочці Тернопільщини переважає чорна вовна, а буковинську вишивку вирізняють бісер і лелітки. Навіть в одній області часто живе кілька традицій." %}</div>
+    </div>
+    <div class="vd-faq__item" style="cursor: default;">
+      <h3 class="vd-faq__q" style="cursor: default;">{% translate "Де дізнатися, що означає орнамент конкретної області?" %}</h3>
+      <div class="vd-faq__a" style="padding-top: 0;">{% blocktranslate with symbols_url=symbols_url %}На сторінці регіону: там символіка, кольори, характерні мотиви й перелік музейних і наукових джерел. Що означають окремі знаки, як-от ромб чи дерево життя, ми пояснюємо на сторінці <a href="{{ symbols_url }}">символи вишиванки</a>.{% endblocktranslate %}</div>
+    </div>
+  </div>
+</section>
 {% endblock %}

@@ -898,7 +898,8 @@ class PageSpecificMetaTests(TestCase):
             self.assertLessEqual(len(desc), 160, path)
         regions = self.client.get("/regions/")
         self.assertContains(regions, "<title>Карта вишиванок України")
-        self.assertContains(regions, "<h1>Вишиванки по регіонах України</h1>")
+        self.assertContains(regions, "<h1>Карта вишиванок України: вишиванки по регіонах</h1>")
+        self.assertContains(regions, "Скільки регіонів на карті вишиванок України?")
         self.assertContains(regions, 'id="vd-map-title">Карта вишиванок України</h2>')
         self.assertContains(regions, "<p>Карта вишиванок України нижче")
 
