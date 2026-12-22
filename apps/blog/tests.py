@@ -730,3 +730,24 @@ class RelatedPostsTests(TestCase):
         with self.assertNumQueries(2):
             posts = _related_posts(self.post)
             [p.category.name for p in posts]
+
+
+class RussianLowercaseTests(TestCase):
+    """Назви, пов'язані з росією, пишемо з малої літери."""
+
+    PATTERN = re.compile(r"\b(Москв|Москов|Росі|Петербур|Moscow|Russia|St Petersburg)\w*")
+
+    def test_content_and_translations_use_lowercase(self):
+        from pathlib import Path
+
+        files = [Path("blog_posts.json"), Path("region_content.json")]
+        files += [
+            p
+            for d in ("templates", "locale")
+            for p in Path(d).rglob("*")
+            if p.suffix in (".html", ".po")
+        ]
+        for path in files:
+            with self.subTest(path=str(path)):
+                found = self.PATTERN.findall(path.read_text(encoding="utf-8"))
+                self.assertEqual(found, [])
