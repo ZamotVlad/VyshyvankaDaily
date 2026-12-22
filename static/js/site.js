@@ -79,6 +79,26 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // «Створити»: на пристроях з мишею список відкривається наведенням
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll(".vd-make-dd").forEach(function (dd) {
+      var timer;
+      dd.addEventListener("mouseenter", function () {
+        clearTimeout(timer);
+        dd.open = true;
+      });
+      dd.addEventListener("mouseleave", function () {
+        timer = setTimeout(function () {
+          dd.open = false;
+        }, 200);
+      });
+      // клік мишею не закриває те, що відкрило наведення; клавіатура працює як звичайно
+      dd.querySelector("summary").addEventListener("click", function (e) {
+        if (e.detail > 0) e.preventDefault();
+      });
+    });
+  }
+
   // Випадні меню: закриваються кліком поза ними або Escape
   document.querySelectorAll(".vd-lang-dd").forEach(function (dd) {
     document.addEventListener("click", function (e) {
