@@ -6739,17 +6739,6 @@ msgstr "Vyshyvanka ornament patterns by region"
 msgid "Де взяти простий орнамент вишиванки для початківців?"
 msgstr "Where can I find a simple vyshyvanka ornament for beginners?"
 
-msgid ""
-"Найпростіше почати з манжета: це вузька смуга орнаменту з кількох кольорів, "
-"яку легко повторити. Обери «Орнамент регіону», частину «Манжет» і подивись у"
-" підсумку, скільки хрестиків і кольорів у схемі; менше кольорів - легше "
-"вишивати."
-msgstr ""
-"The cuff is the easiest place to start: a narrow ornament band in a few "
-"colours that is easy to repeat. Choose «Regional ornament», then «Cuff», and"
-" check the summary for the number of stitches and colours; fewer colours are"
-" easier to stitch."
-
 msgid "Ігри про вишиванку онлайн: безкоштовно, без реєстрації"
 msgstr "Vyshyvanka games online: free Ukrainian embroidery games"
 
@@ -9108,6 +9097,30 @@ msgstr "The sign of your birthday"
 
 msgid "Чи є справжній код імені у вишиванці?"
 msgstr "Is there a real name code in the vyshyvanka?"
+
+msgid "Узори для вишиванки"
+msgstr "Embroidery patterns"
+
+msgid "Готові узори"
+msgstr "Ready-made patterns"
+
+msgid "30 легких орнаментів: ромби, квіти, пташки"
+msgstr "30 easy motifs: rhombuses, flowers, birds"
+
+msgid "Взяти готовий узор зі схемою"
+msgstr "Get a ready pattern with a chart"
+
+#, python-format
+msgid ""
+"Простий орнамент є серед готових <a href=\"%(uzory_url)s\">узорів для "
+"вишиванки</a>: ромб, хрестик-квітка чи кривулька мають до 66 хрестиків і "
+"два-три кольори. Обери узор, натисни «Відкрити як схему», і він з'явиться "
+"тут із нитками DMC та розміром на канві."
+msgstr ""
+"Take one of the ready-made <a href=\"%(uzory_url)s\">Ukrainian embroidery "
+"patterns</a>: the rhombus, the cross flower and the kryvulka zigzag have up "
+"to 66 stitches and two or three colours. Choose a pattern, press “Open as a "
+"chart”, and it will appear here with DMC threads and its size on canvas."
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

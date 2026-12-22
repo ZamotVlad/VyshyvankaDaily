@@ -98,6 +98,29 @@ class RegionSchemeSitemap(Sitemap):
         return reverse("schemes:region", args=[obj.slug])
 
 
+class UzorySitemap(ImageSitemapMixin, Sitemap):
+    """Бібліотека узорів разом із картинками."""
+
+    i18n = True
+    alternates = True
+    x_default = True
+    changefreq = "monthly"
+    priority = 0.7
+
+    def items(self):
+        return ["schemes:uzory"]
+
+    def location(self, item):
+        return reverse(item)
+
+    def image_urls(self, item):
+        from django.templatetags.static import static
+
+        from apps.schemes.uzory import SPECS, image_path
+
+        return [static(image_path(slug)) for slug in SPECS]
+
+
 class GameSitemap(Sitemap):
     """Ігри, крім «Нитки» (вона в StaticViewSitemap)."""
 
@@ -162,5 +185,6 @@ SITEMAPS = {
     "static": StaticViewSitemap,
     "authors": AuthorSitemap,
     "schemes": RegionSchemeSitemap,
+    "uzory": UzorySitemap,
     "games": GameSitemap,
 }

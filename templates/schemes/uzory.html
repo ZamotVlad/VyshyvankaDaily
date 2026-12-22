@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'schemes/uzory/og.jpg' %}">
+{% inline_css "schemes/uzory.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_uzory %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<header class="vd-page-head">
+  <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+  <h1>{{ t.h1 }}</h1>
+  <p class="vd-page-head__lede">{{ t.lede }}</p>
+</header>
+
+<div class="uz" id="uz">
+<div class="uz-bar">
+  <div class="uz-chips" role="group" aria-label="{{ t.filter_label }}">{% for key, label in t.filters %}<button type="button" data-filter="{{ key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ label }}</button>{% endfor %}</div>
+  <div class="uz-pal" role="group" aria-label="{{ t.colors }}"><span>{{ t.colors }}</span>{% for key, label in t.palettes %}<button type="button" class="uz-sw uz-sw--{{ key }}" data-pal="{{ key }}" aria-label="{{ label }}" title="{{ label }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><i></i><i></i><i></i></button>{% endfor %}</div>
+</div>
+
+<ul class="uz-grid">
+{% for c in cards %}<li class="uz-c" id="{{ c.slug }}" data-group="{{ c.group }}" data-level="{{ c.level }}">
+  <a class="uz-a" href="{{ c.image }}" data-open="{{ c.slug }}"><img src="{{ c.image }}" width="600" height="600" alt="{{ c.alt }}"{% if forloop.counter > 4 %} loading="lazy"{% endif %}></a>
+  <div class="uz-b">
+    <h2>{{ c.name }}</h2>
+    <p>{{ c.w }} × {{ c.h }}, {{ c.level_name }}</p>
+    {% if c.meaning %}<a class="uz-m" href="{{ c.meaning_url }}">{{ c.meaning }}</a>{% endif %}
+    <div class="uz-act"><button type="button" class="vd-btn vd-btn--primary" data-open="{{ c.slug }}" aria-label="{{ t.open_aria }}: {{ c.name }}">{{ t.btn_open }}</button><button type="button" class="vd-btn vd-btn--ghost" data-png="{{ c.slug }}" aria-label="{{ t.png_aria }}: {{ c.name }}">{{ t.btn_png }}</button></div>
+  </div>
+</li>
+{% endfor %}</ul>
+</div>
+
+<div class="vd-doc uz-doc">
+  <section>
+    <h2>{{ t.easy_h }}</h2>
+    <p>{{ t.easy_p }}</p>
+    <p>{{ t.easy_p2 }}</p>
+  </section>
+  <section>
+    <h2>{{ t.place_h }}</h2>
+    <p>{{ t.place_p }}</p>
+    <div class="uz-tab"><table><thead><tr>{% for h in t.place_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for place, items in place_rows %}<tr><th scope="row">{{ place }}</th><td>{% for c in items %}<a href="#{{ c.slug }}">{{ c.name }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.draw_h }}</h2>
+    <p>{{ t.draw_p }}</p>
+    <ol>{% for s in t.draw_steps %}<li>{{ s }}</li>{% endfor %}</ol>
+  </section>
+  <section>
+    <h2>{{ t.kinds_h }}</h2>
+    <p>{{ t.kinds_p }}</p>
+    <p>{{ t.kinds_p2 }} <a href="{% url 'patterns:symbols' %}">{{ t.kinds_link }}</a>.</p>
+  </section>
+  <section>
+    <h2>{{ t.table_h }}</h2>
+    <p>{{ t.table_p }}</p>
+    <div class="uz-tab uz-tab--all"><table><thead><tr>{% for h in t.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for c in cards %}<tr><th scope="row"><a href="#{{ c.slug }}">{{ c.name }}</a></th><td>{{ c.w }} × {{ c.h }}</td><td>{{ c.stitches }}</td><td>{{ c.colors }}</td><td>{{ c.cm_w|floatformat:1 }} × {{ c.cm_h|floatformat:1 }}</td><td>{{ c.level_name }}</td><td>{{ c.place_name }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a }}</p>
+    {% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.more_h }}</h2>
+    <ul>{% for url, label in more %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>
+  </section>
+  {% include "includes/support_note.html" with text=t.support %}
+</div>
+
+<dialog class="uz-d" id="uz-d" aria-labelledby="uz-name">
+  <button type="button" class="uz-x" id="uz-x" aria-label="{{ t.close }}">✕</button>
+  <div class="uz-d__in">
+    <div class="uz-dl"><canvas id="uz-cv" role="img"></canvas></div>
+    <div class="uz-dr">
+      <h2 id="uz-name"></h2>
+      <p class="uz-meta" id="uz-meta"></p>
+      <a class="uz-m" id="uz-sym" hidden></a>
+      <div class="uz-f"><span>{{ t.view }}</span><div class="uz-chips" role="group" aria-label="{{ t.view }}">{% for key, label in t.views %}<button type="button" data-view="{{ key }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div></div>
+      <div class="uz-f"><span>{{ t.look }}</span><div class="uz-chips" role="group" aria-label="{{ t.look }}">{% for key, label in t.looks %}<button type="button" data-look="{{ key }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div></div>
+      <div class="uz-f"><span>{{ t.colors }}</span><div class="uz-pal" role="group" aria-label="{{ t.colors }}">{% for key, label in t.palettes %}<button type="button" class="uz-sw uz-sw--{{ key }}" data-pal="{{ key }}" aria-label="{{ label }}" title="{{ label }}" aria-pressed="false"><i></i><i></i><i></i></button>{% endfor %}</div></div>
+      <div class="uz-f"><span>{{ t.size }}</span><p id="uz-size"></p></div>
+      <div class="uz-f"><span>{{ t.threads }}</span><ul class="uz-th" id="uz-th"></ul></div>
+      <label class="uz-check"><input type="checkbox" id="uz-nobg"> {{ t.nobg }}</label>
+      <div class="uz-act"><button type="button" class="vd-btn vd-btn--primary" id="uz-scheme">{{ t.scheme }}</button><button type="button" class="vd-btn vd-btn--ghost" id="uz-png">{{ t.download }}</button></div>
+      <p class="uz-msg" id="uz-msg" aria-live="polite"></p>
+    </div>
+  </div>
+</dialog>
+{{ init|json_script:"uz-init" }}
+<script src="{% static 'schemes/uzory.js' %}" defer></script>
+{% endblock %}

@@ -9,6 +9,7 @@ from apps.patterns.models import Region
 
 from .seo import PHRASES, parts_summary, seo_texts
 from .services import last_date_for_region, parts_for_date
+from .uzory import PALETTES, cards, data, thread_map
 
 
 def _regions():
@@ -118,3 +119,39 @@ def region_data_view(request, slug):
     response = JsonResponse(_payload(day, region))
     response["Cache-Control"] = "public, max-age=3600"
     return response
+
+
+def uzory_view(request):
+    lang = "en" if get_language() == "en" else "uk"
+    text = data()[lang]
+    items = cards(lang)
+    by_slug = {c["slug"]: c for c in items}
+    context = {
+        "t": text,
+        "cards": items,
+        "easy": [c for c in items if c["level"] == "easy"],
+        "place_rows": [(place, [by_slug[s] for s in slugs]) for place, slugs in text["place_rows"]],
+        "more": [(reverse(name), label) for name, label in text["more"]],
+        "init": {
+            "schemes": reverse("schemes:tool"),
+            "palettes": PALETTES,
+            "threads": thread_map(),
+            "patterns": {
+                c["slug"]: {
+                    "name": c["name"],
+                    "grid": c["grid"],
+                    "level": c["level_name"],
+                    "place": c["place_name"],
+                    "meaning": c["meaning"],
+                    "url": c["meaning_url"],
+                }
+                for c in items
+            },
+            "t": {k: text[k] for k in ("crosses", "cm", "st", "aida", "no_store")},
+        },
+        "breadcrumbs": [
+            {"label": text["schemes"], "url": reverse("schemes:tool")},
+            {"label": text["crumb"]},
+        ],
+    }
+    return render(request, "schemes/uzory.html", context)

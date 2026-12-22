@@ -124,3 +124,58 @@ class SchemeSeoTests(TestCase):
     def test_tool_links_regions_with_query_anchors(self):
         html = self.client.get("/schemes/").content.decode()
         self.assertIn(">Схема полтавської вишиванки</a>", html)
+
+
+class UzoryTests(TestCase):
+    """Бібліотека узорів /schemes/uzory/."""
+
+    def test_grids_images_and_texts_are_complete(self):
+        from .uzory import PALETTES, SPECS, SYMBOL_UZOR, data, image_path, patterns
+
+        self.assertEqual(len(patterns()), 30)
+        self.assertEqual(len({tuple(p["grid"]) for p in patterns().values()}), 30)
+        for slug, p in patterns().items():
+            self.assertEqual({len(r) for r in p["grid"]}, {p["w"]}, slug)
+            self.assertLessEqual(max(int(k) for r in p["grid"] for k in r if k != "."), 6)
+            self.assertTrue((settings.BASE_DIR / "static" / image_path(slug)).exists(), slug)
+        self.assertTrue(all(len(v) == 7 for v in PALETTES.values()))
+        self.assertLessEqual(set(SYMBOL_UZOR.values()), set(SPECS))
+        uk, en = data()["uk"], data()["en"]
+        self.assertEqual(set(uk), set(en))
+        for t in (uk, en):
+            self.assertEqual(set(t["names"]), set(SPECS))
+            self.assertLessEqual(len(t["title"]), 60)
+            self.assertNotRegex(json.dumps(t, ensure_ascii=False), "[—–]")
+        self.assertLessEqual(len(uk["description"]), 140)
+        self.assertLessEqual(len(en["description"]), 155)
+
+    def test_numbers_in_text_match_patterns(self):
+        from .uzory import cm, patterns
+
+        p = patterns()
+        easy = [p[s] for s in ("khrestyk-kvitka", "prostyi-romb", "kryvulka")]
+        self.assertEqual(min(x["stitches"] for x in easy), 25)
+        self.assertEqual(max(x["stitches"] for x in easy), 66)
+        self.assertLessEqual({x["colors"] for x in easy}, {2, 3})
+        self.assertEqual((cm(21), cm(21, 16)), (3.8, 3.3))
+
+    def test_page_both_languages(self):
+        for prefix, key in (("", "Узори для вишиванки"), ("/en", "Ukrainian embroidery patterns")):
+            html = self.client.get(f"{prefix}/schemes/uzory/").content.decode()
+            self.assertEqual(html.count("<h1"), 1)
+            self.assertIn(key, html)
+            self.assertEqual(html.count('class="uz-c"'), 30)
+            self.assertIn('"@type": "CollectionPage"', html)
+            self.assertNotIn("FAQPage", html)
+            for path in re.findall(r'class="uz-m" href="([^"#]+)#([^"]+)"', html):
+                self.assertIn(f'id="{path[1]}"', self.client.get(path[0]).content.decode())
+            for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
+                self.assertRegex(tag, r'type="application/(ld\+)?json"')
+
+    def test_linked_from_symbols_schemes_and_sitemap(self):
+        self.assertContains(self.client.get("/symbols/"), "/schemes/uzory/#prostyi-romb")
+        self.assertContains(self.client.get("/en/schemes/"), "/en/schemes/uzory/")
+        xml = self.client.get("/sitemap.xml").content.decode()
+        self.assertIn("/en/schemes/uzory/</loc>", xml)
+        self.assertIn("schemes/uzory/ruzha", xml)
+        self.assertContains(self.client.get("/llms.txt"), "/schemes/uzory/")

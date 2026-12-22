@@ -1,0 +1,522 @@
+{
+ "uk": {
+  "title": "Узори для вишиванки: 30 легких і простих орнаментів",
+  "description": "Узори й візерунки для вишиванки: 30 легких орнаментів хрестиком. Зміни кольори, завантаж PNG або схему по клітинках безкоштовно.",
+  "eyebrow": "Готові орнаменти",
+  "crumb": "Узори для вишиванки",
+  "schemes": "Схеми для вишивки",
+  "h1": "Узори для вишиванки, легкі й прості орнаменти зі схемами",
+  "lede": "30 візерунків для вишиванки хрестиком: ромби, зірки, калина, ружа, пташки й вузькі смуги. Обери узор, зміни кольори й завантаж PNG або відкрий схему з нитками DMC. Безкоштовно і без реєстрації.",
+  "filter_label": "Які узори показати",
+  "filters": [
+   [
+    "all",
+    "Усі"
+   ],
+   [
+    "easy",
+    "Легкі"
+   ],
+   [
+    "geo",
+    "Геометричні"
+   ],
+   [
+    "plant",
+    "Рослинні"
+   ],
+   [
+    "bird",
+    "Птахи"
+   ],
+   [
+    "band",
+    "Смуги"
+   ]
+  ],
+  "colors": "Кольори",
+  "palettes": [
+   [
+    "red",
+    "Червоний із чорним"
+   ],
+   [
+    "redblue",
+    "Червоний із синім"
+   ],
+   [
+    "blue",
+    "Синій"
+   ],
+   [
+    "white",
+    "Білим по білому"
+   ]
+  ],
+  "alt": "Узор для вишиванки «{name}», схема хрестиком {w} на {h}",
+  "crosses": "хрестиків",
+  "levels": {
+   "easy": "легкий",
+   "medium": "середній",
+   "hard": "складний"
+  },
+  "places": {
+   "narrow": "комір, манжети",
+   "wide": "рукав",
+   "column": "пазуха, рукав",
+   "towel": "рушник, серветка"
+  },
+  "meanings": {
+   "romb": "Що означає ромб",
+   "khrest": "Що означає хрест",
+   "zirka": "Що означає зірка",
+   "sontse": "Що означає сонце",
+   "kryvulka": "Що таке кривулька",
+   "kalyna": "Що означає калина",
+   "vynohrad": "Звідки виноград у вишивці",
+   "sosonka": "Сосонка й дубове листя",
+   "ruzha": "Що означає ружа",
+   "vazon": "Що означає вазон",
+   "derevo": "Що означає дерево життя",
+   "ptakh": "Що означають птахи"
+  },
+  "btn_open": "Відкрити",
+  "btn_png": "PNG",
+  "open_aria": "Відкрити узор",
+  "png_aria": "Завантажити PNG",
+  "view": "Вигляд",
+  "views": [
+   [
+    "motif",
+    "Узор"
+   ],
+   [
+    "band",
+    "Смуга"
+   ],
+   [
+    "fill",
+    "Фон"
+   ]
+  ],
+  "look": "Малюнок",
+  "looks": [
+   [
+    "x",
+    "Хрестиком"
+   ],
+   [
+    "cells",
+    "По клітинках"
+   ]
+  ],
+  "nobg": "PNG без фону",
+  "size": "Розмір на канві",
+  "threads": "Нитки DMC",
+  "scheme": "Відкрити як схему",
+  "download": "Завантажити PNG",
+  "close": "Закрити",
+  "cm": "см",
+  "st": "хр.",
+  "aida": "Аїда",
+  "no_store": "Браузер не дав передати узор у схеми. Завантаж PNG.",
+  "support": "Узори безкоштовні, а сайт тримається на донатах.",
+  "easy_h": "Який орнамент вишиванки легкий для початку",
+  "easy_p": "Найлегше почати з хрестика-квітки, простого ромба або кривульки: у них від 25 до 66 хрестиків і два-три кольори. Простий орнамент вишиванки легко порахувати на канві, а помилку видно одразу.",
+  "easy_p2": "Рівень кожного узора пораховано за кількістю хрестиків: легкий має до 150, середній від 151 до 350, складний понад 350.",
+  "place_h": "Де на вишиванці розмістити узор",
+  "place_p": "Вузькі узори лягають на комір і манжети, широкі на рукав, а високі мотиви краще виглядають на рушнику.",
+  "place_head": [
+   "Місце",
+   "Які узори підійдуть"
+  ],
+  "place_rows": [
+   [
+    "Комір і манжети",
+    [
+     "kryvulka",
+     "zubchyky",
+     "lantsiuzhok-z-rombiv"
+    ]
+   ],
+   [
+    "Пазуха",
+    [
+     "vosmykutna-zirka",
+     "romb-iz-khrestykom",
+     "mak"
+    ]
+   ],
+   [
+    "Рукав",
+    [
+     "ruzha",
+     "romb-iz-rizhkamy",
+     "kalyna"
+    ]
+   ],
+   [
+    "Рушник або серветка",
+    [
+     "derevo-zhyttia",
+     "vazon",
+     "ptashky-bilia-kvitky"
+    ]
+   ]
+  ],
+  "draw_h": "Як намалювати орнамент вишиванки по клітинках",
+  "draw_p": "Відкрий узор, обери «По клітинках» і перемалюй його в зошит: одна клітинка на екрані дорівнює одній клітинці на папері.",
+  "draw_steps": [
+   "Порахуй ширину й висоту узора. Їх підписано під кожною карткою.",
+   "Познач середину аркуша й почни з центрального рядка. Жирна лінія стоїть через кожні 10 клітинок.",
+   "Зафарбовуй рядок за рядком. Симетричний візерунок можна намалювати до половини, а другу віддзеркалити.",
+   "Повтори узор у рядок, щоб вийшла смуга для коміра, рукава чи рамки."
+  ],
+  "kinds_h": "Геометричні та рослинні орнаменти вишиванки",
+  "kinds_p": "Геометричний орнамент складається з ромбів, хрестів, зірок і зигзагів, рослинний - із квітів, листя, калини, винограду й дерева життя.",
+  "kinds_p2": "Кривулька - найдавніша форма узору на Закарпатті, а назву «сосонка» записав серед подільських назв орнаментів Юхим Сіцинський. Ружа належить до брокарівської вишивки. Тлумачення кожного знака з джерелами зібрано на сторінці",
+  "kinds_link": "символи на вишиванці",
+  "table_h": "Усі узори з розмірами на канві",
+  "table_p": "Розмір пораховано для Аїди 14. Це 14 хрестиків на дюйм, тобто приблизно 5,5 на сантиметр.",
+  "table_head": [
+   "Узор",
+   "Хрестиків у ширину й висоту",
+   "Усього хрестиків",
+   "Кольорів",
+   "На Аїді 14, см",
+   "Рівень",
+   "Куди"
+  ],
+  "faq_h": "Питання про узори для вишиванки",
+  "faq": [
+   [
+    "Чи можна завантажити узор вишиванки в PNG без фону?",
+    "Так. Відкрий узор, постав позначку «PNG без фону» і натисни «Завантажити PNG». Таку картинку зручно класти на листівку, презентацію чи плакат. У вигляді «Фон» узор повторюється по всій картинці."
+   ],
+   [
+    "Як дізнатися розмір узора на тканині?",
+    "Поділи кількість хрестиків на число канви й помнож на 2,54. Узор завширшки 21 хрестик на Аїді 14 матиме 3,8 см, а на Аїді 16 - 3,3 см. У вікні узора обидва розміри вже пораховано."
+   ],
+   [
+    "Чи підходять ці узори для бісеру?",
+    "Так, одна клітинка схеми дорівнює одній бісерині. Якщо бісерина не квадратна, малюнок трохи витягнеться, тому спершу виший невеликий зразок."
+   ],
+   [
+    "Чи це старовинні орнаменти?",
+    "Ні, ці узори намалював VyshyvankaDaily за народними мотивами. Вони не повторюють конкретну музейну сорочку. Орнаменти за областями дивись на сторінках регіонів, там описано місцеві мотиви й подано джерела."
+   ],
+   [
+    "Чи можна використовувати узори безкоштовно?",
+    "Так, для себе, у подарунок і на уроках. Продавати самі схеми не можна, а про інше комерційне використання напиши нам."
+   ]
+  ],
+  "more_h": "Більше схем і орнаментів",
+  "more": [
+   [
+    "schemes:tool",
+    "Схема з фото або власного малюнка"
+   ],
+   [
+    "patterns:region_list",
+    "Орнаменти вишиванок за регіонами"
+   ],
+   [
+    "name",
+    "Ім'я у вишиванці"
+   ]
+  ],
+  "updated": "Узори намальовано й перевірено VyshyvankaDaily",
+  "names": {
+   "prostyi-romb": "Простий ромб",
+   "khrestyk-kvitka": "Хрестик-квітка",
+   "chotyrypeliustkova-kvitka": "Квітка з листочками",
+   "mak": "Мак",
+   "soniashnyk": "Соняшник",
+   "kryvulka": "Кривулька",
+   "zubchyky": "Зубчики",
+   "lantsiuzhok-z-rombiv": "Ланцюжок із ромбів",
+   "baraniachi-rizhky": "Баранячі ріжки",
+   "romb-i-kvitka": "Ромб і квітка",
+   "khvylia-z-lystiam": "Хвиля з листям",
+   "vosmykutna-zirka": "Восьмикутна зірка",
+   "romb-iz-khrestykom": "Ромб із хрестиком",
+   "romb-iz-rizhkamy": "Ромб із ріжками",
+   "rozeta-z-lystiam": "Розета з листям",
+   "sontse": "Сонце",
+   "khrest": "Хрест",
+   "kalyna": "Калина",
+   "kolosok": "Колосок",
+   "dubovyi-lystok": "Дубовий листок",
+   "vynohrad": "Виноград",
+   "sosonka": "Сосонка",
+   "ruzha": "Ружа",
+   "hilka-ruzhi": "Гілка ружі",
+   "vazon": "Вазон",
+   "derevo-zhyttia": "Дерево життя",
+   "ptashka": "Пташка",
+   "pivnyk": "Півник",
+   "kalyna-z-ptashkamy": "Калина між пташками",
+   "ptashky-bilia-kvitky": "Пташки біля квітки"
+  }
+ },
+ "en": {
+  "title": "Ukrainian Embroidery Patterns: 30 Free Cross-Stitch Charts",
+  "description": "30 free Ukrainian embroidery patterns for cross stitch: rhombuses, stars, kalyna, roses and birds. Change colours, download PNG or open a DMC chart.",
+  "eyebrow": "Ready-made ornaments",
+  "crumb": "Ukrainian embroidery patterns",
+  "schemes": "Cross-stitch patterns",
+  "h1": "Free Ukrainian embroidery patterns for cross stitch",
+  "lede": "30 easy vyshyvanka patterns: rhombuses, stars, kalyna, roses, birds and narrow borders. Pick one, change the colours, then download a PNG or open the chart with DMC threads. Free, no sign-up.",
+  "filter_label": "Which patterns to show",
+  "filters": [
+   [
+    "all",
+    "All"
+   ],
+   [
+    "easy",
+    "Easy"
+   ],
+   [
+    "geo",
+    "Geometric"
+   ],
+   [
+    "plant",
+    "Floral"
+   ],
+   [
+    "bird",
+    "Birds"
+   ],
+   [
+    "band",
+    "Borders"
+   ]
+  ],
+  "colors": "Colours",
+  "palettes": [
+   [
+    "red",
+    "Red and black"
+   ],
+   [
+    "redblue",
+    "Red and blue"
+   ],
+   [
+    "blue",
+    "Blue"
+   ],
+   [
+    "white",
+    "White on white"
+   ]
+  ],
+  "alt": "Ukrainian embroidery pattern: {name}, cross-stitch chart {w} by {h}",
+  "crosses": "stitches",
+  "levels": {
+   "easy": "easy",
+   "medium": "medium",
+   "hard": "advanced"
+  },
+  "places": {
+   "narrow": "collar, cuffs",
+   "wide": "sleeve",
+   "column": "chest panel, sleeve",
+   "towel": "towel, napkin"
+  },
+  "meanings": {
+   "romb": "What the rhombus means",
+   "khrest": "What the cross means",
+   "zirka": "What the star means",
+   "sontse": "What the sun means",
+   "kryvulka": "What a kryvulka is",
+   "kalyna": "What kalyna means",
+   "vynohrad": "Grapes in embroidery",
+   "sosonka": "Sosonka and oak leaves",
+   "ruzha": "What the rose means",
+   "vazon": "What the flowerpot means",
+   "derevo": "What the tree of life means",
+   "ptakh": "What birds mean"
+  },
+  "btn_open": "Open",
+  "btn_png": "PNG",
+  "open_aria": "Open pattern",
+  "png_aria": "Download PNG",
+  "view": "View",
+  "views": [
+   [
+    "motif",
+    "Motif"
+   ],
+   [
+    "band",
+    "Border"
+   ],
+   [
+    "fill",
+    "Background"
+   ]
+  ],
+  "look": "Drawing",
+  "looks": [
+   [
+    "x",
+    "Stitches"
+   ],
+   [
+    "cells",
+    "Grid"
+   ]
+  ],
+  "nobg": "PNG without background",
+  "size": "Size on canvas",
+  "threads": "DMC threads",
+  "scheme": "Open as a chart",
+  "download": "Download PNG",
+  "close": "Close",
+  "cm": "cm",
+  "st": "st.",
+  "aida": "Aida",
+  "no_store": "The browser did not let us pass the pattern on. Download the PNG instead.",
+  "support": "The patterns are free, and the site runs on donations.",
+  "easy_h": "Which Ukrainian pattern is easiest to start with",
+  "easy_p": "Start with the cross flower, the simple rhombus or the kryvulka zigzag: they have 25 to 66 stitches and two or three colours. A small motif is easy to count on canvas, and a mistake shows at once.",
+  "easy_p2": "The level of each pattern depends on its stitch count: easy is up to 150 stitches, medium is 151 to 350, advanced is over 350.",
+  "place_h": "Where to place a pattern on a vyshyvanka",
+  "place_p": "Narrow patterns suit the collar and cuffs, wide ones suit the sleeve, and tall motifs look best on a towel.",
+  "place_head": [
+   "Place",
+   "Patterns that fit"
+  ],
+  "place_rows": [
+   [
+    "Collar and cuffs",
+    [
+     "kryvulka",
+     "zubchyky",
+     "lantsiuzhok-z-rombiv"
+    ]
+   ],
+   [
+    "Chest panel",
+    [
+     "vosmykutna-zirka",
+     "romb-iz-khrestykom",
+     "mak"
+    ]
+   ],
+   [
+    "Sleeve",
+    [
+     "ruzha",
+     "romb-iz-rizhkamy",
+     "kalyna"
+    ]
+   ],
+   [
+    "Towel or napkin",
+    [
+     "derevo-zhyttia",
+     "vazon",
+     "ptashky-bilia-kvitky"
+    ]
+   ]
+  ],
+  "draw_h": "How to draw a Ukrainian pattern on graph paper",
+  "draw_p": "Open a pattern, choose “Grid” and copy it: one square on the screen is one square on paper.",
+  "draw_steps": [
+   "Check the width and height under the pattern card.",
+   "Mark the middle of the sheet and start with the central row. A bold line marks every 10 squares.",
+   "Colour row by row. Draw half of a symmetrical motif, then mirror it.",
+   "Repeat the motif in a row to get a border for a collar, a sleeve or a frame."
+  ],
+  "kinds_h": "Geometric and floral Ukrainian embroidery patterns",
+  "kinds_p": "Geometric patterns are built from rhombuses, crosses, stars and zigzags. Floral ones use flowers, leaves, kalyna berries, grapes and the tree of life.",
+  "kinds_p2": "The kryvulka zigzag is the oldest form of pattern in Zakarpattia, and Yukhym Sitsynskyi recorded the name “sosonka” among the pattern names of Podillia. The ruzha rose belongs to Brocard embroidery. Every sign is explained with sources in our guide to",
+  "kinds_link": "Ukrainian embroidery symbols",
+  "table_h": "All patterns with sizes on canvas",
+  "table_p": "Sizes are for 14-count Aida: 14 stitches per inch, about 5.5 per centimetre.",
+  "table_head": [
+   "Pattern",
+   "Width and height, stitches",
+   "Total stitches",
+   "Colours",
+   "On Aida 14, cm",
+   "Level",
+   "Best for"
+  ],
+  "faq_h": "Questions about Ukrainian embroidery patterns",
+  "faq": [
+   [
+    "Can I download a vyshyvanka pattern as a PNG without a background?",
+    "Yes. Open a pattern, tick “PNG without background” and press “Download PNG”. The image is handy for a card, a presentation or a poster. In the “Background” view the pattern repeats across the whole picture."
+   ],
+   [
+    "How do I work out the size of a pattern on fabric?",
+    "Divide the number of stitches by the canvas count and multiply by 2.54. A pattern 21 stitches wide is 3.8 cm on 14-count Aida and 3.3 cm on 16-count. The pattern window shows both sizes."
+   ],
+   [
+    "Can I use these patterns for beadwork?",
+    "Yes, one square of the chart is one bead. If your beads are not square, the picture stretches a little, so make a small sample first."
+   ],
+   [
+    "Are these antique patterns?",
+    "No. VyshyvankaDaily drew them after folk motifs, and they do not copy a particular museum shirt. For local motifs with sources, see the pages of the 27 regions of Ukraine."
+   ],
+   [
+    "Are the patterns free to use?",
+    "Yes, for yourself, as a gift and in class. You may not sell the charts themselves. For any other commercial use, write to us."
+   ]
+  ],
+  "more_h": "More charts and ornaments",
+  "more": [
+   [
+    "schemes:tool",
+    "Turn a photo or drawing into a chart"
+   ],
+   [
+    "patterns:region_list",
+    "Vyshyvanka patterns by region"
+   ],
+   [
+    "name",
+    "Your name in Ukrainian embroidery"
+   ]
+  ],
+  "updated": "Patterns drawn and checked by VyshyvankaDaily",
+  "names": {
+   "prostyi-romb": "Simple rhombus",
+   "khrestyk-kvitka": "Cross flower",
+   "chotyrypeliustkova-kvitka": "Little flower with leaves",
+   "mak": "Poppy",
+   "soniashnyk": "Sunflower",
+   "kryvulka": "Kryvulka zigzag",
+   "zubchyky": "Teeth border",
+   "lantsiuzhok-z-rombiv": "Rhombus chain",
+   "baraniachi-rizhky": "Ram's horns border",
+   "romb-i-kvitka": "Rhombus and flower border",
+   "khvylia-z-lystiam": "Leafy wave border",
+   "vosmykutna-zirka": "Eight-pointed star",
+   "romb-iz-khrestykom": "Rhombus with a cross",
+   "romb-iz-rizhkamy": "Rhombus with horns",
+   "rozeta-z-lystiam": "Leafy rosette",
+   "sontse": "Sun",
+   "khrest": "Cross",
+   "kalyna": "Kalyna (guelder rose)",
+   "kolosok": "Ear of wheat",
+   "dubovyi-lystok": "Oak leaf",
+   "vynohrad": "Grapes",
+   "sosonka": "Sosonka tree",
+   "ruzha": "Ruzha rose",
+   "hilka-ruzhi": "Rose branch",
+   "vazon": "Flowerpot",
+   "derevo-zhyttia": "Tree of life",
+   "ptashka": "Bird",
+   "pivnyk": "Rooster",
+   "kalyna-z-ptashkamy": "Kalyna between two birds",
+   "ptashky-bilia-kvitky": "Birds by a flower"
+  }
+ }
+}

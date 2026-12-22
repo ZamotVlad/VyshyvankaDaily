@@ -80,6 +80,13 @@ def _article_url(article):
     return post.get_absolute_url() if post else None
 
 
+def _uzor_url(key):
+    from apps.schemes.uzory import SYMBOL_UZOR
+
+    slug = SYMBOL_UZOR.get(key)
+    return f"{reverse('schemes:uzory')}#{slug}" if slug else None
+
+
 def build_page(lang):
     content = data()["en" if lang == "en" else "uk"]
     by_slug = {r.slug: r for r in Region.objects.verified()}
@@ -96,6 +103,7 @@ def build_page(lang):
                     "hero_art": _art(sym["key"], sym["name"], prefix="h"),
                     "region_links": _regions(sym["regions"], by_slug),
                     "article_url": _article_url(sym.get("article")),
+                    "uzor_url": _uzor_url(sym["key"]),
                 }
             )
         groups.append({**group, "symbols": symbols})

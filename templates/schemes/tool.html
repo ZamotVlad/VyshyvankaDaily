@@ -35,6 +35,7 @@
           <button type="button" class="sch-tile" data-src="region"><i aria-hidden="true">◇</i><b>{% translate "Орнамент регіону" %}</b><span>{% translate "вишивка 27 регіонів України" %}</span></button>
           <button type="button" class="sch-tile" data-src="photo"><i aria-hidden="true">▣</i><b>{% translate "Своє фото" %}</b><span>{% translate "малюнок, логотип чи фото" %}</span></button>
           <button type="button" class="sch-tile" data-src="blank"><i aria-hidden="true">✚</i><b>{% translate "Чисте полотно" %}</b><span>{% translate "намалюй свій орнамент" %}</span></button>
+          <a class="sch-tile sch-tile--link" href="{% url 'schemes:uzory' %}"><i aria-hidden="true">✽</i><b>{% translate "Готові узори" %}</b><span>{% translate "30 легких орнаментів: ромби, квіти, пташки" %}</span></a>
         </div>
         <p class="sch-field" data-for="import" hidden>{% translate "Відкрито твій орнамент" %}: <b id="sch-import"></b></p>
         <label class="sch-field" data-for="region" hidden>{% translate "Регіон" %}
@@ -166,7 +167,7 @@
     <h3>{% translate "Чи є схеми орнаментів регіонів України?" %}</h3>
     <p>{% translate "Так, у розділі «Орнамент регіону» є схеми для всіх 27 регіонів. Їх зібрано з вишиванок, які малює наш генератор у кольорах палітри кожного регіону: можна взяти пазуху, уставку рукава чи манжет і повторити візерунок до чотирьох разів." %}</p>
     <h3>{% translate "Де взяти простий орнамент вишиванки для початківців?" %}</h3>
-    <p>{% translate "Найпростіше почати з манжета: це вузька смуга орнаменту з кількох кольорів, яку легко повторити. Обери «Орнамент регіону», частину «Манжет» і подивись у підсумку, скільки хрестиків і кольорів у схемі; менше кольорів - легше вишивати." %}</p>
+    <p>{% url 'schemes:uzory' as uzory_url %}{% blocktranslate %}Простий орнамент є серед готових <a href="{{ uzory_url }}">узорів для вишиванки</a>: ромб, хрестик-квітка чи кривулька мають до 66 хрестиків і два-три кольори. Обери узор, натисни «Відкрити як схему», і він з'явиться тут із нитками DMC та розміром на канві.{% endblocktranslate %}</p>
     <h3>{% translate "Чи безкоштовні схеми і чи потрібна реєстрація?" %}</h3>
     <p>{% translate "Так, схеми безкоштовні, а PDF і PNG завантажуються без реєстрації. Фото не передається на сервер, а позначки «вишито» зберігаються лише в цьому браузері." %}</p>
     <h3>{% translate "Як роздрукувати схему вишивки?" %}</h3>

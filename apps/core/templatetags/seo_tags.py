@@ -424,6 +424,48 @@ def jsonld_scheme_tool(context):
 
 
 @register.simple_tag(takes_context=True)
+def jsonld_uzory(context):
+    """Бібліотека узорів: ItemList із картинок з автором і ліцензією."""
+    request = context["request"]
+    org = {"@type": "Organization", "name": SITE_NAME, "url": _home(request)}
+    terms = request.build_absolute_uri(reverse("pages:terms"))
+    text = context["t"]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": text["h1"],
+        "description": text["description"],
+        "url": request.build_absolute_uri(request.path),
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "isAccessibleForFree": True,
+        "publisher": org,
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(context["cards"]),
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": i,
+                    "item": {
+                        "@type": "ImageObject",
+                        "name": c["name"],
+                        "caption": c["alt"],
+                        "contentUrl": request.build_absolute_uri(c["image"]),
+                        "creator": org,
+                        "creditText": SITE_NAME,
+                        "copyrightNotice": SITE_NAME,
+                        "license": terms,
+                        "acquireLicensePage": terms,
+                    },
+                }
+                for i, c in enumerate(context["cards"], 1)
+            ],
+        },
+    }
+    return _script(data)
+
+
+@register.simple_tag(takes_context=True)
 def jsonld_birthday(context):
     """Знак дня народження: WebApplication."""
     request = context["request"]

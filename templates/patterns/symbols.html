@@ -41,6 +41,7 @@
           <div class="vd-sym__body">
             <h3>{{ s.name }}</h3>
             {% for p in s.text %}<p>{{ p }}</p>{% endfor %}
+            {% if s.uzor_url %}<p class="vd-sym__more"><a href="{{ s.uzor_url }}">{% translate "Взяти готовий узор зі схемою" %} →</a></p>{% endif %}
             {% if s.article_url %}<p class="vd-sym__more"><a href="{{ s.article_url }}">{{ s.article.text }} →</a></p>{% endif %}
             {% if s.region_links %}
               <p class="vd-sym__where"><span>{{ page.regions_label }}:</span>{% for r in s.region_links %} <a href="{{ r.url }}">{{ r.name }}</a>{% if not forloop.last %},{% endif %}{% endfor %}</p>
