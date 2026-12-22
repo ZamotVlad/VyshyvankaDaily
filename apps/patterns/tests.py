@@ -1,3 +1,4 @@
+import json
 import re
 from datetime import date, timedelta
 from io import StringIO
@@ -1344,6 +1345,29 @@ class PatternRetentionTests(TestCase):
         self.assertEqual(response["Location"], "/regions/")
 
 
+class RegionHeadingTests(TestCase):
+    def test_every_region_h1_has_search_phrase(self):
+        from django.conf import settings
+
+        from apps.patterns.services.headings import HEADINGS
+
+        path = settings.BASE_DIR / "region_content.json"
+        content = json.loads(path.read_text(encoding="utf-8"))
+        titles = {r["slug"]: r["seo_title"] for r in content}
+        self.assertEqual(set(HEADINGS), set(titles))
+        for slug, (uk, _en) in HEADINGS.items():
+            with self.subTest(slug=slug):
+                self.assertIn("вишиванк", uk.lower())
+                self.assertNotEqual(uk, titles[slug])
+
+    def test_region_page_uses_heading(self):
+        self.assertTrue(Region.objects.filter(slug="lvivska-oblast").exists())
+        uk = self.client.get("/regions/lvivska-oblast/").content.decode()
+        self.assertIn("<h1>Орнамент вишиванки Львівської області</h1>", uk)
+        en = self.client.get("/en/regions/lvivska-oblast/").content.decode()
+        self.assertIn("<h1>Lviv vyshyvanka patterns and embroidery</h1>", en)
+
+
 class SymbolsPageTests(TestCase):
     def test_symbols_page_ua_and_en(self):
         html = self.client.get("/symbols/").content.decode()
@@ -1357,9 +1381,19 @@ class SymbolsPageTests(TestCase):
         self.assertIn("<h1>Ukrainian embroidery symbols", en)
         self.assertIn('"@id": "http://testserver/symbols/#symbol-romb"', html)
         self.assertIn('id="symbol-romb"', html)
-        self.assertIn('"dateModified": "2026-11-04"', html)
-        self.assertIn('<time datetime="2026-11-04">', html)
+        self.assertIn('"dateModified": "2026-12-22"', html)
+        self.assertIn('<time datetime="2026-12-22">', html)
         self.assertIn('href="/en/regions/vinnytska-oblast/"', en)
+
+    def test_symbols_colors_section(self):
+        for url, title in (
+            ("/symbols/", "Що означають кольори вишиванки"),
+            ("/en/symbols/", "What the colours of a vyshyvanka mean"),
+        ):
+            html = self.client.get(url).content.decode()
+            self.assertIn(f'<h2 id="colors">{title}</h2>', html)
+            self.assertIn('href="#colors"', html)
+        self.assertContains(self.client.get("/llms-full.txt"), "Що означають кольори вишиванки")
 
     def test_symbols_in_nav_sitemap_and_llms(self):
         self.assertContains(self.client.get("/"), 'href="/symbols/"')

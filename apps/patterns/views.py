@@ -29,6 +29,7 @@ from apps.patterns.services.generation import (
     NoFallbackAvailable,
     generate_daily_pattern,
 )
+from apps.patterns.services.headings import region_heading
 from apps.patterns.services.pattern_builder import build_svg_for_date
 from apps.patterns.services.region_map import build_region_map
 from apps.patterns.services.rotation import get_region_for_date
@@ -266,6 +267,7 @@ def region_detail_view(request, slug):
 
     context = {
         "region": region,
+        "heading": region_heading(region, lang),
         "body": body,
         "toc": toc,
         "region_posts": region_posts,

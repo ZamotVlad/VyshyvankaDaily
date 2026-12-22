@@ -229,7 +229,7 @@ def jsonld_region(context, region):
     data = {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": region.seo_title or region.name,
+        "headline": context.get("heading") or region.seo_title or region.name,
         "url": url,
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "inLanguage": context.get("LANGUAGE_CODE", "uk"),

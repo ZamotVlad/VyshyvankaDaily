@@ -51,6 +51,16 @@
     </div>
   {% endfor %}
 
+  <h2 id="colors">{{ page.colors_title }}</h2>
+  {% for p in page.colors %}<p>{{ p }}</p>{% endfor %}
+  <div class="vd-sym-table">
+    <table>
+      <thead><tr>{% for h in page.colors_table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for row in page.colors_rows %}<tr><th scope="row">{{ row.0 }}</th><td>{{ row.1 }}</td><td>{{ row.2 }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  {% for p in page.colors_after %}<p>{{ p }}</p>{% endfor %}
+
   <h2 id="ornek">{{ page.ornek_title }}</h2>
   <div class="vd-sym vd-sym--wide">
     <div class="vd-sym__tile">{{ page.ornek_art }}</div>

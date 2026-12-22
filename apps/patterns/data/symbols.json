@@ -1,6 +1,6 @@
 {
  "date_published": "2026-10-12",
- "date_modified": "2026-11-04",
+ "date_modified": "2026-12-22",
  "art": {
   "romb": {
    "motif": "Ромб із засіяним полем"
@@ -78,8 +78,8 @@
  },
  "uk": {
   "title": "Символи на вишиванці: що означають орнаменти української вишивки",
-  "seo_title": "Символи на вишиванці: значення орнаментів",
-  "seo_description": "Символи на вишиванці та їх значення: ромб, хрест, восьмикутна зірка, дерево життя, ружа, калина, птахи й орьнек - за музеями та дослідниками.",
+  "seo_title": "Символи на вишиванці та їх значення: орнаменти й кольори",
+  "seo_description": "Символи на вишиванці та їх значення: ромб, хрест, зірка, дерево життя, птахи, червоний і чорний колір - за музеями й дослідниками.",
   "eyebrow": "Довідник",
   "lead": "Символи на вишиванці - це геометричні, рослинні й зооморфні мотиви: ромб, хрест, зірка, дерево життя, вазон, ружа, калина, птахи. Їхні значення - тлумачення музеїв, дослідників і самих майстринь, і в різних регіонах той самий знак пояснюють по-різному. Тут пояснено, що означають орнаменти на вишиванці: головні символи української вишивки, значення яких ми можемо підтвердити джерелами, і регіони, де вони трапляються.",
   "short_title": "Коротко",
@@ -87,6 +87,7 @@
    "Ромб, хрест і зірку найчастіше пояснюють через сонце, землю й захист. За Вінницьким обласним художнім музеєм, ромб - союз Сонця й Землі та родючість, хрест - гармонія й оберіг, зірка - оберіг від зла й хвороб.",
    "Дерево життя - спільний для всієї України символ, але кожен регіон зображує його по-своєму: з вазона на Слобожанщині, як «Дерево Роду» на Одещині, як Світове дерево на Херсонщині.",
    "Той самий знак може мати різні пояснення: двоголового орла на Чернігівщині, Одещині й Кіровоградщині тлумачать трьома різними способами.",
+   "Єдиного «коду кольорів» немає: червоний дослідниця Тетяна Куцир називає давнім захисним кольором, а чорний найчастіше вказує на край і доступні барвники, а не на жалобу.",
    "У кримськотатарському орьнеку квітка позначає людину: за описом ЮНЕСКО, мигдаль - незаміжню дівчину, тюльпан - юнака, троянда - заміжню жінку.",
    "Багато значень відомі лише з переказу, тому біля кожного тлумачення ми вказуємо, хто так пояснює."
   ],
@@ -448,6 +449,14 @@
     "Орнаменти на вишиванці складаються з символів трьох груп: геометричних (ромб, хрест, зірка), рослинних (дерево життя, вазон, ружа, калина) і зооморфних (птахи, тварини). Більшість тлумачень пов'язує їх із сонцем, землею, родючістю, родом і захистом. Точне значення знака залежить від регіону й від того, хто його пояснює: музей, дослідник чи майстриня."
    ],
    [
+    "Що символізує вишиванка для українців?",
+    "Вишиванка символізує належність до України й свого краю. Ще за часів Івана Франка, пояснює директор Дому Франка Богдан Тихолоз, вона ставала знаком національної ідентичності. У 1970-1980-х роках, за істориком Олександром Алфьоровим, вишита сорочка була атрибутом дисидентів. Окремі символи на ній тлумачать по-різному, залежно від регіону."
+   ],
+   [
+    "Що означає червоний колір у вишиванці?",
+    "Червоний - давній колір вишивки, який вважали захисним, оберегом, каже Тетяна Куцир з Інституту народознавства НАН України. Це не загальне правило: на Миколаївщині, за словами етнографа, червоний і чорний не несли окремого символічного навантаження, а вибір кольору залежав від місцевої традиції й барвників."
+   ],
+   [
     "Що означає ромб на вишиванці?",
     "За поясненням Вінницького обласного художнього музею, ромб означає союз Сонця й Землі та родючість. Дослідниця Олександра Голосна тлумачить хрести й ромби у вишивці Сумщини як символи небесних світил і вогню. Ромб - один із найпоширеніших знаків: на Одещині його середину майже завжди заповнюють хрестиком, ромбиком чи квадратом."
    ],
@@ -482,16 +491,60 @@
    "Миколаївський обласний центр народної творчості. Українська вишиванка: виготовлення вишиванок по регіонах (південний регіон).",
    "Орьнек - кримськотатарський орнамент і знання про нього. Репрезентативний список нематеріальної культурної спадщини людства ЮНЕСКО, 2021.",
    "Акчуріна-Муфтієва Н. М., Заатов І. А. Кримськотатарське декоративно-ужиткове мистецтво // Енциклопедія Сучасної України. 2014.",
-   "Інтерв'ю з майстринями й музейниками на Суспільному (2020-2024)."
+   "Інтерв'ю з майстринями й музейниками на Суспільному (2020-2024).",
+   "Куцир Т., Інститут народознавства НАН України: кольори й орнаменти. ZAXID.NET, 17.05.2023.",
+   "Косміна О., інтерв'ю Укрінформу: чорна вишивка й міф про жалобу.",
+   "Пономар Л. Ареалогічні інтерпретації традиційного вбрання Якова Прилипка // Матеріали до української етнології, 2024, вип. 23 (26).",
+   "Тихолоз Б. (Радіо Свобода) і Алфьоров О. (Телеграф, 2024): вишиванка як знак ідентичності."
   ],
   "error_line": "Якщо ви побачили помилку - <a href=\"/contacts/\">напишіть нам</a>.",
   "regions_label": "Де трапляється",
-  "nav_label": "Символи"
+  "nav_label": "Символи",
+  "colors_title": "Що означають кольори вишиванки",
+  "colors": [
+   "Кольори вишиванки найчастіше показують край і барвники, які там були, а символічні значення - це тлумачення окремих музеїв і дослідників. За дослідженням Людмили Пономар на основі атласу Якова Прилипка, Правобережжя вишивало переважно червоним, а Лівобережжя - білим, і межа йшла по Дніпру."
+  ],
+  "colors_table_head": [
+   "Колір",
+   "Як пояснюють",
+   "Хто так пояснює"
+  ],
+  "colors_rows": [
+   [
+    "Червоний",
+    "давній колір, який вважали захисним, оберегом",
+    "Тетяна Куцир, Інститут народознавства НАН України"
+   ],
+   [
+    "Чорний",
+    "місцева традиція і барвники; на Поділлі узор на темному тлі - родючість землі; жалоба - переказ без документів",
+    "Оксана Косміна, етнологиня; вінницькі музейники"
+   ],
+   [
+    "Білий",
+    "найдавніший колір вишивки; на Полтавщині узор видно за рельєфом і тінню",
+    "Тетяна Куцир; дослідники полтавської вишивки"
+   ],
+   [
+    "Жовтий і коричневий",
+    "степи й поля Запоріжжя",
+    "Запорізький обласний краєзнавчий музей"
+   ],
+   [
+    "Синій і зелений",
+    "прикмета місцевості: такими нитками вишивали в Зінькові на Хмельниччині",
+    "Валентина Когут, краєзнавиця"
+   ]
+  ],
+  "colors_after": [
+   "Чорні нитки на старих сорочках спершу могли бути темно-синіми. Тетяна Куцир пояснювала ZAXID.NET, що їх фарбували дубовою корою, а вона давала темно-синій колір, який згодом вимивався.",
+   "У мережі часто пишуть, що синій означає воду й небо, а зелений - весну й життя. Назви музею чи дослідника біля цих пояснень ми не знайшли, тому до таблиці їх не внесли. А на Миколаївщині, як наголошує етнограф, червоний і чорний узагалі не несли окремого символічного навантаження."
+  ]
  },
  "en": {
   "title": "Ukrainian embroidery symbols: what the patterns on a vyshyvanka mean",
-  "seo_title": "Ukrainian Embroidery Symbols and Their Meanings",
-  "seo_description": "What Ukrainian embroidery symbols mean: rhombus, cross, star, tree of life, rose, guelder rose, birds and ornek, per museums and researchers.",
+  "seo_title": "Ukrainian Embroidery Symbols and Colours: Meanings",
+  "seo_description": "What Ukrainian embroidery symbols and colours mean: rhombus, star, tree of life, rose, birds, red, black and white, per museums and researchers.",
   "eyebrow": "Guide",
   "lead": "Ukrainian embroidery symbols are geometric, plant and animal motifs: the rhombus, cross, star, tree of life, flowerpot, rose, guelder rose and birds. Their meanings are interpretations by museums, researchers and embroiderers themselves, and the same sign is explained differently from region to region. This page explains what the patterns on a vyshyvanka mean: the main symbols whose meanings we can back with sources, and the regions where they appear.",
   "short_title": "In short",
@@ -499,6 +552,7 @@
    "The rhombus, cross and star are most often explained through the sun, the earth and protection. According to the Vinnytsia Regional Art Museum, the rhombus stands for the union of Sun and Earth and fertility, the cross for harmony and protection, the star for protection from evil and illness.",
    "The tree of life is shared by all of Ukraine, but every region draws it its own way. It grows from a flowerpot in Slobozhanshchyna, as the Tree of Kin in the Odesa region, as the World Tree in the Kherson region.",
    "The same sign can carry different meanings: the double-headed eagle is explained in three different ways in the Chernihiv, Odesa and Kirovohrad regions.",
+   "There is no single \"colour code\": researcher Tetiana Kutsyr calls red an old protective colour, while black most often points to a region and its dyes rather than to mourning.",
    "In Crimean Tatar ornek a flower stands for a person: according to UNESCO, the almond is an unmarried girl, the tulip a young man, the rose a married woman.",
    "Many meanings survive only in oral tradition, so for every interpretation we say who gives it."
   ],
@@ -860,6 +914,14 @@
     "The patterns on a vyshyvanka are built from three groups of symbols: geometric (rhombus, cross, star), plant (tree of life, flowerpot, rose, guelder rose) and zoomorphic (birds, animals). Most interpretations link them to the sun, the earth, fertility, family and protection. The exact meaning of a sign depends on the region and on who explains it: a museum, a researcher or an embroiderer."
    ],
    [
+    "What does the vyshyvanka symbolise for Ukrainians?",
+    "The vyshyvanka stands for belonging to Ukraine and to one's own region. Already in Ivan Franko's time it was becoming a sign of national identity, explains Bohdan Tykholoz, director of the Franko House. In the 1970s and 1980s, according to the historian Oleksandr Alforov, an embroidered shirt was an attribute of dissidents. Individual symbols on it are read differently from region to region."
+   ],
+   [
+    "What does red mean on a vyshyvanka?",
+    "Red is an old embroidery colour that was considered protective, a charm, says Tetiana Kutsyr of the Institute of Ethnology in Lviv. This is not a universal rule: in the Mykolaiv region, according to an ethnographer, red and black carried no separate symbolic meaning, and the choice of colour depended on local tradition and dyes."
+   ],
+   [
     "What does the rhombus mean on a vyshyvanka?",
     "According to the Vinnytsia Regional Art Museum, the rhombus stands for the union of Sun and Earth and for fertility. Researcher Oleksandra Holosna reads crosses and rhombuses in Sumy region embroidery as symbols of the heavenly bodies and fire. The rhombus is one of the most common signs: in the Odesa region its centre is almost always filled with a cross, a smaller rhombus or a square."
    ],
@@ -897,7 +959,51 @@
    "Миколаївський обласний центр народної творчості. Українська вишиванка: виготовлення вишиванок по регіонах (південний регіон).",
    "Орьнек - кримськотатарський орнамент і знання про нього. Репрезентативний список нематеріальної культурної спадщини людства ЮНЕСКО, 2021.",
    "Акчуріна-Муфтієва Н. М., Заатов І. А. Кримськотатарське декоративно-ужиткове мистецтво // Енциклопедія Сучасної України. 2014.",
-   "Інтерв'ю з майстринями й музейниками на Суспільному (2020-2024)."
+   "Інтерв'ю з майстринями й музейниками на Суспільному (2020-2024).",
+   "Куцир Т., Інститут народознавства НАН України: кольори й орнаменти. ZAXID.NET, 17.05.2023.",
+   "Косміна О., інтерв'ю Укрінформу: чорна вишивка й міф про жалобу.",
+   "Пономар Л. Ареалогічні інтерпретації традиційного вбрання Якова Прилипка // Матеріали до української етнології, 2024, вип. 23 (26).",
+   "Тихолоз Б. (Радіо Свобода) і Алфьоров О. (Телеграф, 2024): вишиванка як знак ідентичності."
+  ],
+  "colors_title": "What the colours of a vyshyvanka mean",
+  "colors": [
+   "The colours of a vyshyvanka most often show the region and the dyes available there, while symbolic meanings are interpretations by particular museums and researchers. According to Liudmyla Ponomar's study based on Yakiv Prylypko's atlas, the Right Bank embroidered mostly in red and the Left Bank in white, with the border along the Dnipro."
+  ],
+  "colors_table_head": [
+   "Colour",
+   "How it is explained",
+   "Who explains it"
+  ],
+  "colors_rows": [
+   [
+    "Red",
+    "an old colour that was considered protective, a charm",
+    "Tetiana Kutsyr, Institute of Ethnology, National Academy of Sciences of Ukraine"
+   ],
+   [
+    "Black",
+    "local tradition and dyes; in Podillia a pattern on a dark ground stands for fertile soil; mourning is a legend without documents",
+    "Oksana Kosmina, ethnologist; Vinnytsia museum staff"
+   ],
+   [
+    "White",
+    "the oldest embroidery colour; in the Poltava region the pattern shows through relief and shadow",
+    "Tetiana Kutsyr; researchers of Poltava embroidery"
+   ],
+   [
+    "Yellow and brown",
+    "the steppes and fields of the Zaporizhzhia region",
+    "Zaporizhzhia Regional Museum of Local Lore"
+   ],
+   [
+    "Blue and green",
+    "a local mark: these threads were used in Zinkiv, Khmelnytskyi region",
+    "Valentyna Kohut, local historian"
+   ]
+  ],
+  "colors_after": [
+   "Black thread on old shirts may once have been dark blue. Tetiana Kutsyr told ZAXID.NET that it was dyed with oak bark, which gave a dark blue that later washed out.",
+   "It is often written online that blue means water and sky, and green means spring and life. We found no museum or researcher named next to these explanations, so they are not in the table. In the Mykolaiv region, as an ethnographer stresses, red and black carried no separate symbolic meaning at all."
   ]
  }
 }

@@ -112,6 +112,7 @@ def build_page(lang):
     toc = [{"id": "what", "title": content["answer_title"]}]
     toc += [{"id": g["id"], "title": g["title"]} for g in groups]
     toc += [
+        {"id": "colors", "title": content["colors_title"]},
         {"id": "ornek", "title": content["ornek_title"]},
         {"id": "names", "title": content["names_title"]},
         {"id": "new", "title": content["new_title"]},
@@ -154,6 +155,9 @@ def page_markdown(lang):
         out += ["", f"### {group['title']}", group["intro"]]
         for sym in group["symbols"]:
             out += ["", f"**{sym['name']}**", *sym["text"]]
+    out += ["", f"### {c['colors_title']}", *c["colors"]]
+    out += [f"- {a}: {b} ({who})" for a, b, who in c["colors_rows"]]
+    out += c["colors_after"]
     out += ["", f"### {c['ornek_title']}", *map(strip_tags, c["ornek"])]
     out += [f"- {a}: {b}" for a, b in c["ornek_rows"]]
     out += ["", f"### {c['names_title']}", *c["names"], "", f"### {c['new_title']}", *c["new"]]
