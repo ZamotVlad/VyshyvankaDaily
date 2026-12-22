@@ -30,4 +30,4 @@ jobs:
           python-version-file: ".python-version"
           cache: "pip"
       - run: pip install pip-audit
-      - run: pip-audit -r requirements/production.txt
+      - run: pip-audit -r requirements/production.txt --ignore-vuln CVE-2026-137940  # Pillow ImageMath, не використовуємо; прибрати після 13.1.0
