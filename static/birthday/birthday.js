@@ -75,6 +75,9 @@ sel.r.addEventListener("change",()=>setShirt(+sel.r.value));
 const link=()=>`https://${T.site}${I.path}${iso(cur.y,cur.m,cur.d)}/`;
 $("bd-copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(link());$("bd-msg").textContent=T.copied}catch(_){$("bd-msg").textContent=T.copyFail+" "+link()}});
 
+$("bd-scheme").addEventListener("click",()=>{const pal=[...new Set(cur.g.flat().filter(Boolean))];
+ try{sessionStorage.setItem("vd-scheme-import",JSON.stringify({title:dateText(cur.y,cur.m,cur.d),palette:pal,grid:cur.g.map(r=>r.map(c=>c?pal.indexOf(c):-1))}));location.href=I.schemes+"#import"}catch(_){$("bd-msg").textContent=T.noStore}});
+
 function loadImg(src){return new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src})}
 async function card(w,h){
  if(document.fonts)await document.fonts.ready;

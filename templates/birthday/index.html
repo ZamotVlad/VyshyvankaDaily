@@ -74,6 +74,7 @@
   <div class="bd-acts">
     <button class="bd-btn" type="button" id="bd-story">{% translate "Картка для сторіс" %}</button>
     <button class="bd-btn bd-btn--ghost" type="button" id="bd-square">{% translate "Квадрат для посту" %}</button>
+    <button class="bd-btn bd-btn--ghost" type="button" id="bd-scheme">{% translate "Схема для вишивання" %}</button>
     <button class="bd-btn bd-btn--ghost" type="button" id="bd-copy">{% translate "Копіювати посилання" %}</button>
   </div>
   <div class="bd-gift"><label>{% translate "Підпис на картці (лишається у твоєму браузері)" %}<input type="text" id="bd-gift" maxlength="28" placeholder="{% translate 'Наприклад: Для Олени' %}"></label></div>
@@ -129,7 +130,8 @@
     <li>{% translate "Підписати картку й надіслати в день народження." %}</li>
     <li>{% translate "Поставити в сторіс або на аватар." %}</li>
     <li>{% translate "Порівняти з друзями: у кожного свій знак, а в близнюків спільний." %}</li>
-    <li>{% translate "Вишити: кожен хрестик видно в п'яльцях, тож знак можна перенести на канву." %}</li>
+    <li>{% translate "Вишити: кнопка «Схема для вишивання» відкриє знак у схемах з нитками DMC і PDF." %}</li>
+    <li>{% url 'name' as name_url %}{% blocktranslate %}Поєднати з іменем: у <a href="{{ name_url }}">закодованому імені</a> знак дати стає в центр орнаменту.{% endblocktranslate %}</li>
   </ul>
 
   <h2>{% translate "Часті запитання" %}</h2>

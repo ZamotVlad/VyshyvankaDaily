@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{% translate "Закодоване ім'я у вишиванці онлайн: генератор і схема" %}{% endfilter %}{% endblock %}
+{% block meta_description %}{% translate "Закодуй ім'я у вишиванці онлайн: кожна літера стане мотивом хрестиком. Розшифровка, картинка й схема з нитками DMC безкоштовно, без реєстрації." %}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{% inline_css "birthday/birthday.css" %}
+{% inline_css "birthday/name.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_name %}
+{% endblock %}
+
+{% block content %}
+<div class="bd">
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<section class="nm-hero">
+  <h1>{% translate "Закодоване <span>ім'я</span> у вишиванці" %}</h1>
+  <p class="bd-lede">{% translate "Впиши ім'я, і генератор складе з нього орнамент: кожна літера має свій мотив хрестиком. Картинка й схема для вишивання безкоштовні, реєстрація не потрібна." %}</p>
+  <form class="nm-form" id="nm-form">
+    <label for="nm-name">{% blocktranslate %}Ім'я або слово, до {{ max }} літер{% endblocktranslate %}<input type="text" id="nm-name" maxlength="20" value="{% translate 'Соломія' %}" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="nm-err"></label>
+    <label for="nm-date">{% translate "Дата, необов'язково" %}<input type="date" id="nm-date" min="1900-01-01" max="2100-12-31"></label>
+    <fieldset><legend>{% translate "Форма" %}</legend><div class="nm-shape"><button type="button" data-shape="square" aria-pressed="true">{% translate "Квадрат" %}</button><button type="button" data-shape="band" aria-pressed="false">{% translate "Стрічка" %}</button></div></fieldset>
+    <fieldset><legend>{% translate "Нитки" %}</legend><div class="nm-threads" id="nm-threads"></div></fieldset>
+  </form>
+  <p class="nm-chips"><span>{% translate "Спробуй:" %}</span>{% for e in examples %}<button type="button" data-try>{{ e }}</button>{% endfor %}</p>
+  <p class="nm-err" id="nm-err" aria-live="polite"></p>
+</section>
+
+<div class="nm-stage" id="nm-stage">
+  <div class="nm-band" id="nm-band"></div>
+  <div class="bd-shirt"><img id="nm-img" src="{% static 'birthday/shirts/poltavska-oblast.webp' %}" alt="{% translate 'Вишиванка з іменем, вишитим на пазусі' %}" width="820" height="797"><svg id="nm-svg" viewBox="-2 -4 451 438" aria-hidden="true"></svg></div>
+</div>
+<div class="bd-regrow"><label for="nm-r"><span>{% translate "Регіон вишиванки" %}</span></label><select id="nm-r">{% for r in regions %}<option value="{{ r.0 }}"{% if r.0 == "poltavska-oblast" %} selected{% endif %}>{{ r.1 }}</option>{% endfor %}</select></div>
+<div class="bd-acts">
+  <button class="bd-btn" type="button" id="nm-pic">{% translate "Зробити картинку" %}</button>
+  <button class="bd-btn bd-btn--ghost" type="button" id="nm-scheme">{% translate "Схема для вишивання" %}</button>
+  <button class="bd-btn bd-btn--ghost" type="button" id="nm-copy">{% translate "Копіювати посилання" %}</button>
+</div>
+<p class="bd-msg" id="nm-msg" aria-live="polite"></p>
+<div class="bd-card nm-card" id="nm-card" hidden>
+  <div class="bd-card__img"><img id="nm-card-img" alt="{% translate 'Картка з іменем у вишиванці' %}"></div>
+  <div class="bd-card__side">
+    <div>
+      <h2 class="bd-card__title">{% translate "Картка готова" %}</h2>
+      <p class="bd-note">{% translate "Збережи її й постав у сторіс або надішли в месенджері." %}</p>
+      <div class="bd-card__acts">
+        <a class="bd-btn" id="nm-dl" href="#" download>{% translate "Завантажити" %}</a>
+        <button class="bd-btn bd-btn--ghost" type="button" id="nm-imgcopy">{% translate "Копіювати картинку" %}</button>
+      </div>
+      <p class="bd-msg bd-msg--left" id="nm-card-msg" aria-live="polite"></p>
+    </div>
+    {% translate "Сподобався орнамент? Сайт безкоштовний і тримається на донатах." as support_text %}{% include "includes/support_note.html" with text=support_text %}
+  </div>
+</div>
+<div class="bd-box nm-key"><h2 class="h5">{% translate "Розшифровка" %}</h2><ul class="nm-letters" id="nm-dec"></ul><p class="bd-note" id="nm-order"></p><p class="bd-note" id="nm-info"></p></div>
+
+<section class="bd-doc"><div class="col">
+  <h2>{% translate "Як закодувати ім'я та дату народження у вишивці" %}</h2>
+  <p>{% translate "Впиши ім'я, і генератор вишиванки замінить кожну літеру мотивом 7 × 7 хрестиків. Мотиви розходяться від середини й повторюються дзеркально, тому виходить симетричний орнамент, а не рядок знаків." %}</p>
+  <ol>
+    <li>{% translate "Впиши ім'я або слово українською чи латиницею." %}</li>
+    <li>{% translate "Додай дату народження, якщо хочеш бачити посередині її знак." %}</li>
+    <li>{% translate "Обери форму: квадрат для подарунка й аватара, стрічку для рукава, коміра чи закладки." %}</li>
+    <li>{% translate "Збережи картинку або відкрий схему: там будуть номери ниток DMC, кількість мотків і PDF для друку." %}</li>
+  </ol>
+  <h2>{% translate "Абетка: який мотив означає яку літеру" %}</h2>
+  <p>{% translate "Двох однакових мотивів немає: будь-які дві літери відрізняються щонайменше на 12 хрестиків. Тому орнамент можна прочитати назад. Латинські літери підписані під українськими." %}</p>
+  <ul class="nm-letters" id="nm-abc"></ul>
+  <h2>{% translate "Що зробити з іменем у вишивці" %}</h2>
+  <ul>
+    <li>{% translate "Вишити на сорочці, рушнику, закладці чи браслеті за схемою." %}</li>
+    <li>{% translate "Подарувати картку на день народження, хрестини чи весілля." %}</li>
+    <li>{% translate "Поставити на аватар або взяти за ескіз татуювання." %}</li>
+    <li>{% translate "Загадати слово на уроці: клас розшифровує орнамент за абеткою." %}</li>
+  </ul>
+  <h2>{% translate "Чому вишиванку називають кодом нації" %}</h2>
+  <p>{% url 'patterns:symbols' as symbols_url %}{% blocktranslate %}«Вишиванка - код нації» - образний вислів: узор справді розповідав, звідки людина. Етнолог Василь Коцан пише, що на Закарпатті за орнаментом сорочки визначали район, село чи навіть куточок села. Значення окремих знаків зібрано на сторінці <a href="{{ symbols_url }}">символів на вишиванці</a>.{% endblocktranslate %}</p>
+  <p>{% translate "Абетки, якою записували б імена, музейні й наукові джерела, з якими ми працюємо, не описують. Нашу придумав VyshyvankaDaily: вона складена з ромбів, хрестів і розеток, які трапляються в народній вишивці. Це сучасна гра з орнаментом, а не давній шифр." %}</p>
+  <h2>{% translate "Часті запитання" %}</h2>
+  <h3>{% translate "Що таке бродівське письмо і текстова вишивка?" %}</h3>
+  <p>{% translate "Бродівське письмо, або текстова вишивка, - система дослідника Володимира Підгірняка, у якій кожній літері відповідає знак орнаменту. Загальновизнаного наукового підтвердження як давнє письмо вона не має: це авторське прочитання традиційних узорів. Наша абетка інша, тому тексти двох систем між собою не збігаються." %}</p>
+  <h3>{% translate "Чи можна вишити своє ім'я за цією схемою?" %}</h3>
+  <p>{% translate "Так. Кнопка «Схема для вишивання» відкриває орнамент у нашому інструменті схем. Там можна замінити нитки, порахувати канву й завантажити PDF. Це безкоштовно." %}</p>
+  <h3>{% translate "Чи буде в тезок однаковий орнамент?" %}</h3>
+  <p>{% url 'birthday:index' as bday_url %}{% blocktranslate %}Якщо ім'я й нитки ті самі - так. Щоб зробити орнамент своїм, додай дату: у кожного дня є свій <a href="{{ bday_url }}">знак дня народження</a>, і він стане в центр.{% endblocktranslate %}</p>
+  <h3>{% translate "Чи зберігаєте ви моє ім'я?" %}</h3>
+  <p>{% translate "Ні. Орнамент малює твій браузер, і на сервер ім'я не надсилається. Якщо скопіювати посилання, ім'я буде в його кінці після знака #, і побачать його лише ті, кому ти це посилання надішлеш." %}</p>
+</div></section>
+</div>
+{{ abc|json_script:"nm-abc-data" }}
+{{ strings|json_script:"nm-i18n" }}
+{{ init|json_script:"nm-init" }}
+<script src="{% static 'birthday/sign.js' %}" defer></script>
+<script src="{% static 'birthday/name.js' %}" defer></script>
+{% endblock %}

@@ -6,6 +6,7 @@ from django.contrib.sitemaps.views import sitemap
 from django.urls import include, path, re_path
 from django_ratelimit.decorators import ratelimit
 
+from apps.birthday.views import name_view
 from apps.blog.feeds import BlogFeed
 from apps.core.sitemaps import SITEMAPS
 from apps.core.views import (
@@ -51,6 +52,7 @@ urlpatterns += i18n_patterns(
     path("games/", include("apps.games.urls")),
     path("schemes/", include("apps.schemes.urls")),
     path("birthday/", include("apps.birthday.urls")),
+    path("name/", name_view, name="name"),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )

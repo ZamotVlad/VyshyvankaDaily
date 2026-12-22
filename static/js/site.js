@@ -70,7 +70,16 @@ document.addEventListener("DOMContentLoaded", function () {
     update();
   }
 
-  // Меню мови: закривається кліком поза ним або Escape
+  // ім'я йде у фрагмент адреси, на сервер не надсилається
+  document.querySelectorAll("[data-name-form]").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var v = form.querySelector("input").value.trim();
+      location.href = form.action + (v ? "#" + encodeURIComponent(v) : "");
+    });
+  });
+
+  // Випадні меню: закриваються кліком поза ними або Escape
   document.querySelectorAll(".vd-lang-dd").forEach(function (dd) {
     document.addEventListener("click", function (e) {
       if (dd.open && !dd.contains(e.target)) dd.open = false;

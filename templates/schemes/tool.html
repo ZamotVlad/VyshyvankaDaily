@@ -36,6 +36,7 @@
           <button type="button" class="sch-tile" data-src="photo"><i aria-hidden="true">▣</i><b>{% translate "Своє фото" %}</b><span>{% translate "малюнок, логотип чи фото" %}</span></button>
           <button type="button" class="sch-tile" data-src="blank"><i aria-hidden="true">✚</i><b>{% translate "Чисте полотно" %}</b><span>{% translate "намалюй свій орнамент" %}</span></button>
         </div>
+        <p class="sch-field" data-for="import" hidden>{% translate "Відкрито твій орнамент" %}: <b id="sch-import"></b></p>
         <label class="sch-field" data-for="region" hidden>{% translate "Регіон" %}
           <select id="sch-region">{% for r in regions %}<option value="{{ r.slug }}"{% if r.slug == data.slug %} selected{% endif %}>{{ r.name }}</option>{% endfor %}</select>
         </label>

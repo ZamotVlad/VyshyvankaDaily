@@ -1,17 +1,32 @@
-{% load i18n birthday_tags %}
-<section class="vd-bday-promo" aria-labelledby="bday-promo-title">
-  <div class="vd-bday-promo__body">
-    <span class="vd-bday-promo__eyebrow">{% translate "Новинка" %}</span>
-    <h2 class="vd-bday-promo__title" id="bday-promo-title">{% translate "А який знак у твій день народження?" %}</h2>
-    <p class="vd-bday-promo__text">{% translate "Генератор вишиє знак, який має лише твій день, і вишиванку з ним." %}</p>
-    <form class="vd-bday-promo__form" method="get" action="{% url 'birthday:go' %}">
-      <label><span class="visually-hidden">{% translate "День" %}</span><select name="d" aria-label="{% translate 'День' %}">{% for i in "x"|rjust:31|make_list %}<option value="{{ forloop.counter }}">{{ forloop.counter }}</option>{% endfor %}</select></label>
-      <label><span class="visually-hidden">{% translate "Місяць" %}</span><select name="m" aria-label="{% translate 'Місяць' %}">
-        <option value="1">{% translate "Січень" %}</option><option value="2">{% translate "Лютий" %}</option><option value="3">{% translate "Березень" %}</option><option value="4">{% translate "Квітень" %}</option><option value="5">{% translate "Травень" %}</option><option value="6">{% translate "Червень" %}</option><option value="7">{% translate "Липень" %}</option><option value="8">{% translate "Серпень" %}</option><option value="9">{% translate "Вересень" %}</option><option value="10">{% translate "Жовтень" %}</option><option value="11">{% translate "Листопад" %}</option><option value="12">{% translate "Грудень" %}</option>
-      </select></label>
-      <label><span class="visually-hidden">{% translate "Рік" %}</span><input type="number" name="y" min="1900" max="2100" value="2000" inputmode="numeric" aria-label="{% translate 'Рік' %}"></label>
-      <button type="submit" class="vd-btn vd-btn--primary">{% translate "Вишити" %} →</button>
-    </form>
+{% load i18n static birthday_tags %}
+<section class="vd-make" aria-labelledby="make-title">
+  <h2 class="vd-section-title" id="make-title">{% translate "Створи свій орнамент" %}</h2>
+  <div class="vd-make__grid">
+    <div class="vd-bday-promo">
+      <a class="vd-make__art" href="{% url 'name' %}" tabindex="-1" aria-hidden="true"><img src="{% static 'birthday/name-preview.webp' %}" alt="" width="240" height="240" loading="lazy" decoding="async"></a>
+      <div class="vd-bday-promo__body">
+        <h3 class="vd-bday-promo__title">{% translate "Твоє ім'я у вишиванці" %}</h3>
+        <p class="vd-bday-promo__text">{% translate "Кожна літера стане мотивом хрестиком. Є розшифровка й схема, щоб вишити." %}</p>
+        <form class="vd-bday-promo__form" action="{% url 'name' %}" data-name-form>
+          <input type="text" class="vd-make__name" maxlength="20" autocomplete="off" aria-label="{% translate "Ім'я" %}" placeholder="{% translate "Ім'я" %}">
+          <button type="submit" class="vd-btn vd-btn--primary">{% translate "Закодувати" %} →</button>
+        </form>
+      </div>
+    </div>
+    <div class="vd-bday-promo">
+      <a class="vd-make__art" href="{% url 'birthday:index' %}" tabindex="-1" aria-hidden="true"><span class="vd-bday-promo__fan">{% birthday_fan %}</span></a>
+      <div class="vd-bday-promo__body">
+        <h3 class="vd-bday-promo__title">{% translate "Знак твого дня народження" %}</h3>
+        <p class="vd-bday-promo__text">{% translate "Генератор вишиє знак, який має лише твій день, і вишиванку з ним." %}</p>
+        <form class="vd-bday-promo__form" method="get" action="{% url 'birthday:go' %}">
+          <label><span class="visually-hidden">{% translate "День" %}</span><select name="d" aria-label="{% translate 'День' %}">{% for i in "x"|rjust:31|make_list %}<option value="{{ forloop.counter }}">{{ forloop.counter }}</option>{% endfor %}</select></label>
+          <label><span class="visually-hidden">{% translate "Місяць" %}</span><select name="m" aria-label="{% translate 'Місяць' %}">
+            <option value="1">{% translate "Січень" %}</option><option value="2">{% translate "Лютий" %}</option><option value="3">{% translate "Березень" %}</option><option value="4">{% translate "Квітень" %}</option><option value="5">{% translate "Травень" %}</option><option value="6">{% translate "Червень" %}</option><option value="7">{% translate "Липень" %}</option><option value="8">{% translate "Серпень" %}</option><option value="9">{% translate "Вересень" %}</option><option value="10">{% translate "Жовтень" %}</option><option value="11">{% translate "Листопад" %}</option><option value="12">{% translate "Грудень" %}</option>
+          </select></label>
+          <label><span class="visually-hidden">{% translate "Рік" %}</span><input type="number" name="y" min="1900" max="2100" value="2000" inputmode="numeric" aria-label="{% translate 'Рік' %}"></label>
+          <button type="submit" class="vd-btn vd-btn--primary">{% translate "Вишити" %} →</button>
+        </form>
+      </div>
+    </div>
   </div>
-  <a class="vd-bday-promo__fan" href="{% url 'birthday:index' %}" aria-label="{% translate 'Знак дня народження' %}">{% birthday_fan %}</a>
 </section>

@@ -17,7 +17,7 @@ from django_ratelimit.decorators import ratelimit
 
 from apps.patterns.models import Region
 
-from . import sign
+from . import names, sign
 from .models import PollCounter
 
 POLL_KEY = "accessory"
@@ -167,6 +167,7 @@ def _strings():
         "pollYes": _("Дякуємо! Якщо таких відповідей буде багато, зробимо."),
         "pollNo": _("Дякуємо за відповідь!"),
         "file": _("znak-dnia-narodzhennia"),
+        "noStore": _("Браузер не дозволив передати орнамент у схеми."),
         "site": "vyshyvankadaily.live",
     }
 
@@ -194,6 +195,7 @@ def birthday_view(request, day=None):
             "chosen": bool(chosen),
             "shirts": static("birthday/shirts/"),
             "path": f"{prefix}/birthday/",
+            "schemes": reverse("schemes:tool"),
             "lang": lang,
         },
         "index_url": request.build_absolute_uri(reverse("birthday:index")),
@@ -205,6 +207,60 @@ def birthday_view(request, day=None):
     if chosen:
         response["X-Robots-Tag"] = "noindex, follow"
     return response
+
+
+def _name_strings():
+    keys = ("noStore", "threads", "copied", "copyFail", "imgCopied", "imgCopyFail", "site")
+    common = _strings()
+    return {k: common[k] for k in keys} | {
+        "empty": _("Впиши ім'я українськими або латинськими літерами."),
+        "odd": _("Знаки, яких немає в абетці, пропущено."),
+        "letterAlt": _("Мотив літери {l}"),
+        "bandAlt": _("Орнамент хрестиком з іменем {name}"),
+        "shirtAlt": _("Вишиванка з іменем на пазусі: {region}"),
+        "info": _(
+            "Схема {w} × {h} клітинок, {n} хрестиків. На канві Aida 14 це приблизно {cw} × {ch} см."
+        ),
+        "orderSquare": _(
+            "Перша літера в центрі, далі кільцями: від середини сторони до кута. "
+            "Кожна повторена на всі сторони."
+        ),
+        "orderSign": _(
+            "У центрі знак дати. Перша літера над ним і з боків, далі кільцями: "
+            "від середини сторони до кута."
+        ),
+        "orderBand": _("Літери йдуть від середини до країв, однаково в обидва боки."),
+        "cardKicker": _("ІМ'Я У ВИШИВАНЦІ"),
+        "file": _("imia-u-vyshyvantsi"),
+    }
+
+
+def name_view(request):
+    lang = "en" if get_language() == "en" else "uk"
+    context = {
+        "regions": _regions(),
+        "max": names.MAX_LETTERS,
+        "abc": {
+            "letters": names.LETTERS,
+            "masks": names.MASKS,
+            "latin": names.LATIN,
+            "max": names.MAX_LETTERS,
+        },
+        "strings": _name_strings(),
+        "init": {
+            "shirts": static("birthday/shirts/"),
+            "path": reverse("name"),
+            "schemes": reverse("schemes:tool"),
+            "lang": lang,
+        },
+        "examples": {
+            "uk": ["Олександр", "Марія", "Андрій", "Злата", "Воля", "Мама"],
+            "en": ["Oliver", "Sofia", "James", "Freedom", "Mama"],
+        }[lang],
+        "og_image": static(f"birthday/og-name-{lang}.png"),
+        "breadcrumbs": [{"label": _("Ім'я у вишиванці")}],
+    }
+    return render(request, "birthday/name.html", context)
 
 
 def go_view(request):

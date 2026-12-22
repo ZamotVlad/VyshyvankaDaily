@@ -8803,6 +8803,310 @@ msgstr ""
 "the rhombus or the tree of life, on the <a "
 "href=\"%(symbols_url)s\">vyshyvanka symbols</a> page."
 
+msgid "Закодоване <span>ім'я</span> у вишиванці"
+msgstr "Your <span>name</span> in Ukrainian embroidery"
+
+#, python-format
+msgid "Ім'я або слово, до %(max)s літер"
+msgstr "Name or word, up to %(max)s letters"
+
+msgid "Соломія"
+msgstr "Emily"
+
+msgid "Вишиванка з іменем, вишитим на пазусі"
+msgstr "Vyshyvanka with a name embroidered on the front"
+
+msgid "Розшифровка"
+msgstr "Decoding key"
+
+msgid "Зробити картинку"
+msgstr "Make a picture"
+
+msgid "Схема для вишивання"
+msgstr "Cross-stitch pattern"
+
+msgid "Картка з іменем у вишиванці"
+msgstr "Card with a name on a vyshyvanka"
+
+msgid "Сподобався орнамент? Сайт безкоштовний і тримається на донатах."
+msgstr "Like the pattern? The site is free and runs on donations."
+
+msgid "Впиши ім'я або слово українською чи латиницею."
+msgstr "Type a name or a word in Latin or Ukrainian letters."
+
+msgid ""
+"Збережи картинку або відкрий схему: там будуть номери ниток DMC, кількість "
+"мотків і PDF для друку."
+msgstr ""
+"Save the picture or open the pattern: it gives DMC thread numbers, skein "
+"counts and a printable PDF."
+
+msgid "Абетка: який мотив означає яку літеру"
+msgstr "The alphabet: which motif stands for which letter"
+
+msgid ""
+"Двох однакових мотивів немає: будь-які дві літери відрізняються щонайменше "
+"на 12 хрестиків. Тому орнамент можна прочитати назад. Латинські літери "
+"підписані під українськими."
+msgstr ""
+"No two motifs are the same: any two letters differ by at least 12 crosses, "
+"so the pattern can be read back. Latin letters are shown under the Ukrainian"
+" ones."
+
+msgid "Чи можна вишити своє ім'я за цією схемою?"
+msgstr "Can I stitch my name from this pattern?"
+
+msgid ""
+"Так. Кнопка «Схема для вишивання» відкриває орнамент у нашому інструменті "
+"схем. Там можна замінити нитки, порахувати канву й завантажити PDF. Це "
+"безкоштовно."
+msgstr ""
+"Yes. The \"Cross-stitch pattern\" button opens the design in our pattern "
+"tool, where you can swap threads, calculate the fabric and download a PDF. "
+"It is free."
+
+msgid "Чи зберігаєте ви моє ім'я?"
+msgstr "Do you store my name?"
+
+msgid ""
+"Ні. Орнамент малює твій браузер, і на сервер ім'я не надсилається. Якщо "
+"скопіювати посилання, ім'я буде в його кінці після знака #, і побачать його "
+"лише ті, кому ти це посилання надішлеш."
+msgstr ""
+"No. Your browser draws the pattern, and the name is not sent to the server. "
+"If you copy the link, the name sits at the end of it after the # sign, so "
+"only the people you send the link to will see it."
+
+msgid "Чи буде в тезок однаковий орнамент?"
+msgstr "Will two people with the same name get the same pattern?"
+
+#, python-format
+msgid ""
+"Якщо ім'я й нитки ті самі - так. Щоб зробити орнамент своїм, додай дату: у "
+"кожного дня є свій <a href=\"%(bday_url)s\">знак дня народження</a>, і він "
+"стане в центр."
+msgstr ""
+"Yes, if the name and the threads are the same. To make the pattern your own,"
+" add a date: every day has its own <a href=\"%(bday_url)s\">birthday "
+"sign</a>, and it takes the centre."
+
+msgid "Впиши ім'я українськими або латинськими літерами."
+msgstr "Type a name in Latin or Ukrainian letters."
+
+msgid "Знаки, яких немає в абетці, пропущено."
+msgstr "Characters that are not in the alphabet were skipped."
+
+msgid "Мотив літери {l}"
+msgstr "Motif for the letter {l}"
+
+msgid "Орнамент хрестиком з іменем {name}"
+msgstr "Cross-stitch pattern with the name {name}"
+
+msgid "Вишиванка з іменем на пазусі: {region}"
+msgstr "Vyshyvanka with a name on the front: {region}"
+
+msgid ""
+"Схема {w} × {h} клітинок, {n} хрестиків. На канві Aida 14 це приблизно {cw} "
+"× {ch} см."
+msgstr ""
+"The pattern is {w} × {h} squares, {n} crosses. On Aida 14 that is about {cw}"
+" × {ch} cm."
+
+msgid "Браузер не дозволив передати орнамент у схеми."
+msgstr "The browser did not allow passing the design to the pattern tool."
+
+msgid "ІМ'Я У ВИШИВАНЦІ"
+msgstr "MY NAME IN EMBROIDERY"
+
+msgid "imia-u-vyshyvantsi"
+msgstr "name-in-embroidery"
+
+msgid "Ім'я у вишиванці"
+msgstr "Name in embroidery"
+
+msgid ""
+"Генератор орнаменту з імені: кожна літера має свій мотив хрестиком, орнамент"
+" можна розшифрувати назад і вишити за схемою."
+msgstr ""
+"A generator that turns a name into ornament: every letter has its own cross-"
+"stitch motif, and the pattern can be decoded and stitched."
+
+msgid ""
+"Вишити: кнопка «Схема для вишивання» відкриє знак у схемах з нитками DMC і "
+"PDF."
+msgstr ""
+"Stitch it: the \"Cross-stitch pattern\" button opens the sign as a pattern "
+"with DMC threads and a PDF."
+
+#, python-format
+msgid ""
+"Поєднати з іменем: у <a href=\"%(name_url)s\">закодованому імені</a> знак "
+"дати стає в центр орнаменту."
+msgstr ""
+"Combine it with a name: in <a href=\"%(name_url)s\">name embroidery</a> the "
+"date sign takes the centre of the pattern."
+
+msgid "Відкрито твій орнамент"
+msgstr "Your design is open"
+
+msgid "Закодоване ім'я у вишиванці онлайн: генератор і схема"
+msgstr "Your Name in Ukrainian Embroidery: Free Pattern Maker"
+
+msgid ""
+"Закодуй ім'я у вишиванці онлайн: кожна літера стане мотивом хрестиком. "
+"Розшифровка, картинка й схема з нитками DMC безкоштовно, без реєстрації."
+msgstr ""
+"Turn a name into a Ukrainian embroidery pattern: every letter becomes a "
+"cross-stitch motif. Free decoding key, picture and DMC chart, no sign-up."
+
+msgid ""
+"Впиши ім'я, і генератор складе з нього орнамент: кожна літера має свій мотив"
+" хрестиком. Картинка й схема для вишивання безкоштовні, реєстрація не "
+"потрібна."
+msgstr ""
+"Type a name and the generator turns it into ornament: every letter has its "
+"own cross-stitch motif. The picture and the pattern are free, with no sign-"
+"up."
+
+msgid "Дата, необов'язково"
+msgstr "Date, optional"
+
+msgid "Форма"
+msgstr "Shape"
+
+msgid "Квадрат"
+msgstr "Square"
+
+msgid "Стрічка"
+msgstr "Band"
+
+msgid "Спробуй:"
+msgstr "Try:"
+
+msgid ""
+"Перша літера в центрі, далі кільцями: від середини сторони до кута. Кожна "
+"повторена на всі сторони."
+msgstr ""
+"The first letter is in the centre, then come rings, from the middle of a "
+"side to the corner. Each letter is repeated on every side."
+
+msgid ""
+"У центрі знак дати. Перша літера над ним і з боків, далі кільцями: від "
+"середини сторони до кута."
+msgstr ""
+"The date sign is in the centre. The first letter sits above it and at its "
+"sides, then come rings, from the middle of a side to the corner."
+
+msgid "Літери йдуть від середини до країв, однаково в обидва боки."
+msgstr ""
+"The letters run from the centre to the edges, the same in both directions."
+
+msgid "Як закодувати ім'я та дату народження у вишивці"
+msgstr "How to turn a name and a birth date into embroidery"
+
+msgid ""
+"Впиши ім'я, і генератор вишиванки замінить кожну літеру мотивом 7 × 7 "
+"хрестиків. Мотиви розходяться від середини й повторюються дзеркально, тому "
+"виходить симетричний орнамент, а не рядок знаків."
+msgstr ""
+"Type a name and the generator replaces every letter with a motif of 7 × 7 "
+"crosses. The motifs spread from the centre and are mirrored, so the result "
+"is a symmetrical ornament rather than a row of signs."
+
+msgid "Додай дату народження, якщо хочеш бачити посередині її знак."
+msgstr "Add a birth date if you want its sign in the middle."
+
+msgid ""
+"Обери форму: квадрат для подарунка й аватара, стрічку для рукава, коміра чи "
+"закладки."
+msgstr ""
+"Choose the shape: a square for a gift or an avatar, a band for a sleeve, a "
+"collar or a bookmark."
+
+msgid "Що зробити з іменем у вишивці"
+msgstr "What to do with a name in embroidery"
+
+msgid "Вишити на сорочці, рушнику, закладці чи браслеті за схемою."
+msgstr ""
+"Stitch it on a shirt, a rushnyk (ritual towel), a bookmark or a bracelet "
+"from the pattern."
+
+msgid "Подарувати картку на день народження, хрестини чи весілля."
+msgstr "Give the card for a birthday, a christening or a wedding."
+
+msgid "Поставити на аватар або взяти за ескіз татуювання."
+msgstr "Use it as an avatar or a tattoo sketch."
+
+msgid "Загадати слово на уроці: клас розшифровує орнамент за абеткою."
+msgstr "Set a riddle in class: pupils decode the pattern with the alphabet."
+
+msgid "Чому вишиванку називають кодом нації"
+msgstr "Why the vyshyvanka is called the code of the nation"
+
+#, python-format
+msgid ""
+"«Вишиванка - код нації» - образний вислів: узор справді розповідав, звідки "
+"людина. Етнолог Василь Коцан пише, що на Закарпатті за орнаментом сорочки "
+"визначали район, село чи навіть куточок села. Значення окремих знаків "
+"зібрано на сторінці <a href=\"%(symbols_url)s\">символів на вишиванці</a>."
+msgstr ""
+"\"The code of the nation\" is a figure of speech: the pattern did tell where"
+" a person came from. The ethnologist Vasyl Kotsan writes that in "
+"Transcarpathia the ornament of a shirt showed the district, the village or "
+"even the corner of the village. The meanings of individual signs are on the "
+"page about <a href=\"%(symbols_url)s\">Ukrainian embroidery symbols</a>."
+
+msgid ""
+"Абетки, якою записували б імена, музейні й наукові джерела, з якими ми "
+"працюємо, не описують. Нашу придумав VyshyvankaDaily: вона складена з "
+"ромбів, хрестів і розеток, які трапляються в народній вишивці. Це сучасна "
+"гра з орнаментом, а не давній шифр."
+msgstr ""
+"The museum and academic sources we work with describe no alphabet for "
+"writing names. VyshyvankaDaily made this one up from rhombuses, crosses and "
+"rosettes found in folk embroidery. It is a modern game with ornament, not an"
+" ancient cipher."
+
+msgid "Що таке бродівське письмо і текстова вишивка?"
+msgstr "What are Brody writing and text embroidery?"
+
+msgid ""
+"Бродівське письмо, або текстова вишивка, - система дослідника Володимира "
+"Підгірняка, у якій кожній літері відповідає знак орнаменту. "
+"Загальновизнаного наукового підтвердження як давнє письмо вона не має: це "
+"авторське прочитання традиційних узорів. Наша абетка інша, тому тексти двох "
+"систем між собою не збігаються."
+msgstr ""
+"Brody writing, or text embroidery, is a system by the researcher Volodymyr "
+"Pidhirniak in which every letter has an ornamental sign. It has no generally"
+" accepted scholarly confirmation as an ancient script: it is one author's "
+"reading of traditional patterns. Our alphabet is different, so texts in the "
+"two systems do not match."
+
+msgid "Створити"
+msgstr "Create"
+
+msgid "Створи свій орнамент"
+msgstr "Create your own ornament"
+
+msgid "Твоє ім'я у вишиванці"
+msgstr "Your name in embroidery"
+
+msgid ""
+"Кожна літера стане мотивом хрестиком. Є розшифровка й схема, щоб вишити."
+msgstr ""
+"Every letter becomes a cross-stitch motif, with a decoding key and a pattern"
+" to stitch."
+
+msgid "Ім'я"
+msgstr "Name"
+
+msgid "Закодувати"
+msgstr "Encode"
+
+msgid "Знак твого дня народження"
+msgstr "The sign of your birthday"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

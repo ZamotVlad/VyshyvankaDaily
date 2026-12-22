@@ -8,7 +8,7 @@ from django.conf import settings
 from django.core.cache import cache
 from django.test import TestCase
 
-from . import sign
+from . import names, sign
 from .models import PollCounter
 from .views import _og_png
 
@@ -178,3 +178,74 @@ class AdminTests(TestCase):
     def test_support_notes_on_games_schemes_and_articles(self):
         for url in ("/games/pysanka/", "/games/nytka/", "/schemes/"):
             self.assertIn("vd-support-note", self.client.get(url).content.decode(), url)
+
+
+class NameAlphabetTests(TestCase):
+    def test_alphabet_covers_ukrainian_letters(self):
+        self.assertEqual(len(names.LETTERS), 33)
+        self.assertEqual(len(names.MASKS), 33)
+
+    def test_any_two_letters_differ_by_12_crosses(self):
+        grids = [sum(names.motif(c), []) for c in names.LETTERS]
+        least = min(
+            sum(p != q for p, q in zip(a, b, strict=True))
+            for i, a in enumerate(grids)
+            for b in grids[:i]
+        )
+        self.assertEqual(least, 12)
+
+    def test_motifs_are_symmetric(self):
+        for letter in names.LETTERS:
+            g = names.motif(letter)
+            self.assertEqual(g, g[::-1])
+            self.assertEqual(g, [r[::-1] for r in g])
+            self.assertEqual(g, [list(r) for r in zip(*g, strict=True)])
+
+    def test_alphabet_is_stable(self):
+        # golden: зміна масок змінить уже збережені орнаменти людей
+        self.assertEqual(_hash([names.LETTERS, names.MASKS]), "19a2158f7b720ba4")
+        self.assertEqual(_hash(sorted(names.LATIN.items())), "e30a2ebda26b269d")
+
+    def test_latin_letters_have_distinct_motifs(self):
+        self.assertEqual(len(names.LATIN), 26)
+        self.assertEqual(len(set(names.LATIN.values())), 26)
+        self.assertEqual(names.motif("S"), names.motif("С"))
+
+
+class NamePageTests(TestCase):
+    def test_page_in_both_languages(self):
+        uk = self.client.get("/name/")
+        self.assertContains(uk, "Закодоване <span>ім'я</span> у вишиванці")
+        self.assertContains(uk, '"@type": "WebApplication"')
+        self.assertContains(uk, "birthday/og-name-uk")
+        en = self.client.get("/en/name/")
+        self.assertContains(en, "Your <span>name</span> in Ukrainian embroidery")
+        self.assertContains(en, "birthday/og-name-en")
+        body = en.content.decode().split('id="nm-form"')[1].split("nm-abc-data")[0]
+        self.assertIsNone(re.search("[а-яіїєґ]{3,}", body.split("<footer")[0]))
+
+    def test_inputs_are_never_submitted(self):
+        # ім'я не має потрапляти на сервер, тож поля без атрибута name
+        html = self.client.get("/name/").content.decode()
+        form = html.split('id="nm-form"')[1].split("</form>")[0]
+        self.assertNotIn(" name=", form)
+
+    def test_linked_from_site(self):
+        home = self.client.get("/").content.decode()
+        self.assertIn('href="/name/"', home.split("</header>")[0])
+        for url in ("/schemes/", "/name/", "/birthday/"):
+            self.assertIn(
+                f'href="{url}"', home.split("vd-lang-dd vd-make-dd")[1].split("</details>")[0]
+            )
+        # форма на головній теж не шле ім'я на сервер
+        form = home.split("data-name-form")[1].split("</form>")[0]
+        self.assertNotIn(" name=", form)
+        self.assertContains(self.client.get("/birthday/"), 'href="/name/"')
+        self.assertContains(self.client.get("/sitemap.xml"), "/name/")
+        self.assertContains(self.client.get("/llms.txt"), "/name/")
+
+    def test_pattern_is_handed_over_to_schemes(self):
+        base = Path(settings.BASE_DIR) / "static"
+        for path in ("birthday/name.js", "birthday/birthday.js", "schemes/schemes.js"):
+            self.assertIn("vd-scheme-import", (base / path).read_text(encoding="utf-8"), path)
+        self.assertContains(self.client.get("/schemes/"), 'id="sch-import"')

@@ -34,6 +34,19 @@
   let dayData = initial, regionData = initial;
   if (src === "day" && root.dataset.preselect === "day") regionData = null;
 
+  // орнамент з інших інструментів (/name/, /birthday/) через sessionStorage
+  function readImport() {
+    try {
+      const d = JSON.parse(sessionStorage.getItem("vd-scheme-import"));
+      const ok = d && Array.isArray(d.grid) && d.grid.length > 0 && d.grid.length <= 200 && Array.isArray(d.palette) && d.palette.length <= 12 && d.palette.every((c) => /^#[0-9a-f]{6}$/i.test(c));
+      const w = ok ? d.grid[0].length : 0;
+      if (!w || w > 300 || !d.grid.every((r) => r.length === w && r.every((v) => Number.isInteger(v) && v < d.palette.length))) return null;
+      return { title: String(d.title || "").slice(0, 40), palette: d.palette, grid: d.grid };
+    } catch (e) { return null; }
+  }
+  const imported = location.hash === "#import" ? readImport() : null;
+  if (imported) src = "import";
+
   const cv = $("sch-cv"), g = cv.getContext("2d");
   const col = (k) => DMC[S.colors[k]][2];
 
@@ -144,6 +157,10 @@
   }
   function build() {
     if (src === "photo") S = pack(fromPhoto());
+    else if (src === "import") {
+      const pal = imported.palette.map(nearest);
+      S = pack(imported.grid.map((r) => r.map((v) => (v < 0 ? null : pal[v]))));
+    }
     else if (src === "blank") {
       const w = clamp(+$("sch-bw").value, 10, 200), h = clamp(+$("sch-bh").value, 10, 200);
       if (!S.blank || S.w !== w || S.h !== h) S = { w, h, grid: Array.from({ length: h }, () => Array(w).fill(null)), colors: [], blank: true };
@@ -367,7 +384,7 @@
       if (k === n) b.setAttribute("aria-current", "step"); else b.removeAttribute("aria-current");
       b.classList.toggle("is-done", k < n);
     });
-    const size = src === "photo" ? "photo" : src === "blank" ? "blank" : "motif";
+    const size = src === "photo" ? "photo" : src === "blank" ? "blank" : src === "import" ? "import" : "motif";
     $$("[data-size]").forEach((e) => (e.hidden = e.dataset.size !== size));
     swapK = null; $("sch-swap").hidden = true;
     if (n === 4 && src === "blank" && !editing) toggleEdit(true);
@@ -380,7 +397,7 @@
   }));
   function paintParts() {
     const data = src === "day" ? dayData : regionData, el = $("sch-parts");
-    if (!data) { el.innerHTML = ""; return; }
+    if (!data || src === "import") { el.innerHTML = ""; return; }
     const keys = Object.keys(data.parts);
     if (!keys.includes(part)) part = keys[0];
     el.innerHTML = keys.map((k) => `<button type="button" data-part="${k}" aria-pressed="${k === part}">${T.parts[k] || k}</button>`).join("");
@@ -573,13 +590,14 @@
   // файли
   function title() {
     if (src === "photo") return t("pdfTitle");
+    if (src === "import") return imported.title || t("pdfTitle");
     if (src === "blank") return t("pdfTitle");
     const d = src === "day" ? dayData : regionData;
     return `${d.region} · ${T.parts[part] || ""}`;
   }
   function slugName() {
     const d = src === "day" ? dayData : regionData;
-    return "vyshyvankadaily-schema" + (d && src !== "photo" && src !== "blank" ? "-" + d.slug + "-" + part : "");
+    return "vyshyvankadaily-schema" + (d && src !== "photo" && src !== "blank" && src !== "import" ? "-" + d.slug + "-" + part : "");
   }
   function save(blob, name) {
     const a = document.createElement("a");
@@ -755,8 +773,9 @@
     makePal($("sch-pal"), swapTo);
     makePal($("sch-pen"), (i) => (cur = i));
     paintReps();
+    if (imported) $("sch-import").textContent = imported.title;
     setSrc(src);
-    go(1);
+    go(imported ? 2 : 1);
   });
   window.addEventListener("resize", () => later(() => { fit(); draw(); }));
 })();

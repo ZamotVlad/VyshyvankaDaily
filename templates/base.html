@@ -56,7 +56,16 @@
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><span class="vd-sep" aria-hidden="true">◇</span></li>
-        <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми" %}</a></li>
+        <li>
+          <details class="vd-lang-dd vd-make-dd">
+            <summary>{% translate "Створити" %}<span class="vd-lang-dd__arrow" aria-hidden="true">▾</span></summary>
+            <div class="vd-lang-dd__menu">
+              <a href="{% url 'schemes:tool' %}">{% translate "Схема для вишивки" %}</a>
+              <a href="{% url 'name' %}">{% translate "Ім'я у вишиванці" %}</a>
+              <a href="{% url 'birthday:index' %}">{% translate "Знак дня народження" %}</a>
+            </div>
+          </details>
+        </li>
       </ul>
     </nav>
 
@@ -99,6 +108,7 @@
         <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми" %}</a></li>
         <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
         <li><a href="{% url 'birthday:index' %}">{% translate "Знак дня народження" %}</a></li>
+        <li><a href="{% url 'name' %}">{% translate "Ім'я у вишиванці" %}</a></li>
         <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
         <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
       </ul>
@@ -154,6 +164,7 @@
         <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми для вишивки" %}</a></li>
         <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
         <li><a href="{% url 'birthday:index' %}">{% translate "Знак дня народження" %}</a></li>
+        <li><a href="{% url 'name' %}">{% translate "Ім'я у вишиванці" %}</a></li>
         <li><a href="{% url 'pages:support' %}">{% translate "Підтримати" %}</a></li>
         <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
         <li><a href="{% url 'blog:propose' %}">{% translate "Співпраця" %}</a></li>

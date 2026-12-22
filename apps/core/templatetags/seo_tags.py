@@ -444,3 +444,26 @@ def jsonld_birthday(context):
         "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
     }
     return _script(data)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_name(context):
+    """Ім'я у вишиванці: WebApplication."""
+    request = context["request"]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": _("Ім'я у вишиванці"),
+        "url": request.build_absolute_uri(request.path),
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "description": _(
+            "Генератор орнаменту з імені: кожна літера має свій мотив хрестиком, "
+            "орнамент можна розшифрувати назад і вишити за схемою."
+        ),
+        "isAccessibleForFree": True,
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+    }
+    return _script(data)

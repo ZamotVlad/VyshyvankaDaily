@@ -2866,24 +2866,57 @@ main:focus {
 }
 
 /* Знак дня народження: блок на головній */
+.vd-make {
+  margin: 36px 0 40px;
+}
+.vd-make__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.vd-make__art {
+  display: grid;
+  place-items: center;
+  height: 150px;
+}
+.vd-make__art img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+.vd-bday-promo__form .vd-make__name {
+  flex: 1 1 130px;
+  width: auto;
+  max-width: 220px;
+}
+.vd-make-dd summary {
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.vd-make-dd .vd-lang-dd__menu {
+  min-width: 250px;
+}
+.vd-header .vd-make-dd .vd-lang-dd__menu a {
+  padding: 11px 12px;
+  border-radius: 4px;
+}
+.vd-make-dd .vd-lang-dd__menu a::after {
+  content: none;
+}
+@media (max-width: 860px) {
+  .vd-make__grid {
+    grid-template-columns: 1fr;
+  }
+}
 .vd-bday-promo {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 20px;
-  align-items: center;
-  margin: 36px 0 40px;
+  gap: 16px;
+  align-content: start;
   padding: 22px 22px 22px 24px;
   border: 1px solid var(--vd-border);
   border-radius: 14px;
   background: linear-gradient(135deg, #2a211b, var(--vd-bg));
-}
-.vd-bday-promo__eyebrow {
-  font-family: var(--vd-font-display);
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--vd-red-text);
 }
 .vd-bday-promo__title {
   font-family: var(--vd-font-display);
@@ -2952,15 +2985,6 @@ main:focus {
 }
 .vd-bday-promo__fan:hover .vd-bday-promo__hoop:nth-child(2) {
   transform: translateY(-14px) rotate(6deg);
-}
-@media (max-width: 640px) {
-  .vd-bday-promo {
-    grid-template-columns: 1fr;
-  }
-  .vd-bday-promo__fan {
-    order: -1;
-    justify-content: center;
-  }
 }
 
 /* Тиха підтримка проєкту: фінал гри, схеми, кінець статті */
