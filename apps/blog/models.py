@@ -7,6 +7,7 @@ from django.utils.translation import get_language, gettext_lazy
 from django.utils.translation import gettext as _
 from django_ckeditor_5.fields import CKEditor5Field
 
+from apps.blog.sections import SECTIONS
 from apps.core.models import SlugModel, TimeStampedModel
 
 
@@ -217,14 +218,16 @@ class BlogPost(TimeStampedModel, SlugModel):
     def breadcrumbs(self):
         from django.urls import reverse
 
-        return [
-            {"label": _("Блог"), "url": reverse("blog:list")},
-            {
-                "label": self.category.name,
-                "url": f"{reverse('blog:list')}?category={self.category.slug}",
-            },
-            {"label": self.title},
-        ]
+        crumbs = [{"label": _("Блог"), "url": reverse("blog:list")}]
+        # лише розділи з власною адресою, без фільтра ?category=
+        if self.category.slug in SECTIONS:
+            crumbs.append(
+                {
+                    "label": self.category.name,
+                    "url": reverse("blog:section", args=[self.category.slug]),
+                }
+            )
+        return [*crumbs, {"label": self.title}]
 
     class Meta:
         verbose_name = "Стаття блогу"

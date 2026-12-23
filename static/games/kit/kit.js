@@ -33,4 +33,10 @@ $("share").onclick=async()=>{blob=blob||await card();url=await new Promise(r=>{c
 $("copy").onclick=async()=>{try{await navigator.clipboard.write([new ClipboardItem({"image/png":blob})]);$("shareNote").textContent=T._copied}catch(e){$("shareNote").textContent=T._copyFail}};
 $("again").onclick=()=>{$("sheet").hidden=true;GAME.restart()};$("close").onclick=()=>{$("sheet").hidden=true};
 const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let x=Math.imul(s^s>>>15,1|s);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296};
-return{cv,ctx,pos,snd,toast,nums,end,rnd,$}})();
+// клавіатура для ігор з малюванням: стрілки ведуть курсор, пробіл чи Enter притискає або відпускає
+function pen(set,x=300,y=300){let p=null,on=false;cv.tabIndex=0;const stop=()=>{on=false;set(null)};
+ cv.addEventListener("keydown",e=>{const v={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  if(v){p=p||[x,y];const s=e.shiftKey?3:10;p=[Math.max(0,Math.min(600,p[0]+v[0]*s)),Math.max(0,Math.min(600,p[1]+v[1]*s))]}else if(e.key===" "||e.key==="Enter"){p=p||[x,y];on=!on}else return;
+  e.preventDefault();set(on?p:null)});cv.addEventListener("blur",stop);cv.addEventListener("pointerdown",()=>{p=null;on=false});
+ return()=>{if(!p||document.activeElement!==cv)return;ctx.strokeStyle=on?"#E85A4A":"#EDE6DC";ctx.lineWidth=3;ctx.beginPath();ctx.arc(p[0],p[1],11,0,7);ctx.stroke()}}
+return{cv,ctx,pos,snd,toast,nums,end,rnd,pen,$}})();

@@ -31,6 +31,24 @@
   <h2 id="what">{{ page.answer_title }}</h2>
   {% for p in page.answer %}<p>{{ p }}</p>{% endfor %}
 
+  <h2 id="table">{{ page.table_title }}</h2>
+  <div class="vd-sym-table">
+    <table>
+      <thead><tr>{% for h in page.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in page.table %}
+          <tr>
+            <th scope="row"><a href="#{{ row.anchor }}">{{ row.symbol }}</a></th>
+            <td>{{ row.meaning }}</td>
+            <td>{{ row.who }}</td>
+            <td>{% for r in row.region_links %}{{ r.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p>{{ page.uzory_line.0 }} <a href="{% url 'schemes:uzory' %}">{{ page.uzory_line.1 }}</a>: {{ page.uzory_line.2 }}</p>
+
   {% for group in page.groups %}
     <h2 id="{{ group.id }}">{{ group.title }}</h2>
     <p>{{ group.intro }}</p>
@@ -80,24 +98,6 @@
 
   <h2 id="new">{{ page.new_title }}</h2>
   {% for p in page.new %}<p>{{ p }}</p>{% endfor %}
-
-  <h2 id="table">{{ page.table_title }}</h2>
-  <div class="vd-sym-table">
-    <table>
-      <thead><tr>{% for h in page.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
-      <tbody>
-        {% for row in page.table %}
-          <tr>
-            <th scope="row"><a href="#{{ row.anchor }}">{{ row.symbol }}</a></th>
-            <td>{{ row.meaning }}</td>
-            <td>{{ row.who }}</td>
-            <td>{% for r in row.region_links %}{{ r.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
-          </tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
-  <p>{{ page.uzory_line.0 }} <a href="{% url 'schemes:uzory' %}">{{ page.uzory_line.1 }}</a>: {{ page.uzory_line.2 }}</p>
 
   <h2 id="why">{{ page.why_title }}</h2>
   {% for p in page.why %}<p>{{ p }}</p>{% endfor %}

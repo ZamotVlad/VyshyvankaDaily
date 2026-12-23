@@ -7,11 +7,13 @@ from django.db import models
 from django.db.models import F
 from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
 from django.utils.translation import gettext as _
 from django_ratelimit.decorators import ratelimit
 
 from apps.blog.forms import GuestPostSubmissionForm
 from apps.blog.models import Author, BlogCategory, BlogPost
+from apps.blog.sections import SECTIONS, section
 from apps.core.templatetags.assets_tags import hash_static_srcs
 from apps.core.toc import build_toc
 from apps.core.utils import client_ip
@@ -36,7 +38,40 @@ def author_detail_view(request, slug):
     )
 
 
+def _section_links(current=""):
+    return [
+        {"slug": slug, "name": section(slug)["name"], "active": slug == current}
+        for slug in SECTIONS
+    ]
+
+
+def blog_section_view(request, slug):
+    """Розділ блогу з власною адресою, вступом і статтями категорії."""
+    text = section(slug)
+    if text is None:
+        raise Http404
+    posts = BlogPost.objects.filter(
+        status=BlogPost.Status.PUBLISHED, category__slug=slug
+    ).select_related("category")
+    try:
+        page_obj = Paginator(posts, BLOG_PAGE_SIZE).page(request.GET.get("page") or 1)
+    except InvalidPage as error:
+        raise Http404 from error
+    context = {
+        "page_obj": page_obj,
+        "section": text,
+        "sections": _section_links(slug),
+        "breadcrumbs": [
+            {"label": _("Блог"), "url": reverse("blog:list")},
+            {"label": text["name"]},
+        ],
+    }
+    return render(request, "blog/blog_list.html", context)
+
+
 def blog_list_view(request):
+    if request.GET.get("category") in SECTIONS and not request.GET.get("q", "").strip():
+        return redirect("blog:section", slug=request.GET["category"], permanent=True)
     posts = BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED).select_related("category")
 
     category_slug = request.GET.get("category", "")
@@ -64,6 +99,7 @@ def blog_list_view(request):
         "selected_category_slug": category_slug,
         "query": query,
         "page_filters": f"&{filters}" if filters else "",
+        "sections": _section_links(),
         "breadcrumbs": [{"label": _("Блог")}],
     }
     if filters:

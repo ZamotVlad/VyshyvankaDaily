@@ -195,3 +195,22 @@ class CatalogGamesTests(TestCase):
 
     def test_unknown_game_404(self):
         self.assertEqual(self.client.get("/games/nemaye/").status_code, 404)
+
+
+class NoDragControlTests(TestCase):
+    """Ігри з перетягуванням мають дотик або клавіатуру (WCAG 2.1.1, 2.5.7)."""
+
+    def test_keyboard_controls_are_wired_and_explained(self):
+        from pathlib import Path
+
+        from django.conf import settings
+
+        root = Path(settings.BASE_DIR) / "static/games"
+        self.assertIn("VD.pen(", (root / "hlechyk/hlechyk.js").read_text())
+        self.assertIn("VD.pen(", (root / "pysanka/pysanka.js").read_text())
+        pavuk = (root / "pavuk/pavuk.js").read_text()
+        self.assertIn('addEventListener("keydown"', pavuk)
+        self.assertIn("sel=sel===d.t?null:d.t", pavuk)
+        for slug in ("pavuk", "hlechyk", "pysanka"):
+            self.assertContains(self.client.get(f"/games/{slug}/"), "З клавіатури")
+            self.assertContains(self.client.get(f"/en/games/{slug}/"), "On a keyboard")

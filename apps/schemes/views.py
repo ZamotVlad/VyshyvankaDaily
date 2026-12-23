@@ -5,9 +5,18 @@ from django.utils import timezone
 from django.utils.translation import get_language
 from django.utils.translation import gettext as _
 
+from apps.blog.models import BlogPost
 from apps.patterns.models import Region
 
-from .seo import PHRASES, parts_summary, seo_texts
+from .seo import (
+    ARTICLES,
+    PHRASES,
+    neighbours,
+    parts_summary,
+    region_texts,
+    seo_texts,
+    summary_text,
+)
 from .services import last_date_for_region, parts_for_date
 from .uzory import PALETTES, cards, data, thread_map
 
@@ -95,16 +104,28 @@ def scheme_tool_view(request):
 
 def region_scheme_view(request, slug):
     region = get_object_or_404(Region, slug=slug)
+    lang = "en" if get_language() == "en" else "uk"
     day = last_date_for_region(region, timezone.localdate())
+    summary = parts_summary(parts_for_date(day)[1])
+    regions = _regions()
+    near = neighbours(slug)
     context = {
         "data": _payload(day, region),
-        "regions": _regions(),
+        "regions": regions,
+        "near": sorted(
+            (r for r in regions if r["slug"] in near), key=lambda r: near.index(r["slug"])
+        ),
+        "text": region_texts().get(slug, {}).get(lang),
+        "summary_text": summary_text(summary, lang),
+        "article": BlogPost.objects.filter(
+            status=BlogPost.Status.PUBLISHED, slug=ARTICLES.get(slug)
+        ).first(),
         "strings": _strings(),
         "preselect": "region",
         "region": region,
-        "seo": seo_texts(region, get_language()),
+        "seo": seo_texts(region, lang),
         "day": day,
-        "summary": parts_summary(parts_for_date(day)[1]),
+        "summary": summary,
         "breadcrumbs": [
             {"label": _("Схеми для вишивки"), "url": reverse("schemes:tool")},
             {"label": region.name},

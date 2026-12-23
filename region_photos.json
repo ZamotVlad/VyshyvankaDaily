@@ -1,11 +1,101 @@
 [
   {
+    "region": "kyivska-oblast",
+    "image": "/static/regions/kyivska-oblast/kyivska-oblast-dodilna-sorochka-olenivka.webp",
+    "thumbnail": "/static/regions/kyivska-oblast/kyivska-oblast-dodilna-sorochka-olenivka-thumb.webp",
+    "caption_uk": "Жіноча додільна сорочка з Оленівки на Фастівщині, середина XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A full-length women's shirt from Olenivka, Fastiv area, mid-20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_07.JPG",
+    "order": 0
+  },
+  {
+    "region": "sumska-oblast",
+    "image": "/static/regions/sumska-oblast/sumska-oblast-sorochka-sumshchyna.webp",
+    "thumbnail": "/static/regions/sumska-oblast/sumska-oblast-sorochka-sumshchyna-thumb.webp",
+    "caption_uk": "Жіноча додільна сорочка із Сумщини, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A full-length women's shirt from the Sumy region, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_20.JPG",
+    "order": 0
+  },
+  {
+    "region": "ivano-frankivska-oblast",
+    "image": "/static/regions/ivano-frankivska-oblast/ivano-frankivska-oblast-sorochka-sokolivka.webp",
+    "thumbnail": "/static/regions/ivano-frankivska-oblast/ivano-frankivska-oblast-sorochka-sokolivka-thumb.webp",
+    "caption_uk": "Жіноча сорочка із Соколівки на Косівщині, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A women's shirt from Sokolivka, Kosiv area, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_21.JPG",
+    "order": 0
+  },
+  {
+    "region": "chernivetska-oblast",
+    "image": "/static/regions/chernivetska-oblast/chernivetska-oblast-sorochka-zastavnivshchyna.webp",
+    "thumbnail": "/static/regions/chernivetska-oblast/chernivetska-oblast-sorochka-zastavnivshchyna-thumb.webp",
+    "caption_uk": "Жіноча сорочка до підтички із Заставнівщини, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A women's shirt with a separate lower part from the Zastavna area, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_23.JPG",
+    "order": 0
+  },
+  {
+    "region": "poltavska-oblast",
+    "image": "/static/regions/poltavska-oblast/poltavska-oblast-bila-sorochka-myrhorodshchyna.webp",
+    "thumbnail": "/static/regions/poltavska-oblast/poltavska-oblast-bila-sorochka-myrhorodshchyna-thumb.webp",
+    "caption_uk": "Жіноча сорочка з Миргородщини, кінець XIX століття: білі нитки по білому полотну й вирізування. Музей Івана Гончара, Київ.",
+    "caption_en": "A women's shirt from the Myrhorod area, late 19th century: white thread on white linen with cutwork. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_18.JPG",
+    "order": 0
+  },
+  {
+    "region": "vinnytska-oblast",
+    "image": "/static/regions/vinnytska-oblast/vinnytska-oblast-manzhet-sharapanivka.webp",
+    "thumbnail": "/static/regions/vinnytska-oblast/vinnytska-oblast-manzhet-sharapanivka-thumb.webp",
+    "caption_uk": "Манжет жіночої сорочки до підтички із Шарапанівки на Крижопільщині, перша половина XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "Cuff of a women's shirt with a separate lower part from Sharapanivka, Kryzhopil area, first half of the 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_13.JPG",
+    "order": 0
+  },
+  {
+    "region": "rivnenska-oblast",
+    "image": "/static/regions/rivnenska-oblast/rivnenska-oblast-sorochka-mezhyrichi.webp",
+    "thumbnail": "/static/regions/rivnenska-oblast/rivnenska-oblast-sorochka-mezhyrichi-thumb.webp",
+    "caption_uk": "Жіноча додільна сорочка з Межиріч на Рівненщині, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A full-length women's shirt from Mezhyrichi, Rivne region, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_09.JPG",
+    "order": 0
+  },
+  {
+    "region": "chernihivska-oblast",
+    "image": "/static/regions/chernihivska-oblast/chernihivska-oblast-sorochka-kholmy.webp",
+    "thumbnail": "/static/regions/chernihivska-oblast/chernihivska-oblast-sorochka-kholmy-thumb.webp",
+    "caption_uk": "Рукав жіночої додільної сорочки з Холмів на Корюківщині, друга половина XIX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "Sleeve of a full-length women's shirt from Kholmy, Koriukivka area, second half of the 19th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_17.JPG",
+    "order": 0
+  },
+  {
+    "region": "ternopilska-oblast",
+    "image": "/static/regions/ternopilska-oblast/ternopilska-oblast-borshchivska-sorochka-rukav.webp",
+    "thumbnail": "/static/regions/ternopilska-oblast/ternopilska-oblast-borshchivska-sorochka-rukav-thumb.webp",
+    "caption_uk": "Рукав борщівської сорочки з вовняною вишивкою. Борщівський краєзнавчий музей.",
+    "caption_en": "Sleeve of a Borshchiv shirt embroidered in wool. Borshchiv Museum of Local Lore.",
+    "source_note": "Суспільне Тернопіль, CC BY 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Borshchiv_Embroidery_pattern.jpg",
+    "order": 0
+  },
+  {
     "region": "vinnytska-oblast",
     "image": "/static/regions/vinnytska-oblast/vinnytska-oblast-embroidery-closeup.webp",
     "thumbnail": "/static/regions/vinnytska-oblast/vinnytska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Геометричний квадрат» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Geometric square motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "volynska-oblast",
@@ -61,7 +151,7 @@
     "thumbnail": "/static/regions/ivano-frankivska-oblast/ivano-frankivska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Гуцульська лінія» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Hutsul line motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "kyivska-oblast",
@@ -69,7 +159,7 @@
     "thumbnail": "/static/regions/kyivska-oblast/kyivska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Виноградне гроно» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Bunch of grapes motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "kirovohradska-oblast",
@@ -117,7 +207,7 @@
     "thumbnail": "/static/regions/poltavska-oblast/poltavska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Ламане гільце» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Broken sprig motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "rivnenska-oblast",
@@ -125,7 +215,7 @@
     "thumbnail": "/static/regions/rivnenska-oblast/rivnenska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Простий геометричний візерунок» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Simple geometric pattern motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "sumska-oblast",
@@ -133,7 +223,7 @@
     "thumbnail": "/static/regions/sumska-oblast/sumska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Птах» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Bird motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "ternopilska-oblast",
@@ -141,7 +231,7 @@
     "thumbnail": "/static/regions/ternopilska-oblast/ternopilska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Калина з пташками» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Guelder rose with birds motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "kharkivska-oblast",
@@ -181,7 +271,7 @@
     "thumbnail": "/static/regions/chernivetska-oblast/chernivetska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Букет троянд» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Bouquet of roses motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "chernihivska-oblast",
@@ -189,7 +279,7 @@
     "thumbnail": "/static/regions/chernihivska-oblast/chernihivska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Орликовий мотив» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Eagle motif motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "ar-krym",

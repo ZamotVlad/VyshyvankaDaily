@@ -15,8 +15,8 @@
 {% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
 <header class="vd-page-head sch-head">
   <span class="vd-page-head__eyebrow">{% translate "Схеми для вишивки" %}</span>
-  <h1>{% if region %}{% blocktranslate with name=region.name %}Схема вишивки хрестиком: {{ name }}{% endblocktranslate %}{% else %}{% translate "Схеми вишиванок для вишивки хрестиком" %}{% endif %}</h1>
-  <p class="vd-page-head__lede">{% translate "Схеми орнаментів вишиванок 27 регіонів України, схема з власного фото чи малюнка і чисте полотно для свого візерунка. Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і без реєстрації." %}</p>
+  <h1>{% if region %}{{ seo.h1 }}{% else %}{% translate "Схеми вишиванок для вишивки хрестиком" %}{% endif %}</h1>
+  <p class="vd-page-head__lede">{% if text %}{{ text.lede }}{% else %}{% translate "Схеми орнаментів вишиванок 27 регіонів України, схема з власного фото чи малюнка і чисте полотно для свого візерунка. Чотири кроки - і готова схема з символами, нитками DMC, кількістю мотків і розміром на канві. Безкоштовно і без реєстрації." %}{% endif %}</p>
 </header>
 
 <div class="sch" data-scheme data-dmc="{% static 'schemes/dmc.json' %}" data-region-url="{% url 'schemes:region' 'SLUG' %}data.json" data-preselect="{{ preselect }}">
@@ -127,17 +127,31 @@
 
 <div class="vd-doc sch-about">
   {% if region %}
+  {% if text %}
   <section>
-    <h2>{% blocktranslate with name=region.name %}Звідки ця схема: {{ name }}{% endblocktranslate %}</h2>
-    <p>{% blocktranslate with name=region.name date=day|date:"j E Y" %}Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону {{ name }} ({{ date }}), у кольорах палітри цього регіону. Обери частину сорочки - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що й на сорочці.{% endblocktranslate %}</p>
-    <h3>{{ seo.h2 }}</h3>
+    <h2>{{ text.h }}</h2>
+    {% for p in text.body %}<p>{{ p }}</p>
+    {% endfor %}
+    {% if article %}<p><a href="{{ article.get_absolute_url }}">{{ article.title }}</a></p>{% endif %}
+  </section>
+  {% endif %}
+  <section>
+    <h2>{{ seo.h2 }}</h2>
+    {% if summary_text %}<p>{{ summary_text }}</p>{% endif %}
     <div class="sch-tablewrap"><table class="sch-table sch-parts">
       <thead><tr><th>{% translate "Частина" %}</th><th>{% translate "Хрестиків" %}</th><th>{% translate "На Aida 14" %}</th><th>{% translate "Нитки DMC" %}</th></tr></thead>
       <tbody>{% for p in summary %}<tr><td>{% if p.key == "pazukha" %}{% translate "Пазуха" %}{% elif p.key == "ustavka" %}{% translate "Уставка рукава" %}{% else %}{% translate "Манжет" %}{% endif %}<br><small>{{ p.w }} × {{ p.h }}</small></td><td>{{ p.stitches }}</td><td>{{ p.cm_w|floatformat:1 }} × {{ p.cm_h|floatformat:1 }} {% translate "см" %}</td><td>{% for n, name in p.threads %}{{ n }} <small>{{ name }}</small>{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>{% endfor %}</tbody>
     </table></div>
-    <p><a href="{{ region.get_absolute_url }}">{% blocktranslate with name=region.name %}Орнамент і символіка вишиванки: {{ name }}{% endblocktranslate %}</a></p>
+    {% if text %}<h3>{% translate "Порада до цієї схеми" %}</h3>
+    <p>{{ text.tip }}</p>{% endif %}
+    <p>{% blocktranslate with date=day|date:"j E Y" %}Візерунок намалював наш генератор у кольорах регіону для орнаменту дня {{ date }}: це малюнок за мотивами, а не копія музейної сорочки.{% endblocktranslate %} <a href="{{ region.get_absolute_url }}">{% blocktranslate with name=region.name %}Орнамент і символіка вишиванки: {{ name }}{% endblocktranslate %}</a></p>
   </section>
-  {% endif %}
+  <section>
+    <h2>{% translate "Схеми сусідніх регіонів" %}</h2>
+    <ul class="sch-regions">{% for r in near %}<li><a href="{% url 'schemes:region' r.slug %}">{{ r.anchor }}</a></li>{% endfor %}</ul>
+    <p><a href="{% url 'schemes:tool' %}">{% translate "Усі схеми вишиванок, канва, мотки й друк PDF" %}</a></p>
+  </section>
+  {% else %}
   <section>
     <h2>{% translate "Як користуватися схемою" %}</h2>
     <ol>
@@ -177,6 +191,7 @@
     <h2>{% translate "Схеми орнаментів вишиванок за регіонами" %}</h2>
     <ul class="sch-regions">{% for r in regions %}<li><a href="{% url 'schemes:region' r.slug %}">{{ r.anchor }}</a></li>{% endfor %}</ul>
   </section>
+  {% endif %}
 </div>
 {{ data|json_script:"sch-data" }}
 {{ strings|json_script:"sch-i18n" }}

@@ -19,8 +19,9 @@ function draw(x,t,final){x.fillStyle="#2a2420";x.fillRect(0,0,600,600);
  x.fillStyle="rgba(0,0,0,.35)";x.beginPath();x.ellipse(300,prof(N-1),r[N-1],8,0,0,7);x.fill();
  if(!stage){x.strokeStyle="rgba(255,255,255,.09)";x.lineWidth=1.2;const sh=(t/60)%4;for(let i=2;i<N;i+=4){x.beginPath();x.ellipse(300,prof(i)+sh,r[i],3,0,0,Math.PI);x.stroke()}
   if(drag){x.fillStyle="rgba(232,90,74,.8)";x.beginPath();x.arc(...drag,9,0,7);x.fill()}}else ornament(x,L,R)}
-function loop(t){if(drag&&!stage){const[x,y]=drag;if(y<prof(N-1)-6)H=Math.max(80,Math.min(380,BASE-y));else{const i=Math.round((BASE-y)/H*(N-1));if(i>=0&&i<N)smooth(i,Math.abs(x-300))}}draw(ctx,t,false);requestAnimationFrame(loop)}
+function loop(t){if(drag&&!stage){const[x,y]=drag;if(y<prof(N-1)-6)H=Math.max(80,Math.min(380,BASE-y));else{const i=Math.round((BASE-y)/H*(N-1));if(i>=0&&i<N)smooth(i,Math.abs(x-300))}}draw(ctx,t,false);if(!stage)cursor();requestAnimationFrame(loop)}
 VD.cv.addEventListener("pointerdown",e=>{if(stage)return;drag=pos(e);VD.cv.setPointerCapture(e.pointerId);snd.tap()});VD.cv.addEventListener("pointermove",e=>{if(drag)drag=pos(e)});addEventListener("pointerup",()=>drag=null);
+const cursor=VD.pen(p=>{if(!stage)drag=p},395,420);
 function tools(){const el=$("tools");if(!stage){el.innerHTML=`<button type="button" class="g-btn" id="hl-fire">${t("Випалити")}</button><button type="button" class="g-btn g-btn--ghost" id="hl-new">${t("Нова глина")}</button>`;document.getElementById("hl-fire").onclick=()=>{stage=1;snd.good();toast(t("Обери поливу й орнамент"));tools();hud()};document.getElementById("hl-new").onclick=reset;return}
  el.innerHTML=GLAZE.map((g,i)=>`<button type="button" class="g-chip" data-g="${i}" aria-pressed="${i===glaze}">${g[0]}</button>`).join("")+[t("Ромби"),t("Хрестики"),t("Хвилі")].map((n,i)=>`<button type="button" class="g-chip" data-o="${i}" aria-pressed="${i===orn}">${n}</button>`).join("")+`<button type="button" class="g-btn" id="hl-done">${t("Готово")}</button>`;
  el.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{glaze=+b.dataset.g;tools()});el.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{orn=+b.dataset.o;tools()});

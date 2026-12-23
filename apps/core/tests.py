@@ -183,11 +183,53 @@ class LlmsFullTxtTests(TestCase):
         source = region.sources.first()
         text = self.client.get("/llms-full.txt").content.decode()
         section = text.split(f"## {region.name_uk}\n", 1)[1].split("\n## ", 1)[0]
+        self.assertNotIn("(English)", text)
         self.assertIn("### Джерела / Sources", section)
         self.assertIn(f"- {source.name}", section)
         self.assertEqual(
             text.count(f"- {source.name} -"), Region.objects.filter(sources=source).count()
         )
+
+
+class LlmsFullEnglishTests(TestCase):
+    def test_english_file_is_separate_and_linked(self):
+        from django.core.cache import cache
+
+        response = self.client.get("/llms-full-en.txt")
+        self.assertEqual(response.status_code, 200)
+        text = response.content.decode()
+        region = Region.objects.first()
+        region.symbolism_description_en = "<p>Embroidery</p>"
+        region.save()
+        cache.clear()
+        response = self.client.get("/llms-full-en.txt")
+        text = response.content.decode()
+        self.assertIn(f"/en/regions/{region.slug}/", text)
+        self.assertNotIn(f"testserver/regions/{region.slug}/", text)
+        self.assertIn("/llms-full-en.txt", self.client.get("/llms.txt").content.decode())
+        self.assertIn("/llms-full-en.txt", self.client.get("/llms-full.txt").content.decode())
+
+
+class SourceLinkTests(TestCase):
+    """Посилання на джерело - лише там, де праця відкривається."""
+
+    def test_links_only_to_allowed_archives(self):
+        from urllib.parse import urlparse
+
+        from apps.patterns.models import Source
+
+        allowed = ("gov.ua", "edu.ua", "org.ua", "kiev.ua", "lviv.ua", "esu.com.ua", "unesco.org")
+        linked = Source.objects.exclude(url="")
+        self.assertGreaterEqual(linked.count(), 10)
+        for source in linked:
+            self.assertTrue(urlparse(source.url).netloc.endswith(allowed), source.url)
+
+    def test_region_page_links_source_and_puts_it_into_schema(self):
+        region = Region.objects.filter(sources__url__gt="").first()
+        url = region.sources.exclude(url="").first().url
+        html = self.client.get(f"/regions/{region.slug}/").content.decode()
+        self.assertIn(f'<a href="{url}" rel="noopener"', html)
+        self.assertIn(f'"url": "{url}"', html)
 
 
 class SourcesPageTests(TestCase):

@@ -504,6 +504,21 @@ a.vd-card:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+.vd-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.vd-tabs a {
+  padding: 10px 16px;
+  border: 1px solid var(--vd-border);
+  color: var(--vd-text);
+  text-decoration: none;
+}
+.vd-tabs a:hover,
+.vd-tabs a[aria-current] {
+  border-color: var(--vd-red);
+}
 .vd-region-chip {
   display: flex;
   flex-direction: column;

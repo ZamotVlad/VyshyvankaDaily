@@ -20,8 +20,9 @@ function render(x,final){const d=img.data;for(let i=0;i<600*600;i++){const o=i*4
  bx.putImageData(img,0,0);x.fillStyle="#3b322b";x.fillRect(0,0,600,600);const gr=x.createRadialGradient(300,300,60,300,300,330);gr.addColorStop(0,"#4a3f36");gr.addColorStop(1,"#2e2620");x.fillStyle=gr;x.fillRect(0,0,600,600);
  x.drawImage(buf,0,0);x.strokeStyle="rgba(239,232,220,.55)";x.lineWidth=2;x.beginPath();x.ellipse(EX,EY,RX,RY,0,0,7);x.stroke()}
 function loop(t){const dt=Math.min(50,t-last);last=t;if(!off)rot+=dt*.00022;if(down&&!off){const tt=texAt(...down);if(tt)brush(...tt)}render(ctx,false);
- if(down&&!off){ctx.strokeStyle="#5a3b22";ctx.lineWidth=5;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(down[0],down[1]);ctx.lineTo(down[0]+30,down[1]-70);ctx.stroke()}requestAnimationFrame(loop)}
+ if(down&&!off){ctx.strokeStyle="#5a3b22";ctx.lineWidth=5;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(down[0],down[1]);ctx.lineTo(down[0]+30,down[1]-70);ctx.stroke()}if(!off)cursor();requestAnimationFrame(loop)}
 VD.cv.addEventListener("pointerdown",e=>{if(off)return;down=pos(e);lastT=null;VD.cv.setPointerCapture(e.pointerId)});VD.cv.addEventListener("pointermove",e=>{if(down)down=pos(e)});addEventListener("pointerup",()=>{down=null;lastT=null});
+const cursor=VD.pen(p=>{if(off)return;if(!p||!down)lastT=null;down=p});
 function dye(i){for(let k=0;k<col.length;k++)if(!wax[k])col[k]=DYES[i][1];dyes++;snd.good();toast(t("{d} фарба: під воском колір лишився",{d:DYES[i][0]}));hud()}
 function tools(){$("tools").innerHTML=DYES.map((d,i)=>`<button type="button" class="g-btn g-btn--ghost" data-d="${i}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${d[1]};margin-right:8px;vertical-align:-2px;box-shadow:0 0 0 1px #EDE6DC"></span>${d[0]}</button>`).join("")+
  `<button type="button" class="g-chip" id="ps-sym" aria-pressed="${sym}">${t("Симетрія ×4")}</button><button type="button" class="g-btn" id="ps-off">${t("Зняти віск")}</button>`;

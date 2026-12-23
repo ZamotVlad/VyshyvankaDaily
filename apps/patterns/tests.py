@@ -1296,6 +1296,26 @@ class RegionPhotosTests(TestCase):
         )
         self.assertEqual(og_and_schema(), ("https://example.org/real.jpg",) * 2)
 
+    def test_real_photos_credit_author_and_licence(self):
+        import json
+        from pathlib import Path
+
+        from django.conf import settings
+        from django.core.management import call_command
+
+        entries = json.loads((Path(settings.BASE_DIR) / "region_photos.json").read_text())
+        real = [e for e in entries if e.get("source_url")]
+        self.assertGreaterEqual(len(real), 5)
+        for e in real:
+            self.assertTrue(e["source_url"].startswith("https://commons.wikimedia.org/wiki/File:"))
+            self.assertRegex(e["source_note"], r"CC BY(-SA)? \d\.0")
+        region = make_region("Регіон із фото", 90)
+        path = self._write([{**real[0], "region": region.slug}])
+        call_command("load_region_photos", path, stdout=StringIO())
+        html = self.client.get(f"/regions/{region.slug}/").content.decode()
+        self.assertIn(f'href="{real[0]["source_url"]}"', html)
+        self.assertIn(real[0]["source_note"], html)
+
     def test_repo_photos_file_points_to_existing_files(self):
         import json
         from pathlib import Path
@@ -1308,8 +1328,9 @@ class RegionPhotosTests(TestCase):
         for e in entries:
             for key in ("image", "thumbnail"):
                 self.assertTrue((root / e[key].lstrip("/")).exists(), e[key])
-            self.assertTrue(e["caption_uk"].startswith("Ілюстрація"))
-            self.assertTrue(e["caption_en"].startswith("Illustration"))
+            if not e.get("source_url"):
+                self.assertTrue(e["caption_uk"].startswith("Ілюстрація"))
+                self.assertTrue(e["caption_en"].startswith("Illustration"))
 
 
 class PatternRetentionTests(TestCase):
@@ -1381,8 +1402,8 @@ class SymbolsPageTests(TestCase):
         self.assertIn("<h1>Ukrainian embroidery symbols", en)
         self.assertIn('"@id": "http://testserver/symbols/#symbol-romb"', html)
         self.assertIn('id="symbol-romb"', html)
-        self.assertIn('"dateModified": "2026-12-22"', html)
-        self.assertIn('<time datetime="2026-12-22">', html)
+        self.assertIn('"dateModified": "2026-12-23"', html)
+        self.assertIn('<time datetime="2026-12-23">', html)
         self.assertIn('href="/en/regions/vinnytska-oblast/"', en)
 
     def test_symbols_colors_section(self):

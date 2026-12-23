@@ -16,7 +16,7 @@ def _url(path):
 
 
 class Command(BaseCommand):
-    help = "Синхронізує ілюстрації регіонів (RegionPhoto) з JSON-файлу."
+    help = "Синхронізує ілюстрації й фото регіонів (RegionPhoto) з JSON-файлу."
 
     def add_arguments(self, parser):
         parser.add_argument("json_path", type=str, help="Шлях до region_photos.json")
@@ -44,7 +44,8 @@ class Command(BaseCommand):
                     "thumbnail_url": _url(entry["thumbnail"]),
                     "caption_uk": entry["caption_uk"],
                     "caption_en": entry["caption_en"],
-                    "source_note": SOURCE_NOTE,
+                    "source_note": entry.get("source_note", SOURCE_NOTE),
+                    "source_url": entry.get("source_url", ""),
                     "order": entry.get("order", 0),
                     "is_active": True,
                 }
@@ -61,8 +62,9 @@ class Command(BaseCommand):
                         for k in changed:
                             setattr(photo, k, values[k])
                         photo.save()
-            # Видаляємо лише власні ілюстрації, яких немає у файлі; справжні фото лишаються.
-            stale = RegionPhoto.objects.filter(source_note=SOURCE_NOTE)
+            # Видаляємо лише те, що лежить у репозиторії й зникло з файлу;
+            # фото, додані в адмінці, лишаються.
+            stale = RegionPhoto.objects.filter(image_url__contains="/static/regions/")
             for photo in stale:
                 if photo.image_url not in listed.get(photo.region_id, set()):
                     removed += 1

@@ -117,14 +117,16 @@ def build_page(lang):
         }
         for key, meaning, who in content["table_rows"]
     ]
-    toc = [{"id": "what", "title": content["answer_title"]}]
+    toc = [
+        {"id": "what", "title": content["answer_title"]},
+        {"id": "table", "title": content["table_title"]},
+    ]
     toc += [{"id": g["id"], "title": g["title"]} for g in groups]
     toc += [
         {"id": "colors", "title": content["colors_title"]},
         {"id": "ornek", "title": content["ornek_title"]},
         {"id": "names", "title": content["names_title"]},
         {"id": "new", "title": content["new_title"]},
-        {"id": "table", "title": content["table_title"]},
         {"id": "why", "title": content["why_title"]},
         {"id": "faq", "title": content["faq_title"]},
         {"id": "sources", "title": content["sources_title"]},

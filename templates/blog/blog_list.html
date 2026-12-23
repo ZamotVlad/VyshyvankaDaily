@@ -2,16 +2,26 @@
 {% load seo_tags %}
 {% load i18n assets_tags %}
 
-{% block title %}{% filter brand_title %}{% translate "Блог про вишиванку й українську культуру" %}{% endfilter %}{% if page_obj.number > 1 %} - {% translate "сторінка" %} {{ page_obj.number }}{% endif %}{% endblock %}
-{% block meta_description %}{% translate "Статті про українську вишивку: техніки, символіка орнаментів, історії майстринь і музейних колекцій з різних регіонів України." %}{% endblock %}
+{% block title %}{% filter brand_title %}{% if section %}{{ section.title }}{% else %}{% translate "Блог про вишиванку й українську культуру" %}{% endif %}{% endfilter %}{% if page_obj.number > 1 %} - {% translate "сторінка" %} {{ page_obj.number }}{% endif %}{% endblock %}
+{% block meta_description %}{% if section %}{{ section.description }}{% else %}{% translate "Статті про українську вишивку: техніки, символіка орнаментів, історії майстринь і музейних колекцій з різних регіонів України." %}{% endif %}{% endblock %}
 
 {% block extra_head %}{{ block.super }}
 {% jsonld_breadcrumbs breadcrumbs %}
-{% jsonld_blog page_obj %}
+{% jsonld_blog page_obj section.h1 %}
 {% endblock %}
 
 {% block content %}
 {% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+{% if section %}
+<h1>{{ section.h1 }}</h1>
+<p class="mb-4">{{ section.intro }}</p>
+<nav class="vd-tabs mb-4" aria-label="{% translate 'Розділи блогу' %}">
+  <a href="{% url 'blog:list' %}"{% if not section %} aria-current="page"{% endif %}>{% translate "Усі статті" %}</a>
+  {% for s in sections %}<a href="{% url 'blog:section' s.slug %}"{% if s.active %} aria-current="page"{% endif %}>{{ s.name }}</a>
+  {% endfor %}
+</nav>
+
+{% else %}
 <h1>{% translate "Блог" %}</h1>
 
 <div class="mb-4" style="max-width: none;">
@@ -20,6 +30,12 @@
   <p>{% translate "Про вишивку кожної області можна прочитати на сторінках регіонів: там описані орнаменти, кольори й техніки з переліком музейних і наукових джерел." %} <a href="{% url 'patterns:region_list' %}">{% translate "Вишиванки по регіонах" %} →</a></p>
   <p>{% translate "Маєте тему, історію сорочки чи майстрині свого краю?" %} <a href="{% url 'blog:propose' %}">{% translate "Запропонувати матеріал" %}</a></p>
 </div>
+
+<nav class="vd-tabs mb-4" aria-label="{% translate 'Розділи блогу' %}">
+  <a href="{% url 'blog:list' %}"{% if not section %} aria-current="page"{% endif %}>{% translate "Усі статті" %}</a>
+  {% for s in sections %}<a href="{% url 'blog:section' s.slug %}"{% if s.active %} aria-current="page"{% endif %}>{{ s.name }}</a>
+  {% endfor %}
+</nav>
 
 <form method="get" class="vd-form vd-search-bar mb-4">
   <label for="id_blog_q" class="visually-hidden">{% translate "Пошук по блогу" %}</label>
@@ -33,6 +49,7 @@
   </select>
   <button type="submit" class="vd-btn vd-btn--ghost">{% translate "Шукати" %}</button>
 </form>
+{% endif %}
 
 {% if page_obj %}
   <div class="vd-grid vd-grid--wide">
@@ -45,7 +62,7 @@
           {% if post.post_type != "editorial" %}
             <span class="vd-claim" style="margin-bottom: 10px;">{% translate "Партнерський матеріал" %}</span>
           {% endif %}
-          <h3 class="vd-card__title">{{ post.title }}</h3>
+          <h{% if section %}2{% else %}3{% endif %} class="vd-card__title">{{ post.title }}</h{% if section %}2{% else %}3{% endif %}>
           <div class="vd-card__meta mb-2">{{ post.category.name }} · {{ post.published_at|date:"d.m.Y" }}</div>
           <p class="vd-card__meta mb-0">{{ post.excerpt|truncatewords:20 }}</p>
         </div>

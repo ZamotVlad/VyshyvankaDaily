@@ -44,6 +44,12 @@ class Source(TimeStampedModel):
         verbose_name="Посилання або бібліографічний запис",
         help_text="URL за наявності, або повний бібліографічний запис для друкованих видань.",
     )
+    url = models.URLField(
+        verbose_name="Адреса",
+        max_length=300,
+        blank=True,
+        help_text="Лише музей, науковий журнал чи архів, де працю можна відкрити.",
+    )
     publication_year = models.PositiveIntegerField(
         verbose_name="Рік",
         null=True,
@@ -474,6 +480,12 @@ class RegionPhoto(TimeStampedModel):
         max_length=255,
         blank=True,
         help_text="Джерело/ліцензія фото - автор чи звідки взято. Перевір права на використання.",
+    )
+    source_url = models.URLField(
+        verbose_name="Сторінка фото",
+        max_length=300,
+        blank=True,
+        help_text="Сторінка файлу з автором і ліцензією (Wikimedia Commons).",
     )
     order = models.PositiveIntegerField(verbose_name="Порядок", default=0)
     is_active = models.BooleanField(verbose_name="Показувати", default=True)

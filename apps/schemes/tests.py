@@ -126,6 +126,56 @@ class SchemeSeoTests(TestCase):
         self.assertIn(">Схема полтавської вишиванки</a>", html)
 
 
+class RegionTextTests(TestCase):
+    """Кожна сторінка схеми має власний текст, а не спільний шаблон."""
+
+    def test_texts_exist_for_every_region_and_name_real_threads(self):
+        import re
+
+        from .seo import _dmc, neighbours, region_texts
+
+        texts = region_texts()
+        numbers = {n for n, _name, _rgb in _dmc()}
+        slugs = {r.slug for r in Region.objects.verified().exclude(slug__startswith="test")}
+        self.assertEqual(set(texts), slugs)
+        linked = set()
+        for slug in slugs:
+            near = neighbours(slug)
+            self.assertTrue(set(near) <= slugs - {slug}, slug)
+            self.assertGreaterEqual(len(near), 4, slug)
+            linked |= set(near)
+            for lang in ("uk", "en"):
+                t = texts[slug][lang]
+                whole = " ".join([t["lede"], t["h"], *t["body"], t["tip"]])
+                self.assertGreater(len(whole.split()), 80, slug)
+                self.assertNotRegex(whole, "[—–…]", slug)
+                for n in re.findall(r"DMC (\d+)", whole):
+                    self.assertIn(n, numbers, slug)
+        self.assertEqual(linked, slugs)
+
+    def test_pages_differ(self):
+        import re
+        from itertools import combinations
+
+        from django.utils.html import strip_tags
+
+        def words(slug, lang):
+            url = f"{'/en' if lang == 'en' else ''}/schemes/{slug}/"
+            html = self.client.get(url).content.decode()
+            text = strip_tags(html[html.index("vd-doc sch-about") : html.index('id="sch-data"')])
+            w = re.findall(r"\w+", text.lower())
+            return {tuple(w[i : i + 4]) for i in range(len(w) - 3)}
+
+        for lang in ("uk", "en"):
+            pages = {
+                s: words(s, lang)
+                for s in ("poltavska-oblast", "kyivska-oblast", "ar-krym", "lvivska-oblast")
+            }
+            for a, b in combinations(pages, 2):
+                shared = len(pages[a] & pages[b]) / len(pages[a])
+                self.assertLess(shared, 0.4, (lang, a, b))
+
+
 class UzoryTests(TestCase):
     """Бібліотека узорів /schemes/uzory/."""
 
@@ -187,8 +237,11 @@ class EnglishSchemesTests(TestCase):
 
         from django.utils.html import strip_tags
 
-        html = self.client.get("/en/schemes/").content.decode()
-        main = html[html.index("<main") : html.index("</main>")]
-        text = strip_tags(re.sub(r"<(script|style)\b.*?</\1>", "", main, flags=re.S))
-        self.assertEqual(re.findall(r"[А-ЯІЇЄҐа-яіїєґ]{3,}[^<\n]{0,40}", text), [])
-        self.assertIn("plus 15% for", text)
+        texts = {}
+        for url in ("/en/schemes/", "/en/schemes/poltavska-oblast/"):
+            html = self.client.get(url).content.decode()
+            main = html[html.index("<main") : html.index("</main>")]
+            text = strip_tags(re.sub(r"<(script|style)\b.*?</\1>", "", main, flags=re.S))
+            self.assertEqual(re.findall(r"[А-ЯІЇЄҐа-яіїєґ]{3,}[^<\n]{0,40}", text), [], url)
+            texts[url] = text
+        self.assertIn("plus 15% for", texts["/en/schemes/"])

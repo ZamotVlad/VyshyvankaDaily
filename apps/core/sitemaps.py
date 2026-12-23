@@ -6,6 +6,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from apps.blog.models import Author, BlogPost
+from apps.blog.sections import SECTIONS
 from apps.pages.models import FAQItem
 from apps.patterns.models import Region
 from apps.patterns.services.symbols import data as symbols_data
@@ -14,9 +15,10 @@ from apps.patterns.services.symbols import data as symbols_data
 # Змінюєш зміст - онови дату.
 UPDATED = {
     "patterns:region_list": date(2026, 12, 21),
-    "blog:list": date(2026, 11, 5),
+    "blog:list": date(2026, 12, 23),
+    "blog:section": date(2026, 12, 23),
     "pages:about": date(2026, 12, 13),
-    "pages:sources": date(2026, 10, 19),
+    "pages:sources": date(2026, 12, 23),
     "pages:faq": date(2026, 12, 13),
     "pages:contact": date(2026, 10, 19),
     "pages:terms": date(2026, 12, 12),
@@ -25,7 +27,7 @@ UPDATED = {
     "games:list": date(2026, 12, 11),
     "games:nytka": date(2026, 12, 10),
     "games:game": date(2026, 12, 11),
-    "schemes:tool": date(2026, 12, 22),
+    "schemes:tool": date(2026, 12, 23),
     "schemes:uzory": date(2026, 12, 22),
     "birthday:index": date(2026, 12, 22),
     "name": date(2026, 12, 22),
@@ -103,6 +105,25 @@ class AuthorSitemap(Sitemap):
 
     def lastmod(self, obj):
         return obj.updated_at
+
+
+class BlogSectionSitemap(Sitemap):
+    """Розділи блогу з власною адресою."""
+
+    i18n = True
+    alternates = True
+    x_default = True
+
+    def items(self):
+        return list(SECTIONS)
+
+    def location(self, slug):
+        return reverse("blog:section", args=[slug])
+
+    def lastmod(self, slug):
+        posts = BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED, category__slug=slug)
+        latest = posts.aggregate(value=Max("published_at"))["value"]
+        return max(filter(None, [UPDATED["blog:section"], latest and timezone.localdate(latest)]))
 
 
 class RegionSchemeSitemap(Sitemap):
@@ -217,6 +238,7 @@ class StaticViewSitemap(Sitemap):
 SITEMAPS = {
     "regions": RegionSitemap,
     "blog": BlogPostSitemap,
+    "blog_sections": BlogSectionSitemap,
     "static": StaticViewSitemap,
     "authors": AuthorSitemap,
     "schemes": RegionSchemeSitemap,

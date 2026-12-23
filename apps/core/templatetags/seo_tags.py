@@ -65,6 +65,8 @@ def _citations(sources):
             entry["author"] = {"@type": kind, "name": source.author_or_institution}
         if source.publication_year:
             entry["datePublished"] = str(source.publication_year)
+        if source.url:
+            entry["url"] = source.url
         items.append(entry)
     return items
 
@@ -369,10 +371,10 @@ def jsonld_regions(context, regions):
 
 
 @register.simple_tag(takes_context=True)
-def jsonld_blog(context, posts):
+def jsonld_blog(context, posts, name=""):
     """Сторінка блогу як CollectionPage зі списком статей на ній."""
     entries = [(p.title, reverse("blog:detail", args=[p.slug])) for p in posts]
-    return _collection(context, _("Про вишиванку та українську культуру"), entries)
+    return _collection(context, name or _("Про вишиванку та українську культуру"), entries)
 
 
 @register.simple_tag(takes_context=True)

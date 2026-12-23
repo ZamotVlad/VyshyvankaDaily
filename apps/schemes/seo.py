@@ -38,10 +38,96 @@ PHRASES = {
 }
 
 
+# сусідні області: короткий перелік схем унизу сторінки
+NEIGHBOURS = {
+    "poltavska-oblast": "sumska kharkivska dnipropetrovska kirovohradska cherkaska chernihivska",
+    "m-kyiv": "kyivska cherkaska chernihivska zhytomyrska poltavska",
+    "kyivska-oblast": "m-kyiv zhytomyrska vinnytska cherkaska poltavska chernihivska",
+    "ternopilska-oblast": "lvivska rivnenska khmelnytska chernivetska ivano-frankivska",
+    "zaporizka-oblast": "dnipropetrovska donetska khersonska mykolaivska",
+    "ivano-frankivska-oblast": "zakarpatska lvivska ternopilska chernivetska",
+    "vinnytska-oblast": "khmelnytska zhytomyrska kyivska cherkaska kirovohradska odeska",
+    "volynska-oblast": "rivnenska lvivska zhytomyrska ternopilska",
+    "zakarpatska-oblast": "lvivska ivano-frankivska chernivetska ternopilska",
+    "kharkivska-oblast": "sumska poltavska dnipropetrovska donetska luhanska",
+    "dnipropetrovska-oblast": "poltavska kharkivska donetska zaporizka khersonska kirovohradska",
+    "luhanska-oblast": "kharkivska donetska sumska dnipropetrovska",
+    "chernihivska-oblast": "kyivska sumska poltavska m-kyiv",
+    "odeska-oblast": "mykolaivska kirovohradska vinnytska khersonska",
+    "khmelnytska-oblast": "vinnytska ternopilska rivnenska zhytomyrska chernivetska",
+    "zhytomyrska-oblast": "rivnenska kyivska vinnytska khmelnytska",
+    "rivnenska-oblast": "volynska zhytomyrska khmelnytska ternopilska lvivska",
+    "sumska-oblast": "chernihivska poltavska kharkivska kyivska",
+    "donetska-oblast": "luhanska kharkivska dnipropetrovska zaporizka",
+    "khersonska-oblast": "mykolaivska dnipropetrovska zaporizka ar-krym odeska",
+    "cherkaska-oblast": "kyivska poltavska kirovohradska vinnytska",
+    "mykolaivska-oblast": "odeska kirovohradska dnipropetrovska khersonska",
+    "chernivetska-oblast": "ivano-frankivska ternopilska khmelnytska vinnytska",
+    "kirovohradska-oblast": "cherkaska poltavska dnipropetrovska mykolaivska vinnytska",
+    "m-sevastopol": "ar-krym khersonska odeska mykolaivska",
+    "ar-krym": "m-sevastopol khersonska zaporizka odeska",
+    "lvivska-oblast": "volynska rivnenska ternopilska ivano-frankivska zakarpatska",
+}
+
+# стаття блогу, яка розповідає про вишивку цього краю
+ARTICLES = {
+    "ternopilska-oblast": "borshchivska-vyshyvanka",
+    "ivano-frankivska-oblast": "hutsulska-vyshyvka",
+    "chernivetska-oblast": "bukovynska-vyshyvanka",
+    "m-kyiv": "brokarivska-vyshyvka",
+    "kyivska-oblast": "brokarivska-vyshyvka",
+    "kirovohradska-oblast": "brokarivska-vyshyvka",
+    "kharkivska-oblast": "derevo-zhyttia",
+    "sumska-oblast": "derevo-zhyttia",
+}
+
+PART_NAMES = {
+    "uk": {"pazukha": "пазуха", "ustavka": "уставка рукава", "cuff": "манжет"},
+    "en": {"pazukha": "front panel", "ustavka": "sleeve insert", "cuff": "cuff"},
+}
+
+
+@lru_cache
+def region_texts():
+    """Тексти сторінок схем: факти - з опису регіону, поради - про роботу зі схемою."""
+    return json.loads((Path(__file__).parent / "data/regions.json").read_text(encoding="utf-8"))
+
+
+def neighbours(slug):
+    out = []
+    for name in NEIGHBOURS.get(slug, "").split():
+        out.append(name if name in PHRASES else f"{name}-oblast")
+    return out
+
+
+def summary_text(summary, lang):
+    """Речення про найменшу й найбільшу частину: рахується з самої схеми."""
+    if len(summary) < 2:
+        return ""
+    names = PART_NAMES["en" if lang == "en" else "uk"]
+    small = min(summary, key=lambda p: p["stitches"])
+    big = max(summary, key=lambda p: p["stitches"])
+    threads = len({n for p in summary for n, _name in p["threads"]})
+    if small["stitches"] == big["stitches"]:
+        small, big = summary[-1], summary[0]
+    if lang == "en":
+        return (
+            f"The quickest part is the {names[small['key']]} with {small['stitches']} crosses, "
+            f"the largest is the {names[big['key']]} with {big['stitches']}. "
+            f"All parts together take {threads} thread colours."
+        )
+    return (
+        f"Найшвидше вишити частину «{names[small['key']]}» (хрестиків: {small['stitches']}), "
+        f"найбільша - «{names[big['key']]}» (хрестиків: {big['stitches']}). "
+        f"Кольорів ниток на всі частини разом: {threads}."
+    )
+
+
 def seo_texts(region, lang):
     uk, en = PHRASES.get(region.slug, (f"вишиванки: {region.name}", region.name))
     if lang == "en":
         return {
+            "h1": f"{en} vyshyvanka cross-stitch pattern",
             "title": f"{en} vyshyvanka cross-stitch pattern, free PDF",
             "description": (
                 f"Free {en} vyshyvanka cross-stitch pattern: a regional ornament with DMC "
@@ -50,6 +136,7 @@ def seo_texts(region, lang):
             "h2": f"{en} vyshyvanka pattern: parts and threads",
         }
     return {
+        "h1": f"Схема {uk} для вишивки хрестиком",
         "title": f"Схема {uk} хрестиком - безкоштовно",
         "description": (
             f"Безкоштовна схема {uk} для вишивки хрестиком: орнамент регіону, "

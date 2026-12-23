@@ -752,3 +752,61 @@ class RussianLowercaseTests(TestCase):
             with self.subTest(path=str(path)):
                 found = self.PATTERN.findall(path.read_text(encoding="utf-8"))
                 self.assertEqual(found, [])
+
+
+class BlogSectionTests(TestCase):
+    """Розділи блогу з власною адресою замість фільтра ?category=."""
+
+    @classmethod
+    def setUpTestData(cls):
+        cls.category = BlogCategory.objects.create(
+            name_uk="Історія", name_en="History", slug="history"
+        )
+        other = BlogCategory.objects.create(name_uk="Гіди", name_en="Guides", slug="guides")
+        for i, cat in enumerate([cls.category, cls.category, other]):
+            BlogPost.objects.create(
+                title_uk=f"Стаття {i}",
+                title_en=f"Post {i}",
+                slug=f"p-{i}",
+                category=cat,
+                body="<p>Текст</p>",
+                body_en="<p>Text</p>",
+                status=BlogPost.Status.PUBLISHED,
+                published_at=timezone.now(),
+            )
+
+    def test_page_lists_only_its_posts_in_both_languages(self):
+        from .sections import SECTIONS
+
+        for lang, prefix in (("uk", ""), ("en", "/en")):
+            html = self.client.get(f"{prefix}/blog/category/history/").content.decode()
+            self.assertIn(SECTIONS["history"][lang]["h1"], html)
+            self.assertIn("/blog/p-0/", html)
+            self.assertNotIn("/blog/p-2/", html)
+            self.assertIn("index, follow", html)
+        self.assertEqual(self.client.get("/blog/category/guides/").status_code, 404)
+        self.assertEqual(self.client.get("/blog/category/history/?page=9").status_code, 404)
+
+    def test_old_filter_redirects_and_is_not_linked(self):
+        response = self.client.get("/blog/?category=history")
+        self.assertRedirects(response, "/blog/category/history/", status_code=301)
+        for url in ("/blog/p-0/", "/blog/p-2/", "/blog/"):
+            self.assertNotIn("?category=", self.client.get(url).content.decode())
+        self.assertIn("/blog/category/history/", self.client.get("/blog/p-0/").content.decode())
+
+    def test_snippets_fit_and_sitemap_has_sections(self):
+        from .sections import SECTIONS
+
+        for texts in SECTIONS.values():
+            for lang, limit in (("uk", 155), ("en", 158)):
+                self.assertLessEqual(len(texts[lang]["title"]), 60)
+                self.assertLessEqual(len(texts[lang]["description"]), limit)
+                self.assertNotEqual(texts[lang]["title"], texts[lang]["h1"])
+        self.assertIn("/blog/category/history/", self.client.get("/sitemap.xml").content.decode())
+
+    def test_heading_goes_before_cover(self):
+        post = BlogPost.objects.get(slug="p-0")
+        post.cover_image_url = "https://vyshyvankadaily.live/static/og/fallback.png"
+        post.save()
+        html = self.client.get("/blog/p-0/").content.decode()
+        self.assertLess(html.index("<h1>"), html.index('class="vd-article-cover"'))

@@ -150,6 +150,8 @@ def _source_line(source):
         line += f" - {source.author_or_institution}"
     if source.publication_year:
         line += f" ({source.publication_year})"
+    if source.url:
+        line += f", {source.url}"
     return line
 
 
@@ -200,7 +202,7 @@ def llms_txt(request):
         "прочитати назад; картинка й схема з нитками DMC безкоштовно",
         f"- [Як ми працюємо з джерелами]({base}/sources/) / [How we work with sources]"
         f"({base}/en/sources/): рівні джерел, тлумачення, кольори, зображення, виправлення",
-        f"- [Повні тексти для AI / Full texts]({base}/llms-full.txt)",
+        f"- [Повні тексти для AI]({base}/llms-full.txt) / [Full texts]({base}/llms-full-en.txt)",
         "",
         "## Регіони / Regions",
     ]
@@ -235,50 +237,60 @@ def indexnow_key(request, key):
 
 
 @cache_page(60 * 60)
-def llms_full_txt(request):
-    """Повні тексти регіонів і статей обома мовами для AI-систем (llmstxt.org)."""
+def llms_full_txt(request, lang="uk"):
+    """Повні тексти регіонів і статей для AI-систем: файл на кожну мову."""
     from apps.blog.models import BlogPost
     from apps.core.llms import html_to_markdown
     from apps.patterns.models import Region
+    from apps.patterns.services.symbols import data as symbols_data
+    from apps.patterns.services.symbols import page_markdown
 
-    base = f"{request.scheme}://{request.get_host()}"
+    site = f"{request.scheme}://{request.get_host()}"
+    base = f"{site}/en" if lang == "en" else site
     regions = list(Region.objects.prefetch_related("sources").order_by("name_uk"))
     posts = list(
         BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED, published_at__isnull=False)
     )
-    updated = max(x.updated_at for x in regions + posts) if regions or posts else None
-    parts = [
-        "# VyshyvankaDaily: повні тексти / full texts",
-        "",
-        "> Орнаменти української вишивки 27 регіонів України з джерелами, а також статті блогу. "
-        "Кожен розділ - окрема сторінка сайту українською, а потім англійською. Короткий "
-        f"перелік сторінок: {base}/llms.txt. Як ми працюємо з джерелами: {base}/sources/.",
-    ]
-    if updated:
+    if lang == "en":
+        parts = [
+            "# VyshyvankaDaily: full texts in English",
+            "",
+            "> Ornaments of Ukrainian embroidery from 27 regions of Ukraine with sources, plus "
+            "blog articles. Each section is a separate page of the site. Short list of pages: "
+            f"{site}/llms.txt. Ukrainian texts: {site}/llms-full.txt. "
+            f"How we work with sources: {base}/sources/.",
+        ]
+    else:
+        parts = [
+            "# VyshyvankaDaily: повні тексти українською",
+            "",
+            "> Орнаменти української вишивки 27 регіонів України з джерелами, а також статті "
+            "блогу. Кожен розділ - окрема сторінка сайту. Короткий перелік сторінок: "
+            f"{site}/llms.txt. English texts: {site}/llms-full-en.txt. "
+            f"Як ми працюємо з джерелами: {site}/sources/.",
+        ]
+    if regions or posts:
+        updated = max(x.updated_at for x in regions + posts)
         parts += ["", f"Оновлено / Updated: {updated:%Y-%m-%d}"]
-    from apps.patterns.services.symbols import data as symbols_data
-    from apps.patterns.services.symbols import page_markdown
 
-    for lang, prefix in (("uk", ""), ("en", "/en")):
-        parts += ["", f"## {symbols_data()[lang]['title']}", f"URL: {base}{prefix}/symbols/", ""]
-        parts.append(page_markdown(lang))
+    parts += ["", f"## {symbols_data()[lang]['title']}", f"URL: {base}/symbols/", ""]
+    parts.append(page_markdown(lang))
     for r in regions:
-        parts += ["", f"## {r.name_uk}", f"URL: {base}/regions/{r.slug}/", ""]
-        parts.append(html_to_markdown(r.symbolism_description_uk))
+        text = getattr(r, f"symbolism_description_{lang}")
+        if not text:
+            continue
+        name = getattr(r, f"name_{lang}") or r.name_uk
+        parts += ["", f"## {name}", f"URL: {base}/regions/{r.slug}/", "", html_to_markdown(text)]
         sources = [_source_line(s) for s in r.sources.all()]
         if sources:
             parts += ["", "### Джерела / Sources", *sources]
-        if r.symbolism_description_en:
-            parts += ["", f"## {r.name_en or r.name_uk} (English)"]
-            parts += [f"URL: {base}/en/regions/{r.slug}/", ""]
-            parts.append(html_to_markdown(r.symbolism_description_en))
     for post in posts:
-        parts += ["", f"## {post.title_uk}", f"URL: {base}/blog/{post.slug}/"]
-        parts += [_post_dates(post), ""]
-        parts.append(html_to_markdown(post.body))
-        if post.body_en and post.title_en:
-            parts += ["", f"## {post.title_en} (English)", f"URL: {base}/en/blog/{post.slug}/", ""]
-            parts.append(html_to_markdown(post.body_en))
+        title = getattr(post, f"title_{lang}")
+        body = post.body_en if lang == "en" else post.body
+        if not (title and body):
+            continue
+        parts += ["", f"## {title}", f"URL: {base}/blog/{post.slug}/", _post_dates(post), ""]
+        parts.append(html_to_markdown(body))
     parts.append("")
     return HttpResponse("\n".join(parts), content_type="text/plain; charset=utf-8")
 

@@ -5412,13 +5412,15 @@ msgstr ""
 "detail, and the text names who said it and where."
 
 msgid ""
-"Джерела подаємо текстом, без посилань. У статтях блогу можуть бути посилання"
-" на авторитетні ресурси: Вікіпедію, музеї, державні установи. На соцмережі й"
-" комерційні сайти ми не посилаємось."
+"Якщо працю можна відкрити в архіві журналу, університету чи музею, назва "
+"джерела - це посилання на неї. Решту подаємо текстом: автор, назва, рік. У "
+"статтях блогу можуть бути посилання на Вікіпедію, музеї й державні установи."
+" На соцмережі й комерційні сайти ми не посилаємось."
 msgstr ""
-"Sources are given as text, without links. Blog articles may link to "
-"authoritative resources such as Wikipedia, museums and state institutions. "
-"We do not link to social networks or commercial sites."
+"If a work can be opened in the archive of a journal, university or museum, "
+"the name of the source links to it. The rest are given as text: author, "
+"title, year. Blog articles may link to Wikipedia, museums and state "
+"institutions. We do not link to social media or commercial sites."
 
 msgid "Факт, тлумачення і переказ"
 msgstr "Fact, interpretation and folk account"
@@ -5484,13 +5486,6 @@ msgid ""
 msgstr ""
 "Photos from museums and craftswomen are published only with permission and a"
 " credit."
-
-msgid ""
-"Ми не генеруємо фотореалістичних зображень «старовинних» вишиванок чи "
-"музейних експонатів."
-msgstr ""
-"We do not generate photorealistic images of \"antique\" vyshyvankas or "
-"museum objects."
 
 msgid "Перевірка перед публікацією"
 msgstr "Checks before publication"
@@ -6440,26 +6435,6 @@ msgstr ""
 "size and a printable PDF."
 
 #, python-format
-msgid "Схема вишивки хрестиком: %(name)s"
-msgstr "Cross-stitch pattern: %(name)s"
-
-#, python-format
-msgid "Звідки ця схема: %(name)s"
-msgstr "Where this pattern comes from: %(name)s"
-
-#, python-format
-msgid ""
-"Схему зібрано з вишивки сорочки, яку наш генератор створив для регіону "
-"%(name)s (%(date)s), у кольорах палітри цього регіону. Обери частину сорочки"
-" - пазуху, уставку рукава чи манжет - і отримаєш ту саму смугу орнаменту, що"
-" й на сорочці."
-msgstr ""
-"The pattern comes from the embroidery of a shirt our generator made for "
-"%(name)s (%(date)s), in the colours of that region's palette. Pick a part of"
-" the shirt - the chest panel, sleeve band or cuff - to get the same ornament"
-" band as on the shirt."
-
-#, python-format
 msgid "Орнамент і символіка вишиванки: %(name)s"
 msgstr "Vyshyvanka ornament and symbols: %(name)s"
 
@@ -6905,9 +6880,6 @@ msgstr "New pattern"
 
 msgid "Обери поливу й орнамент"
 msgstr "Choose a glaze and an ornament"
-
-msgid "Перетягни на гачок:"
-msgstr "Drag onto a hook:"
 
 msgid "Повернути вліво"
 msgstr "Turn left"
@@ -7572,21 +7544,11 @@ msgstr "Balance the spider"
 msgid "Перетягни павучків на гачки так, щоб обидва боки важили однаково."
 msgstr "Drag the little spiders onto the hooks so both sides weigh the same."
 
-msgid "Перетягни на гачок"
-msgstr "Drag onto a hook"
-
 msgid "Солом'яний павук"
 msgstr "The straw spider"
 
 msgid "Число над павучком - його вага."
 msgstr "The number above a spider is its weight."
-
-msgid ""
-"Перетягни павучків на гачки: вага × відстань зліва має дорівнювати тому "
-"самому справа."
-msgstr ""
-"Drag the spiders onto the hooks: weight × distance on the left must equal "
-"the same on the right."
 
 msgid ""
 "Торкнись свого павучка на гачку, щоб зняти. 5 рівнів, і щоразу нові задачки."
@@ -9129,6 +9091,69 @@ msgstr "VyshyvankaDaily blog"
 
 msgid "сторінка"
 msgstr "page"
+
+msgid "Порада до цієї схеми"
+msgstr "A tip for this chart"
+
+msgid "Схеми сусідніх регіонів"
+msgstr "Patterns from neighbouring regions"
+
+msgid "Усі схеми вишиванок, канва, мотки й друк PDF"
+msgstr "All vyshyvanka patterns, fabric, skeins and PDF printing"
+
+#, python-format
+msgid ""
+"Візерунок намалював наш генератор у кольорах регіону для орнаменту дня "
+"%(date)s: це малюнок за мотивами, а не копія музейної сорочки."
+msgstr ""
+"Our generator drew the pattern in the colours of the region for the ornament"
+" of the day, %(date)s: it is inspired by the tradition and is not a copy of "
+"a museum shirt."
+
+msgid "Розділи блогу"
+msgstr "Blog sections"
+
+msgid "Торкни павучка, потім гачок"
+msgstr "Tap a spider, then a hook"
+
+msgid ""
+"Торкнись павучка, а потім гачка, або просто перетягни його. Вага × відстань "
+"зліва має дорівнювати тому самому справа."
+msgstr ""
+"Tap a spider and then a hook, or simply drag it there. Weight × distance on "
+"the left must equal the same on the right."
+
+msgid ""
+"З клавіатури: стрілки обирають павучка чи гачок, Enter бере, вішає або "
+"знімає."
+msgstr ""
+"On a keyboard: arrows choose a spider or a hook, Enter picks up, hangs or "
+"removes it."
+
+msgid "З клавіатури: стрілки ведуть писачок, пробіл кладе віск або зупиняє."
+msgstr "On a keyboard: arrows move the stylus, Space starts or stops the wax."
+
+msgid ""
+"З клавіатури: стрілки ведуть руку, пробіл торкається глини або відпускає."
+msgstr ""
+"On a keyboard: arrows move your hand, Space touches or releases the clay."
+
+msgid "Тепер торкнись гачка:"
+msgstr "Now tap a hook:"
+
+msgid "Перетягни або торкнись павучка:"
+msgstr "Drag or tap a spider:"
+
+msgid ""
+"Обкладинки й ілюстрації, створені за допомогою ШІ, позначаємо в підписі або "
+"в джерелах статті й не видаємо їх за фото музейних речей."
+msgstr ""
+"Covers and illustrations made with AI are marked in the caption or in the "
+"sources of the article, and we never present them as photos of museum "
+"pieces."
+
+msgid "Фото"
+msgstr "Photo"
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

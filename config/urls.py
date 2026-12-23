@@ -33,6 +33,7 @@ urlpatterns = [
     path("robots.txt", robots_txt, name="robots_txt"),
     path("llms.txt", llms_txt, name="llms_txt"),
     path("llms-full.txt", llms_full_txt, name="llms_full_txt"),
+    path("llms-full-en.txt", llms_full_txt, {"lang": "en"}, name="llms_full_en_txt"),
     re_path(r"^(?P<key>[A-Za-z0-9-]{8,128})\.txt$", indexnow_key, name="indexnow_key"),
     path(".well-known/security.txt", security_txt, name="security_txt"),
     path("favicon.ico", favicon, name="favicon"),

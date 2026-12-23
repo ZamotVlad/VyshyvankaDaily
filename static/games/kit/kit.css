@@ -38,3 +38,5 @@
 .g__figure{margin:0;width:min(100%,300px)}.g__figure svg{width:100%;height:auto;display:block}
 @media (max-width:480px){.g .vd-game-title{font-size:24px}.g__bar{gap:8px}.g__nums,.g__count{gap:8px;font-size:15px}.g__snd{width:34px;height:34px}.g-btn{min-height:44px;padding:0 16px;font-size:13px}.g-sw{width:34px;height:34px}.g__board{padding:7px}.g__start{inset:7px;padding:14px;gap:10px}.g__start p{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.g__card{animation:none}}
+
+#g-cv:focus-visible{outline:2px solid #EDE6DC;outline-offset:2px}
