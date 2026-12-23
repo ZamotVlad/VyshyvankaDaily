@@ -919,6 +919,29 @@ a.vd-card:hover {
 .dropdown-toggle::after {
   border-top-color: var(--vd-muted);
 }
+/* Шапка: ромби й трикутники малюємо, щоб розмір не залежав від шрифту */
+.vd-header .vd-sep {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: 0 2px;
+  border: 1.5px solid var(--vd-red-text);
+  font-size: 0;
+  transform: rotate(45deg);
+}
+.vd-header .dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+}
+.vd-header .dropdown-toggle::after {
+  flex: none;
+  width: 8px;
+  height: 5px;
+  margin-left: 7px;
+  border: 0;
+  background: var(--vd-cream);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
 
 /* ---------- Розгортка "Про проєкт" на головній ---------- */
 
@@ -2813,6 +2836,9 @@ main:focus {
   align-items: center;
   gap: 5px;
 }
+.vd-nav .vd-make-dd summary {
+  padding: 8px 15px;
+}
 .vd-lang-dd summary::-webkit-details-marker {
   display: none;
 }
@@ -2821,8 +2847,11 @@ main:focus {
 }
 .vd-lang-dd__arrow {
   display: inline-block;
-  font-size: 10px;
-  color: var(--vd-muted);
+  width: 8px;
+  height: 5px;
+  font-size: 0;
+  background: var(--vd-cream);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
   transition: transform 0.2s;
 }
 .vd-lang-dd[open] .vd-lang-dd__arrow {
@@ -2875,7 +2904,16 @@ main:focus {
     height: 30px;
   }
   .vd-header .dropdown-toggle {
-    max-width: 110px;
+    padding: 8px 0 8px 8px !important;
+  }
+  .vd-header .vd-sep {
+    margin: 0;
+  }
+  .vd-nav .vd-make-dd summary {
+    padding: 8px;
+  }
+  .vd-user-name {
+    max-width: 88px;
     overflow: hidden;
     text-overflow: ellipsis;
   }
@@ -2891,9 +2929,6 @@ main:focus {
   }
   .vd-auth {
     gap: 2px;
-  }
-  .vd-header .vd-sep {
-    transform: scale(0.7);
   }
   .vd-header .vd-nav a {
     padding: 8px 8px;

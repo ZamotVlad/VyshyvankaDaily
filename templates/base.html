@@ -87,7 +87,7 @@
         <div class="dropdown">
           <button type="button" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"
                   style="background: none; border: none; color: var(--vd-cream); font-family: var(--vd-font-display); font-size: 12px; padding: 8px 12px; cursor: pointer;">
-            {{ user.profile.get_display_name }}
+            <span class="vd-user-name">{{ user.profile.get_display_name }}</span>
           </button>
           <ul class="dropdown-menu dropdown-menu-end">
             <li><a class="dropdown-item" href="{% url 'patterns:my_collection' %}">{% translate "Моя колекція" %}</a></li>
