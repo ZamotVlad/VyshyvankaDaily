@@ -351,6 +351,7 @@ def region_list_view(request):
             "today_slug": today_slug,
             "symbols_url": reverse("patterns:symbols"),
             "types_url": _types_article_url(),
+            "breadcrumbs": [{"label": _("Регіони")}],
         },
     )
 
@@ -403,5 +404,10 @@ def symbols_view(request):
     return render(
         request,
         "patterns/symbols.html",
-        {"page": page, "toc": page["toc"], "breadcrumbs": [{"label": page["nav_label"]}]},
+        {
+            "page": page,
+            "toc": page["toc"],
+            "breadcrumbs": [{"label": page["nav_label"]}],
+            "site_author": Author.objects.first(),
+        },
     )

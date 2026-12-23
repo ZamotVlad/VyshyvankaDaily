@@ -6,7 +6,7 @@
     <article class="vd-post" style="--i:{{ forloop.counter0 }}">
       <a href="{{ related.get_absolute_url }}" class="vd-post__link">
         <div class="vd-post__media{% if not related.cover_image_url %} vd-post__media--empty{% endif %}">
-          {% if related.cover_image_url %}<img src="{{ related.cover_image_url|asset }}" alt="{{ related.cover_image_alt|default:related.title }}" width="1200" height="675" loading="lazy" decoding="async">{% endif %}
+          {% if related.cover_image_url %}{% srcset related.cover_image_url 400 800 as covers %}<img src="{{ related.cover_image_url|asset }}"{% if covers %} srcset="{{ covers }}" sizes="(max-width: 767px) 120px, 400px"{% endif %} alt="{{ related.cover_image_alt|default:related.title }}" width="1200" height="675" loading="lazy" decoding="async">{% endif %}
         </div>
         <div class="vd-post__body">
           {% if related.category %}<span class="vd-post__cat">{{ related.category.name }}</span>{% endif %}

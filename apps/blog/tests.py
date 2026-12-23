@@ -521,7 +521,8 @@ class FirstArticleSeoTests(TestCase):
 
     def test_cover_sits_in_fixed_ratio_frame(self):
         html = self.client.get(f"/blog/{self.post.slug}/").content.decode()
-        frame = r'<div class="vd-article-cover">\s*<img src="[^"]+" alt="[^"]*"'
+        srcset = r'(?: srcset="[^"]+" sizes="[^"]+")?'
+        frame = rf'<div class="vd-article-cover">\s*<img src="[^"]+"{srcset} alt="[^"]*"'
         self.assertRegex(html, frame + r' width="1600" height="900"')
 
     def test_updated_date_only_after_real_edit(self):

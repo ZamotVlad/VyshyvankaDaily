@@ -9127,6 +9127,9 @@ msgstr ""
 msgid "VyshyvankaDaily - блог"
 msgstr "VyshyvankaDaily blog"
 
+msgid "сторінка"
+msgstr "page"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

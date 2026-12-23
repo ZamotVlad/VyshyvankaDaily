@@ -7,6 +7,7 @@ from pathlib import Path
 from django.templatetags.static import static
 from django.urls import reverse
 
+from apps.core.templatetags.assets_tags import srcset
 from apps.patterns.services.gen2 import motifs as M
 from apps.patterns.services.gen2.grid import (
     BIG,
@@ -334,6 +335,7 @@ def cards(lang):
                 "name": name,
                 "alt": text["alt"].format(name=name, w=p["w"], h=p["h"]),
                 "image": static(image_path(slug)),
+                "srcset": srcset(f"/static/{image_path(slug)}", 320),
                 "level_name": text["levels"][p["level"]],
                 "place_name": text["places"][p["place"]],
                 "cm_w": cm(p["w"]),

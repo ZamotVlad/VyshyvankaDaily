@@ -1,7 +1,8 @@
 import re
+from urllib.parse import urlencode
 
 from django.contrib import messages
-from django.core.paginator import Paginator
+from django.core.paginator import InvalidPage, Paginator
 from django.db import models
 from django.db.models import F
 from django.http import Http404
@@ -49,14 +50,24 @@ def blog_list_view(request):
         posts = posts.filter(models.Q(title__icontains=query) | models.Q(excerpt__icontains=query))
 
     paginator = Paginator(posts, BLOG_PAGE_SIZE)
-    page_obj = paginator.get_page(request.GET.get("page"))
+    number = request.GET.get("page") or 1
+    try:
+        page_obj = paginator.page(number)
+    except InvalidPage as error:
+        raise Http404 from error
+    # Фільтр переходить на наступну сторінку, порожні параметри - ні
+    filters = urlencode({k: v for k, v in (("category", category_slug), ("q", query)) if v})
 
     context = {
         "page_obj": page_obj,
         "categories": BlogCategory.objects.filter(is_active=True).order_by("name"),
         "selected_category_slug": category_slug,
         "query": query,
+        "page_filters": f"&{filters}" if filters else "",
+        "breadcrumbs": [{"label": _("Блог")}],
     }
+    if filters:
+        context["canonical_url"] = request.build_absolute_uri(request.path)
     return render(request, "blog/blog_list.html", context)
 
 

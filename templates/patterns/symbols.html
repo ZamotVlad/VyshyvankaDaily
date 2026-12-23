@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% load i18n static seo_tags %}
+{% load i18n static seo_tags assets_tags %}
 
 {% block title %}{{ page.seo_title|brand_title }}{% endblock %}
 {% block meta_description %}{{ page.seo_description }}{% endblock %}
 
 {% block extra_head %}
 <meta property="og:type" content="article">
-<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% if LANGUAGE_CODE == "en" %}{% static 'og/symbols-en.png' %}{% else %}{% static 'og/symbols-uk.png' %}{% endif %}">
 {% jsonld_symbols page %}
 {% jsonld_breadcrumbs breadcrumbs %}
 {% endblock %}
@@ -106,7 +106,7 @@
   {% for q, a in page.faq %}<h3>{{ q }}</h3><p>{{ a }}</p>{% endfor %}
 
   <h2 id="sources">{{ page.sources_title }}</h2>
-  <ul>{% for s in page.sources %}<li>{{ s }}</li>{% endfor %}</ul>
+  <ul>{% for s in page.sources %}<li>{{ s|mark_uk }}</li>{% endfor %}</ul>
 
   <p class="vd-muted vd-small">{% translate "Оновлено" %}: <time datetime="{{ page.date_modified }}">{{ page.updated|date:"d E Y" }}</time></p>
   <p>{{ page.error_line|safe }}</p>

@@ -26,7 +26,7 @@
 <article class="vd-prose vd-with-toc__main">
   {% if post.cover_image_url %}
     <div class="vd-article-cover">
-      <img src="{{ post.cover_image_url|asset }}" alt="{{ post.cover_image_alt }}" width="1600" height="900" fetchpriority="high">
+      {% srcset post.cover_image_url 400 800 as covers %}<img src="{{ post.cover_image_url|asset }}"{% if covers %} srcset="{{ covers }}" sizes="(max-width: 767px) 75vw, 720px"{% endif %} alt="{{ post.cover_image_alt }}" width="1600" height="900" fetchpriority="high">
     </div>
   {% endif %}
 
@@ -58,7 +58,7 @@
 
   {% include "includes/toc.html" with compact=True %}
 
-  {{ body|safe }}
+  {{ body|safe|mark_uk }}
 
   {% if post.sources.exists %}
     <h2 id="sources">{% translate "Джерела" %}</h2>

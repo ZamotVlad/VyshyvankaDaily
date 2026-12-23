@@ -27,7 +27,7 @@
 
 <ul class="uz-grid">
 {% for c in cards %}<li class="uz-c" id="{{ c.slug }}" data-group="{{ c.group }}" data-level="{{ c.level }}">
-  <a class="uz-a" href="{{ c.image }}" data-open="{{ c.slug }}"><img src="{{ c.image }}" width="600" height="600" alt="{{ c.alt }}"{% if forloop.counter > 4 %} loading="lazy"{% endif %}></a>
+  <a class="uz-a" href="{{ c.image }}" data-open="{{ c.slug }}"><img src="{{ c.image }}"{% if c.srcset %} srcset="{{ c.srcset }}" sizes="(max-width: 575px) 50vw, 300px"{% endif %} width="600" height="600" alt="{{ c.alt }}"{% if forloop.counter > 4 %} loading="lazy"{% endif %}></a>
   <div class="uz-b">
     <h2>{{ c.name }}</h2>
     <p>{{ c.w }} × {{ c.h }}, {{ c.level_name }}</p>

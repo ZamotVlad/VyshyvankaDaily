@@ -6,7 +6,11 @@ from functools import cache
 from django import template
 from django.conf import settings
 from django.contrib.staticfiles import finders
+from django.utils.html import conditional_escape
 from django.utils.safestring import mark_safe
+from django.utils.translation import get_language
+
+from apps.core.lang import mark_ukrainian
 
 register = template.Library()
 
@@ -58,9 +62,40 @@ def local_static(url, size=""):
         return url
 
 
+@cache
+def _width(path):
+    from PIL import Image
+
+    with Image.open(finders.find(path)) as img:
+        return img.width
+
+
+@register.simple_tag
+def srcset(url, *sizes):
+    """srcset з менших копій (фото-400.webp), які лежать поруч з оригіналом."""
+    match = _LOCAL_STATIC.match(url or "")
+    if not match or not finders.find(match["path"]):
+        return ""
+    path = match["path"]
+    items = [(size, v) for size in sizes if (v := _variant(path, size)) != path]
+    if not items:
+        return ""
+    items.append((_width(path), path))
+    return mark_safe(", ".join(f"{local_static(f'/static/{p}')} {w}w" for w, p in items))
+
+
 @register.filter
 def asset(url, size=""):
     return local_static(url, str(size))
+
+
+@register.filter
+def mark_uk(text):
+    """На англійських сторінках позначає українські назви як lang="uk"."""
+    html = conditional_escape(text)
+    if not (get_language() or "").startswith("en"):
+        return html
+    return mark_safe(mark_ukrainian(html))
 
 
 def hash_static_srcs(html):

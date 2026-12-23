@@ -10,15 +10,15 @@ def seo(request):
     """
     canonical_url = request.build_absolute_uri(request.path)
     page = request.GET.get("page", "")
-    if page.isdigit() and int(page) > 1:
-        canonical_url = f"{canonical_url}?page={page}"
+    page_query = f"?page={int(page)}" if page.isdecimal() and int(page) > 1 else ""
+    canonical_url += page_query
 
     hreflang_links = []
     lang_paths = {}
     try:
         for code, _ in settings.LANGUAGES:
             lang_paths[code] = translate_url(request.path, code)
-            hreflang_links.append((code, request.build_absolute_uri(lang_paths[code])))
+            hreflang_links.append((code, request.build_absolute_uri(lang_paths[code]) + page_query))
     except Exception:
         hreflang_links = []
         lang_paths = {}

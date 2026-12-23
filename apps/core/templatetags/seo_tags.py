@@ -311,8 +311,12 @@ def jsonld_symbols(context, page):
                 "url": url,
                 "mainEntityOfPage": {"@type": "WebPage", "@id": url},
                 "inLanguage": context.get("LANGUAGE_CODE", "uk"),
-                "image": request.build_absolute_uri(static("og/fallback.png")),
-                "author": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+                "image": request.build_absolute_uri(
+                    static(
+                        f"og/symbols-{'en' if context.get('LANGUAGE_CODE') == 'en' else 'uk'}.png"
+                    )
+                ),
+                "author": _person_or_site(request, context.get("site_author")),
                 "publisher": _publisher(request),
                 "about": {"@id": f"{url}#symbols"},
                 "datePublished": page["date_published"],
@@ -328,6 +332,62 @@ def jsonld_symbols(context, page):
         ],
     }
     return _script(data)
+
+
+def _collection(context, name, entries, page_type="CollectionPage"):
+    request = context["request"]
+    return _script(
+        {
+            "@context": "https://schema.org",
+            "@type": page_type,
+            "name": name,
+            "url": context.get("canonical_url") or request.build_absolute_uri(request.path),
+            "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+            "isPartOf": {"@id": f"{_home(request)}#website"},
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": len(entries),
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": i,
+                        "name": label,
+                        "url": request.build_absolute_uri(path),
+                    }
+                    for i, (label, path) in enumerate(entries, 1)
+                ],
+            },
+        }
+    )
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_regions(context, regions):
+    """Мапа регіонів як CollectionPage зі списком 27 сторінок."""
+    entries = [(r.name, reverse("patterns:region_detail", args=[r.slug])) for r in regions]
+    return _collection(context, _("Карта вишиванок України: вишиванки по регіонах"), entries)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_blog(context, posts):
+    """Сторінка блогу як CollectionPage зі списком статей на ній."""
+    entries = [(p.title, reverse("blog:detail", args=[p.slug])) for p in posts]
+    return _collection(context, _("Про вишиванку та українську культуру"), entries)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_about(context):
+    request = context["request"]
+    return _script(
+        {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": _("Про нас"),
+            "url": request.build_absolute_uri(request.path),
+            "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+            "mainEntity": {"@id": f"{_home(request)}#organization"},
+        }
+    )
 
 
 BRAND_SUFFIX = " - VyshyvankaDaily"

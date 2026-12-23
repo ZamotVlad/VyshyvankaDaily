@@ -1,8 +1,36 @@
+from datetime import date
+
 from django.contrib.sitemaps import Sitemap
+from django.db.models import Max
 from django.urls import reverse
+from django.utils import timezone
 
 from apps.blog.models import Author, BlogPost
+from apps.pages.models import FAQItem
 from apps.patterns.models import Region
+from apps.patterns.services.symbols import data as symbols_data
+
+# Коли сторінка востаннє змінилась по суті (текст, можливості), а не оформленням.
+# Змінюєш зміст - онови дату.
+UPDATED = {
+    "patterns:region_list": date(2026, 12, 21),
+    "blog:list": date(2026, 11, 5),
+    "pages:about": date(2026, 12, 13),
+    "pages:sources": date(2026, 10, 19),
+    "pages:faq": date(2026, 12, 13),
+    "pages:contact": date(2026, 10, 19),
+    "pages:terms": date(2026, 12, 12),
+    "pages:privacy": date(2026, 12, 18),
+    "blog:propose": date(2026, 10, 19),
+    "games:list": date(2026, 12, 11),
+    "games:nytka": date(2026, 12, 10),
+    "games:game": date(2026, 12, 11),
+    "schemes:tool": date(2026, 12, 22),
+    "schemes:uzory": date(2026, 12, 22),
+    "birthday:index": date(2026, 12, 22),
+    "name": date(2026, 12, 22),
+    "pages:support": date(2026, 12, 9),
+}
 
 
 class ImageSitemapMixin:
@@ -22,8 +50,6 @@ class ImageSitemapMixin:
 class RegionSitemap(ImageSitemapMixin, Sitemap):
     """27 сторінок регіонів - основний SEO-хаб проєкту."""
 
-    changefreq = "monthly"
-    priority = 0.9
     i18n = True
     alternates = True
     x_default = True
@@ -43,8 +69,6 @@ class RegionSitemap(ImageSitemapMixin, Sitemap):
 
 
 class BlogPostSitemap(ImageSitemapMixin, Sitemap):
-    changefreq = "monthly"
-    priority = 0.7
     i18n = True
     alternates = True
     x_default = True
@@ -67,8 +91,6 @@ class BlogPostSitemap(ImageSitemapMixin, Sitemap):
 
 
 class AuthorSitemap(Sitemap):
-    changefreq = "monthly"
-    priority = 0.4
     i18n = True
     alternates = True
     x_default = True
@@ -88,14 +110,16 @@ class RegionSchemeSitemap(Sitemap):
 
     i18n = True
     alternates = True
-    changefreq = "monthly"
-    priority = 0.6
+    x_default = True
 
     def items(self):
         return Region.objects.verified().exclude(slug__startswith="test").order_by("name")
 
     def location(self, obj):
         return reverse("schemes:region", args=[obj.slug])
+
+    def lastmod(self, obj):
+        return UPDATED["schemes:tool"]
 
 
 class UzorySitemap(ImageSitemapMixin, Sitemap):
@@ -104,11 +128,12 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     i18n = True
     alternates = True
     x_default = True
-    changefreq = "monthly"
-    priority = 0.7
 
     def items(self):
         return ["schemes:uzory"]
+
+    def lastmod(self, item):
+        return UPDATED[item]
 
     def location(self, item):
         return reverse(item)
@@ -126,8 +151,7 @@ class GameSitemap(Sitemap):
 
     i18n = True
     alternates = True
-    changefreq = "monthly"
-    priority = 0.5
+    x_default = True
 
     def items(self):
         from apps.games.catalog import GAMES
@@ -136,6 +160,9 @@ class GameSitemap(Sitemap):
 
     def location(self, item):
         return reverse("games:game", args=[item])
+
+    def lastmod(self, item):
+        return UPDATED["games:game"]
 
 
 class StaticViewSitemap(Sitemap):
@@ -166,17 +193,25 @@ class StaticViewSitemap(Sitemap):
             "pages:support",
         ]
 
-    def changefreq(self, item):
-        # Головна показує сьогоднішній патерн - реально оновлюється щодня.
-        return "daily" if item == "patterns:home" else "yearly"
-
-    def priority(self, item):
-        if item == "patterns:home":
-            return 1.0
-        return 0.8 if item in ("patterns:region_list", "patterns:symbols") else 0.5
-
     def location(self, item):
         return reverse(item)
+
+    def lastmod(self, item):
+        if item == "patterns:home":  # новий орнамент щодня
+            return timezone.localdate()
+        if item == "patterns:symbols":
+            return date.fromisoformat(symbols_data()["date_modified"])
+        # Каталоги оновлюються разом із тим, що в них зібрано
+        source = {
+            "patterns:region_list": (Region.objects.verified(), "updated_at"),
+            "blog:list": (
+                BlogPost.objects.filter(status=BlogPost.Status.PUBLISHED),
+                "published_at",
+            ),
+            "pages:faq": (FAQItem.objects.all(), "updated_at"),
+        }.get(item)
+        latest = source and source[0].aggregate(value=Max(source[1]))["value"]
+        return max(filter(None, [UPDATED.get(item), latest and timezone.localdate(latest)]))
 
 
 SITEMAPS = {

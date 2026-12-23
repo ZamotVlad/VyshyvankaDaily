@@ -7,10 +7,13 @@
 {% block meta_description %}{% translate "Карта вишиванок України: орнамент кожної з 27 областей - символіка, кольори й техніки з музейними та науковими джерелами." %}{% endblock %}
 
 {% block extra_head %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_regions regions %}
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
 {% endblock %}
 
 {% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
 <h1>{% translate "Карта вишиванок України: вишиванки по регіонах" %}</h1>
 <p class="vd-muted mb-4">{% translate "27 регіонів України - кожен зі своєю традицією вишивки, кольорами й символікою." %}</p>
 

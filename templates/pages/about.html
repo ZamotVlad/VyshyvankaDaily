@@ -5,6 +5,8 @@
 {% block title %}{% filter brand_title %}{% translate "Про нас: як створюється VyshyvankaDaily" %}{% endfilter %}{% endblock %}
 {% block meta_description %}{% translate "Про VyshyvankaDaily: орнамент вишиванки щодня з 27 регіонів, статті з джерелами, схеми й ігри. Місія і принципи проєкту." %}{% endblock %}
 
+{% block extra_head %}{{ block.super }}{% jsonld_about %}{% endblock %}
+
 {% block content %}
 <div class="vd-page-head">
   <span class="vd-page-head__eyebrow">{% translate "Про проєкт" %}</span>

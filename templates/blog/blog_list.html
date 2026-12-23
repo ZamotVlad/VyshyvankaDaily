@@ -2,10 +2,16 @@
 {% load seo_tags %}
 {% load i18n assets_tags %}
 
-{% block title %}{% filter brand_title %}{% translate "Блог про вишиванку й українську культуру" %}{% endfilter %}{% endblock %}
+{% block title %}{% filter brand_title %}{% translate "Блог про вишиванку й українську культуру" %}{% endfilter %}{% if page_obj.number > 1 %} - {% translate "сторінка" %} {{ page_obj.number }}{% endif %}{% endblock %}
 {% block meta_description %}{% translate "Статті про українську вишивку: техніки, символіка орнаментів, історії майстринь і музейних колекцій з різних регіонів України." %}{% endblock %}
 
+{% block extra_head %}{{ block.super }}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_blog page_obj %}
+{% endblock %}
+
 {% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
 <h1>{% translate "Блог" %}</h1>
 
 <div class="mb-4" style="max-width: none;">
@@ -33,7 +39,7 @@
     {% for post in page_obj %}
       <a href="{% url 'blog:detail' post.slug %}" class="vd-card">
         {% if post.cover_image_url %}
-          <img src="{{ post.cover_image_url|asset }}" alt="{{ post.cover_image_alt }}" class="vd-card__cover" width="400" height="180"{% if forloop.counter > 3 %} loading="lazy"{% endif %} decoding="async">
+          {% srcset post.cover_image_url 400 800 as covers %}<img src="{{ post.cover_image_url|asset }}"{% if covers %} srcset="{{ covers }}" sizes="(max-width: 767px) 75vw, 400px"{% endif %} alt="{{ post.cover_image_alt }}" class="vd-card__cover" width="400" height="180"{% if forloop.counter > 3 %} loading="lazy"{% endif %} decoding="async">
         {% endif %}
         <div class="vd-card__body">
           {% if post.post_type != "editorial" %}
@@ -47,17 +53,7 @@
     {% endfor %}
   </div>
 
-  {% if page_obj.has_other_pages %}
-    <nav class="vd-pagination">
-      {% if page_obj.has_previous %}
-        <a href="?page={{ page_obj.previous_page_number }}&category={{ selected_category_slug }}">←</a>
-      {% endif %}
-      <span class="is-current">{{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>
-      {% if page_obj.has_next %}
-        <a href="?page={{ page_obj.next_page_number }}&category={{ selected_category_slug }}">→</a>
-      {% endif %}
-    </nav>
-  {% endif %}
+  {% include "includes/pagination.html" %}
 {% else %}
   <div class="vd-empty">{% translate "Статей поки немає." %}</div>
 {% endif %}
