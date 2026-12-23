@@ -1,0 +1,732 @@
+{
+ "uk": {
+  "title": "Тату вишиванка: ескізи, значення, на руку й браслет",
+  "description": "Тату вишиванка: 28 безкоштовних ескізів з приміркою на руці, значення символів, браслети на зап'ястя, розміри й поради майстрів.",
+  "eyebrow": "Ескізи",
+  "crumb": "Тату вишиванка",
+  "h1": "Тату вишиванка, 28 ескізів і значення символів",
+  "lede": "Тату вишиванка - це малюнок, у якому лінію або тло складено з хрестиків, як на сорочці. Тут 28 ескізів: місяць, вуж, кульбаба, гори, браслети. Приміряй будь-який на руці, вибери розмір у сантиметрах і завантаж для майстра. Безкоштовно.",
+  "try_btn": "Приміряти на руку",
+  "gal_h": "Ескізи тату у стилі вишивки",
+  "filter_label": "Які ескізи показати",
+  "filters": [
+   [
+    "all",
+    "Усі"
+   ],
+   [
+    "small",
+    "Маленькі"
+   ],
+   [
+    "arm",
+    "На передпліччя"
+   ],
+   [
+    "band",
+    "Браслети"
+   ],
+   [
+    "plant",
+    "Рослини"
+   ],
+   [
+    "animal",
+    "Тварини"
+   ]
+  ],
+  "alt": "Ескіз тату вишиванка",
+  "from": "від {cm} см",
+  "band_from": "заввишки від {mm} мм",
+  "svg": "SVG",
+  "close": "Закрити",
+  "prev": "Попередній ескіз",
+  "next": "Наступний ескіз",
+  "place": "Місце",
+  "places": [
+   [
+    "forearm",
+    "Передпліччя"
+   ],
+   [
+    "wrist",
+    "Зап'ястя"
+   ],
+   [
+    "shoulder",
+    "Плече"
+   ]
+  ],
+  "ink": "Чорнило",
+  "inks": [
+   [
+    "red",
+    "Чорне з червоним"
+   ],
+   [
+    "black",
+    "Лише чорне"
+   ]
+  ],
+  "skin": "Тон шкіри",
+  "size": "Розмір",
+  "band_size": "Висота браслета",
+  "cm": "см",
+  "mm": "мм",
+  "dl": "Завантажити PNG",
+  "dl_svg": "SVG для майстра",
+  "note": "PNG зберігається без фону в обраному розмірі, 300 точок на дюйм: друкуй у масштабі 100 % і прикладай до шкіри.",
+  "small_warn": "Хрестик вийде дрібнішим за 2 мм. З роками такий може злитися.",
+  "canvas": "Примірка ескізу на руці",
+  "sketches": {
+   "misiats": [
+    "Місяць на нитці",
+    "місяць-серп, заповнений вишитим орнаментом, з голкою на нитці"
+   ],
+   "kulbaba": [
+    "Кульбаба",
+    "кульбаба, з якої замість насіння злітають хрестики"
+   ],
+   "zmiia": [
+    "Вуж",
+    "змія з узором із ромбів уздовж спини"
+   ],
+   "lastivka": [
+    "Ластівка",
+    "ластівка в польоті з вишитими крилами"
+   ],
+   "br-romby": [
+    "Ланцюжок ромбів",
+    "браслет із ромбів хрестиком"
+   ],
+   "sirnyk": [
+    "Сірник",
+    "сірник із вишитим полум'ям"
+   ],
+   "mak": [
+    "Мак",
+    "тонка лінія маку з однією вишитою пелюсткою"
+   ],
+   "kit": [
+    "Кіт",
+    "чорний кіт з орнаментом на грудях"
+   ],
+   "metelyk": [
+    "Метелик",
+    "метелик, половина намальована, половина вишита"
+   ],
+   "br-nytka": [
+    "Нитка й голка",
+    "браслет із одного шва, застібкою якого є голка"
+   ],
+   "derevo": [
+    "Дерево життя",
+    "високе дерево життя хрестиком з коренями-нитками"
+   ],
+   "hory": [
+    "Гори",
+    "гори крапками, під якими лежить смуга орнаменту"
+   ],
+   "soniakh": [
+    "Соняшник",
+    "соняшник, ліва половина лінією, права хрестиком"
+   ],
+   "sertse": [
+    "Серце однією ниткою",
+    "серце, яке голка ще не дошила"
+   ],
+   "br-khmil": [
+    "Хміль",
+    "браслет із витким хмелем"
+   ],
+   "pero": [
+    "Перо",
+    "перо, від якого відлітають хрестики"
+   ],
+   "planeta": [
+    "Планета",
+    "планета з вишитим кільцем"
+   ],
+   "bdzhola": [
+    "Бджола",
+    "бджола зі смугами з хрестиків"
+   ],
+   "kolosok": [
+    "Колосок",
+    "колосок, половина зерен вишита"
+   ],
+   "br-rozsyp": [
+    "Розсипаний орнамент",
+    "широкий браслет, що розсипається на хрестики"
+   ],
+   "chaika": [
+    "Лелека",
+    "лелека в польоті з вишитими крилами й червоним дзьобом"
+   ],
+   "viz": [
+    "Великий Віз",
+    "сузір'я Великий Віз, зорі хрестиком, лінії швом «уперед голку»"
+   ],
+   "kyt": [
+    "Кит",
+    "кит з орнаментом на череві й фонтаном із хрестиків"
+   ],
+   "br-hory": [
+    "Обрій",
+    "браслет із гірським хребтом і смугою хрестиків"
+   ],
+   "romb-rozsyp": [
+    "Ромб, що розлітається",
+    "ромб хрестиком, край якого розпадається"
+   ],
+   "litera": [
+    "Літера",
+    "літера хрестиком у ромбі"
+   ],
+   "puls": [
+    "Пульс",
+    "лінія серцебиття хрестиком, що переходить у серце й нитку"
+   ],
+   "br-khvylia": [
+    "Хвиля",
+    "браслет із хвилями й бризками-хрестиками"
+   ]
+  },
+  "mean_h": "Що означає тату вишиванка",
+  "mean_p": [
+   "Найчастіше це знак зв'язку з родом і Україною, а конкретне значення дає символ. Єдиного словника немає: один знак у різних областях пояснюють по-різному, тому біля кожного тлумачення вказано, чиє воно."
+  ],
+  "mean_head": [
+   "Символ",
+   "Як пояснюють",
+   "Хто так пояснює"
+  ],
+  "mean_rows": [
+   [
+    "Ромб",
+    "союз Сонця й Землі, родючість",
+    "Вінницький обласний художній музей"
+   ],
+   [
+    "Хрест",
+    "гармонія, оберіг",
+    "Вінницький обласний художній музей"
+   ],
+   [
+    "Восьмикутна зірка",
+    "оберіг від зла й хвороб",
+    "Вінницький обласний художній музей"
+   ],
+   [
+    "Дерево життя",
+    "мати й продовження роду",
+    "дослідники Слобожанщини"
+   ],
+   [
+    "Птах",
+    "побажання щастя молодій родині",
+    "традиція Донеччини"
+   ],
+   [
+    "Ружа",
+    "поєднання жіночого й чоловічого начал",
+    "Вінницький обласний художній музей"
+   ],
+   [
+    "Барвінок",
+    "вічність, довге життя",
+    "Наталія Кононенко, Університет Альберти"
+   ],
+   [
+    "Червоний колір",
+    "давній захисний колір",
+    "Тетяна Куцир, Інститут народознавства НАН України"
+   ]
+  ],
+  "mean_after": [
+   "Місяць, кіт, планета чи сірник - сучасні сюжети. Традиційного значення в них немає, і це їхня перевага: зміст обираєш ти. Ширше про кожен знак - у довіднику"
+  ],
+  "mean_link": "символи на вишиванці та їх значення",
+  "hand_h": "Тату вишиванка на руку",
+  "hand_p": [
+   "Найприродніше тату вишиванка лягає туди, де вишито справжню сорочку: на зап'ястя, як манжет, і на плече, як полики. Там орнамент і на полотні обходить руку колом, тому малюнок не виглядає наклеєним."
+  ],
+  "hand_head": [
+   "Місце",
+   "Що там на сорочці",
+   "Який ескіз пасує"
+  ],
+  "hand_rows": [
+   [
+    "Зап'ястя",
+    "манжет, вузька смуга",
+    "браслет заввишки 2-5 см або тонка нитка"
+   ],
+   [
+    "Внутрішній бік передпліччя",
+    "узор уздовж рукава",
+    "вертикальний: дерево життя, вуж, мак, перо"
+   ],
+   [
+    "Плече",
+    "полики, найгустіше вишите місце",
+    "широкий: ластівка, метелик, гори"
+   ],
+   [
+    "Уся рука, рукав",
+    "суцільний узор від плеча до манжета",
+    "кілька смуг, між ними чиста шкіра"
+   ],
+   [
+    "Ключиця",
+    "погрудки, дві смуги біля коміра",
+    "вузький парний узор або пульс"
+   ]
+  ],
+  "hand_sub": [
+   [
+    "Тату вишиванка на руці жіноча",
+    "У вишивці немає окремих жіночих і чоловічих знаків, відрізнялося місце. На жіночій сорочці головним був рукав, тому добре виглядають вертикальні узори на передпліччі: мак, кульбаба, колосок, дерево життя."
+   ],
+   [
+    "Тату вишиванка чоловіча",
+    "На чоловічій сорочці вишивали комір, пазуху й манжети, а рукав лишали чистим. Звідси два природні варіанти: широкий браслет-манжет або строга геометрична смуга. Чорний без кольору і великий хрестик додають ваги."
+   ]
+  ],
+  "band_h": "Тату браслет вишиванка на зап'ясті",
+  "band_p": [
+   "Для браслета вибирай простий узор, що повторюється. З хрестиків виходить смуга заввишки 2-5 см, вужча зіллється, а для тонкого браслета краще сам шов без хрестиків. Зап'ястя не ідеально кругле, тож майстер спершу обводить його маркером або переводить трафарет частинами, а стик ховає з внутрішнього боку.",
+   "Виміряй зап'ястя ниткою. Якщо обхват 16 см, а ромб із проміжком займає 3,2 см, як у «Ланцюжку ромбів», їх поміститься рівно п'ять. Коли не ділиться, краще трохи змінити проміжки, ніж різати ромб навпіл. Або вибери браслет, який не має замикатися: нитку з голкою чи орнамент, що розсипається."
+  ],
+  "size_h": "Який розмір тату вишиванка не розпливеться",
+  "size_p": [
+   "Один хрестик має бути не менший за 2 мм, а краще 3 мм. Фарба під шкірою з роками трохи розходиться, і дрібні хрестики зливаються в сіру пляму. Тому біля кожного ескізу стоїть найменший розмір, за якого хрестик має 2 мм.",
+   "Найпоширеніша помилка з маленькими тату - зробити їх замалими, казав виданню Insider майстер Джессі Сміт. Його колега Алісія Сіммс радить подумати й про напрям: малюнок на зап'ясті, повернутий «до себе», для всіх інших висить догори дриґом, коли рука опущена."
+  ],
+  "color_h": "Чорне, червоне чи біле",
+  "color_p": [
+   "Чорне з червоним найближче до сорочки й найпростіше для майстра. Червоного досить 10-20 %: один хрестик у центрі ромба видно краще, ніж цілий червоний ряд. Білим по білому на шкірі не вийде: тату-майстри в тому ж матеріалі Insider радять у маленьких роботах обходитися без білої й жовтої фарби."
+  ],
+  "name_h": "Ім'я й дата в тату вишиванці",
+  "name_p": [
+   "Ім'я можна сховати в орнаменті, щоб прочитав лише той, хто знає ключ. Так працює <a href=\"/name/\">закодоване ім'я у вишиванці</a>: кожна літера має свій мотив 7 на 7 хрестиків. Дату народження дитини чи весілля перетворює на розету <a href=\"/birthday/\">знак дня народження</a>.",
+   "Другий шлях - буква хрестиком, як в ескізі «Літера». Одна така літера має ширину від 2 см, тож ім'я з чотирьох літер займе 8-10 см."
+  ],
+  "prep_h": "Як підготувати ескіз до майстра",
+  "prep": [
+   "Вибери ескіз, приміряй його й запам'ятай розмір у сантиметрах.",
+   "Завантаж PNG, надрукуй у масштабі 100 % і прикріпи до руки на день. Так видно, чи не завеликий.",
+   "Пошукай майстра, у якого в портфоліо є дрібна геометрія або дотворк, і попроси показати загоєні роботи, а не лише свіжі.",
+   "Надішли SVG: з нього зручно робити трафарет будь-якого розміру.",
+   "Дай майстрові змінити малюнок під твою руку. Шкіра не полотно, і рівний ряд хрестиків іноді треба вигнути."
+  ],
+  "no_h": "Які символи краще не бити",
+  "no_p": [
+   "Сваргу. У вишивці це сонячний знак, але на тілі перехожі побачать свастику, і пояснити кожному не вийде. Серед наших ескізів таких немає. Обережно і з готовими картинками «слов'янських оберегів» з інтернету: перш ніж бити, пошукай знак у музейному чи науковому джерелі."
+  ],
+  "care_h": "Як доглядати за тату",
+  "care_p": [
+   "Американська академія дерматології радить чотири речі: берегти тату від сонця кремом із SPF 30 або вищим, не ходити в солярій, зволожувати суху шкіру лосьйоном на водній основі, а не вазеліном, і показатися дерматологу, якщо шкіра під малюнком змінилася. Новий малюнок краще робити там, де немає родимок. Перші тижні тримайся порад свого майстра."
+  ],
+  "faq_h": "Часті запитання про тату вишиванка",
+  "faq": [
+   [
+    "Чи можна взяти ескіз безкоштовно?",
+    "Так. Ескізи можна набити собі, змінити з майстром або зробити клієнтові. Не можна лише продавати самі файли чи видавати малюнок за свій."
+   ],
+   [
+    "Чи є тату вишиванка оберегом?",
+    "Це справа віри. Етнографи записали повір'я про сорочку як захист, але вони стосувалися одягу, а не малюнка на тілі. Що з цього відомо напевно, розібрано у статті <a href=\"/blog/vyshyvanka-yak-oberih/\">вишиванка як оберіг</a>."
+   ],
+   [
+    "Яке тату вишиванка вибрати першим?",
+    "Маленьке й просте: сірник, колосок, літеру або вузький браслет з ниткою. Вони читаються здалеку, не потребують багатьох годин і легко доповнюються пізніше."
+   ],
+   [
+    "Скільки часу займає така робота?",
+    "Залежить від кількості хрестиків. У браслеті «Нитка й голка» їх немає зовсім, а в «Розсипаному орнаменті» понад 600. Кожен хрестик - два рухи голкою, тож попроси майстра оцінити саме твій ескіз."
+   ],
+   [
+    "Чи можна поєднати кілька ескізів?",
+    "Можна, якщо хрестик в усіх однаковий. Вибери один розмір хрестика й підганяй під нього решту. Для рукава чергуй щільні смуги з порожніми, як на старих сорочках."
+   ]
+  ],
+  "src": "Джерела",
+  "sources": [
+   "Вінницький обласний художній музей, пояснення символів з фондової колекції.",
+   "American Academy of Dermatology, Caring for tattooed skin.",
+   "Insider, Tattoo artists share 10 mistakes people make when getting small tattoos (Джессі Сміт, Алісія Сіммс).",
+   "Ескізи - власна робота VyshyvankaDaily."
+  ],
+  "js": {
+   "cm": "см",
+   "mm": "мм",
+   "file": "tatu-vyshyvanka"
+  }
+ },
+ "en": {
+  "title": "Ukrainian Embroidery Tattoo: 28 Free Vyshyvanka Designs",
+  "description": "28 free Ukrainian embroidery tattoo designs to try on an arm: vyshyvanka bracelets, tree of life, snake, moon, plus symbol meanings, sizes and artist tips.",
+  "eyebrow": "Sketches",
+  "crumb": "Embroidery tattoo",
+  "h1": "Ukrainian embroidery tattoo designs and their meanings",
+  "lede": "A Ukrainian embroidery tattoo, or vyshyvanka tattoo, builds its lines or fill from cross-stitches, like the pattern on a traditional shirt. Here are 28 designs: a moon, a snake, a dandelion, mountains, bracelets. Try any of them on an arm, pick a size in centimetres and download it for your artist. Free.",
+  "try_btn": "Try one on",
+  "gal_h": "Cross-stitch tattoo designs",
+  "filter_label": "Which designs to show",
+  "filters": [
+   [
+    "all",
+    "All"
+   ],
+   [
+    "small",
+    "Small"
+   ],
+   [
+    "arm",
+    "Forearm"
+   ],
+   [
+    "band",
+    "Bracelets"
+   ],
+   [
+    "plant",
+    "Plants"
+   ],
+   [
+    "animal",
+    "Animals"
+   ]
+  ],
+  "alt": "Ukrainian embroidery tattoo design",
+  "from": "from {cm} cm",
+  "band_from": "from {mm} mm high",
+  "svg": "SVG",
+  "close": "Close",
+  "prev": "Previous design",
+  "next": "Next design",
+  "place": "Placement",
+  "places": [
+   [
+    "forearm",
+    "Forearm"
+   ],
+   [
+    "wrist",
+    "Wrist"
+   ],
+   [
+    "shoulder",
+    "Upper arm"
+   ]
+  ],
+  "ink": "Ink",
+  "inks": [
+   [
+    "red",
+    "Black and red"
+   ],
+   [
+    "black",
+    "Black only"
+   ]
+  ],
+  "skin": "Skin tone",
+  "size": "Size",
+  "band_size": "Bracelet height",
+  "cm": "cm",
+  "mm": "mm",
+  "dl": "Download PNG",
+  "dl_svg": "SVG for your artist",
+  "note": "The PNG has no background and is saved at the chosen size, 300 dots per inch: print it at 100% and hold it to your skin.",
+  "small_warn": "Each cross will be smaller than 2 mm. Over the years it may blur.",
+  "canvas": "Preview of the design on an arm",
+  "sketches": {
+   "misiats": [
+    "Moon on a thread",
+    "a crescent moon filled with embroidery, a needle hanging from it"
+   ],
+   "kulbaba": [
+    "Dandelion",
+    "a dandelion releasing cross-stitches instead of seeds"
+   ],
+   "zmiia": [
+    "Grass snake",
+    "a snake with a rhombus pattern along its back"
+   ],
+   "lastivka": [
+    "Swallow",
+    "a flying swallow with embroidered wings"
+   ],
+   "br-romby": [
+    "Chain of rhombuses",
+    "a bracelet of cross-stitched rhombuses"
+   ],
+   "sirnyk": [
+    "Match",
+    "a match with an embroidered flame"
+   ],
+   "mak": [
+    "Poppy",
+    "a fine-line poppy with one embroidered petal"
+   ],
+   "kit": [
+    "Cat",
+    "a black cat with a pattern on its chest"
+   ],
+   "metelyk": [
+    "Butterfly",
+    "a butterfly, half drawn and half embroidered"
+   ],
+   "br-nytka": [
+    "Needle and thread",
+    "a bracelet of a single seam with a needle for a clasp"
+   ],
+   "derevo": [
+    "Tree of life",
+    "a tall cross-stitched tree of life with roots of thread"
+   ],
+   "hory": [
+    "Mountains",
+    "dotwork mountains above a band of pattern"
+   ],
+   "soniakh": [
+    "Sunflower",
+    "a sunflower, the left half in line and the right in cross-stitch"
+   ],
+   "sertse": [
+    "One-thread heart",
+    "a heart the needle has not finished yet"
+   ],
+   "br-khmil": [
+    "Hops",
+    "a bracelet of climbing hops"
+   ],
+   "pero": [
+    "Feather",
+    "a feather shedding cross-stitches"
+   ],
+   "planeta": [
+    "Planet",
+    "a planet with an embroidered ring"
+   ],
+   "bdzhola": [
+    "Bee",
+    "a bee striped with cross-stitches"
+   ],
+   "kolosok": [
+    "Ear of wheat",
+    "an ear of wheat with half of its grains embroidered"
+   ],
+   "br-rozsyp": [
+    "Scattering pattern",
+    "a wide bracelet that breaks up into crosses"
+   ],
+   "chaika": [
+    "Stork",
+    "a flying stork with embroidered wings and a red beak"
+   ],
+   "viz": [
+    "Big Dipper",
+    "the Big Dipper with stitched stars joined by running stitch"
+   ],
+   "kyt": [
+    "Whale",
+    "a whale with a patterned belly and a spout of crosses"
+   ],
+   "br-hory": [
+    "Horizon",
+    "a bracelet with a mountain ridge and a row of crosses"
+   ],
+   "romb-rozsyp": [
+    "Dissolving rhombus",
+    "a cross-stitched rhombus falling apart at one side"
+   ],
+   "litera": [
+    "Initial",
+    "a cross-stitched letter in a rhombus"
+   ],
+   "puls": [
+    "Heartbeat",
+    "a cross-stitched heartbeat line turning into a heart and a thread"
+   ],
+   "br-khvylia": [
+    "Wave",
+    "a bracelet of waves with a spray of crosses"
+   ]
+  },
+  "mean_h": "What a Ukrainian embroidery tattoo means",
+  "mean_p": [
+   "Most often it stands for family roots and Ukraine, while the symbol gives it a specific meaning. There is no single dictionary: one sign is explained differently from region to region, so every reading below names its source."
+  ],
+  "mean_head": [
+   "Symbol",
+   "How it is explained",
+   "Who explains it"
+  ],
+  "mean_rows": [
+   [
+    "Rhombus",
+    "union of Sun and Earth, fertility",
+    "Vinnytsia Regional Art Museum"
+   ],
+   [
+    "Cross",
+    "harmony, protection",
+    "Vinnytsia Regional Art Museum"
+   ],
+   [
+    "Eight-pointed star",
+    "protection from evil and illness",
+    "Vinnytsia Regional Art Museum"
+   ],
+   [
+    "Tree of life",
+    "the mother and the continuation of the family",
+    "researchers of Slobozhanshchyna"
+   ],
+   [
+    "Bird",
+    "a wish of happiness to a young family",
+    "Donetsk region tradition"
+   ],
+   [
+    "Rose",
+    "union of the female and male principles",
+    "Vinnytsia Regional Art Museum"
+   ],
+   [
+    "Periwinkle",
+    "eternity, long life",
+    "Natalie Kononenko, University of Alberta"
+   ],
+   [
+    "Red",
+    "an old protective colour",
+    "Tetiana Kutsyr, Institute of Ethnology, National Academy of Sciences of Ukraine"
+   ]
+  ],
+  "mean_after": [
+   "The moon, cat, planet and match are modern subjects. They carry no traditional meaning, which is their advantage: you choose it. Every sign is covered in our guide to"
+  ],
+  "mean_link": "vyshyvanka symbols and their meanings",
+  "hand_h": "Where to place an embroidery tattoo on the arm",
+  "hand_p": [
+   "An embroidery tattoo sits best where a real shirt is embroidered: on the wrist, like a cuff, and on the upper arm, like the shoulder inset. On linen too the pattern circles the arm there, so the drawing does not look stuck on."
+  ],
+  "hand_head": [
+   "Place",
+   "What the shirt has there",
+   "Which design suits it"
+  ],
+  "hand_rows": [
+   [
+    "Wrist",
+    "the cuff, a narrow band",
+    "a bracelet 2-5 cm high or a thin thread"
+   ],
+   [
+    "Inner forearm",
+    "a pattern along the sleeve",
+    "a vertical one: tree of life, snake, poppy, feather"
+   ],
+   [
+    "Upper arm",
+    "the shoulder inset, the densest embroidery",
+    "a wide one: swallow, butterfly, mountains"
+   ],
+   [
+    "Full sleeve",
+    "a continuous pattern from shoulder to cuff",
+    "several bands with bare skin between them"
+   ],
+   [
+    "Collarbone",
+    "two bands beside the collar",
+    "a narrow paired pattern or the heartbeat"
+   ]
+  ],
+  "hand_sub": [
+   [
+    "Women's embroidery tattoos",
+    "Ukrainian embroidery has no separate women's and men's signs; the placement differed. The sleeve was the main part of a woman's shirt, so vertical patterns on the forearm look natural: a poppy, a dandelion, an ear of wheat, a tree of life."
+   ],
+   [
+    "Men's embroidery tattoos",
+    "Men's shirts were embroidered on the collar, chest and cuffs, with a plain sleeve. That gives two natural options: a wide cuff bracelet or a strict geometric band. Plain black and larger crosses add weight."
+   ]
+  ],
+  "band_h": "Embroidery bracelet tattoo on the wrist",
+  "band_p": [
+   "For a bracelet choose a simple repeating pattern. Cross-stitches need a band 2-5 cm high, or they will merge; for a thin bracelet take a plain seam without crosses. A wrist is not perfectly round, so the artist first marks it with a pen or applies the stencil in parts, and hides the join on the inner side.",
+   "Measure your wrist with a thread. If it is 16 cm round and a rhombus with its gap takes 3.2 cm, as in \"Chain of rhombuses\", exactly five will fit. When it does not divide evenly, change the gaps slightly rather than cut a rhombus in half. Or pick a bracelet that does not need to close: the needle and thread, or the scattering pattern."
+  ],
+  "size_h": "What size will not blur",
+  "size_p": [
+   "A single cross should be at least 2 mm, better 3 mm. Ink spreads a little under the skin over the years, and tiny crosses merge into a grey patch. That is why every design shows the smallest size at which its cross is 2 mm.",
+   "The most common mistake with small tattoos is making them too small, artist Jesse Smith told Insider. Artist Alicia Simms adds that direction matters: a wrist tattoo facing you hangs upside down for everyone else when your arm is relaxed."
+  ],
+  "color_h": "Black, red or white",
+  "color_p": [
+   "Black with red is closest to the shirt and easiest for the artist. Red needs only 10-20%: one cross in the centre of a rhombus stands out more than a whole red row. White-on-white embroidery does not translate to skin: in the same Insider article artists advise skipping white and yellow ink in small pieces."
+  ],
+  "name_h": "Names and dates in an embroidery tattoo",
+  "name_p": [
+   "A name can be hidden in the pattern so that only someone with the key can read it. That is how <a href=\"/en/name/\">your name in Ukrainian embroidery</a> works: each letter has its own motif of 7 by 7 crosses. A child's birthday or a wedding date becomes a rosette with our <a href=\"/en/birthday/\">embroidery by birth date</a>.",
+   "The other way is a cross-stitched letter, as in the \"Initial\" design. One such letter is at least 2 cm wide, so a four-letter name takes 8-10 cm."
+  ],
+  "prep_h": "How to prepare the design for your artist",
+  "prep": [
+   "Choose a design, try it on and note the size in centimetres.",
+   "Download the PNG, print it at 100% and tape it to your arm for a day. You will see whether it is too big.",
+   "Look for an artist with fine geometry or dotwork in the portfolio, and ask to see healed work, not only fresh pieces.",
+   "Send the SVG: it makes a clean stencil at any size.",
+   "Let the artist adjust the drawing to your arm. Skin is not linen, and a straight row of crosses sometimes has to bend."
+  ],
+  "no_h": "Which symbols to avoid",
+  "no_p": [
+   "The svarha. In embroidery it is a sun sign, but on a body people will see a swastika, and you cannot explain it to everyone. None of our designs contains it. Be careful with ready-made pictures of \"Slavic amulets\" from the internet too: look the sign up in a museum or academic source first."
+  ],
+  "care_h": "How to look after the tattoo",
+  "care_p": [
+   "The American Academy of Dermatology advises four things: protect the tattoo from the sun with SPF 30 or higher, stay out of tanning beds, use a water-based lotion on dry skin rather than petroleum jelly, and see a dermatologist if the tattooed skin changes. Choose skin without moles for a new tattoo. In the first weeks follow your artist's instructions."
+  ],
+  "faq_h": "Frequently asked questions",
+  "faq": [
+   [
+    "Are the designs free?",
+    "Yes. You can have them tattooed, change them with your artist, or tattoo them on a client. Please do not sell the files themselves or present the drawing as your own."
+   ],
+   [
+    "Does an embroidery tattoo protect you?",
+    "That is a matter of belief. Ethnographers recorded beliefs about the shirt as protection, but they concerned clothing, not drawings on the body. What is actually known is covered in our article on the <a href=\"/en/blog/vyshyvanka-yak-oberih/\">vyshyvanka talisman</a>."
+   ],
+   [
+    "Which design is good for a first tattoo?",
+    "A small, simple one: the match, the ear of wheat, an initial or the narrow needle-and-thread bracelet. They read from a distance, do not need many hours and are easy to extend later."
+   ],
+   [
+    "Do I have to be Ukrainian?",
+    "No. Ukrainian embroidery is worn and stitched by people all over the world. Learn what your symbol means and where it comes from, so you can tell the story when someone asks."
+   ],
+   [
+    "Can I combine several designs?",
+    "Yes, if the crosses are the same size. Choose one cross size and fit the rest to it. For a sleeve, alternate dense bands with empty ones, as on old shirts."
+   ]
+  ],
+  "src": "Sources",
+  "sources": [
+   "Vinnytsia Regional Art Museum, notes on the symbols in its collection (in Ukrainian).",
+   "American Academy of Dermatology, Caring for tattooed skin.",
+   "Insider, Tattoo artists share 10 mistakes people make when getting small tattoos (Jesse Smith, Alicia Simms).",
+   "The designs are VyshyvankaDaily's own work."
+  ],
+  "js": {
+   "cm": "cm",
+   "mm": "mm",
+   "file": "ukrainian-embroidery-tattoo"
+  }
+ }
+}

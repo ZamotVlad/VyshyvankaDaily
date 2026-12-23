@@ -494,3 +494,20 @@ document.addEventListener("DOMContentLoaded", function () {
   );
   io.observe(section);
 });
+
+// Лічильник завантажень: лише назва файлу, один раз за вкладку
+window.vdCount = function (href) {
+  var file = new URL(href, location.href).pathname, key = "vd-dl:" + file;
+  if (!navigator.sendBeacon) return;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+  } catch (err) {}
+  navigator.sendBeacon("/stats/download/", new URLSearchParams({ file: file }));
+};
+document.addEventListener("click", function (e) {
+  var a =
+    e.target.closest &&
+    e.target.closest('a[href$=".pptx"],a[href*="/static/schemes/fony/"],a[href*="/static/tattoo/"]');
+  if (a && !e.defaultPrevented) window.vdCount(a.href);
+});

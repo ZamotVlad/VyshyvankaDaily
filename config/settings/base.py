@@ -333,6 +333,11 @@ UNFOLD = {
                         "link": reverse_lazy("admin:birthday_pollcounter_changelist"),
                     },
                     {
+                        "title": "Завантаження",
+                        "icon": "download",
+                        "link": reverse_lazy("admin:core_downloadcounter_changelist"),
+                    },
+                    {
                         "title": "Знак дня народження",
                         "icon": "cake",
                         "link": "/birthday/",

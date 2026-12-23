@@ -316,3 +316,53 @@ class EnglishSchemesTests(TestCase):
             self.assertEqual(re.findall(r"[А-ЯІЇЄҐа-яіїєґ]{3,}[^<\n]{0,40}", text), [], url)
             texts[url] = text
         self.assertIn("plus 15% for", texts["/en/schemes/"])
+
+
+class TattooTests(TestCase):
+    """Ескізи тату /tattoo/."""
+
+    def test_every_sketch_has_files_and_texts(self):
+        from PIL import Image
+
+        from .tattoo import SKETCHES, data, svg_path, thumb_path
+
+        static = settings.BASE_DIR / "static"
+        for slug, (groups, width, height, thumb, _cell, place) in SKETCHES.items():
+            svg = (static / svg_path(slug)).read_text()
+            self.assertIn(f'viewBox="0 0 {width} {height}"', svg, slug)
+            self.assertNotIn("<script", svg)
+            with Image.open(static / thumb_path(slug)) as img:
+                self.assertEqual(img.size, thumb, slug)
+            self.assertLess((static / thumb_path(slug)).stat().st_size, 100_000, slug)
+            self.assertIn(place, ("forearm", "wrist", "shoulder"))
+            self.assertLessEqual(
+                set(groups.split()), {key for key, _ in data()["uk"]["filters"]}, slug
+            )
+        for lang, limit in (("uk", 140), ("en", 155)):
+            t = data()[lang]
+            self.assertEqual(set(t["sketches"]), set(SKETCHES))
+            self.assertLessEqual(len(t["title"]), 60)
+            self.assertLessEqual(len(t["description"]), limit)
+            text = json.dumps(t, ensure_ascii=False)
+            self.assertNotRegex(text, "[—–]")
+            self.assertIn(str(len(SKETCHES)), t["description"])
+
+    def test_smallest_size_keeps_cross_at_two_millimetres(self):
+        from .tattoo import SKETCHES, min_cm
+
+        for slug, (groups, width, height, _thumb, cell, _place) in SKETCHES.items():
+            if not cell:
+                continue
+            band = "band" in groups
+            side = height if band else max(width, height)
+            cross = min_cm(width, height, cell, band) * 10 * cell / side
+            self.assertGreaterEqual(cross, 1.99, slug)
+
+    def test_page_in_both_languages(self):
+        for prefix, word in (("", "Тату вишиванка"), ("/en", "embroidery tattoo")):
+            html = self.client.get(f"{prefix}/tattoo/").content.decode()
+            self.assertIn(word, html)
+            self.assertEqual(html.count("data-try="), 29)
+            self.assertIn('"ItemList"', html)
+            self.assertEqual(html.count("<h1"), 1)
+        self.assertNotRegex(html.split("<main")[1].split("</main")[0], "[А-Яа-яІіЇїЄє]")

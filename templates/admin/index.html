@@ -52,6 +52,14 @@
     </ul>
   </div>
   {% include "admin/dashboard_widgets/drafts.html" %}
+  <a href="{% url "admin:core_downloadcounter_changelist" %}" class="block p-4 bg-white border rounded-default transition-colors hover:border-primary-600 dark:bg-base-900 dark:border-base-800">
+    <div class="mb-2 font-semibold">Завантаження цього місяця</div>
+    {% for d in vd_downloads %}
+      <div class="text-sm">{{ d.total }} · {{ d.kind }}: {{ d.file|cut:"schemes/fony/"|cut:"tattoo/tatu-vyshyvanka-" }}</div>
+    {% empty %}
+      <div class="text-sm text-base-500">Ще немає завантажень.</div>
+    {% endfor %}
+  </a>
   <a href="{% url "admin:birthday_pollcounter_changelist" %}" class="block p-4 bg-white border rounded-default transition-colors hover:border-primary-600 dark:bg-base-900 dark:border-base-800">
     <div class="mb-2 font-semibold">{% translate "Опитування: річ зі своїм знаком" %}</div>
     {% if vd_poll_total %}

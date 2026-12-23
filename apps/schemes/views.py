@@ -20,6 +20,8 @@ from .seo import (
     summary_text,
 )
 from .services import last_date_for_region, parts_for_date
+from .tattoo import data as tattoo_data
+from .tattoo import sketches
 from .uzory import PALETTES, cards, data, thread_map
 
 
@@ -210,3 +212,17 @@ def fony_view(request):
         ],
     }
     return render(request, "schemes/fony.html", context)
+
+
+def tattoo_view(request):
+    lang = "en" if get_language() == "en" else "uk"
+    text = tattoo_data()[lang]
+    items = sketches(lang)
+    keys = ("slug", "svg", "name", "w", "h", "min", "band", "place")
+    context = {
+        "t": text,
+        "items": items,
+        "init": {"items": [{k: c[k] for k in keys} for c in items], "t": text["js"]},
+        "breadcrumbs": [{"label": text["crumb"]}],
+    }
+    return render(request, "schemes/tattoo.html", context)

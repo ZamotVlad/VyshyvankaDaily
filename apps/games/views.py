@@ -1,5 +1,6 @@
+import json
 import re
-from functools import lru_cache
+from functools import cache, lru_cache
 from pathlib import Path
 
 from django.conf import settings
@@ -10,6 +11,17 @@ from django.utils.translation import get_language
 from django.utils.translation import gettext as _
 
 from .catalog import GAMES
+
+
+@cache
+def _about():
+    path = Path(__file__).resolve().parent / "data" / "about.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def about(slug):
+    """Тексти під грою: справжнє ремесло, а не лише правила."""
+    return _about()[slug]["en" if get_language() == "en" else "uk"]
 
 
 def _nytka():
@@ -81,7 +93,12 @@ def nytka_view(request):
         {"label": _("Ігри"), "url": reverse("games:list")},
         {"label": _("Нитка")},
     ]
-    context = {"strings": strings, "breadcrumbs": breadcrumbs, "game": _nytka()}
+    context = {
+        "strings": strings,
+        "breadcrumbs": breadcrumbs,
+        "game": _nytka(),
+        "about": about("nytka"),
+    }
     return render(request, "games/nytka.html", context)
 
 
@@ -119,6 +136,7 @@ def game_view(request, slug):
         "game": game,
         "slug": slug,
         "strings": _strings(slug),
+        "about": about(slug),
         "others": [{"name": _("Нитка"), "url": reverse("games:nytka")}]
         + [_card(s) for s in GAMES if s != slug],
         "card_url": "vyshyvankadaily.live" + game["url"].rstrip("/"),

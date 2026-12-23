@@ -6,6 +6,7 @@ from django.utils import timezone
 
 from apps.birthday.models import PollCounter
 from apps.blog.models import BlogPost, GuestPostSubmission
+from apps.core.models import DownloadCounter
 from apps.patterns.models import DailyPattern, Motif, Region, SavedPattern
 
 
@@ -49,6 +50,9 @@ def dashboard_callback(request, context):
     context.update(
         {
             "vd_poll": poll,
+            "vd_downloads": DownloadCounter.objects.filter(
+                month=timezone.localdate().replace(day=1)
+            )[:5],
             "vd_poll_total": poll_total,
             "vd_poll_yes_pct": round(poll.yes * 100 / poll_total) if poll_total else 0,
             "vd_total_users": total_users,

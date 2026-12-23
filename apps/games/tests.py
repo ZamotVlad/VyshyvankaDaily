@@ -222,3 +222,29 @@ class OtherGamesTests(TestCase):
         main = html.split("<main", 1)[1].split("</main>", 1)[0]
         for slug in ("nytka", "vinochok", "hlechyk", "pavuk"):
             self.assertIn(f'href="/games/{slug}/"', main)
+
+
+class GameAboutTextTests(TestCase):
+    """Під кожною грою - розповідь про справжнє ремесло з посиланнями й джерелом."""
+
+    SLUGS = ("nytka", "vinochok", "pysanka", "hlechyk", "pavuk")
+
+    def test_every_game_has_three_sections_in_both_languages(self):
+        for slug in self.SLUGS:
+            for prefix, lang in (("", "uk"), ("/en", "en")):
+                html = self.client.get(f"{prefix}/games/{slug}/").content.decode()
+                body = html[html.index("vd-game-about") :].split("</main", 1)[0]
+                words = len(re.sub(r"<[^>]+>", " ", body).split())
+                self.assertGreater(words, 270, (slug, lang, words))
+                self.assertGreaterEqual(body.count("<h2>"), 5, (slug, lang))
+
+    def test_links_stay_in_language_and_open(self):
+        data = json.loads((Path(__file__).parent / "data" / "about.json").read_text())
+        for slug, langs in data.items():
+            for lang, item in langs.items():
+                text = json.dumps(item, ensure_ascii=False)
+                self.assertNotRegex(text, "[—–]")
+                for url in re.findall(r'href=\\"([^\\]+)', text):
+                    self.assertEqual(url.startswith("/en/"), lang == "en", (slug, url))
+                    if "/blog/" not in url:
+                        self.assertEqual(self.client.get(url).status_code, 200, url)

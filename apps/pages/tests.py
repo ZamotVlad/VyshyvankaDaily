@@ -73,7 +73,7 @@ class LegalPagesContentTests(TestCase):
         self.assertNotIn("не призначений для дітей", html)
         self.assertIn("на сервер не завантажується", html)
         self.assertIn("Ko-fi", html)
-        self.assertIn("18 грудня 2026", html)
+        self.assertIn("23 грудня 2026", html)
         self.assertIn("лише кількість відповідей", html)
         en = self.client.get("/en/privacy-policy/").content.decode()
         self.assertIn("never uploaded to the server", en)

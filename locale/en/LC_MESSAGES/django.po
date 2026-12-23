@@ -8676,9 +8676,6 @@ msgstr ""
 " only count the number of «yes» and «no» answers, with no data about you; "
 "your browser remembers that you have answered so we don't ask again."
 
-msgid "Останнє оновлення: 18 грудня 2026 року."
-msgstr "Last updated: 18 December 2026."
-
 msgid "Збережи її й постав у сторіс або надішли в месенджері."
 msgstr "Save it and post it in a story or send it in a messenger."
 
@@ -8987,9 +8984,6 @@ msgstr ""
 msgid "Подарувати картку на день народження, хрестини чи весілля."
 msgstr "Give the card for a birthday, a christening or a wedding."
 
-msgid "Поставити на аватар або взяти за ескіз татуювання."
-msgstr "Use it as an avatar or a tattoo sketch."
-
 msgid "Загадати слово на уроці: клас розшифровує орнамент за абеткою."
 msgstr "Set a riddle in class: pupils decode the pattern with the alphabet."
 
@@ -9248,6 +9242,32 @@ msgstr "Vyshyvankas"
 #: templates/base.html
 msgid "Символи та їх значення"
 msgstr "Symbols and meanings"
+
+msgid "Джерело"
+msgstr "Source"
+
+msgid "Останнє оновлення: 23 грудня 2026 року."
+msgstr "Last updated: 23 December 2026."
+
+msgid ""
+"Коли ви завантажуєте фон, рамку, PNG, ескіз чи презентацію, ми додаємо "
+"одиницю до лічильника цього файлу за місяць. IP-адреси, кукі й часу "
+"завантаження в лічильнику немає."
+msgstr ""
+"When you download a wallpaper, frame, PNG, tattoo design or presentation, we"
+" add one to that file's counter for the month. The counter holds no IP "
+"address, cookies or download time."
+
+msgid "Ескізи тату"
+msgstr "Tattoo designs"
+
+#, python-format
+msgid ""
+"Поставити на аватар або доповнити <a href=\"%(tattoo_url)s\">ескіз тату у "
+"стилі вишивки</a>."
+msgstr ""
+"Use it as an avatar or add it to an <a href=\"%(tattoo_url)s\">embroidery-"
+"style tattoo design</a>."
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

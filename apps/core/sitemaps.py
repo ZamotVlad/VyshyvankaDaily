@@ -22,15 +22,16 @@ UPDATED = {
     "pages:faq": date(2026, 12, 13),
     "pages:contact": date(2026, 10, 19),
     "pages:terms": date(2026, 12, 23),
-    "pages:privacy": date(2026, 12, 18),
+    "pages:privacy": date(2026, 12, 23),
     "blog:propose": date(2026, 10, 19),
     "games:list": date(2026, 12, 11),
-    "games:nytka": date(2026, 12, 10),
-    "games:game": date(2026, 12, 11),
+    "games:nytka": date(2026, 12, 23),
+    "games:game": date(2026, 12, 23),
     "schemes:tool": date(2026, 12, 23),
     "schemes:uzory": date(2026, 12, 23),
     "schemes:fony": date(2026, 12, 23),
     "birthday:index": date(2026, 12, 22),
+    "tattoo": date(2026, 12, 23),
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
@@ -153,7 +154,7 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     x_default = True
 
     def items(self):
-        return ["schemes:uzory", "schemes:fony", "patterns:photos"]
+        return ["schemes:uzory", "schemes:fony", "patterns:photos", "tattoo"]
 
     def lastmod(self, item):
         return UPDATED[item]
@@ -167,10 +168,13 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
         from apps.patterns.services.photos import image_path as photo_path
         from apps.patterns.services.photos import photos
         from apps.schemes.fony import FONY, fon_path, png_paths
+        from apps.schemes.tattoo import SKETCHES, thumb_path
         from apps.schemes.uzory import SPECS, image_path
 
         if item == "patterns:photos":
             return [static(photo_path(p["slug"])) for p in photos()]
+        if item == "tattoo":
+            return [static(thumb_path(slug)) for slug in SKETCHES]
         if item == "schemes:fony":
             fony = [static(fon_path(slug, fmt)) for slug, _, formats in FONY for fmt in formats]
             return fony + [static(f"{path}.png") for path, _ in png_paths()]

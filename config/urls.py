@@ -8,6 +8,7 @@ from django_ratelimit.decorators import ratelimit
 
 from apps.birthday.views import name_view
 from apps.blog.feeds import BlogFeed
+from apps.core.downloads import download_view
 from apps.core.sitemaps import SITEMAPS
 from apps.core.views import (
     favicon,
@@ -19,6 +20,7 @@ from apps.core.views import (
     security_txt,
     set_language_view,
 )
+from apps.schemes.views import tattoo_view
 
 sitemaps = SITEMAPS
 
@@ -43,6 +45,7 @@ urlpatterns = [
         name="google_site_verification",
     ),
     path("blog/feed/", BlogFeed(), name="blog_feed"),
+    path("stats/download/", download_view, name="download_count"),
 ]
 
 urlpatterns += i18n_patterns(
@@ -54,6 +57,7 @@ urlpatterns += i18n_patterns(
     path("schemes/", include("apps.schemes.urls")),
     path("birthday/", include("apps.birthday.urls")),
     path("name/", name_view, name="name"),
+    path("tattoo/", tattoo_view, name="tattoo"),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )

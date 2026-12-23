@@ -202,6 +202,9 @@ def llms_txt(request):
         f"- [Фони з українською вишивкою]({base}/schemes/fony/) / [Free Ukrainian embroidery "
         f"backgrounds]({base}/en/schemes/fony/): 48 шпалер для телефона, комп'ютера й презентацій, "
         "8 рамок А4 і 27 PNG без фону, безкоштовно й без водяного знака",
+        f"- [Тату вишиванка]({base}/tattoo/) / [Ukrainian embroidery tattoo designs]"
+        f"({base}/en/tattoo/): 28 безкоштовних ескізів хрестиком, примірка на руці, найменший "
+        "розмір для кожного, значення символів із джерелами; PNG і SVG",
         f"- [Вишиванка дня народження]({base}/birthday/) / [Birthday vyshyvanka]"
         f"({base}/en/birthday/): кожна дата 1900-2100 отримує свою розету хрестиком "
         "(73 414 днів - 73 414 різних знаків) і вишиванку регіону з нею",

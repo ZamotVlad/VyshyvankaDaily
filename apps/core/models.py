@@ -42,3 +42,35 @@ class SlugModel(models.Model):
             )
             self.slug = translit_slugify(source_value)
         super().save(*args, **kwargs)
+
+
+class DownloadCounter(models.Model):
+    """Скільки разів файл завантажили за місяць. Без IP, кукі й інших даних про людей."""
+
+    file = models.CharField("Файл", max_length=200)
+    month = models.DateField("Місяць")
+    total = models.PositiveIntegerField("Завантажень", default=0)
+
+    class Meta:
+        verbose_name = "Завантаження"
+        verbose_name_plural = "Завантаження"
+        ordering = ["-month", "-total"]
+        constraints = [
+            models.UniqueConstraint(fields=["file", "month"], name="download_file_month")
+        ]
+
+    def __str__(self):
+        return f"{self.file}: {self.total}"
+
+    @property
+    def kind(self):
+        name = self.file.rsplit("/", 1)[-1]
+        if name.endswith(".pptx"):
+            return "Презентація"
+        if name.endswith(".svg"):
+            return "Ескіз тату"
+        if name.startswith("ramka-"):
+            return "Рамка А4"
+        if name.endswith(".png"):
+            return "PNG"
+        return "Фон для телефона" if "1080x2340" in name else "Фон для комп'ютера"

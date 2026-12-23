@@ -543,6 +543,12 @@ def jsonld_fony(context):
 
 
 @register.simple_tag(takes_context=True)
+def jsonld_tattoo(context):
+    """Ескізи тату: ItemList із картинок."""
+    return _image_collection(context, [(c["name"], c["alt"], c["thumb"]) for c in context["items"]])
+
+
+@register.simple_tag(takes_context=True)
 def jsonld_photos(context):
     """Старовинні вишиванки: ItemList фото з власним автором і ліцензією кожного."""
     request = context["request"]

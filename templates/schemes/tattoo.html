@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'tattoo/og.jpg' %}">
+{% inline_css "tattoo/tattoo.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_tattoo %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<div class="tt-top">
+  <header class="vd-page-head">
+    <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+    <h1>{{ t.h1 }}</h1>
+    <p class="vd-page-head__lede">{{ t.lede }}</p>
+    <p><button type="button" class="vd-btn vd-btn--primary" data-try="derevo">{{ t.try_btn }}</button></p>
+  </header>
+  <div class="tt-hero"><canvas id="tt-hero" width="760" height="760" role="img" aria-label="{{ t.canvas }}"></canvas></div>
+</div>
+
+<section id="tt">
+  <h2>{{ t.gal_h }}</h2>
+  <div class="tt-chips" role="group" aria-label="{{ t.filter_label }}">{% for key, label in t.filters %}<button type="button" data-f="{{ key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ label }}</button>{% endfor %}</div>
+  <ul class="tt-sheet" id="tt-sheet">
+  {% for c in items %}<li class="tt-c{% if c.band %} tt-c--band{% elif c.tw > c.th %} tt-c--wide{% endif %}" id="{{ c.slug }}" data-g="{{ c.groups }}"><a href="{{ c.svg }}" data-try="{{ c.slug }}"><img src="{{ c.thumb }}" width="{{ c.tw }}" height="{{ c.th }}" alt="{{ c.alt }}"{% if forloop.counter > 4 %} loading="lazy"{% endif %} decoding="async"><span class="tt-n">{{ c.name }}</span><span class="tt-s">{{ c.label }}</span></a></li>
+  {% endfor %}</ul>
+</section>
+
+<div class="vd-doc tt-doc">
+  <section>
+    <h2>{{ t.mean_h }}</h2>
+    {% for p in t.mean_p %}<p>{{ p }}</p>{% endfor %}
+    <div class="tt-tab"><table><thead><tr>{% for h in t.mean_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for a, b, c in t.mean_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
+    <p>{{ t.mean_after.0 }} <a href="{% url 'patterns:symbols' %}">{{ t.mean_link }}</a>.</p>
+  </section>
+  <section>
+    <h2>{{ t.hand_h }}</h2>
+    {% for p in t.hand_p %}<p>{{ p }}</p>{% endfor %}
+    <div class="tt-tab"><table><thead><tr>{% for h in t.hand_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for a, b, c in t.hand_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
+    {% for h, p in t.hand_sub %}<h3>{{ h }}</h3>
+    <p>{{ p }}</p>{% endfor %}
+  </section>
+  <section><h2>{{ t.band_h }}</h2>{% for p in t.band_p %}<p>{{ p }}</p>{% endfor %}</section>
+  <section><h2>{{ t.size_h }}</h2>{% for p in t.size_p %}<p>{{ p }}</p>{% endfor %}</section>
+  <section><h2>{{ t.color_h }}</h2>{% for p in t.color_p %}<p>{{ p }}</p>{% endfor %}</section>
+  <section><h2>{{ t.name_h }}</h2>{% for p in t.name_p %}<p>{{ p|safe }}</p>{% endfor %}</section>
+  <section><h2>{{ t.prep_h }}</h2><ol>{% for s in t.prep %}<li>{{ s }}</li>{% endfor %}</ol></section>
+  <section><h2>{{ t.no_h }}</h2>{% for p in t.no_p %}<p>{{ p }}</p>{% endfor %}</section>
+  <section><h2>{{ t.care_h }}</h2>{% for p in t.care_p %}<p>{{ p }}</p>{% endfor %}</section>
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a|safe }}</p>
+    {% endfor %}
+  </section>
+  <section><h2>{{ t.src }}</h2><ul>{% for s in t.sources %}<li>{{ s }}</li>{% endfor %}</ul></section>
+</div>
+
+<dialog class="tt-d" id="tt-d" aria-labelledby="tt-name">
+  <div class="tt-d__in">
+    <div class="tt-d__pic"><canvas id="tt-cv" width="760" height="760" role="img" aria-label="{{ t.canvas }}"></canvas></div>
+    <div class="tt-d__side">
+      <div class="tt-d__head"><h2 id="tt-name"></h2><button type="button" class="tt-i" id="tt-prev" aria-label="{{ t.prev }}">←</button><button type="button" class="tt-i" id="tt-next" aria-label="{{ t.next }}">→</button><button type="button" class="tt-i" id="tt-x" aria-label="{{ t.close }}">✕</button></div>
+      <div class="tt-row"><span>{{ t.place }}</span><div class="tt-chips" role="group" aria-label="{{ t.place }}">{% for k, l in t.places %}<button type="button" data-place="{{ k }}">{{ l }}</button>{% endfor %}</div></div>
+      <div class="tt-row"><span>{{ t.ink }}</span><div class="tt-chips" role="group" aria-label="{{ t.ink }}">{% for k, l in t.inks %}<button type="button" data-ink="{{ k }}">{{ l }}</button>{% endfor %}</div></div>
+      <div class="tt-row"><span>{{ t.skin }}</span><div class="tt-skins" role="group" aria-label="{{ t.skin }}">{% for c in "1234" %}<button type="button" data-skin="{{ forloop.counter0 }}" class="tt-k{{ c }}" aria-label="{{ t.skin }} {{ c }}"></button>{% endfor %}</div></div>
+      <div class="tt-row"><label for="tt-size"><span id="tt-lab" data-a="{{ t.size }}" data-b="{{ t.band_size }}">{{ t.size }}</span>: <output id="tt-out" for="tt-size"></output></label><input type="range" id="tt-size"></div>
+      <p class="tt-warn" id="tt-warn" hidden>{{ t.small_warn }}</p>
+      <div class="tt-act"><button type="button" class="vd-btn vd-btn--primary" id="tt-dl">{{ t.dl }}</button><a class="vd-btn vd-btn--ghost" id="tt-svg" href="#" download>{{ t.dl_svg }}</a></div>
+      <p class="tt-note">{{ t.note }}</p>
+    </div>
+  </div>
+</dialog>
+{{ init|json_script:"tt-init" }}
+<script src="{% static 'tattoo/tattoo.js' %}" defer></script>
+{% endblock %}

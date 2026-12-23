@@ -227,6 +227,10 @@
    [
     "name",
     "Ім'я у вишиванці"
+   ],
+   [
+    "tattoo",
+    "Ескізи тату вишиванка з приміркою на руці"
    ]
   ],
   "updated": "Узори намальовано й перевірено VyshyvankaDaily",
@@ -597,6 +601,10 @@
    [
     "name",
     "Your name in Ukrainian embroidery"
+   ],
+   [
+    "tattoo",
+    "Ukrainian embroidery tattoo designs"
    ]
   ],
   "updated": "Patterns drawn and checked by VyshyvankaDaily",

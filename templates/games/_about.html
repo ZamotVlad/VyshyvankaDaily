@@ -1,0 +1,5 @@
+{% load i18n %}{% for s in about.sections %}<section>
+    <h2>{{ s.h2 }}</h2>
+    {{ s.html|safe }}
+  </section>
+  {% endfor %}{% if about.source %}<p class="vd-game-src">{% translate "Джерело" %}: {{ about.source }}</p>{% endif %}

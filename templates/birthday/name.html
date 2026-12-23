@@ -74,7 +74,7 @@
   <ul>
     <li>{% translate "Вишити на сорочці, рушнику, закладці чи браслеті за схемою." %}</li>
     <li>{% translate "Подарувати картку на день народження, хрестини чи весілля." %}</li>
-    <li>{% translate "Поставити на аватар або взяти за ескіз татуювання." %}</li>
+    <li>{% url 'tattoo' as tattoo_url %}{% blocktranslate %}Поставити на аватар або доповнити <a href="{{ tattoo_url }}">ескіз тату у стилі вишивки</a>.{% endblocktranslate %}</li>
     <li>{% url 'schemes:fony' as fony_url %}{% blocktranslate %}Узяти до картки готовий <a href="{{ fony_url }}">фон з вишивкою</a> для телефона чи презентації.{% endblocktranslate %}</li>
     <li>{% translate "Загадати слово на уроці: клас розшифровує орнамент за абеткою." %}</li>
   </ul>

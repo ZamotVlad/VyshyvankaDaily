@@ -173,6 +173,10 @@
    [
     "schemes:tool",
     "Схема для вишивки з картинки"
+   ],
+   [
+    "tattoo",
+    "Ескізи тату вишиванка з приміркою на руці"
    ]
   ],
   "support": "Фони безкоштовні, а сайт тримається на донатах.",
@@ -586,6 +590,10 @@
    [
     "schemes:tool",
     "Cross-stitch pattern from a picture"
+   ],
+   [
+    "tattoo",
+    "Ukrainian embroidery tattoo designs"
    ]
   ],
   "support": "The backgrounds are free, and donations keep the site running.",
