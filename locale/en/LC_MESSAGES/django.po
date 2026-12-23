@@ -6671,13 +6671,14 @@ msgstr ""
 "Press «Printable PDF» on the last step. The file has a cover with a preview "
 "and materials, a thread key with skeins and the chart on A4 pages with "
 "numbered rows and columns; for a black-and-white printer there is a symbols-"
-"only version."
+"only version. The sheets are A4: for US Letter paper choose “Fit to page” "
+"when printing."
 
 msgid "Хрестиків"
 msgstr "Stitches"
 
 msgid "Схеми вишиванок хрестиком безкоштовно: 27 регіонів і PDF"
-msgstr "Free Ukrainian cross-stitch patterns: vyshyvanka ornaments"
+msgstr "Free Ukrainian Cross-Stitch Patterns: 27 Regions, PDF"
 
 msgid ""
 "Безкоштовні схеми вишиванок для вишивки хрестиком: орнаменти 27 регіонів "

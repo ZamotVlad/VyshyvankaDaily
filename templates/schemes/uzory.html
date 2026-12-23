@@ -39,6 +39,12 @@
 </div>
 
 <div class="vd-doc uz-doc">
+  {% if t.pdf_h %}<section>
+    <h2>{{ t.pdf_h }}</h2>
+    <p>{{ t.pdf_p }}</p>
+    <ol>{% for s in t.pdf_steps %}<li>{{ s }}</li>{% endfor %}</ol>
+    <p>{{ t.pdf_note }}</p>
+  </section>{% endif %}
   <section>
     <h2>{{ t.easy_h }}</h2>
     <p>{{ t.easy_p }}</p>
@@ -50,6 +56,13 @@
     <div class="uz-tab"><table><thead><tr>{% for h in t.place_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
     <tbody>{% for place, items in place_rows %}<tr><th scope="row">{{ place }}</th><td>{% for c in items %}<a href="#{{ c.slug }}">{{ c.name }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>{% endfor %}</tbody></table></div>
   </section>
+  {% if color_rows %}<section>
+    <h2>{{ t.colors_h }}</h2>
+    <p>{{ t.colors_p }}</p>
+    <div class="uz-tab"><table><thead><tr>{% for h in t.colors_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for name, threads, links in color_rows %}<tr><th scope="row">{{ name }}</th><td>{% for n, label in threads %}{{ n }}{% if n != label %} {{ label }}{% endif %}{% if not forloop.last %}, {% endif %}{% endfor %}</td><td>{% for r in links %}<a href="{% url 'schemes:region' r.slug %}">{{ r.anchor }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>{% endfor %}</tbody></table></div>
+    <p>{{ t.colors_note }} <a href="{% url 'schemes:tool' %}#regions">{{ t.colors_link }}</a>.</p>
+  </section>{% endif %}
   <section>
     <h2>{{ t.draw_h }}</h2>
     <p>{{ t.draw_p }}</p>

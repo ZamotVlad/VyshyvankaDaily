@@ -28,7 +28,7 @@ UPDATED = {
     "games:nytka": date(2026, 12, 10),
     "games:game": date(2026, 12, 11),
     "schemes:tool": date(2026, 12, 23),
-    "schemes:uzory": date(2026, 12, 22),
+    "schemes:uzory": date(2026, 12, 23),
     "birthday:index": date(2026, 12, 22),
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),

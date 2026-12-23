@@ -260,13 +260,13 @@
   }
  },
  "en": {
-  "title": "Ukrainian Embroidery Patterns: 30 Free Cross-Stitch Charts",
-  "description": "30 free Ukrainian embroidery patterns for cross stitch: rhombuses, stars, kalyna, roses and birds. Change colours, download PNG or open a DMC chart.",
+  "title": "Free Ukrainian Embroidery Patterns: 30 Cross-Stitch Charts",
+  "description": "30 free Ukrainian embroidery patterns with DMC thread numbers: rhombuses, stars, kalyna, roses and birds. Printable PDF or PNG, no sign-up.",
   "eyebrow": "Ready-made ornaments",
   "crumb": "Ukrainian embroidery patterns",
   "schemes": "Cross-stitch patterns",
   "h1": "Free Ukrainian embroidery patterns for cross stitch",
-  "lede": "30 easy vyshyvanka patterns: rhombuses, stars, kalyna, roses, birds and narrow borders. Pick one, change the colours, then download a PNG or open the chart with DMC threads. Free, no sign-up.",
+  "lede": "30 vyshyvanka patterns you can stitch today: rhombuses, stars, kalyna, roses, birds and narrow borders. Pick one, change the colours, then download a PNG or a printable PDF chart with DMC thread numbers. Free, no sign-up.",
   "filter_label": "Which patterns to show",
   "filters": [
    [
@@ -381,6 +381,15 @@
   "aida": "Aida",
   "no_store": "The browser did not let us pass the pattern on. Download the PNG instead.",
   "support": "The patterns are free, and the site runs on donations.",
+  "pdf_h": "How to get a free Ukrainian cross-stitch pattern as a PDF",
+  "pdf_p": "Open any pattern, press “Open as a chart” and download the PDF at the last step. It has a cover, a thread key with DMC numbers and skein counts, and the chart itself with numbered rows and columns.",
+  "pdf_steps": [
+   "Choose a pattern and one of four colour sets.",
+   "Press “Open as a chart”. The motif moves to our cross-stitch pattern maker.",
+   "Set the fabric count and repeat the motif as many times as you need for a collar, sleeve or towel.",
+   "Swap any thread for another DMC colour, then press “Printable PDF”."
+  ],
+  "pdf_note": "The chart is laid out on A4 sheets. If your printer uses US Letter paper, choose “Fit to page” in the print window.",
   "easy_h": "Which Ukrainian pattern is easiest to start with",
   "easy_p": "Start with the cross flower, the simple rhombus or the kryvulka zigzag: they have 25 to 66 stitches and two or three colours. A small motif is easy to count on canvas, and a mistake shows at once.",
   "easy_p2": "The level of each pattern depends on its stitch count: easy is up to 150 stitches, medium is 151 to 350, advanced is over 350.",
@@ -424,6 +433,99 @@
     ]
    ]
   ],
+  "colors_h": "Traditional Ukrainian embroidery colours with DMC numbers",
+  "colors_p": "Red and black is the best-known pair, but it is one of several. Polissia stitched in red, Poltava in white on white, Borshchiv in black. The table gives the DMC threads closest to our colour sets and the regions where each combination was worn.",
+  "colors_head": [
+   "Colours",
+   "DMC threads",
+   "Where they are traditional, with a free chart"
+  ],
+  "colors_rows": [
+   [
+    "Red and black",
+    [
+     [
+      "red",
+      0
+     ],
+     [
+      "red",
+      1
+     ]
+    ],
+    [
+     "kyivska-oblast",
+     "kirovohradska-oblast"
+    ]
+   ],
+   [
+    "Red on linen",
+    [
+     [
+      "red",
+      0
+     ],
+     [
+      "red",
+      5
+     ]
+    ],
+    [
+     "rivnenska-oblast",
+     "volynska-oblast"
+    ]
+   ],
+   [
+    "Red with blue",
+    [
+     [
+      "redblue",
+      0
+     ],
+     [
+      "redblue",
+      1
+     ]
+    ],
+    [
+     "zhytomyrska-oblast"
+    ]
+   ],
+   [
+    "Black with a little red",
+    [
+     [
+      "red",
+      1
+     ],
+     [
+      "red",
+      0
+     ]
+    ],
+    [
+     "ternopilska-oblast"
+    ]
+   ],
+   [
+    "White on white",
+    [
+     [
+      "white",
+      0
+     ],
+     [
+      "white",
+      3
+     ]
+    ],
+    [
+     "poltavska-oblast"
+    ]
+   ]
+  ],
+  "colors_note": "The numbers are a modern aid: village embroiderers used home-dyed or shop-bought thread, so old shirts vary in shade. Charts for the rest of the country are in the list of",
+  "colors_link": "Ukrainian cross-stitch patterns by region",
   "draw_h": "How to draw a Ukrainian pattern on graph paper",
   "draw_p": "Open a pattern, choose “Grid” and copy it: one square on the screen is one square on paper.",
   "draw_steps": [
@@ -449,6 +551,10 @@
   ],
   "faq_h": "Questions about Ukrainian embroidery patterns",
   "faq": [
+   [
+    "Are Ukrainian embroidery patterns always cross-stitch?",
+    "Cross-stitch is the most familiar technique today, but it spread widely only in the late 19th and early 20th centuries. Older shirts used nyz, a counted stitch worked from the wrong side, as well as satin stitch and cutwork. The charts on this page are made for cross-stitch."
+   ],
    [
     "Can I download a vyshyvanka pattern as a PNG without a background?",
     "Yes. Open a pattern, tick “PNG without background” and press “Download PNG”. The image is handy for a card, a presentation or a poster. In the “Background” view the pattern repeats across the whole picture."

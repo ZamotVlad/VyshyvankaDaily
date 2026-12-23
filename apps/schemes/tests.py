@@ -191,7 +191,9 @@ class UzoryTests(TestCase):
         self.assertTrue(all(len(v) == 7 for v in PALETTES.values()))
         self.assertLessEqual(set(SYMBOL_UZOR.values()), set(SPECS))
         uk, en = data()["uk"], data()["en"]
-        self.assertEqual(set(uk), set(en))
+        extra = set(en) - set(uk)
+        self.assertEqual(set(uk) - set(en), set())
+        self.assertTrue(all(k.startswith(("pdf_", "colors_")) for k in extra), extra)
         for t in (uk, en):
             self.assertEqual(set(t["names"]), set(SPECS))
             self.assertLessEqual(len(t["title"]), 60)
@@ -221,6 +223,17 @@ class UzoryTests(TestCase):
                 self.assertIn(f'id="{path[1]}"', self.client.get(path[0]).content.decode())
             for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
                 self.assertRegex(tag, r'type="application/(ld\+)?json"')
+
+    def test_english_page_has_pdf_steps_and_dmc_colours(self):
+        html = self.client.get("/en/schemes/uzory/").content.decode()
+        self.assertIn("cross-stitch pattern as a PDF</h2>", html)
+        codes = ("347 Salmon Very Dark", "310 Black", "336 Navy Blue", "B5200 Snow White, Ecru")
+        for code in codes:
+            self.assertIn(code, html)
+        for slug in ("poltavska-oblast", "ternopilska-oblast", "rivnenska-oblast"):
+            self.assertIn(f'href="/en/schemes/{slug}/"', html)
+        self.assertIn('id="regions"', self.client.get("/en/schemes/").content.decode())
+        self.assertNotIn("PDF</h2>", self.client.get("/schemes/uzory/").content.decode())
 
     def test_linked_from_symbols_schemes_and_sitemap(self):
         self.assertContains(self.client.get("/symbols/"), "/schemes/uzory/#prostyi-romb")

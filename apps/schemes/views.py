@@ -147,16 +147,26 @@ def uzory_view(request):
     text = data()[lang]
     items = cards(lang)
     by_slug = {c["slug"]: c for c in items}
+    regions = {r["slug"]: r for r in _regions()}
+    threads = thread_map()
     context = {
         "t": text,
         "cards": items,
         "easy": [c for c in items if c["level"] == "easy"],
         "place_rows": [(place, [by_slug[s] for s in slugs]) for place, slugs in text["place_rows"]],
+        "color_rows": [
+            (
+                name,
+                [threads[PALETTES[pal][i]] for pal, i in codes],
+                [regions[s] for s in slugs if s in regions],
+            )
+            for name, codes, slugs in text.get("colors_rows", [])
+        ],
         "more": [(reverse(name), label) for name, label in text["more"]],
         "init": {
             "schemes": reverse("schemes:tool"),
             "palettes": PALETTES,
-            "threads": thread_map(),
+            "threads": threads,
             "patterns": {
                 c["slug"]: {
                     "name": c["name"],
