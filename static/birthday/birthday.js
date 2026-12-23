@@ -34,7 +34,7 @@ let cur=null,blob=null;
 
 function setShirt(ri){
  const reg=R[ri];if(!reg)return;cur.reg=reg;sel.r.value=ri;
- $("bd-shirt-img").src=I.shirts+reg[0]+".webp";$("bd-shirt-img").alt=fmt(T.shirtAlt,{region:reg[1]});
+ $("bd-shirt-img").src=I.shirts[reg[0]];$("bd-shirt-img").alt=fmt(T.shirtAlt,{region:reg[1]});
  $("bd-shirt-svg").innerHTML=overlay(cur.g);
  const wd=new Date(Date.UTC(cur.y,cur.m-1,cur.d)).getUTCDay();
  $("bd-sub").textContent=fmt(T.regionNote,{weekday:T.weekdays[wd]});

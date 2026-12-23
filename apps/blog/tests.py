@@ -407,14 +407,14 @@ class BlogEnglishBodyTests(TestCase):
         html = self.client.get(f"/en/blog/{post.slug}/").content.decode()
         self.assertIn("English text", html)
         self.assertNotIn("Український текст", html)
-        self.assertIn('content="index, follow"', html)
+        self.assertIn('content="index, follow, max-image-preview:large"', html)
 
     def test_en_page_without_english_is_noindex(self):
         post = self._post("no-en")
         html = self.client.get(f"/en/blog/{post.slug}/").content.decode()
         self.assertIn('content="noindex, follow"', html)
         uk_html = self.client.get(f"/blog/{post.slug}/").content.decode()
-        self.assertIn('content="index, follow"', uk_html)
+        self.assertIn('content="index, follow, max-image-preview:large"', uk_html)
 
     def test_sitemap_lists_en_only_with_english(self):
         self._post("with-en", "<p>English</p>")

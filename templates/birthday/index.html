@@ -3,7 +3,7 @@
 
 {% block title %}{% if chosen %}{% blocktranslate with date=chosen|date:"j E Y" %}{{ date }} - знак дня народження{% endblocktranslate %} - VyshyvankaDaily{% else %}{% filter brand_title %}{% translate "Вишиванка за датою народження: твій унікальний знак" %}{% endfilter %}{% endif %}{% endblock %}
 {% block meta_description %}{% if chosen %}{% blocktranslate with date=chosen|date:"j E Y" %}Знак дня народження {{ date }}: розета хрестиком, яку має лише цей день, і вишиванка з нею.{% endblocktranslate %}{% else %}{% translate "Обери дату, і генератор вишиє хрестиком знак, який має лише цей день, і вишиванку з ним. Безкоштовно, з карткою для сторіс." %}{% endif %}{% endblock %}
-{% block robots %}{% if chosen %}noindex, follow{% else %}index, follow{% endif %}{% endblock %}
+{% block robots %}{% if chosen %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}{% endblock %}
 {% block og_url %}{% if chosen %}{{ request.scheme }}://{{ request.get_host }}{{ request.path }}{% else %}{{ block.super }}{% endif %}{% endblock %}
 {% block hreflang %}{% if not chosen %}{{ block.super }}{% endif %}{% endblock %}
 

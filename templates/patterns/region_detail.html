@@ -1,17 +1,17 @@
 {% extends "base.html" %}
-{% load i18n static assets_tags %}
+{% load i18n static assets_tags region_tags %}
 {% load seo_tags source_tags %}
 
 {% block title %}{{ region.seo_title|default:region.name|brand_title }}{% endblock %}
 
-{% block meta_description %}{{ region.seo_description|default:region.symbolism_description|striptags|truncatewords:25 }}{% endblock %}
+{% block meta_description %}{{ region.seo_description|default:region.symbolism_description|region_lead|truncatewords:25 }}{% endblock %}
 
 {% block extra_head %}
 {% jsonld_region region %}
 {% jsonld_breadcrumbs region.breadcrumbs %}
 {% if region.target_keyword %}<meta name="keywords" content="{{ region.target_keyword }}">{% endif %}
 <meta property="og:title" content="{{ region.seo_title|default:region.name }}">
-<meta property="og:description" content="{{ region.seo_description|default:region.symbolism_description|striptags|truncatewords:25 }}">
+<meta property="og:description" content="{{ region.seo_description|default:region.symbolism_description|region_lead|truncatewords:25 }}">
 <meta property="og:image" content="{{ og_image }}">
 <meta property="og:type" content="article">
 {% endblock %}

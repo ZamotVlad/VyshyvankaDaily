@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load seo_tags %}
+{% load seo_tags region_tags %}
 {% load i18n static %}
 
 {% block title %}{% filter brand_title %}{% translate "Орнамент вишиванки різних регіонів України | VyshyvankaDaily" %}{% endfilter %}{% endblock %}
@@ -32,7 +32,7 @@
 
 <section class="vd-hero">
   <div class="vd-hero__art" role="img" aria-label="{% blocktranslate with region=pattern.region.name date=pattern.date|date:'d E Y' %}Орнамент: {{ region }}, {{ date }}{% endblocktranslate %}">
-    {{ pattern.svg_content|safe }}
+    {{ pattern.svg_content|inline_pattern }}
   </div>
 
   <div>
@@ -47,7 +47,7 @@
       <p class="vd-claim__hint">{% translate "Частина опису спирається на усну традицію регіону." %}</p>
     {% endif %}
 
-    <div class="vd-hero__desc">{{ pattern.region.symbolism_description|truncatewords_html:45|safe }}</div>
+    <p class="vd-hero__desc">{{ pattern.region.symbolism_description|region_lead|truncatewords:45 }}</p>
 
     <div class="d-flex flex-wrap gap-2">
       <a href="{% url 'patterns:region_detail' pattern.region.slug %}" class="vd-btn vd-btn--primary">

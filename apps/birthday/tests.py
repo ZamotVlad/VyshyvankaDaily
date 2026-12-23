@@ -71,7 +71,7 @@ class BirthdayPageTests(TestCase):
         r = self.client.get("/birthday/")
         self.assertEqual(r.status_code, 200)
         html = r.content.decode()
-        self.assertIn('content="index, follow"', html)
+        self.assertIn('content="index, follow, max-image-preview:large"', html)
         self.assertIn('hreflang="en"', html)
         self.assertNotIn("X-Robots-Tag", r.headers)
         self.assertIn('"@type": "WebApplication"', html)
@@ -249,3 +249,12 @@ class NamePageTests(TestCase):
         for path in ("birthday/name.js", "birthday/birthday.js", "schemes/schemes.js"):
             self.assertIn("vd-scheme-import", (base / path).read_text(encoding="utf-8"), path)
         self.assertContains(self.client.get("/schemes/"), 'id="sch-import"')
+
+
+class ShirtUrlsTests(TestCase):
+    def test_every_region_shirt_has_static_url(self):
+        from apps.birthday.views import SHIRTS, _shirt_urls
+
+        urls = _shirt_urls()
+        self.assertEqual(set(urls), {p.stem for p in SHIRTS.glob("*.webp")})
+        self.assertTrue(all(u.startswith("/static/birthday/shirts/") for u in urls.values()))

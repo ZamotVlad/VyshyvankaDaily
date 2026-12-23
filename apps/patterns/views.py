@@ -12,7 +12,6 @@ from django.templatetags.static import static
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.formats import date_format
-from django.utils.html import strip_tags
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.utils.text import Truncator
 from django.utils.translation import get_language
@@ -34,6 +33,7 @@ from apps.patterns.services.pattern_builder import build_svg_for_date
 from apps.patterns.services.region_map import build_region_map
 from apps.patterns.services.rotation import get_region_for_date
 from apps.patterns.services.symbols import build_page as build_symbols_page
+from apps.patterns.templatetags.region_tags import region_lead
 
 logger = logging.getLogger(__name__)
 
@@ -145,7 +145,7 @@ def _pattern_description(pattern, limit=155):
         "region": pattern.region.name,
     }
     region = pattern.region
-    rest = strip_tags(region.seo_description or region.symbolism_description)
+    rest = region.seo_description or region_lead(region.symbolism_description)
     return f"{prefix} {Truncator(rest).chars(limit - len(prefix) - 1)}"
 
 

@@ -45,9 +45,21 @@ h6 {
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--vd-cream);
-  /* Довгі слова (Кримськотатарський) на вузьких екранах переносяться */
   overflow-wrap: break-word;
-  hyphens: auto;
+}
+/* На телефоні переносяться лише довгі слова (Кримськотатарський) */
+@media (max-width: 767px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    hyphens: auto;
+    hyphenate-limit-chars: 13 5 5;
+    -webkit-hyphenate-limit-before: 6;
+    -webkit-hyphenate-limit-after: 5;
+  }
 }
 
 h1 {
@@ -70,6 +82,9 @@ a:hover {
 }
 p a:not([class]),
 .vd-prose li a:not([class]),
+.vd-doc li a:not([class]),
+.bd-doc li a:not([class]),
+.vd-faq__a a:not([class]),
 td a:not([class]),
 .vd-crumbs a {
   text-decoration: underline;
@@ -135,6 +150,12 @@ td a:not([class]),
   justify-content: space-between;
   gap: 14px;
   padding: 16px 0;
+}
+
+@media (max-width: 1199px) {
+  .vd-header > .container {
+    padding-inline: 12px;
+  }
 }
 
 .vd-nav {
@@ -552,7 +573,7 @@ a.vd-card:hover {
   align-items: center;
   gap: 7px;
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 5px 12px;
@@ -591,14 +612,14 @@ a.vd-card:hover {
   height: 92px;
 }
 .vd-ribbon__date {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--vd-muted);
   margin-top: 6px;
   display: block;
 }
 .vd-ribbon__region {
   display: block;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.25;
   color: var(--vd-cream);
   overflow-wrap: anywhere;
@@ -779,7 +800,7 @@ a.vd-card:hover {
 }
 .vd-footer__title {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--vd-cream);
@@ -1161,7 +1182,7 @@ html.vd-menu-open body {
 .vd-page-head__eyebrow {
   display: block;
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--vd-red-text);
@@ -1251,7 +1272,7 @@ html.vd-menu-open body {
 }
 .vd-toc h2 {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--vd-muted);
@@ -1293,7 +1314,7 @@ html.vd-menu-open body {
 }
 .vd-contact-card__label {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--vd-muted);
@@ -1407,7 +1428,7 @@ html.vd-menu-open body {
   background: rgba(28, 24, 21, 0.85);
   color: var(--vd-cream);
   font-family: var(--vd-font-display);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -1986,7 +2007,7 @@ main:focus {
 }
 .vd-map__eyebrow {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--vd-red-text);
@@ -2179,7 +2200,7 @@ main:focus {
 }
 .vd-sym__where span {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--vd-red-text);
@@ -2308,7 +2329,7 @@ main:focus {
   align-items: center;
   gap: 7px;
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--vd-red-text);
@@ -2651,7 +2672,7 @@ main:focus {
 }
 .vd-support__badge {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--vd-red-text);
@@ -2731,7 +2752,7 @@ main:focus {
 }
 .vd-game-promo__eyebrow {
   font-family: var(--vd-font-display);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--vd-red-text);

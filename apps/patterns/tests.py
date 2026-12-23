@@ -1425,3 +1425,32 @@ class SymbolArticleLinkTests(TestCase):
             published_at=timezone.now(),
         )
         self.assertIn('href="/blog/derevo-zhyttia/"', self.client.get("/symbols/").content.decode())
+
+
+class RegionLeadTests(TestCase):
+    HTML = (
+        "<p>Орнамент - ромби &amp; зірки.</p><table><tr><th>Вишиванка</th><th>Коротко</th></tr>"
+        "<tr><td>Кольори</td><td>червоний</td></tr></table><p>Далі.</p>"
+    )
+
+    def test_table_is_not_glued_to_the_lead(self):
+        from apps.patterns.templatetags.region_tags import region_lead
+
+        self.assertEqual(region_lead(self.HTML), "Орнамент - ромби & зірки.")
+        self.assertEqual(region_lead("<p>Раз.</p><p>Два.</p>"), "Раз. Два.")
+        self.assertEqual(region_lead(None), "")
+
+    def test_home_and_day_page_show_clean_lead(self):
+        give_motif(make_region("Житомирська область", 0))
+        Region.objects.update(symbolism_description=self.HTML, symbolism_description_uk=self.HTML)
+        self.client.get("/")
+        for url in ("/", f"/pattern/{timezone.localdate().isoformat()}/"):
+            html = self.client.get(url).content.decode()
+            self.assertIn("ромби &amp; зірки.", html, url)
+            self.assertNotIn("Коротко", html, url)
+
+    def test_inline_svg_leaves_label_to_wrapper(self):
+        from apps.patterns.templatetags.region_tags import inline_pattern
+
+        out = inline_pattern('<svg viewBox="0 0 1 1" role="img" aria-label="Орнамент X"><g/></svg>')
+        self.assertEqual(out, '<svg viewBox="0 0 1 1" aria-hidden="true"><g/></svg>')

@@ -8,6 +8,8 @@ from django.utils.html import strip_tags
 from django.utils.safestring import mark_safe
 from django.utils.translation import gettext as _
 
+from apps.patterns.templatetags.region_tags import region_lead
+
 register = template.Library()
 
 SITE_NAME = "VyshyvankaDaily"
@@ -275,8 +277,8 @@ def jsonld_pattern(context, pattern):
         "creator": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
         "contentLocation": {"@type": "Place", "name": region.name},
     }
-    description = getattr(region, "seo_description", None) or strip_tags(
-        getattr(region, "symbolism_description", "") or ""
+    description = getattr(region, "seo_description", None) or region_lead(
+        getattr(region, "symbolism_description", "")
     )
     if description:
         data["description"] = str(description)[:300]

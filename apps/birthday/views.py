@@ -39,6 +39,10 @@ def _num(n, lang):
     return f"{n:,}" if lang == "en" else f"{n:,}".replace(",", "\u00a0")
 
 
+def _shirt_urls():
+    return {p.stem: static(f"birthday/shirts/{p.name}") for p in sorted(SHIRTS.glob("*.webp"))}
+
+
 def _regions():
     have = {p.stem for p in SHIRTS.glob("*.webp")}
     return [
@@ -193,7 +197,7 @@ def birthday_view(request, day=None):
             "m": shown.month,
             "d": shown.day,
             "chosen": bool(chosen),
-            "shirts": static("birthday/shirts/"),
+            "shirts": _shirt_urls(),
             "path": f"{prefix}/birthday/",
             "schemes": reverse("schemes:tool"),
             "lang": lang,
@@ -248,7 +252,7 @@ def name_view(request):
         },
         "strings": _name_strings(),
         "init": {
-            "shirts": static("birthday/shirts/"),
+            "shirts": _shirt_urls(),
             "path": reverse("name"),
             "schemes": reverse("schemes:tool"),
             "lang": lang,

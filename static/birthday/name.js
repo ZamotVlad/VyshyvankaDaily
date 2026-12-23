@@ -71,7 +71,7 @@ document.querySelectorAll("[data-shape]").forEach(b=>b.addEventListener("click",
 document.querySelectorAll("[data-try]").forEach(b=>b.addEventListener("click",()=>{$("nm-name").value=b.textContent;render()}));
 $("nm-form").addEventListener("submit",e=>{e.preventDefault();render()});
 $("nm-name").addEventListener("input",render);$("nm-date").addEventListener("input",render);
-$("nm-r").addEventListener("change",()=>{const o=$("nm-r").selectedOptions[0];$("nm-img").src=I.shirts+o.value+".webp";$("nm-img").alt=fmt(T.shirtAlt,{region:o.textContent});$("nm-card").hidden=true});
+$("nm-r").addEventListener("change",()=>{const o=$("nm-r").selectedOptions[0];$("nm-img").src=I.shirts[o.value];$("nm-img").alt=fmt(T.shirtAlt,{region:o.textContent});$("nm-card").hidden=true});
 
 // ім'я лише у фрагменті адреси: сервер його не бачить
 const link=()=>`https://${T.site}${I.path}#${encodeURIComponent(cur.word)}${cur.S?"."+$("nm-date").value:""}${shape==="band"?"~":""}`;

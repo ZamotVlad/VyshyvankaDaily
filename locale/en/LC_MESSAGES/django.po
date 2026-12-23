@@ -6406,12 +6406,13 @@ msgid "Символ і колір для кожної нитки, номер DMC
 msgstr ""
 "A symbol and colour for every thread, its DMC number and stitch count."
 
+#, python-format
 msgid ""
-"Кількість мотків: моток муліне DMC - 8 м із 6 ниток, плюс запас 15% на "
+"Кількість мотків: моток муліне DMC - 8 м із 6 ниток, плюс запас 15%% на "
 "закріплення."
 msgstr ""
-"Skein counts: a DMC stranded cotton skein is 8 m of 6 strands, plus 15% for "
-"securing the thread."
+"Skein counts: a DMC stranded cotton skein is 8 m of 6 strands, plus 15%% for"
+" securing the thread."
 
 msgid ""
 "Сітка з жирною кожною 10-ю лінією, номери рядків і стовпців, стрілки до "
@@ -6635,14 +6636,15 @@ msgstr ""
 msgid "Скільки мотків муліне потрібно на вишивку?"
 msgstr "How many skeins of floss do I need?"
 
+#, python-format
 msgid ""
 "Сервіс рахує мотки для кожного кольору окремо. Розрахунок виходить з того, "
 "що моток муліне DMC - це 8 м із 6 ниток: довжина нитки на хрестик залежить "
-"від канви й кількості ниток у голці, а зверху додається 15% на закріплення."
+"від канви й кількості ниток у голці, а зверху додається 15%% на закріплення."
 msgstr ""
 "The tool counts skeins for each colour separately. It assumes a DMC stranded"
 " cotton skein is 8 m of 6 strands: thread length per stitch depends on the "
-"fabric and the number of strands, and 15% is added for securing the thread."
+"fabric and the number of strands, and 15%% is added for securing the thread."
 
 msgid "Яку канву обрати для схеми?"
 msgstr "Which fabric should I choose?"
@@ -9121,6 +9123,9 @@ msgstr ""
 "patterns</a>: the rhombus, the cross flower and the kryvulka zigzag have up "
 "to 66 stitches and two or three colours. Choose a pattern, press “Open as a "
 "chart”, and it will appear here with DMC threads and its size on canvas."
+
+msgid "VyshyvankaDaily - блог"
+msgstr "VyshyvankaDaily blog"
 
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"

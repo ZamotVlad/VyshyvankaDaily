@@ -1,4 +1,9 @@
 document.addEventListener("DOMContentLoaded", function () {
+  // Широкі таблиці, що прокручуються, доступні й з клавіатури
+  document.querySelectorAll(".vd-prose table").forEach(function (table) {
+    if (table.scrollWidth > table.clientWidth + 1) table.tabIndex = 0;
+  });
+
   // Вкладки регіонів: без JS видно всі групи, з JS - по одній
   document.querySelectorAll("[data-tabs]").forEach(function (root) {
     var list = root.querySelector("[role=tablist]");

@@ -179,3 +179,16 @@ class UzoryTests(TestCase):
         self.assertIn("/en/schemes/uzory/</loc>", xml)
         self.assertIn("schemes/uzory/ruzha", xml)
         self.assertContains(self.client.get("/llms.txt"), "/schemes/uzory/")
+
+
+class EnglishSchemesTests(TestCase):
+    def test_no_ukrainian_text_on_english_page(self):
+        import re
+
+        from django.utils.html import strip_tags
+
+        html = self.client.get("/en/schemes/").content.decode()
+        main = html[html.index("<main") : html.index("</main>")]
+        text = strip_tags(re.sub(r"<(script|style)\b.*?</\1>", "", main, flags=re.S))
+        self.assertEqual(re.findall(r"[А-ЯІЇЄҐа-яіїєґ]{3,}[^<\n]{0,40}", text), [])
+        self.assertIn("plus 15% for", text)

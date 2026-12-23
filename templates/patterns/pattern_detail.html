@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static region_tags %}
 {% load seo_tags %}
 
 {% block title %}{{ pattern.region.name }} - {{ pattern.date|date:"d E Y" }} - VyshyvankaDaily{% endblock %}
@@ -14,7 +14,7 @@
 {% jsonld_pattern pattern %}
 {% jsonld_breadcrumbs pattern.breadcrumbs %}
 <meta property="og:title" content="{{ pattern.region.name }} - {{ pattern.date|date:'d E Y' }}">
-<meta property="og:description" content="{{ pattern.region.symbolism_description|striptags|truncatewords:25 }}">
+<meta property="og:description" content="{{ pattern.region.symbolism_description|region_lead|truncatewords:25 }}">
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
 <meta property="og:type" content="article">
 {% endblock %}
@@ -23,7 +23,7 @@
 {% include "includes/breadcrumbs.html" with breadcrumbs=pattern.breadcrumbs %}
 <section class="vd-hero">
   <div class="vd-hero__art" role="img" aria-label="{% blocktranslate with region=pattern.region.name date=pattern.date|date:'d E Y' %}Орнамент: {{ region }}, {{ date }}{% endblocktranslate %}">
-    {{ pattern.svg_content|safe }}
+    {{ pattern.svg_content|inline_pattern }}
   </div>
 
   <div>
@@ -36,7 +36,7 @@
       <span class="vd-claim">◇ {% translate "За традицією" %}</span>
     {% endif %}
 
-    <p class="vd-hero__desc">{{ pattern.region.symbolism_description|striptags|truncatewords:45 }}</p>
+    <p class="vd-hero__desc">{{ pattern.region.symbolism_description|region_lead|truncatewords:45 }}</p>
 
     <div class="d-flex flex-wrap gap-2 mb-4">
       {% include "patterns/_save_button.html" %}

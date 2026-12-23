@@ -41,7 +41,7 @@
 .nytka__swipe{width:58px;height:58px;color:#2b221c}
 .nytka__finger{animation:nytka-swipe 4.4s ease-in-out infinite}
 @keyframes nytka-swipe{0%,100%{transform:none}10%,15%{transform:translateX(14px)}25%,40%{transform:none}50%,55%{transform:translateY(14px)}65%,70%{transform:none}75%,80%{transform:translateX(-14px)}85%,88%{transform:none}92%,95%{transform:translateY(-14px)}}
-.nytka__ctl-text{font:600 11px/1 var(--vd-font-display);letter-spacing:.08em;text-transform:uppercase;color:#6b5d50}
+.nytka__ctl-text{font:600 12px/1 var(--vd-font-display);letter-spacing:.08em;text-transform:uppercase;color:#6b5d50}
 .nytka__ctl--touch{display:none}
 @media (hover:none),(pointer:coarse){.nytka__ctl--keys{display:none}.nytka__ctl--touch{display:block}}
 @media (max-width:420px){.nytka__start{gap:10px;padding:14px}.nytka__start p{font-size:15px}}

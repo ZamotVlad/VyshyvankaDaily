@@ -84,7 +84,7 @@
   <div class="uz-d__in">
     <div class="uz-dl"><canvas id="uz-cv" role="img"></canvas></div>
     <div class="uz-dr">
-      <h2 id="uz-name"></h2>
+      <h2 id="uz-name">{{ cards.0.name }}</h2>
       <p class="uz-meta" id="uz-meta"></p>
       <a class="uz-m" id="uz-sym" hidden></a>
       <div class="uz-f"><span>{{ t.view }}</span><div class="uz-chips" role="group" aria-label="{{ t.view }}">{% for key, label in t.views %}<button type="button" data-view="{{ key }}" aria-pressed="false">{{ label }}</button>{% endfor %}</div></div>

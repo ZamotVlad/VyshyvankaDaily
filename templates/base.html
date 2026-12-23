@@ -11,7 +11,7 @@
 {% block hreflang %}{% for code, url in hreflang_links %}
   <link rel="alternate" hreflang="{{ code }}" href="{{ url }}">
 {% endfor %}{% endblock %}
-<meta name="robots" content="{% block robots %}index, follow{% endblock %}">
+<meta name="robots" content="{% block robots %}index, follow, max-image-preview:large{% endblock %}">
 <meta name="author" content="{% block meta_author %}VyshyvankaDaily{% endblock %}">
 <meta name="description" content="{% block meta_description %}{% translate "Щоденний генератор орнаменту української вишиванки з реальними джерелами символіки й традицій усіх 27 регіонів." %}{% endblock %}">
 <link rel="publisher" href="{% url 'patterns:home' %}">
@@ -35,7 +35,7 @@
 {% block extra_head %}
 <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}">
 {% endblock %}
-<link rel="alternate" type="application/rss+xml" title="VyshyvankaDaily - блог" href="{% url 'blog_feed' %}">
+<link rel="alternate" type="application/rss+xml" title="{% translate "VyshyvankaDaily - блог" %}" href="{% url 'blog_feed' %}">
 </head>
 <body class="d-flex flex-column min-vh-100">
 <a class="vd-skip-link" href="#main-content">{% translate "Перейти до вмісту" %}</a>
