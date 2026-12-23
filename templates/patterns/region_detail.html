@@ -63,6 +63,7 @@
     {% endfor %}
   </div>
   {% for photo in photos %}{% if photo.source_url %}<p class="vd-muted vd-small">{{ photo.caption }} {% translate "Фото" %}: <a href="{{ photo.source_url }}" rel="noopener" target="_blank">{{ photo.source_note }}</a>.</p>{% endif %}{% endfor %}
+  <p><a href="{% url 'patterns:photos' %}">{% translate "Старовинні вишиванки з інших областей на фото" %}</a></p>
 {% endif %}
 
 {% with posts=region_posts %}

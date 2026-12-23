@@ -16,8 +16,8 @@
   --vd-red-text: #e85a4a;
 
   /* Типографіка */
-  --vd-font-display: "Unbounded", system-ui, sans-serif;
-  --vd-font-body: "VD Serif", Georgia, serif;
+  --vd-font-display: "Unbounded", "VD Head Arial", "VD Head Roboto", system-ui, sans-serif;
+  --vd-font-body: "VD Serif", "VD Text Georgia", "VD Text Noto", "VD Text Times", Georgia, serif;
 
   /* Простір */
   --vd-gap: 24px;

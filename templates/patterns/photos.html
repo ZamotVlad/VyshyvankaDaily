@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'photos/og.jpg' %}">
+{% inline_css "photos/photos.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_photos %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<header class="vd-page-head ph-head">
+  <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+  <h1>{{ t.h1 }}</h1>
+  <p class="vd-page-head__lede">{{ t.lede }}</p>
+</header>
+<div class="ph-hero" aria-hidden="true">{% for p in hero %}<img src="{{ p.thumb }}" width="{{ p.sw }}" height="{{ p.sh }}" alt="" decoding="async"{% if forloop.first %} fetchpriority="high"{% endif %}>{% endfor %}</div>
+
+<section id="ph">
+  <div class="ph-bar">
+    <div class="ph-chips" role="group" aria-label="{{ t.chips_label }}">{% for key, label in t.chips %}<button type="button" data-color="{{ key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ label }}</button>{% endfor %}</div>
+    <div class="ph-sel">
+      <label>{{ t.region_label }}<select id="ph-region"><option value="">{{ t.region_all }}</option>{% for r in regions %}<option value="{{ r.slug }}">{{ r.name }}</option>{% endfor %}</select></label>
+      <label>{{ t.sort_label }}<select id="ph-sort">{% for key, label in t.sorts %}<option value="{{ key }}">{{ label }}</option>{% endfor %}</select></label>
+    </div>
+  </div>
+  <p class="ph-count" aria-live="polite">{{ t.count_one }}: <b id="ph-n">{{ photos|length }}</b></p>
+  <ul class="ph-wall" id="ph-wall">
+  {% for p in photos %}<li id="{{ p.slug }}" style="--r:{{ p.ratio }}" data-color="{{ p.color }}" data-region="{{ p.region_list }}" data-i="{{ forloop.counter0 }}"><a href="{{ p.image }}" data-open="{{ forloop.counter0 }}"><img src="{{ p.thumb }}" width="{{ p.sw }}" height="{{ p.sh }}" alt="{{ p.alt }}"{% if forloop.counter > 3 %} loading="lazy"{% endif %} decoding="async"></a><p><b>{{ p.name }}</b><span>{{ p.where }}</span></p></li>
+  {% endfor %}</ul>
+  <p class="ph-empty" id="ph-empty" hidden>{{ t.empty }}</p>
+</section>
+
+<div class="vd-doc ph-doc">
+  <section>
+    <h2>{{ t.look_h }}</h2>
+    <p>{{ t.look.0 }}</p>
+    <p>{{ t.look.1 }} <a href="{% url 'patterns:region_list' %}#ornamenty">{{ t.look_link }}</a>.</p>
+    <h3>{{ t.parts_h }}</h3>
+    <div class="ph-tab"><table><thead><tr>{% for h in t.parts_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for part, about, p in parts %}<tr><th scope="row">{{ part }}</th><td>{{ about }}</td><td><a href="#{{ p.slug }}">{{ p.name }}</a></td></tr>{% endfor %}</tbody></table></div>
+  </section>
+</div>
+
+<section class="ph-cmp" id="compare">
+  <h2>{{ t.cmp_h }}</h2>
+  <p>{{ t.cmp_p }}</p>
+  <div class="ph-pair">{% for side in pair %}<div>
+    <label>{% if forloop.first %}{{ t.cmp_a }}{% else %}{{ t.cmp_b }}{% endif %}<select data-side="{{ forloop.counter0 }}">{% for p in photos %}{% if p.color != "people" %}<option value="{{ forloop.counter0 }}"{% if p.slug == side.slug %} selected{% endif %}>{{ p.name }}</option>{% endif %}{% endfor %}</select></label>
+    <figure><img src="{{ side.image }}" width="{{ side.w }}" height="{{ side.h }}" alt="{{ side.alt }}" loading="lazy" decoding="async"><figcaption><b>{{ side.where }}</b><span>{{ side.look }}</span></figcaption></figure>
+  </div>{% endfor %}</div>
+</section>
+
+<div class="vd-doc ph-doc">
+  <section>
+    <h2>{{ t.table_h }}</h2>
+    <p>{{ t.table_p }}</p>
+    <div class="ph-tab ph-tab--all"><table><thead><tr>{% for h in t.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for p in shirts %}<tr><th scope="row"><a href="#{{ p.slug }}">{{ p.name }}</a></th><td>{{ p.place }}</td><td>{{ p.date }}</td><td>{{ p.museum }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a }}</p>
+    {% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.more_h }}</h2>
+    <p>{{ t.more_p1 }} <a href="https://honchar.org.ua/collections" rel="noopener" target="_blank">{{ t.more_link1 }}</a> {{ t.more_p2 }} <a href="https://umcalberta.org/collection/textiles/" rel="noopener" target="_blank">{{ t.more_link2 }}</a>. {{ t.more_p3 }} <a href="{% url 'blog:detail' 'muzei-vyshyvanky' %}">{{ t.more_link3 }}</a>.</p>
+    <p>{{ t.cat_p }}</p>
+    <div class="ph-tab"><table><thead><tr>{% for h in t.cat_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for name, n in t.cat_rows %}<tr><th scope="row">{{ name }}</th><td>{{ n }}</td></tr>{% endfor %}</tbody></table></div>
+    <p><a href="https://ua.museum-digital.org/objects?s=%D0%B2%D0%B8%D1%88%D0%B8%D1%82%D0%B0+%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0" rel="noopener" target="_blank">{{ t.cat_link }}</a></p>
+    <p>{{ t.draw_p }} <a href="{% url 'schemes:fony' %}">{{ t.draw_link }}</a>.</p>
+  </section>
+  <section>
+    <h2>{{ t.sources_h }}</h2>
+    <p>{{ t.sources }}</p>
+    <ul class="ph-src">{% for p in photos %}<li>{{ p.name }}: {{ p.author }}, <a href="{{ p.license_url }}" rel="license noopener" target="_blank">{{ p.license_name }}</a>, <a href="{{ p.source_url }}" rel="noopener" target="_blank">Wikimedia Commons</a>.</li>{% endfor %}</ul>
+    <p>{{ t.mistake }} <a href="{% url 'pages:contact' %}">{{ t.mistake_link }}</a>.</p>
+  </section>
+</div>
+
+<dialog class="ph-d" id="ph-d" aria-labelledby="ph-name">
+  <div class="ph-view" id="ph-view"><img id="ph-img" alt=""></div>
+  <div class="ph-info">
+    <h2 id="ph-name">{{ photos.0.name }}</h2>
+    <p class="ph-where" id="ph-where"></p>
+    <p id="ph-look"></p>
+    <p id="ph-tech"></p>
+    <dl><div><dt>{{ t.museum }}</dt><dd id="ph-museum"></dd></div><div><dt>{{ t.author }}</dt><dd><span id="ph-author"></span>, <a id="ph-lic" rel="license noopener" target="_blank"></a>, <a id="ph-source" rel="noopener" target="_blank">{{ t.source }}</a></dd></div></dl>
+    <p class="ph-links" id="ph-links"></p>
+  </div>
+  <div class="ph-ctl"><button type="button" id="ph-prev" aria-label="{{ t.prev }}">←</button><button type="button" id="ph-next" aria-label="{{ t.next }}">→</button><button type="button" id="ph-zoom" data-on="{{ t.unzoom }}" data-off="{{ t.zoom }}">{{ t.zoom }}</button><button type="button" id="ph-x" aria-label="{{ t.close }}">✕</button></div>
+</dialog>
+{{ init|json_script:"ph-init" }}
+<script src="{% static 'photos/photos.js' %}" defer></script>
+{% endblock %}

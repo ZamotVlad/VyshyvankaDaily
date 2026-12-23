@@ -55,7 +55,6 @@
   const by = (s) => G.find((g) => g.slug === s);
   const H = [["leleka", "kit"], ["karpaty", "sorochka-chernivetska"], ["nytka", "pysanka"], ["mlyn", "leleky"], ["chervone", "sorochka-ternopilska"], ["lebedi", "vinok"], ["khata", "rozy"], ["zirka", "tserkva"]];
   let h = 0;
-  $("fn-next").hidden = false;
   $("fn-next").addEventListener("click", () => {
     const [d, p] = H[++h % H.length];
     $("fn-hd").src = by(d).d.thumb; $("fn-hd").alt = by(d).alt;

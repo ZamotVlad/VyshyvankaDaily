@@ -181,6 +181,9 @@ def llms_txt(request):
         f"- [Вишиванки по регіонах]({base}/regions/) / [Regions]({base}/en/regions/)",
         f"- [Символи на вишиванці]({base}/symbols/) / [Ukrainian embroidery symbols]"
         f"({base}/en/symbols/): значення ромба, хреста, зірки, дерева життя й інших мотивів",
+        f"- [Старовинні вишиванки на фото]({base}/photos/) / [Antique vyshyvanka photos]"
+        f"({base}/en/photos/): 25 знімків музейних сорочок і архівних фото з 13 областей, "
+        "у кожного місце, час, музей, автор і ліцензія",
         f"- [Блог]({base}/blog/) / [Blog]({base}/en/blog/)",
         f"- [Ігри]({base}/games/) / [Games]({base}/en/games/): безкоштовні браузерні ігри; "
         f"[«Нитка»]({base}/games/nytka/) - нитка вишиває хрестиками, слід стає орнаментом; "

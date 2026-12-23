@@ -5,7 +5,7 @@ from unittest import skipUnless
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
-from django.test import TestCase, override_settings
+from django.test import SimpleTestCase, TestCase, override_settings
 from django.utils import timezone
 
 from apps.blog.models import BlogCategory, BlogPost
@@ -1276,3 +1276,18 @@ class IndexNowSitemapUrlsTests(TestCase):
             call_command("indexnow", "--all", stdout=io.StringIO())
         sent = submit.call_args[0][0]
         self.assertIn("https://vyshyvankadaily.live/games/pysanka/", sent)
+
+
+class FontFallbackTests(SimpleTestCase):
+    """Запасні шрифти з підігнаною шириною: без них текст стрибає під час завантаження."""
+
+    def test_every_fallback_in_stack_is_declared(self):
+        css = (settings.BASE_DIR / "static/css/vd.css").read_text(encoding="utf-8")
+        faces = (settings.BASE_DIR / "templates/includes/fonts_css.html").read_text(
+            encoding="utf-8"
+        )
+        names = set(re.findall(r'"(VD (?:Head|Text) \w+)"', css))
+        self.assertEqual(len(names), 5)
+        for name in names:
+            face = next(f for f in faces.split("@font-face") if name in f)
+            self.assertIn("size-adjust", face, name)

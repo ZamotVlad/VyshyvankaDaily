@@ -214,3 +214,11 @@ class NoDragControlTests(TestCase):
         for slug in ("pavuk", "hlechyk", "pysanka"):
             self.assertContains(self.client.get(f"/games/{slug}/"), "З клавіатури")
             self.assertContains(self.client.get(f"/en/games/{slug}/"), "On a keyboard")
+
+
+class OtherGamesTests(TestCase):
+    def test_game_page_links_to_other_games(self):
+        html = self.client.get("/games/pysanka/").content.decode()
+        main = html.split("<main", 1)[1].split("</main>", 1)[0]
+        for slug in ("nytka", "vinochok", "hlechyk", "pavuk"):
+            self.assertIn(f'href="/games/{slug}/"', main)

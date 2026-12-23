@@ -543,6 +543,50 @@ def jsonld_fony(context):
 
 
 @register.simple_tag(takes_context=True)
+def jsonld_photos(context):
+    """Старовинні вишиванки: ItemList фото з власним автором і ліцензією кожного."""
+    request = context["request"]
+    text = context["t"]
+    items = []
+    for i, p in enumerate(context["photos"], 1):
+        image = {
+            "@type": "ImageObject",
+            "name": p["name"],
+            "caption": p["alt"],
+            "description": p["look"],
+            "contentUrl": request.build_absolute_uri(p["image"]),
+            "width": p["w"],
+            "height": p["h"],
+            "creditText": p["author"],
+            "copyrightNotice": f"{p['author']}, {p['license_name']}",
+            "license": p["license_url"],
+            "acquireLicensePage": p["source_url"],
+        }
+        if p["author"] != p["unknown"]:
+            kind = "Organization" if p["org"] else "Person"
+            image["creator"] = {"@type": kind, "name": p["author"]}
+        if p["place"]:
+            image["contentLocation"] = {"@type": "Place", "name": p["place"]}
+        items.append({"@type": "ListItem", "position": i, "item": image})
+    data = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": text["h1"],
+        "description": text["description"],
+        "url": request.build_absolute_uri(request.path),
+        "inLanguage": context.get("LANGUAGE_CODE", "uk"),
+        "isAccessibleForFree": True,
+        "publisher": {"@type": "Organization", "name": SITE_NAME, "url": _home(request)},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(items),
+            "itemListElement": items,
+        },
+    }
+    return _script(data)
+
+
+@register.simple_tag(takes_context=True)
 def jsonld_birthday(context):
     """Знак дня народження: WebApplication."""
     request = context["request"]

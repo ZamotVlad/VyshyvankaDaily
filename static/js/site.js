@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // «Створити»: на пристроях з мишею список відкривається наведенням
+  // «Вишиванки» і «Створити»: на пристроях з мишею список відкривається наведенням
   if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
     document.querySelectorAll(".vd-make-dd").forEach(function (dd) {
       var timer;

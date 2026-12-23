@@ -16,6 +16,8 @@
 .nm-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:4px 0 20px}
 .nm-stage.is-band{grid-template-columns:1fr}
 .nm-band{background:#f3eee6;border-radius:12px;padding:10px;overflow-x:auto;max-width:520px;width:100%;margin-inline:auto}
+.nm-band:empty{aspect-ratio:1}
+.nm-threads{min-height:50px}
 .nm-band svg{display:block;width:100%;height:auto}
 .is-band .nm-band{max-width:none}
 .is-band .nm-band svg{min-width:660px;max-height:270px}

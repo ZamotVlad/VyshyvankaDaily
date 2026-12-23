@@ -30,6 +30,7 @@
       <tr><th scope="row"><a href="{% url 'patterns:region_detail' region.slug %}">{{ region.short_name }}</a></th><td data-l="{% translate 'Орнамент' %}">{{ s.ornament }}</td><td data-l="{% translate 'Кольори' %}">{{ s.colors }}</td><td data-l="{% translate 'Техніки' %}">{{ s.technique|default:"-" }}</td></tr>{% endif %}{% endwith %}{% endfor %}{% endfor %}
     </tbody>
   </table>
+  <p>{% url 'patterns:photos' as photos_url %}{% blocktranslate %}Справжні сорочки з музеїв зібрано на сторінці <a href="{{ photos_url }}">старовинних вишиванок на фото</a>.{% endblocktranslate %}</p>
 </section>
 
 <section class="mb-4">

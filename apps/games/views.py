@@ -119,6 +119,8 @@ def game_view(request, slug):
         "game": game,
         "slug": slug,
         "strings": _strings(slug),
+        "others": [{"name": _("Нитка"), "url": reverse("games:nytka")}]
+        + [_card(s) for s in GAMES if s != slug],
         "card_url": "vyshyvankadaily.live" + game["url"].rstrip("/"),
         "breadcrumbs": [
             {"label": _("Ігри"), "url": reverse("games:list")},

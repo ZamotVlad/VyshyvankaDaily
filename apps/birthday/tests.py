@@ -233,10 +233,9 @@ class NamePageTests(TestCase):
     def test_linked_from_site(self):
         home = self.client.get("/").content.decode()
         self.assertIn('href="/name/"', home.split("</header>")[0])
+        make = home.split("Створити<")[1].split("</details>")[0]
         for url in ("/schemes/", "/name/", "/birthday/"):
-            self.assertIn(
-                f'href="{url}"', home.split("vd-lang-dd vd-make-dd")[1].split("</details>")[0]
-            )
+            self.assertIn(f'href="{url}"', make)
         # форма на головній теж не шле ім'я на сервер
         form = home.split("data-name-form")[1].split("</form>")[0]
         self.assertNotIn(" name=", form)

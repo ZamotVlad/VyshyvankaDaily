@@ -1,0 +1,1158 @@
+{
+ "photos": [
+  {
+   "slug": "mezhyrichi-chervona-sorochka",
+   "w": 825,
+   "h": 1100,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "rivnenska-oblast"
+   ],
+   "color": "redblack",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_09.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Червона сорочка з Межиріч",
+    "place": "Межирічі, Рівненщина",
+    "date": "початок XX століття",
+    "look": "Рукав майже суцільно вкрито червоними ромбами, а по краю йдуть чорно-червоні зірки й зубці. Пазуха вишита окремою смугою з квіток.",
+    "tech": "За етикеткою музею: крамне полотно, заполоч; заволікання, занизування, настилування, хрестик, ретязь, рясування, петельний шов, вистіг, змережування.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Red shirt from Mezhyrichi",
+    "place": "Mezhyrichi, Rivne region",
+    "date": "early 20th century",
+    "look": "The sleeve is almost fully covered with red rhombuses, with black and red stars and teeth along the edge. The chest has its own band of flowers.",
+    "tech": "Museum label: factory-made cloth, red cotton thread; darning stitches, laid stitches, cross-stitch and openwork seams.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "zastavnivshchyna-bukovynska-sorochka",
+   "w": 1200,
+   "h": 1600,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "chernivetska-oblast"
+   ],
+   "color": "multi",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_23.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Буковинська сорочка із Заставнівщини",
+    "place": "Заставнівщина, Чернівеччина",
+    "date": "початок XX століття",
+    "look": "Угорі рукав перетинають чорно-золоті смуги, нижче йде яскрава червона смуга з геометричним узором, а далі рукав укрито дрібними квітками.",
+    "tech": "Музей називає її сорочкою до підточки, тобто з окремо пришитою нижньою частиною.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Bukovyna shirt from the Zastavna area",
+    "place": "Zastavna area, Chernivtsi region",
+    "date": "early 20th century",
+    "look": "Black and gold bands cross the top of the sleeve. A bright red geometric band follows, and small flowers cover the rest.",
+    "tech": "The museum lists it as a shirt with a separately sewn lower part.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "myrhorodshchyna-bila-sorochka",
+   "w": 825,
+   "h": 1100,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "poltavska-oblast"
+   ],
+   "color": "white",
+   "year": 1890,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_18.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Біла сорочка з Миргородщини",
+    "place": "Миргородщина, Полтавщина",
+    "date": "кінець XIX століття",
+    "look": "Білі нитки на білому полотні. Ромби на рукаві складено з дрібних отворів, тому узор видно завдяки світлу й тіні.",
+    "tech": "Вишивка білим по білому з вирізуванням.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "White shirt from the Myrhorod area",
+    "place": "Myrhorod area, Poltava region",
+    "date": "late 19th century",
+    "look": "White thread on white linen. The rhombuses on the sleeve are built from tiny holes, so light and shadow make the pattern visible.",
+    "tech": "White-on-white embroidery with cutwork.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "borshchiv-rukav-vovna",
+   "w": 734,
+   "h": 489,
+   "sw": 734,
+   "sh": 489,
+   "regions": [
+    "ternopilska-oblast"
+   ],
+   "color": "multi",
+   "year": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Borshchiv_Embroidery_pattern.jpg",
+   "author": "Суспільне Тернопіль",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "uk": {
+    "name": "Рукав борщівської сорочки",
+    "place": "Борщів, Тернопільщина",
+    "date": "час на знімку не вказано",
+    "look": "Стібки лежать так щільно, що полотна під ними не видно. На оливково-брунатному тлі кольорові цятки складаються в ромби, а над ними йде темна смуга зі світлими лініями.",
+    "tech": "Вишивка вовною.",
+    "museum": "Борщівський краєзнавчий музей"
+   },
+   "en": {
+    "name": "Sleeve of a Borshchiv shirt",
+    "place": "Borshchiv, Ternopil region",
+    "date": "date not given with the photo",
+    "look": "The stitches lie so close together that no linen shows beneath them. Coloured dots build rhombuses on an olive-brown ground, with a dark band of light lines above.",
+    "tech": "Wool embroidery.",
+    "museum": "Borshchiv Museum of Local Lore"
+   }
+  },
+  {
+   "slug": "olenivka-sorochka-z-troiandamy",
+   "w": 1200,
+   "h": 1600,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "kyivska-oblast"
+   ],
+   "color": "redblack",
+   "year": 1950,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_07.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Сорочка з трояндами з Оленівки",
+    "place": "Оленівка, Київщина",
+    "date": "середина XX століття",
+    "look": "Гілки троянд чергуються з білими ажурними рядами. Комір і пазуху вишито тими самими квітами.",
+    "tech": "За етикеткою музею: крамна лляна тканина, серед технік вирізування.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Shirt with roses from Olenivka",
+    "place": "Olenivka, Kyiv region",
+    "date": "mid-20th century",
+    "look": "Branches of roses alternate with white openwork rows. The collar and the chest carry the same flowers.",
+    "tech": "Museum label: factory-made linen; cutwork is among the techniques.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "sokolivka-hutsulska-sorochka",
+   "w": 1280,
+   "h": 960,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "multi",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_21.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Гуцульська сорочка із Соколівки",
+    "place": "Соколівка, Косівщина",
+    "date": "початок XX століття",
+    "look": "Комір-стійка й пазуха вишиті одним узором: зелена ламана смуга на темно-вишневому тлі. На плечах вставки в тих самих кольорах, але з ромбами.",
+    "tech": "",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Hutsul shirt from Sokolivka",
+    "place": "Sokolivka, Kosiv area",
+    "date": "early 20th century",
+    "look": "The stand-up collar and the chest share one pattern, a green zigzag on a dark cherry ground. The shoulder inserts use the same colours, but with rhombuses.",
+    "tech": "",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "kholmy-rukav",
+   "w": 1100,
+   "h": 825,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "chernihivska-oblast"
+   ],
+   "color": "red",
+   "year": 1875,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_17.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Рукав сорочки з Холмів",
+    "place": "Холми, Чернігівщина",
+    "date": "друга половина XIX століття",
+    "look": "Угорі смуга з восьмикутних зірок, під нею великі квітки на ламаній гілці. Полотно біля плеча зібрано в дрібні складки з червоним зигзагом.",
+    "tech": "Музей називає її додільною, тобто довгою, до самого подолу.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Sleeve of a shirt from Kholmy",
+    "place": "Kholmy, Chernihiv region",
+    "date": "second half of the 19th century",
+    "look": "A band of eight-pointed stars runs across the top, with large flowers on a zigzag branch below. The linen at the shoulder is gathered and stitched with a red zigzag.",
+    "tech": "The museum lists it as a full-length women's shirt.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "serafyntsi-pokutska-sorochka",
+   "w": 1200,
+   "h": 1600,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "multi",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_25.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Покутська сорочка із Серафинців",
+    "place": "Серафинці, Городенківщина",
+    "date": "початок XX століття",
+    "look": "На плечі червона вставка з вузькими світлими смужками, під нею жовтий пояс із ромбами, а далі по рукаву спускаються червоні стовпчики.",
+    "tech": "Обабіч на знімку видно сусідні сорочки з тієї самої виставки.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Pokuttia shirt from Serafyntsi",
+    "place": "Serafyntsi, Horodenka area",
+    "date": "early 20th century",
+    "look": "The shoulder has a red insert with narrow light stripes, then a yellow band of rhombuses, and red columns run down the sleeve.",
+    "tech": "Neighbouring shirts from the same exhibition are visible on both sides.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "melnyky-rukav",
+   "w": 1100,
+   "h": 825,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "cherkaska-oblast"
+   ],
+   "color": "red",
+   "year": 1890,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_15.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Рукав сорочки з Мельників",
+    "place": "Мельники, Черкащина",
+    "date": "кінець XIX століття",
+    "look": "Один червоний колір і тонка лінія: круглі квітки з'єднано в сітку, а плече перетинає смуга із завитками й зубчиками.",
+    "tech": "Музей називає її додільною, тобто довгою, до самого подолу.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Sleeve of a shirt from Melnyky",
+    "place": "Melnyky, Cherkasy region",
+    "date": "late 19th century",
+    "look": "One red thread and a fine line: round flowers form a net, and a band with curls and teeth crosses the shoulder.",
+    "tech": "The museum lists it as a full-length women's shirt.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "sumshchyna-sorochka",
+   "w": 1600,
+   "h": 1200,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "sumska-oblast"
+   ],
+   "color": "black",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_20.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Сорочка із Сумщини з чорною сіткою",
+    "place": "Сумщина",
+    "date": "початок XX століття",
+    "look": "Квіти лишилися кольору полотна: чорною ниткою зашито тло довкола них. По краю смуг іде чорна гілка з листям.",
+    "tech": "Музей називає її додільною, тобто довгою, до самого подолу.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Shirt from the Sumy region with a black net",
+    "place": "Sumy region",
+    "date": "early 20th century",
+    "look": "The flowers keep the colour of the linen, because the black thread fills the ground around them. A leafy black branch edges the bands.",
+    "tech": "The museum lists it as a full-length women's shirt.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "hutsulska-sorochka-krakiv",
+   "w": 1209,
+   "h": 1600,
+   "sw": 393,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "red",
+   "year": 1920,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Huculska_koszula_kobieca_MEK.jpg",
+   "author": "Етнографічний музей у Кракові",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Довга гуцульська сорочка, Краків",
+    "place": "Гуцульщина",
+    "date": "1920-ті роки",
+    "look": "Сорочку видно повністю, від коміра до подолу. Рукави густо вкрито червоним узором, на плечах темніші вставки, а поділ прикрашає вузька ажурна смуга.",
+    "tech": "За описом музею: льон, вставки з червоної тканини на плечах, хрестик.",
+    "museum": "Етнографічний музей імені Северина Удзелі, Краків"
+   },
+   "en": {
+    "name": "Full-length Hutsul shirt, Kraków",
+    "place": "Hutsul region",
+    "date": "1920s",
+    "look": "The shirt is shown in full, from collar to hem. A dense red pattern covers the sleeves, the shoulders have darker inserts, and a narrow openwork band edges the hem.",
+    "tech": "Museum description: linen, red fabric inserts at the shoulders, cross-stitch.",
+    "museum": "Seweryn Udziela Ethnographic Museum, Kraków"
+   }
+  },
+  {
+   "slug": "hutsulska-sorochka-krakiv-komir",
+   "w": 1067,
+   "h": 1600,
+   "sw": 347,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "multi",
+   "year": 1920,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Huculska_koszula_kobieca_MEK_(detal).jpg",
+   "author": "Етнографічний музей у Кракові",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Комір гуцульської сорочки зблизька",
+    "place": "Гуцульщина",
+    "date": "1920-ті роки",
+    "look": "Та сама сорочка з Кракова. Комір і розріз обведено дрібним кольоровим узором, зав'язки сплетено з ниток.",
+    "tech": "",
+    "museum": "Етнографічний музей імені Северина Удзелі, Краків"
+   },
+   "en": {
+    "name": "Collar of the Hutsul shirt, close up",
+    "place": "Hutsul region",
+    "date": "1920s",
+    "look": "The same shirt from Kraków. A small coloured pattern outlines the collar and the opening, and the ties are braided from thread.",
+    "tech": "",
+    "museum": "Seweryn Udziela Ethnographic Museum, Kraków"
+   }
+  },
+  {
+   "slug": "suiemtsi-bilym-po-bilomu",
+   "w": 825,
+   "h": 1100,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "zhytomyrska-oblast"
+   ],
+   "color": "white",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
+   "author": "Навка",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Рукав білим по білому із Суємців",
+    "place": "Суємці, Житомирщина",
+    "date": "початок XX століття",
+    "look": "Білі зірки й гілочки вишито гладдю, а в серцевині зірок прорізано маленькі віконця.",
+    "tech": "Вишивка білим по білому.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "White-on-white sleeve from Suiemtsi",
+    "place": "Suiemtsi, Zhytomyr region",
+    "date": "early 20th century",
+    "look": "White stars and twigs are worked in satin stitch, with tiny windows cut into the heart of each star.",
+    "tech": "White-on-white embroidery.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "bedevlia-zakarpatska-sorochka",
+   "w": 1100,
+   "h": 825,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "zakarpatska-oblast"
+   ],
+   "color": "multi",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_04.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Закарпатська сорочка з Бедевлі",
+    "place": "Бедевля, Тячівщина",
+    "date": "початок XX століття",
+    "look": "Квадратний виріз і дрібні складки під ним. Кольорові квіти вишито вузькими смужками, а зав'язка закінчується китицями.",
+    "tech": "За етикеткою музею серед технік: виколювання, збиранки.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Zakarpattia shirt from Bedevlia",
+    "place": "Bedevlia, Tiachiv area",
+    "date": "early 20th century",
+    "look": "A square neckline with fine pleats below it. Coloured flowers sit in narrow bands, and the tie ends in tassels.",
+    "tech": "Museum label: eyelet work and gathering are among the techniques.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "borshchiv-chorne-pole",
+   "w": 498,
+   "h": 498,
+   "sw": 498,
+   "sh": 498,
+   "regions": [
+    "ternopilska-oblast"
+   ],
+   "color": "black",
+   "year": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Borshchiv_Embroidery_pattern_Ukraine.jpg",
+   "author": "Суспільне Тернопіль",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "uk": {
+    "name": "Чорне поле борщівської вишивки",
+    "place": "Борщів, Тернопільщина",
+    "date": "час на знімку не вказано",
+    "look": "Чорне поле зашито майже повністю. Світлі кільця - це незашите полотно, а між ними розкидано рожеві, зелені й жовті цятки.",
+    "tech": "Фрагмент зблизька.",
+    "museum": "Борщівський краєзнавчий музей"
+   },
+   "en": {
+    "name": "Black field of Borshchiv embroidery",
+    "place": "Borshchiv, Ternopil region",
+    "date": "date not given with the photo",
+    "look": "The black field is almost solid stitching. The light rings are bare linen, with pink, green and yellow dots scattered between them.",
+    "tech": "A close-up fragment.",
+    "museum": "Borshchiv Museum of Local Lore"
+   }
+  },
+  {
+   "slug": "sharapanivka-manzhet",
+   "w": 1280,
+   "h": 960,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "vinnytska-oblast"
+   ],
+   "color": "red",
+   "year": 1925,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_13.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Манжет сорочки із Шарапанівки",
+    "place": "Шарапанівка, Вінниччина",
+    "date": "перша половина XX століття",
+    "look": "Рукав зібрано до вузького манжета. Червоні зірки на ньому з'єднує ламана лінія, а край оборки обшито червоним.",
+    "tech": "Музей називає її сорочкою до підточки, тобто з окремо пришитою нижньою частиною.",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Cuff of a shirt from Sharapanivka",
+    "place": "Sharapanivka, Vinnytsia region",
+    "date": "first half of the 20th century",
+    "look": "The sleeve is gathered into a narrow cuff. A zigzag links the red stars, and the frill is edged in red.",
+    "tech": "The museum lists it as a shirt with a separately sewn lower part.",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "sokolivka-manzhet",
+   "w": 1280,
+   "h": 960,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "multi",
+   "year": 1905,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_22.JPG",
+   "author": "Riwnodennyk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "uk": {
+    "name": "Манжет гуцульської сорочки",
+    "place": "Соколівка, Косівщина",
+    "date": "початок XX століття",
+    "look": "На одному манжеті сім кольорів: зелений, вишневий, червоний, чорний, синій, блакитний і жовтий. Узор іде широкою ламаною смугою.",
+    "tech": "",
+    "museum": "Музей Івана Гончара, Київ"
+   },
+   "en": {
+    "name": "Cuff of a Hutsul shirt",
+    "place": "Sokolivka, Kosiv area",
+    "date": "early 20th century",
+    "look": "Seven colours on one cuff: green, cherry, red, black, dark blue, light blue and yellow. The pattern runs as a broad zigzag.",
+    "tech": "",
+    "museum": "Ivan Honchar Museum, Kyiv"
+   }
+  },
+  {
+   "slug": "borshchiv-muzei",
+   "w": 802,
+   "h": 535,
+   "sw": 780,
+   "sh": 520,
+   "regions": [
+    "ternopilska-oblast"
+   ],
+   "color": "black",
+   "year": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emroidered_shirts_from_Borshchiv_museum_Ukraine.jpg",
+   "author": "Суспільне Тернопіль",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "uk": {
+    "name": "Борщівські сорочки в музеї",
+    "place": "Борщів, Тернопільщина",
+    "date": "час на знімку не вказано",
+    "look": "Шість сорочок у два ряди. Видно, як темна вишивка збирається на рукавах, пазусі й комірі, а решта полотна лишається білою.",
+    "tech": "",
+    "museum": "Борщівський краєзнавчий музей"
+   },
+   "en": {
+    "name": "Borshchiv shirts in the museum",
+    "place": "Borshchiv, Ternopil region",
+    "date": "date not given with the photo",
+    "look": "Six shirts in two rows. The dark embroidery gathers on the sleeves, chest and collar, and the rest of the linen stays white.",
+    "tech": "",
+    "museum": "Borshchiv Museum of Local Lore"
+   }
+  },
+  {
+   "slug": "bohodukhiv-kolektsiia",
+   "w": 768,
+   "h": 576,
+   "sw": 693,
+   "sh": 520,
+   "regions": [
+    "kharkivska-oblast"
+   ],
+   "color": "red",
+   "year": 1850,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Колекція_українських_сорочок_(ХVІІІ_-_ХІХ_ст._ст.).jpg",
+   "author": "Інна Машурова",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "uk": {
+    "name": "Довгі сорочки з Богодухова",
+    "place": "Богодухів, Харківщина",
+    "date": "XVIII-XIX століття, за підписом автора знімка",
+    "look": "Чотири довгі сорочки й рушники. На двох рукави вишито червоним, на поділ пущено вузьку смугу.",
+    "tech": "",
+    "museum": "Богодухівський краєзнавчий музей"
+   },
+   "en": {
+    "name": "Long shirts from Bohodukhiv",
+    "place": "Bohodukhiv, Kharkiv region",
+    "date": "18th-19th centuries, according to the photographer",
+    "look": "Four long shirts with towels. Two of them have red embroidery on the sleeves, and a narrow band trims the hem.",
+    "tech": "",
+    "museum": "Bohodukhiv Museum of Local Lore"
+   }
+  },
+  {
+   "slug": "lesia-ukrainka-1884",
+   "w": 589,
+   "h": 860,
+   "sw": 356,
+   "sh": 520,
+   "regions": [],
+   "color": "people",
+   "year": 1884,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Леся_Українка_1884.jpg",
+   "author": "Володимир Висоцький",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Леся Українка в народному вбранні",
+    "place": "",
+    "date": "1884 рік",
+    "look": "На майбутній поетесі вишита сорочка, корсетка, намисто й вінок.",
+    "tech": "",
+    "museum": "Архівне фото"
+   },
+   "en": {
+    "name": "Lesia Ukrainka in folk dress",
+    "place": "",
+    "date": "1884",
+    "look": "The future poet wears an embroidered shirt, a bodice, beads and a wreath.",
+    "tech": "",
+    "museum": "Archive photo"
+   }
+  },
+  {
+   "slug": "krushelnytska-podilskyi-strii-1892",
+   "w": 557,
+   "h": 860,
+   "sw": 337,
+   "sh": 520,
+   "regions": [],
+   "color": "people",
+   "year": 1892,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Соломія_Крушельницька.1892.jpg",
+   "author": "Автор невідомий",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Соломія Крушельницька в подільському строї",
+    "place": "Поділля",
+    "date": "близько 1892 року",
+    "look": "Рукави сорочки вишито від плеча донизу, поверх сорочки темна корсетка.",
+    "tech": "",
+    "museum": "Архівне фото"
+   },
+   "en": {
+    "name": "Solomiia Krushelnytska in Podillia dress",
+    "place": "Podillia",
+    "date": "about 1892",
+    "look": "The sleeves are embroidered from the shoulder down, with a dark bodice worn over the shirt.",
+    "tech": "",
+    "museum": "Archive photo"
+   }
+  },
+  {
+   "slug": "krushelnytska-u-vyshyvantsi",
+   "w": 640,
+   "h": 809,
+   "sw": 411,
+   "sh": 520,
+   "regions": [],
+   "color": "people",
+   "year": 1890,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Krushelnytska_в_юності.jpg",
+   "author": "Автор невідомий",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Соломія Крушельницька в юності",
+    "place": "",
+    "date": "дата невідома",
+    "look": "Сорочку вишито на плечах, рукавах і пазусі, поверх неї кілька разків намиста.",
+    "tech": "",
+    "museum": "Архівне фото"
+   },
+   "en": {
+    "name": "Solomiia Krushelnytska in her youth",
+    "place": "",
+    "date": "date unknown",
+    "look": "The shirt is embroidered on the shoulders, sleeves and chest, with several strings of beads on top.",
+    "tech": "",
+    "museum": "Archive photo"
+   }
+  },
+  {
+   "slug": "ivan-franko-1890",
+   "w": 626,
+   "h": 860,
+   "sw": 379,
+   "sh": 520,
+   "regions": [
+    "lvivska-oblast"
+   ],
+   "color": "people",
+   "year": 1890,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Іван_Франко_1890.jpg",
+   "author": "Фотосалон В. Едера та І. Шуліславського",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Іван Франко, сорочка під піджаком",
+    "place": "Львів",
+    "date": "1890 рік",
+    "look": "На письменнику вишита сорочка під звичайним міським піджаком.",
+    "tech": "",
+    "museum": "Архівне фото"
+   },
+   "en": {
+    "name": "Ivan Franko, a shirt under a jacket",
+    "place": "Lviv",
+    "date": "1890",
+    "look": "The writer wears an embroidered shirt under an ordinary city jacket.",
+    "tech": "",
+    "museum": "Archive photo"
+   }
+  },
+  {
+   "slug": "narechena-zhabie-1894",
+   "w": 922,
+   "h": 1296,
+   "sw": 370,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "people",
+   "year": 1894,
+   "source_url": "https://commons.wikimedia.org/wiki/File:27_Braut_aus_Zabie_im_Brautschmuck.jpg",
+   "author": "Юліан Дуткевич",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Наречена із Жаб'єго",
+    "place": "Жаб'є, нині Верховина",
+    "date": "1894 рік",
+    "look": "Гуцульське шлюбне вбрання на гравюрі, зробленій за фото. Сорочка видна під кептарем.",
+    "tech": "",
+    "museum": "Книга Р. Ф. Кайндля «Die Huzulen»"
+   },
+   "en": {
+    "name": "Bride from Zhabie",
+    "place": "Zhabie, now Verkhovyna",
+    "date": "1894",
+    "look": "Hutsul wedding dress in an engraving made from a photo. The shirt shows under the sheepskin vest.",
+    "tech": "",
+    "museum": "R. F. Kaindl, \"Die Huzulen\""
+   }
+  },
+  {
+   "slug": "hutsuly-verkhovynshchyna",
+   "w": 1280,
+   "h": 957,
+   "sw": 696,
+   "sh": 520,
+   "regions": [
+    "ivano-frankivska-oblast"
+   ],
+   "color": "people",
+   "year": 1932,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Three_hutsuls_from_Verkhovyna_area.jpg",
+   "author": "Автор невідомий",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Троє гуцулів у вишитих сорочках",
+    "place": "Верховинщина",
+    "date": "1925-1939 роки",
+    "look": "Чоловічі сорочки під кептарями. У чоловіка в центрі вишитий прямокутник закриває всі груди.",
+    "tech": "",
+    "museum": "Національний цифровий архів Польщі"
+   },
+   "en": {
+    "name": "Three Hutsul men in embroidered shirts",
+    "place": "Verkhovyna area",
+    "date": "1925-1939",
+    "look": "Men's shirts worn under sheepskin vests. On the man in the centre, an embroidered rectangle covers the whole chest.",
+    "tech": "",
+    "museum": "National Digital Archives of Poland"
+   }
+  }
+ ],
+ "uk": {
+  "title": "Старовинні вишиванки: фото сорочок з музеїв за областями",
+  "description": "Старовинні вишиванки на фото: 25 знімків із 13 областей з селом, часом, музеєм і ліцензією. Порівняйте дві сорочки поруч.",
+  "nav": "Фото вишиванок",
+  "eyebrow": "Музейні сорочки й архівні знімки",
+  "h1": "Старовинні вишиванки на фото з музеїв та архівів",
+  "lede": "Тут 25 фото старовинних вишиванок: 19 знімків музейних сорочок із 13 областей і 6 архівних, де вишиванки носять. Під кожним указано місце, час, музей, автора й ліцензію.",
+  "chips": [
+   [
+    "all",
+    "Усі"
+   ],
+   [
+    "white",
+    "Білим по білому"
+   ],
+   [
+    "red",
+    "Червоні"
+   ],
+   [
+    "redblack",
+    "Червоно-чорні"
+   ],
+   [
+    "black",
+    "Чорні"
+   ],
+   [
+    "multi",
+    "Різнобарвні"
+   ],
+   [
+    "people",
+    "На людях"
+   ]
+  ],
+  "chips_label": "Колір вишивки",
+  "region_label": "Область",
+  "region_all": "Усі області",
+  "sort_label": "Порядок",
+  "sorts": [
+   [
+    "",
+    "Добірка"
+   ],
+   [
+    "old",
+    "Від найдавніших"
+   ]
+  ],
+  "count_one": "Показано",
+  "empty": "Такого поєднання серед фото ще немає.",
+  "place": "Місце",
+  "date": "Час",
+  "museum": "Де зберігається",
+  "tech": "Що відомо",
+  "author": "Фото",
+  "license": "Ліцензія",
+  "pd": "суспільне надбання",
+  "source": "Сторінка файлу",
+  "zoom": "Збільшити",
+  "unzoom": "Зменшити",
+  "close": "Закрити",
+  "prev": "Попереднє фото",
+  "next": "Наступне фото",
+  "compare": "Порівняти",
+  "scheme": "Схема для вишивання",
+  "region_link": "Про вишивку області",
+  "look_h": "Як виглядає старовинна вишиванка",
+  "look": [
+   "Старовинна вишиванка - це біла або сірувата сорочка, у якої вишито насамперед рукави, пазуху й комір. На музейних фото видно, що найбільше узору припадає на плече й рукав, а решта полотна лишається чистою.",
+   "Кольори залежать від краю. На Миргородщині сорочка повністю біла, у Борщеві рукав темний від вовни, у Межирічах майже суцільно червоний, а закарпатська й буковинська поєднують багато барв. Чому так, пояснює"
+  ],
+  "look_link": "порівняння орнаментів усіх областей",
+  "parts_h": "Де на сорочці шукати вишивку",
+  "parts": [
+   [
+    "Плече",
+    "Поперечна смуга або вставка, на Буковині й Покутті найяскравіша частина",
+    "serafyntsi-pokutska-sorochka"
+   ],
+   [
+    "Рукав",
+    "Гілки, стовпчики або сітка з мотивів від плеча до манжета",
+    "melnyky-rukav"
+   ],
+   [
+    "Манжет",
+    "Вузька смуга, часто зі зборами й оборкою",
+    "sharapanivka-manzhet"
+   ],
+   [
+    "Пазуха й комір",
+    "Смуга обабіч розрізу, нерідко тим самим узором, що й комір",
+    "sokolivka-hutsulska-sorochka"
+   ]
+  ],
+  "parts_head": [
+   "Частина",
+   "Що видно на фото",
+   "Приклад"
+  ],
+  "cmp_h": "Порівняйте дві сорочки",
+  "cmp_p": "Оберіть будь-які дві сорочки й роздивіться їх поруч. Зручно для уроку: спершу запитайте, чим вони різняться, а потім покажіть підписи.",
+  "cmp_a": "Перша сорочка",
+  "cmp_b": "Друга сорочка",
+  "table_h": "Усі сорочки з фото в одній таблиці",
+  "table_p": "У таблиці зібрано місце, час і музей кожної сорочки. Дати й назви сіл узято з музейних етикеток та підписів авторів знімків.",
+  "table_head": [
+   "Сорочка",
+   "Місце",
+   "Час",
+   "Де зберігається"
+  ],
+  "faq_h": "Запитання про фото старовинних вишиванок",
+  "faq": [
+   [
+    "Скільки років найстарішим вишиванкам на цих фото?",
+    "Найдавніша сорочка з точнішою датою на цій сторінці - з Холмів на Чернігівщині, друга половина XIX століття. Їй щонайменше 125 років. Кінцем XIX століття датовано сорочки з Миргородщини й Мельників. Знімок із Богодухова автор підписав XVIII-XIX століттям, але без окремої дати для кожної сорочки."
+   ],
+   [
+    "Чи можна взяти ці фото для уроку або статті?",
+    "Так, але з умовами. Знімки з ліцензією CC BY і CC BY-SA можна використовувати, якщо вказати автора, ліцензію й посилання на сторінку файлу. Змінене фото з CC BY-SA треба поширювати під тією самою ліцензією. Архівні знімки з позначкою «суспільне надбання» можна брати вільно."
+   ],
+   [
+    "Чому на фото тільки рукав або манжет?",
+    "Найгустіша вишивка саме там: на рукаві, манжеті й пазусі. Зблизька на таких знімках видно кожен стібок. Повністю показано гуцульську сорочку з Етнографічного музею в Кракові та сорочки з Богодухова."
+   ],
+   [
+    "Чи є тут чоловічі сорочки?",
+    "Так, на архівних фото: на трьох гуцулах із Верховинщини та на Іванові Франкові. Сорочки Музею Івана Гончара в добірці підписано як жіночі."
+   ],
+   [
+    "Що таке додільна сорочка?",
+    "Додільна сорочка - це суцільна довга сорочка до самого подолу. Так Музей Івана Гончара підписав сорочки з Межиріч, Холмів, Мельників, Бедевлі, Оленівки й Сумщини. Якщо низ пришивали окремо, сорочку називають до підточки: такі тут із Заставнівщини та Шарапанівки."
+   ]
+  ],
+  "more_h": "Де подивитися більше старовинних вишиванок",
+  "more_p1": "Музей Івана Гончара в Києві виклав свої збірки онлайн: у розділі",
+  "more_link1": "колекцій Музею Івана Гончара",
+  "more_p2": "є одяг, рушники й цілі комплекти вбрання, які можна обертати. Вишивку, яку зберегла українська громада Канади, показує",
+  "more_link2": "Український музей Канади в Едмонтоні",
+  "more_p3": "Музеї, куди можна прийти, зібрано у статті",
+  "more_link3": "про музеї вишиванки",
+  "cat_p": "Понад 600 карток вишитих сорочок є в каталозі museum-digital, куди вносять речі українські музеї. Ми порахували їх 23 грудня 2026 року. Фото там дозволено використовувати лише некомерційно, тому тут даємо посилання.",
+  "cat_head": [
+   "Колекція",
+   "Карток сорочок"
+  ],
+  "cat_rows": [
+   [
+    "Колекція «Відкрита скриня»",
+    447
+   ],
+   [
+    "Рівненський обласний краєзнавчий музей",
+    62
+   ],
+   [
+    "Прилуцький краєзнавчий музей імені В. І. Маслова",
+    43
+   ],
+   [
+    "Миронівський краєзнавчий музей",
+    33
+   ],
+   [
+    "Кременецький краєзнавчий музей",
+    11
+   ]
+  ],
+  "cat_link": "Відкрити вишиті сорочки в museum-digital",
+  "draw_p": "Якщо потрібна картинка вишиванки без фону або шпалери, їх можна завантажити на сторінці",
+  "draw_link": "фонів і PNG з вишивкою",
+  "sources": "Дати, села й техніки взято з етикеток Музею Івана Гончара, описів Етнографічного музею в Кракові та підписів авторів на Wikimedia Commons. Що видно на фото, описала редакція VyshyvankaDaily.",
+  "sources_h": "Звідки дані",
+  "mistake": "Якщо ви побачили помилку або маєте фото старовинної сорочки, якою готові поділитися,",
+  "mistake_link": "напишіть нам"
+ },
+ "en": {
+  "title": "Old Ukrainian Vyshyvanka Photos from Museums by Region",
+  "description": "Antique vyshyvanka photos: 25 images from 13 regions of Ukraine with village, date, museum and licence. Compare two embroidered shirts side by side.",
+  "nav": "Vyshyvanka photos",
+  "eyebrow": "Museum shirts and archive photos",
+  "h1": "Antique vyshyvankas in photos from museums and archives",
+  "lede": "Here are 25 photos of old Ukrainian embroidered shirts: 19 images of museum pieces from 13 regions and 6 archive photos of people wearing them. Each has its place, date, museum, author and licence.",
+  "chips": [
+   [
+    "all",
+    "All"
+   ],
+   [
+    "white",
+    "White on white"
+   ],
+   [
+    "red",
+    "Red"
+   ],
+   [
+    "redblack",
+    "Red and black"
+   ],
+   [
+    "black",
+    "Black"
+   ],
+   [
+    "multi",
+    "Multicoloured"
+   ],
+   [
+    "people",
+    "Worn by people"
+   ]
+  ],
+  "chips_label": "Colour of the embroidery",
+  "region_label": "Region",
+  "region_all": "All regions",
+  "sort_label": "Order",
+  "sorts": [
+   [
+    "",
+    "Our selection"
+   ],
+   [
+    "old",
+    "Oldest first"
+   ]
+  ],
+  "count_one": "Shown",
+  "empty": "No photo matches this combination yet.",
+  "place": "Place",
+  "date": "Date",
+  "museum": "Kept in",
+  "tech": "What is known",
+  "author": "Photo",
+  "license": "Licence",
+  "pd": "public domain",
+  "source": "File page",
+  "zoom": "Zoom in",
+  "unzoom": "Zoom out",
+  "close": "Close",
+  "prev": "Previous photo",
+  "next": "Next photo",
+  "compare": "Compare",
+  "scheme": "Cross-stitch pattern",
+  "region_link": "About this region's embroidery",
+  "look_h": "What an antique vyshyvanka looks like",
+  "look": [
+   "An antique vyshyvanka is a white or greyish linen shirt embroidered mainly on the sleeves, chest and collar. The museum photos show that most of the pattern sits on the shoulder and sleeve, while the rest of the cloth stays plain.",
+   "The colours depend on the region. The Myrhorod shirt is entirely white, the Borshchiv sleeve is dark with wool, the one from Mezhyrichi is almost solid red, and shirts from Zakarpattia and Bukovyna mix many colours. For the reasons, see the"
+  ],
+  "look_link": "comparison of Ukrainian embroidery by region",
+  "parts_h": "Where to look for embroidery on a shirt",
+  "parts": [
+   [
+    "Shoulder",
+    "A cross band or an insert, the brightest part in Bukovyna and Pokuttia",
+    "serafyntsi-pokutska-sorochka"
+   ],
+   [
+    "Sleeve",
+    "Branches, columns or a net of motifs from shoulder to cuff",
+    "melnyky-rukav"
+   ],
+   [
+    "Cuff",
+    "A narrow band, often with gathers and a frill",
+    "sharapanivka-manzhet"
+   ],
+   [
+    "Chest and collar",
+    "A band on both sides of the opening, often in the same pattern as the collar",
+    "sokolivka-hutsulska-sorochka"
+   ]
+  ],
+  "parts_head": [
+   "Part",
+   "What the photos show",
+   "Example"
+  ],
+  "cmp_h": "Compare two shirts",
+  "cmp_p": "Choose any two shirts and look at them side by side. It works well in class: ask how they differ first, then show the captions.",
+  "cmp_a": "First shirt",
+  "cmp_b": "Second shirt",
+  "table_h": "All the shirts in one table",
+  "table_p": "The table gives the place, date and museum for every shirt. Dates and village names come from museum labels and photographers' captions.",
+  "table_head": [
+   "Shirt",
+   "Place",
+   "Date",
+   "Kept in"
+  ],
+  "faq_h": "Questions about photos of old vyshyvankas",
+  "faq": [
+   [
+    "How old are the shirts in these photos?",
+    "The oldest shirt here with a clear date comes from Kholmy in the Chernihiv region, from the second half of the 19th century. It is at least 125 years old. The shirts from the Myrhorod area and Melnyky date to the late 19th century. The photographer dated the Bohodukhiv group to the 18th-19th centuries, without a separate date for each shirt."
+   ],
+   [
+    "Can I use these photos in a lesson or an article?",
+    "Yes, with conditions. You may use CC BY and CC BY-SA photos if you name the author and the licence and link to the file page. If you change a CC BY-SA photo, you must share it under the same licence. Archive photos marked as public domain are free to use."
+   ],
+   [
+    "Why do many photos show only a sleeve or a cuff?",
+    "The densest embroidery sits there, on the sleeve, the cuff and the chest, and a close-up shows every stitch. The Hutsul shirt from the Ethnographic Museum in Kraków and the shirts from Bohodukhiv are shown in full."
+   ],
+   [
+    "Are there any men's shirts here?",
+    "Yes, in the archive photos: on three Hutsul men and on the writer Ivan Franko. The Ivan Honchar Museum shirts in the selection are labelled as women's."
+   ],
+   [
+    "What is a dodilna shirt?",
+    "A dodilna shirt is a one-piece long shirt that reaches down to the hem. The Ivan Honchar Museum uses this name for the shirts from Mezhyrichi, Kholmy, Melnyky, Bedevlia, Olenivka and the Sumy region. If the lower part was sewn on separately, the label says \"do pidtochky\": here these are the shirts from the Zastavna area and Sharapanivka."
+   ]
+  ],
+  "more_h": "Where to see more antique vyshyvankas",
+  "more_p1": "The Ivan Honchar Museum in Kyiv has put its holdings online. The",
+  "more_link1": "Ivan Honchar Museum collections",
+  "more_p2": "include clothes, towels and whole outfits you can rotate. Embroidery kept by the Ukrainian community in Canada is shown by the",
+  "more_link2": "Ukrainian Museum of Canada in Edmonton",
+  "more_p3": "Museums you can visit in person are listed in our article",
+  "more_link3": "about vyshyvanka museums in Ukraine",
+  "cat_p": "More than 600 embroidered shirt records are in museum-digital, a catalogue that Ukrainian museums fill themselves. We counted them on 23 December 2026. The photos are licensed for non-commercial use only, so we give the link.",
+  "cat_head": [
+   "Collection",
+   "Shirt records"
+  ],
+  "cat_rows": [
+   [
+    "Vidkryta Skrynia (Open Chest) collection",
+    447
+   ],
+   [
+    "Rivne Regional Museum of Local Lore",
+    62
+   ],
+   [
+    "V. I. Maslov Pryluky Museum of Local Lore",
+    43
+   ],
+   [
+    "Myronivka Museum of Local Lore",
+    33
+   ],
+   [
+    "Kremenets Museum of Local Lore",
+    11
+   ]
+  ],
+  "cat_link": "Open embroidered shirts in museum-digital",
+  "draw_p": "If you need a vyshyvanka picture without a background or a wallpaper, download it from the page of",
+  "draw_link": "embroidery backgrounds and PNG images",
+  "sources": "Dates, villages and techniques come from the labels of the Ivan Honchar Museum, the descriptions of the Ethnographic Museum in Kraków and the authors' captions on Wikimedia Commons. The VyshyvankaDaily editors described what the photos show.",
+  "sources_h": "Where the data comes from",
+  "mistake": "If you notice a mistake or have a photo of an antique shirt you are ready to share,",
+  "mistake_link": "let us know"
+ }
+}

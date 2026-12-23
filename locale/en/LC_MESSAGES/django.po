@@ -9218,6 +9218,37 @@ msgstr ""
 "videos and slides, including slides for work. You may not resell the files, "
 "present them as your own or print them on products without permission."
 
+msgid "Старовинні вишиванки на фото"
+msgstr "Antique vyshyvanka photos"
+
+msgid "Інші ігри"
+msgstr "Other games"
+
+msgid "Старовинні вишиванки з інших областей на фото"
+msgstr "Antique vyshyvanka photos from other regions"
+
+msgid ""
+"Справжні сорочки з музеїв зібрано на сторінці <a "
+"href=\"%(photos_url)s\">старовинних вишиванок на фото</a>."
+msgstr ""
+"Real museum shirts are collected on the page of <a "
+"href=\"%(photos_url)s\">antique vyshyvanka photos</a>."
+
+msgid ""
+"Узяти до картки готовий <a href=\"%(fony_url)s\">фон з вишивкою</a> для "
+"телефона чи презентації."
+msgstr ""
+"Pair the card with a ready <a href=\"%(fony_url)s\">embroidery "
+"background</a> for your phone or slides."
+
+#: templates/base.html
+msgid "Вишиванки"
+msgstr "Vyshyvankas"
+
+#: templates/base.html
+msgid "Символи та їх значення"
+msgstr "Symbols and meanings"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

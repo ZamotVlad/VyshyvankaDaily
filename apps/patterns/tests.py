@@ -4,6 +4,7 @@ from datetime import date, timedelta
 from io import StringIO
 from unittest.mock import patch
 
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.contrib.messages.storage.fallback import FallbackStorage
 from django.template.loader import render_to_string
@@ -1527,3 +1528,93 @@ class RegionLeadTests(TestCase):
 
         out = inline_pattern('<svg viewBox="0 0 1 1" role="img" aria-label="Орнамент X"><g/></svg>')
         self.assertEqual(out, '<svg viewBox="0 0 1 1" aria-hidden="true"><g/></svg>')
+
+
+class PhotosPageTests(TestCase):
+    """Старовинні вишиванки на фото /photos/."""
+
+    def pages(self):
+        for url in ("/photos/", "/en/photos/"):
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, 200, url)
+            yield url, response.content.decode()
+
+    def test_files_match_data(self):
+        from PIL import Image
+
+        from .services.photos import image_path, photos
+
+        root = settings.BASE_DIR / "static"
+        self.assertEqual(len({p["slug"] for p in photos()}), len(photos()))
+        for p in photos():
+            for small, size in ((False, (p["w"], p["h"])), (True, (p["sw"], p["sh"]))):
+                with Image.open(root / image_path(p["slug"], small)) as img:
+                    self.assertEqual(img.size, size, p["slug"])
+
+    def test_every_photo_has_free_licence_and_source(self):
+        from .services.photos import data, photos
+
+        for p in photos():
+            self.assertIn(p["license"], ("PD", "CC BY 3.0", "CC BY-SA 3.0", "CC BY-SA 4.0"))
+            self.assertNotIn("-nc", p["license_url"])
+            self.assertTrue(p["source_url"].startswith("https://commons.wikimedia.org/"))
+            self.assertTrue(p["author"])
+            for lang in ("uk", "en"):
+                self.assertTrue(p[lang]["name"] and p[lang]["look"], p["slug"])
+        self.assertEqual(data()["uk"].keys(), data()["en"].keys())
+
+    def test_numbers_in_text_match_photos(self):
+        from .services.photos import data, photos
+
+        people = sum(p["color"] == "people" for p in photos())
+        museum = len(photos()) - people
+        regions = {r for p in photos() if p["color"] != "people" for r in p["regions"]}
+        for lang in ("uk", "en"):
+            text = data()[lang]
+            for n in (len(photos()), museum, people, len(regions)):
+                self.assertRegex(text["lede"], rf"\b{n}\b")
+            self.assertRegex(text["description"], rf"\b{len(photos())}\b")
+
+    def test_snippets_and_typography(self):
+        from .services.photos import DATA_FILE, data
+
+        raw = DATA_FILE.read_text(encoding="utf-8")
+        self.assertNotRegex(raw, "[\u2013\u2014]")
+        for lang, limit in (("uk", 140), ("en", 155)):
+            self.assertLessEqual(len(data()[lang]["title"]), 60)
+            self.assertLessEqual(len(data()[lang]["description"]), limit)
+
+    def test_page_shows_all_photos_with_credits(self):
+        from .services.photos import photos
+
+        for url, html in self.pages():
+            self.assertEqual(html.count("<h1"), 1, url)
+            for p in photos():
+                self.assertIn(f'id="{p["slug"]}"', html, url)
+                self.assertIn(p["source_url"].replace("&", "&amp;"), html, url)
+
+    def test_english_page_has_no_ukrainian_text(self):
+        html = self.client.get("/en/photos/").content.decode()
+        main = html.split("<main", 1)[1].split("</main>", 1)[0]
+        main = re.sub(r'href="[^"]*"', "", main)  # назви файлів Commons
+        self.assertNotRegex(main, "[іїєґІЇЄҐа-яА-Я]{3,}")
+
+    def test_schema_sitemap_llms_and_menu(self):
+        from .services.photos import photos
+
+        for url, html in self.pages():
+            blocks = re.findall(
+                r'<script type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S
+            )
+            page = next(d for d in map(json.loads, blocks) if d.get("@type") == "CollectionPage")
+            items = page["mainEntity"]["itemListElement"]
+            self.assertEqual(len(items), len(photos()), url)
+            self.assertTrue(all(i["item"]["license"] for i in items))
+        sitemap = self.client.get("/sitemap.xml").content.decode()
+        self.assertIn("/en/photos/</loc>", sitemap)
+        self.assertIn("starovynna-vyshyvanka-", sitemap)
+        self.assertIn("/photos/", self.client.get("/llms.txt").content.decode())
+        header = self.client.get("/").content.decode().split("</header>")[0]
+        menu = header.split("Вишиванки<")[1].split("</details>")[0]
+        for url in ("/photos/", "/symbols/"):
+            self.assertIn(f'href="{url}"', menu)

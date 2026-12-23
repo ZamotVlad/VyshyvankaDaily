@@ -33,6 +33,7 @@ UPDATED = {
     "birthday:index": date(2026, 12, 22),
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),
+    "patterns:photos": date(2026, 12, 23),
 }
 
 
@@ -145,14 +146,14 @@ class RegionSchemeSitemap(Sitemap):
 
 
 class UzorySitemap(ImageSitemapMixin, Sitemap):
-    """Узори й фони разом із картинками."""
+    """Узори, фони й старовинні фото разом із картинками."""
 
     i18n = True
     alternates = True
     x_default = True
 
     def items(self):
-        return ["schemes:uzory", "schemes:fony"]
+        return ["schemes:uzory", "schemes:fony", "patterns:photos"]
 
     def lastmod(self, item):
         return UPDATED[item]
@@ -163,9 +164,13 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     def image_urls(self, item):
         from django.templatetags.static import static
 
+        from apps.patterns.services.photos import image_path as photo_path
+        from apps.patterns.services.photos import photos
         from apps.schemes.fony import FONY, fon_path, png_paths
         from apps.schemes.uzory import SPECS, image_path
 
+        if item == "patterns:photos":
+            return [static(photo_path(p["slug"])) for p in photos()]
         if item == "schemes:fony":
             fony = [static(fon_path(slug, fmt)) for slug, _, formats in FONY for fmt in formats]
             return fony + [static(f"{path}.png") for path, _ in png_paths()]

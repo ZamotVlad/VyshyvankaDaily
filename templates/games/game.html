@@ -74,6 +74,10 @@
     {% for p in g.about %}<p>{{ p }}</p>{% endfor %}
     <p><a href="{{ link_url }}">{{ g.link.1 }}</a> · <a href="{% url 'games:list' %}">{% translate "Усі ігри про вишиванку" %}</a></p>
   </section>
+  <section>
+    <h2>{% translate "Інші ігри" %}</h2>
+    <ul>{% for o in others %}<li><a href="{{ o.url }}">{{ o.name }}</a></li>{% endfor %}</ul>
+  </section>
 </div>
 {{ strings|json_script:"g-i18n" }}
 <script src="{% static 'games/kit/kit.js' %}" defer></script>

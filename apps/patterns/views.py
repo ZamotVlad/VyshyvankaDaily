@@ -30,6 +30,7 @@ from apps.patterns.services.generation import (
 )
 from apps.patterns.services.headings import region_heading
 from apps.patterns.services.pattern_builder import build_svg_for_date
+from apps.patterns.services.photos import build_photos_page
 from apps.patterns.services.region_map import build_region_map
 from apps.patterns.services.rotation import get_region_for_date
 from apps.patterns.services.symbols import build_page as build_symbols_page
@@ -397,6 +398,13 @@ def _update_streak(profile):
 
     profile.last_active_date = today
     profile.save()
+
+
+def photos_view(request):
+    lang = "en" if request.LANGUAGE_CODE == "en" else "uk"
+    context = build_photos_page(lang)
+    context["breadcrumbs"] = [{"label": context["t"]["nav"]}]
+    return render(request, "patterns/photos.html", context)
 
 
 def symbols_view(request):

@@ -16,6 +16,7 @@ urlpatterns = [
     path("pattern/<str:iso_date>/", views.pattern_detail_view, name="pattern_detail"),
     path("pattern/<str:iso_date>/save/", views.toggle_save_view, name="toggle_save"),
     path("regions/", views.region_list_view, name="region_list"),
+    path("photos/", views.photos_view, name="photos"),
     path("symbols/", views.symbols_view, name="symbols"),
     path("regions/<slug:slug>/", views.region_detail_view, name="region_detail"),
     path("patterns/debug/all-regions/", views.debug_all_regions_view, name="debug_all_regions"),
