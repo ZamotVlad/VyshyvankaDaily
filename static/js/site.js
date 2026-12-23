@@ -293,9 +293,11 @@ document.querySelectorAll('input[type="password"]').forEach(function (input) {
     r.setAttribute("width", w);
     r.setAttribute("x", -w / 2);
     var m = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(l.getAttribute("transform") || "");
-    if (!m || !l.hasAttribute("data-for")) return;
-    var x = Math.min(Math.max(+m[1], w / 2 + 4), W - w / 2 - 4);
-    var y = Math.min(Math.max(+m[2], 15), H - 15);
+    if (!m) return;
+    // «Регіон дня» лежить у групі зі своїм зсувом
+    var g = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(l.parentNode.getAttribute("transform") || "") || [0, 0, 0];
+    var x = Math.min(Math.max(+m[1] + +g[1], w / 2 + 4), W - w / 2 - 4) - g[1];
+    var y = Math.min(Math.max(+m[2] + +g[2], 15), H - 15) - g[2];
     l.setAttribute("transform", "translate(" + x + " " + y + ")");
   });
 
