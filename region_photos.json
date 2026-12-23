@@ -70,6 +70,16 @@
     "order": 0
   },
   {
+    "region": "cherkaska-oblast",
+    "image": "/static/regions/cherkaska-oblast/cherkaska-oblast-sorochka-melnyky.webp",
+    "thumbnail": "/static/regions/cherkaska-oblast/cherkaska-oblast-sorochka-melnyky-thumb.webp",
+    "caption_uk": "Рукав жіночої додільної сорочки з Мельників на Чорнобаївщині, кінець XIX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "Sleeve of a full-length women's shirt from Melnyky, Chornobai area, late 19th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_15.JPG",
+    "order": 0
+  },
+  {
     "region": "chernihivska-oblast",
     "image": "/static/regions/chernihivska-oblast/chernihivska-oblast-sorochka-kholmy.webp",
     "thumbnail": "/static/regions/chernihivska-oblast/chernihivska-oblast-sorochka-kholmy-thumb.webp",
@@ -80,6 +90,16 @@
     "order": 0
   },
   {
+    "region": "zakarpatska-oblast",
+    "image": "/static/regions/zakarpatska-oblast/zakarpatska-oblast-sorochka-bedevlia.webp",
+    "thumbnail": "/static/regions/zakarpatska-oblast/zakarpatska-oblast-sorochka-bedevlia-thumb.webp",
+    "caption_uk": "Жіноча додільна сорочка з Бедевлі на Тячівщині, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "A full-length women's shirt from Bedevlia, Tiachiv area, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Riwnodennyk, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Honchar_museum_vyshyvanka_04.JPG",
+    "order": 0
+  },
+  {
     "region": "ternopilska-oblast",
     "image": "/static/regions/ternopilska-oblast/ternopilska-oblast-borshchivska-sorochka-rukav.webp",
     "thumbnail": "/static/regions/ternopilska-oblast/ternopilska-oblast-borshchivska-sorochka-rukav-thumb.webp",
@@ -87,6 +107,26 @@
     "caption_en": "Sleeve of a Borshchiv shirt embroidered in wool. Borshchiv Museum of Local Lore.",
     "source_note": "Суспільне Тернопіль, CC BY 3.0, Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:Borshchiv_Embroidery_pattern.jpg",
+    "order": 0
+  },
+  {
+    "region": "zhytomyrska-oblast",
+    "image": "/static/regions/zhytomyrska-oblast/zhytomyrska-oblast-sorochka-suiemtsi.webp",
+    "thumbnail": "/static/regions/zhytomyrska-oblast/zhytomyrska-oblast-sorochka-suiemtsi-thumb.webp",
+    "caption_uk": "Рукав жіночої сорочки із Суємців на Житомирщині, вишитий білим по білому, початок XX століття. Музей Івана Гончара, Київ.",
+    "caption_en": "Sleeve of a women's shirt from Suiemtsi, Zhytomyr region, white-on-white embroidery, early 20th century. Ivan Honchar Museum, Kyiv.",
+    "source_note": "Навка, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
+    "order": 0
+  },
+  {
+    "region": "kharkivska-oblast",
+    "image": "/static/regions/kharkivska-oblast/kharkivska-oblast-sorochky-bohodukhiv.webp",
+    "thumbnail": "/static/regions/kharkivska-oblast/kharkivska-oblast-sorochky-bohodukhiv-thumb.webp",
+    "caption_uk": "Колекція українських сорочок. Богодухівський краєзнавчий музей на Харківщині.",
+    "caption_en": "A collection of Ukrainian shirts. Bohodukhiv Museum of Local History, Kharkiv region.",
+    "source_note": "Інна Машурова, CC BY-SA 4.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%86%D1%96%D1%8F_%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BE%D0%BA_%28%D0%A5V%D0%86%D0%86%D0%86_-_%D0%A5%D0%86%D0%A5_%D1%81%D1%82._%D1%81%D1%82.%29.jpg",
     "order": 0
   },
   {
@@ -127,7 +167,7 @@
     "thumbnail": "/static/regions/zhytomyrska-oblast/zhytomyrska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Розетка» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Rosette motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "zakarpatska-oblast",
@@ -135,7 +175,7 @@
     "thumbnail": "/static/regions/zakarpatska-oblast/zakarpatska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Кривулька» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Kryvulka motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "zaporizka-oblast",
@@ -239,7 +279,7 @@
     "thumbnail": "/static/regions/kharkivska-oblast/kharkivska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Дерево життя» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Tree of life motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "khersonska-oblast",
@@ -263,7 +303,7 @@
     "thumbnail": "/static/regions/cherkaska-oblast/cherkaska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Дрібний геометричний стібок» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Fine geometric stitch motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "chernivetska-oblast",

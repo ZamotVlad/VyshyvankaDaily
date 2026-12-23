@@ -1333,6 +1333,36 @@ class RegionPhotosTests(TestCase):
                 self.assertTrue(e["caption_en"].startswith("Illustration"))
 
 
+class RegionShortTableTests(TestCase):
+    """Таблиця «Коротко» є в кожного регіону й має однакові рядки."""
+
+    def test_every_region_has_table_after_first_paragraph(self):
+        import json
+        from pathlib import Path
+
+        from django.conf import settings
+
+        entries = json.loads((Path(settings.BASE_DIR) / "region_content.json").read_text())
+        self.assertEqual(len(entries), 27)
+        for e in entries:
+            for body, head, rows in (
+                (
+                    e["symbolism_description_html"],
+                    "Коротко</th>",
+                    ("Кольори", "Орнамент", "Техніки", "Чим відрізняється", "Де побачити"),
+                ),
+                (
+                    e["en"]["symbolism_description_html"],
+                    "In short</th>",
+                    ("Colours", "Ornament", "Techniques", "What sets it apart", "Where to see"),
+                ),
+            ):
+                table = body[body.index("</p>") :].split("</table>")[0]
+                self.assertIn(head, table, e["slug"])
+                for row in rows:
+                    self.assertEqual(table.count(f"<td>{row}</td>"), 1, (e["slug"], row))
+
+
 class PatternRetentionTests(TestCase):
     def setUp(self):
         self.region = make_region("Регіон К", 300)
