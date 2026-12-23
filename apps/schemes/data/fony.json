@@ -1,12 +1,12 @@
 {
  "uk": {
   "title": "Фони з вишивкою: 48 шпалер, рамки і вишиванка PNG",
-  "description": "Фон вишиванка для телефона, комп'ютера й презентації: 48 картинок, 6 рамок А4 і 27 PNG без фону. Завантаж безкоштовно, без реєстрації.",
+  "description": "Фон вишиванка для телефона, комп'ютера й презентації: 48 картинок, 8 рамок А4 і 27 PNG без фону. Завантаж безкоштовно, без реєстрації.",
   "eyebrow": "Шпалери, рамки, PNG",
   "crumb": "Фони з вишивкою",
   "schemes": "Схеми для вишивки",
   "h1": "Українські фони з вишивкою для телефона, комп'ютера і презентації",
-  "lede": "Тут 48 фонів з українською вишивкою, 6 рамок А4 і 27 картинок PNG без фону. Кожну намальовано хрестик за хрестиком. Обери, приміряй на екран і завантаж безкоштовно.",
+  "lede": "Тут 48 фонів з українською вишивкою, 8 рамок А4 і 27 картинок PNG без фону. Кожну намальовано хрестик за хрестиком. Обери, приміряй на екран і завантаж безкоштовно.",
   "btn_other": "Приміряти інший фон",
   "sec_label": "Настрій",
   "sec": [
@@ -376,7 +376,9 @@
    "3": "Золота рамка А4 з кривулькою",
    "4": "Червоно-чорна рамка А4 із зубчиками, альбомна",
    "5": "Зелена рамка А4 з ромбами",
-   "6": "Червоно-синя рамка А4 із зірками, альбомна"
+   "6": "Червоно-синя рамка А4 із зірками, альбомна",
+   "7": "Синя рамка А4 з розетами",
+   "8": "Рамка А4 з ружами й лозою, альбомна"
   },
   "sorochky": {
    "z-troiandamy": "Вишиванка з трояндами",
@@ -412,12 +414,12 @@
  },
  "en": {
   "title": "Ukrainian Embroidery Background: 48 Free Wallpapers",
-  "description": "Free Ukrainian embroidery backgrounds for phones, computers and slides: 48 wallpapers, 6 printable A4 borders and 27 transparent vyshyvanka PNGs.",
+  "description": "Free Ukrainian embroidery backgrounds for phones, computers and slides: 48 wallpapers, 8 printable A4 borders and 27 transparent vyshyvanka PNGs.",
   "eyebrow": "Wallpapers, borders, PNG",
   "crumb": "Embroidery backgrounds",
   "schemes": "Cross-stitch patterns",
   "h1": "Free Ukrainian embroidery backgrounds for phone, computer and slides",
-  "lede": "Here are 48 Ukrainian embroidery backgrounds, 6 A4 borders and 27 transparent PNG images, each drawn stitch by stitch. Pick one, try it on a screen and download it for free.",
+  "lede": "Here are 48 Ukrainian embroidery backgrounds, 8 A4 borders and 27 transparent PNG images, each drawn stitch by stitch. Pick one, try it on a screen and download it for free.",
   "btn_other": "Try another one",
   "sec_label": "Mood",
   "sec": [
@@ -787,7 +789,9 @@
    "3": "Gold A4 border with a zigzag",
    "4": "Red and black A4 border with teeth, landscape",
    "5": "Green A4 border with rhombuses",
-   "6": "Red and blue A4 border with stars, landscape"
+   "6": "Red and blue A4 border with stars, landscape",
+   "7": "Blue A4 border with rosettes",
+   "8": "A4 border with roses and a vine, landscape"
   },
   "sorochky": {
    "z-troiandamy": "Vyshyvanka with roses",

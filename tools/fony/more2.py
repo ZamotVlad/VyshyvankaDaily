@@ -290,6 +290,8 @@ J2.update({
 'prez-8':lambda:band('ptashky-bilia-kvitky',PALETTES['red'],'#F6F3EC',FD,9,'b',4,True,30),
 'ramka-4':lambda:ramka('zubchyky',['#B3261E','#231C18']+['#C9A227']*5,'#FBF8F1',(1754,1240),11,44,0,'mak'),
 'ramka-5':lambda:ramka('romb-i-kvitka',['#1E4A38','#C9A227','#C9A227','#1E4A38','#1E4A38','#8E1B1B','#3F8E4C'],'#FBFAF6',(1240,1754),10,40,0,'romb-iz-khrestykom'),
+'ramka-7':lambda:ramka('lantsiuzhok-z-rombiv',PALETTES['blue'],'#FBFAF6',(1240,1754),10,40,0,'rozeta-z-lystiam'),
+'ramka-8':lambda:ramka('khvylia-z-lystiam',PALETTES['red'],'#FBF8F1',(1754,1240),10,44,0,'ruzha'),
 'ramka-6':lambda:ramka('lantsiuzhok-z-rombiv',RB,'#FBF8F1',(1754,1240),10,44,0,'vosmykutna-zirka'),
 })
 def one2(k): img(J2[k]()).save(f'out/{k}.png');return k

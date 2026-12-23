@@ -50,7 +50,7 @@ if __name__=='__main__':
     os.makedirs(R,exist_ok=True)
     with ProcessPoolExecutor(4) as p:
         if '--png' not in sys.argv:list(p.map(fon,[(i,o) for i in DP for o in 'dp']+[(i,'p') for i in ONLYP]+[(i,'d') for i in PZ]))
-        r=list(p.map(ram,range(1,7)));b=list(p.map(ob,objs().items()));s=list(p.map(sor,SH.items()))
+        r=list(p.map(ram,range(1,9)));b=list(p.map(ob,objs().items()));s=list(p.map(sor,SH.items()))
     json.dump({'ramky':r,'png':b,'sor':s},open('files.json','w'),indent=0);print(r,b,s)
     T=[Image.open(R+x[0]+f'-{w}.webp').convert('RGBA') for L,w in((r,700),(s,400),(b,400)) for x in L];W=Image.new('RGB',(8*206,-(-len(T)//8)*206),'#c9b8a0')
     for i,t in enumerate(T):t.thumbnail((200,200));W.paste(t,(i%8*206,i//8*206),t)

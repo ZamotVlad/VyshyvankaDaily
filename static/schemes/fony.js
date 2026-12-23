@@ -53,7 +53,7 @@
   dg.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") step(-1); else if (e.key === "ArrowRight") step(1); });
 
   const by = (s) => G.find((g) => g.slug === s);
-  const H = [["leleka", "odyn"], ["karpaty", "sorochka-chernivetska"], ["nytka", "pysanka"], ["mlyn", "kit"], ["chervone", "sorochka-ternopilska"], ["lebedi", "vinok"], ["khata", "rozy"], ["zirka", "tserkva"]];
+  const H = [["leleka", "kit"], ["karpaty", "sorochka-chernivetska"], ["nytka", "pysanka"], ["mlyn", "leleky"], ["chervone", "sorochka-ternopilska"], ["lebedi", "vinok"], ["khata", "rozy"], ["zirka", "tserkva"]];
   let h = 0;
   $("fn-next").hidden = false;
   $("fn-next").addEventListener("click", () => {

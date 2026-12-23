@@ -14,7 +14,7 @@ THUMB = {"d": (800, 450), "p": (400, 867)}
 # (назва файлу, розділ, формати); перший формат показуємо в галереї
 FONY = [
     ("leleka", "kra", "dp"),
-    ("odyn", "min", "pd"),
+    ("vinok", "min", "pd"),
     ("mlyn", "kra", "dp"),
     ("kit", "kra", "pd"),
     ("sorochka-chernivetska", "tel", "p"),
@@ -28,7 +28,7 @@ FONY = [
     ("leleky", "kra", "dp"),
     ("rozy", "uz", "pd"),
     ("karpaty", "kra", "dp"),
-    ("vinok", "min", "pd"),
+    ("odyn", "min", "pd"),
     ("sorochka-ivano", "tel", "p"),
     ("lebedi", "kra", "dp"),
     ("zirka", "min", "dp"),
@@ -62,8 +62,8 @@ FONY = [
     ("prez-7", "prez", "d"),
     ("prez-4", "prez", "d"),
 ]
-# рамка -> альбомна
-RAMKY = {1: False, 2: True, 5: False, 4: True, 3: False, 6: True}
+# рамка -> альбомна; спершу вертикальні, потім альбомні
+RAMKY = {1: False, 5: False, 3: False, 7: False, 2: True, 4: True, 6: True, 8: True}
 SOROCHKY = {
     "z-troiandamy": "chernivetska-oblast",
     "chorna": "ternopilska-oblast",

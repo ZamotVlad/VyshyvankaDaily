@@ -288,7 +288,7 @@ class FonyTests(TestCase):
             self.assertIn(key, html)
             self.assertEqual(html.count('class="fn-c '), len(FONY))
             self.assertIn('"@type": "CollectionPage"', html)
-            self.assertIn('"numberOfItems": 81', html)
+            self.assertIn('"numberOfItems": 83', html)
             self.assertNotIn("FAQPage", html)
             for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
                 self.assertRegex(tag, r'type="application/(ld\+)?json"')

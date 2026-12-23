@@ -26,7 +26,7 @@
 .fn-empty,.fn-note{color:var(--vd-muted)}
 .fn-sec{margin-top:56px;scroll-margin-top:110px}
 .fn-sec>p{max-width:68ch}
-.fn-ram{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px;margin-top:22px;align-items:end}
+.fn-ram{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px;margin-top:22px;align-items:start}
 .fn-ram li{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .fn-ram img{display:block;width:100%;height:auto;background:#FBF8F1;border-radius:3px}
 .fn-ram li>a:first-child{width:100%}

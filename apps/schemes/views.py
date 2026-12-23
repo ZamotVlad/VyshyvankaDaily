@@ -201,7 +201,7 @@ def fony_view(request):
         "ramky": ramky(lang),
         "pngs": pngs(lang),
         "hero_d": by_slug["leleka"],
-        "hero_p": by_slug["odyn"],
+        "hero_p": by_slug["kit"],
         "init": [{**c, "main": c["main"]["key"]} for c in items],
         "more": [(reverse(name), label) for name, label in text["more"]],
         "breadcrumbs": [
