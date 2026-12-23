@@ -1057,6 +1057,38 @@
    }
   },
   {
+   "slug": "luhanshchyna-sorochky",
+   "w": 960,
+   "h": 1280,
+   "sw": 390,
+   "sh": 520,
+   "regions": [
+    "luhanska-oblast"
+   ],
+   "color": "red",
+   "year": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%96%D0%BD%D0%BE%D1%87%D1%96_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B8_%D0%9B%D1%83%D0%B3%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1-%D1%82%D1%96_1.JPG",
+   "author": "Sofo",
+   "license": "PD",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "uk": {
+    "name": "Жіночі сорочки Луганщини",
+    "place": "Луганщина, за назвою файлу",
+    "date": "час на знімку не вказано",
+    "look": "Дві сорочки мають на плечах біле вирізування, а вздовж рукава тонку червоно-синю гілку. Ще одна майже вся біла, інша вкрита великими червоними трояндами із синім.",
+    "tech": "",
+    "museum": "не вказано, знято на виставці 2015 року"
+   },
+   "en": {
+    "name": "Women's shirts of the Luhansk region",
+    "place": "Luhansk region, according to the file name",
+    "date": "date not given with the photo",
+    "look": "Two shirts have white cutwork on the shoulders and a thin red-and-blue branch along the sleeve. One is almost entirely white, another is covered with large red roses with blue.",
+    "tech": "",
+    "museum": "not stated, photographed at an exhibition in 2015"
+   }
+  },
+  {
    "slug": "medzhybizh-podilskyi-kostium",
    "w": 844,
    "h": 1500,
@@ -1341,11 +1373,11 @@
  ],
  "uk": {
   "title": "Старовинні вишиванки: фото сорочок з музеїв за областями",
-  "description": "Старовинні вишиванки на фото: 42 знімків із 14 областей з селом, часом, музеєм і ліцензією. Порівняйте дві сорочки поруч.",
+  "description": "Старовинні вишиванки на фото: 43 знімки з 15 областей з селом, часом, музеєм і ліцензією. Порівняйте дві сорочки поруч.",
   "nav": "Фото вишиванок",
   "eyebrow": "Музейні сорочки й архівні знімки",
   "h1": "Старовинні вишиванки на фото з музеїв та архівів",
-  "lede": "Тут 42 фото старовинних вишиванок: 36 знімків музейних сорочок із 14 областей і 6 архівних, де вишиванки носять. Під кожним указано місце, час, музей, автора й ліцензію.",
+  "lede": "Тут 43 фото старовинних вишиванок: 37 знімків сорочок із музеїв і виставок, із 15 областей, і 6 архівних, де вишиванки носять. Під кожним указано місце, час, музей, автора й ліцензію.",
   "chips": [
    [
     "all",
@@ -1521,11 +1553,11 @@
  },
  "en": {
   "title": "Old Ukrainian Vyshyvanka Photos from Museums by Region",
-  "description": "Antique vyshyvanka photos: 42 images from 14 regions of Ukraine with village, date, museum and licence. Compare two embroidered shirts side by side.",
+  "description": "Antique vyshyvanka photos: 43 images from 15 regions of Ukraine with village, date, museum and licence. Compare two embroidered shirts side by side.",
   "nav": "Vyshyvanka photos",
   "eyebrow": "Museum shirts and archive photos",
   "h1": "Antique vyshyvankas in photos from museums and archives",
-  "lede": "Here are 42 photos of old Ukrainian embroidered shirts: 36 images of museum pieces from 14 regions and 6 archive photos of people wearing them. Each has its place, date, museum, author and licence.",
+  "lede": "Here are 43 photos of old Ukrainian embroidered shirts: 37 images of museum and exhibition pieces from 15 regions and 6 archive photos of people wearing them. Each has its place, date, museum, author and licence.",
   "chips": [
    [
     "all",

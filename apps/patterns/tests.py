@@ -1309,7 +1309,7 @@ class RegionPhotosTests(TestCase):
         self.assertGreaterEqual(len(real), 5)
         for e in real:
             self.assertTrue(e["source_url"].startswith("https://commons.wikimedia.org/wiki/File:"))
-            self.assertRegex(e["source_note"], r"CC BY(-SA)? \d\.0")
+            self.assertRegex(e["source_note"], r"CC BY(-SA)? \d\.0|Public domain")
         region = make_region("Регіон із фото", 90)
         path = self._write([{**real[0], "region": region.slug}])
         call_command("load_region_photos", path, stdout=StringIO())

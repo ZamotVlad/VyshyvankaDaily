@@ -211,11 +211,21 @@
   },
   {
     "region": "luhanska-oblast",
+    "image": "/static/regions/luhanska-oblast/luhanska-oblast-zhinochi-sorochky.webp",
+    "thumbnail": "/static/regions/luhanska-oblast/luhanska-oblast-zhinochi-sorochky-thumb.webp",
+    "caption_uk": "Жіночі сорочки Луганщини: біле вирізування на плечах, червоно-сині гілки й троянди на рукавах.",
+    "caption_en": "Women's shirts of the Luhansk region: white cutwork on the shoulders, red-and-blue branches and roses on the sleeves.",
+    "source_note": "Sofo, Public domain, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%96%D0%BD%D0%BE%D1%87%D1%96_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B8_%D0%9B%D1%83%D0%B3%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1-%D1%82%D1%96_1.JPG",
+    "order": 0
+  },
+  {
+    "region": "luhanska-oblast",
     "image": "/static/regions/luhanska-oblast/luhanska-oblast-embroidery-closeup.webp",
     "thumbnail": "/static/regions/luhanska-oblast/luhanska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Рослинно-геометричний узор» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Plant and geometric pattern motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "lvivska-oblast",
