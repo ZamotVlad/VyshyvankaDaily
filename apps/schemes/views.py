@@ -8,6 +8,8 @@ from django.utils.translation import gettext as _
 from apps.blog.models import BlogPost
 from apps.patterns.models import Region
 
+from .fony import data as fony_data
+from .fony import fony, pngs, ramky
 from .seo import (
     ARTICLES,
     PHRASES,
@@ -186,3 +188,25 @@ def uzory_view(request):
         ],
     }
     return render(request, "schemes/uzory.html", context)
+
+
+def fony_view(request):
+    lang = "en" if get_language() == "en" else "uk"
+    text = fony_data()[lang]
+    items = fony(lang)
+    by_slug = {c["slug"]: c for c in items}
+    context = {
+        "t": text,
+        "items": items,
+        "ramky": ramky(lang),
+        "pngs": pngs(lang),
+        "hero_d": by_slug["leleka"],
+        "hero_p": by_slug["odyn"],
+        "init": [{**c, "main": c["main"]["key"]} for c in items],
+        "more": [(reverse(name), label) for name, label in text["more"]],
+        "breadcrumbs": [
+            {"label": text["schemes"], "url": reverse("schemes:tool")},
+            {"label": text["crumb"]},
+        ],
+    }
+    return render(request, "schemes/fony.html", context)

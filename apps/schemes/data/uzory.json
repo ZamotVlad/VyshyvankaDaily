@@ -213,6 +213,10 @@
   "more_h": "Більше схем і орнаментів",
   "more": [
    [
+    "schemes:fony",
+    "Фони з вишивкою для телефона, комп'ютера й презентації"
+   ],
+   [
     "schemes:tool",
     "Схема з фото або власного малюнка"
    ],
@@ -578,6 +582,10 @@
   ],
   "more_h": "More charts and ornaments",
   "more": [
+   [
+    "schemes:fony",
+    "Ukrainian embroidery backgrounds and wallpapers"
+   ],
    [
     "schemes:tool",
     "Turn a photo or drawing into a chart"

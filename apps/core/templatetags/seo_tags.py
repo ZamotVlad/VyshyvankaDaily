@@ -487,9 +487,8 @@ def jsonld_scheme_tool(context):
     return _script(data)
 
 
-@register.simple_tag(takes_context=True)
-def jsonld_uzory(context):
-    """Бібліотека узорів: ItemList із картинок з автором і ліцензією."""
+def _image_collection(context, images):
+    """CollectionPage зі списком картинок (назва, підпис, адреса) з автором і ліцензією."""
     request = context["request"]
     org = {"@type": "Organization", "name": SITE_NAME, "url": _home(request)}
     terms = request.build_absolute_uri(reverse("pages:terms"))
@@ -505,16 +504,16 @@ def jsonld_uzory(context):
         "publisher": org,
         "mainEntity": {
             "@type": "ItemList",
-            "numberOfItems": len(context["cards"]),
+            "numberOfItems": len(images),
             "itemListElement": [
                 {
                     "@type": "ListItem",
                     "position": i,
                     "item": {
                         "@type": "ImageObject",
-                        "name": c["name"],
-                        "caption": c["alt"],
-                        "contentUrl": request.build_absolute_uri(c["image"]),
+                        "name": name,
+                        "caption": caption,
+                        "contentUrl": request.build_absolute_uri(url),
                         "creator": org,
                         "creditText": SITE_NAME,
                         "copyrightNotice": SITE_NAME,
@@ -522,11 +521,25 @@ def jsonld_uzory(context):
                         "acquireLicensePage": terms,
                     },
                 }
-                for i, c in enumerate(context["cards"], 1)
+                for i, (name, caption, url) in enumerate(images, 1)
             ],
         },
     }
     return _script(data)
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_uzory(context):
+    """Бібліотека узорів: ItemList із картинок."""
+    return _image_collection(context, [(c["name"], c["alt"], c["image"]) for c in context["cards"]])
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_fony(context):
+    """Фони, рамки й PNG: ItemList із картинок."""
+    images = [(c["name"], c["alt"], c["main"]["file"]) for c in context["items"]]
+    images += [(c["alt"], c["alt"], c["file"]) for c in context["ramky"] + context["pngs"]]
+    return _image_collection(context, images)
 
 
 @register.simple_tag(takes_context=True)

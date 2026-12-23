@@ -244,6 +244,64 @@ class UzoryTests(TestCase):
         self.assertContains(self.client.get("/llms.txt"), "/schemes/uzory/")
 
 
+class FonyTests(TestCase):
+    """Фони, рамки й PNG /schemes/fony/."""
+
+    def test_files_and_texts_are_complete(self):
+        from PIL import Image
+
+        from .fony import FONY, MOTYVY, RAMKY, SIZE, SOROCHKY, data, fon_path, png_paths, thumb_path
+
+        static = settings.BASE_DIR / "static"
+        for slug, group, formats in FONY:
+            self.assertIn(group, ("kra", "min", "uz", "tel", "prez"))
+            for fmt in formats:
+                with Image.open(static / fon_path(slug, fmt)) as img:
+                    self.assertEqual(f"{img.width}x{img.height}", SIZE[fmt])
+                self.assertLess((static / thumb_path(slug, fmt)).stat().st_size, 100_000, slug)
+        for path, width in png_paths():
+            with Image.open(static / f"{path}.png") as img:
+                self.assertLess(img.convert("RGBA").getpixel((0, 0))[3], 8, path)
+            self.assertTrue((static / f"{path}-{width}.webp").exists(), path)
+        for lang, limit in (("uk", 140), ("en", 155)):
+            t = data()[lang]
+            self.assertEqual(set(t["fony"]), {f[0] for f in FONY})
+            self.assertEqual(set(t["ramky"]), {str(n) for n in RAMKY})
+            self.assertEqual((set(t["sorochky"]), set(t["motyvy"])), (set(SOROCHKY), set(MOTYVY)))
+            self.assertLessEqual(len(t["title"]), 60)
+            self.assertLessEqual(len(t["description"]), limit)
+            self.assertNotRegex(json.dumps(t, ensure_ascii=False), "[—–]")
+            # числа в тексті = справжня кількість
+            for text in (t["description"], t["lede"]):
+                self.assertEqual(
+                    [int(n) for n in re.findall(r"\b\d+\b", re.sub("А4|A4", "", text))],
+                    [len(FONY), len(RAMKY), len(SOROCHKY) + len(MOTYVY)],
+                )
+        self.assertEqual(set(data()["uk"]), set(data()["en"]))
+
+    def test_page_both_languages(self):
+        from .fony import FONY
+
+        for prefix, key in (("", "фони з вишивкою"), ("/en", "Ukrainian embroidery backgrounds")):
+            html = self.client.get(f"{prefix}/schemes/fony/").content.decode()
+            self.assertEqual(html.count("<h1"), 1)
+            self.assertIn(key, html)
+            self.assertEqual(html.count('class="fn-c '), len(FONY))
+            self.assertIn('"@type": "CollectionPage"', html)
+            self.assertIn('"numberOfItems": 81', html)
+            self.assertNotIn("FAQPage", html)
+            for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
+                self.assertRegex(tag, r'type="application/(ld\+)?json"')
+
+    def test_linked_from_menu_sitemap_and_llms(self):
+        self.assertContains(self.client.get("/en/"), 'href="/en/schemes/fony/"', 3)
+        self.assertContains(self.client.get("/schemes/uzory/"), "/schemes/fony/")
+        self.assertContains(self.client.get("/llms.txt"), "/schemes/fony/")
+        xml = self.client.get("/sitemap.xml").content.decode()
+        self.assertIn("/en/schemes/fony/</loc>", xml)
+        self.assertIn("fon-z-vyshyvkoiu-leleka-1080x2340", xml)
+
+
 class EnglishSchemesTests(TestCase):
     def test_no_ukrainian_text_on_english_page(self):
         import re
@@ -251,7 +309,7 @@ class EnglishSchemesTests(TestCase):
         from django.utils.html import strip_tags
 
         texts = {}
-        for url in ("/en/schemes/", "/en/schemes/poltavska-oblast/"):
+        for url in ("/en/schemes/", "/en/schemes/poltavska-oblast/", "/en/schemes/fony/"):
             html = self.client.get(url).content.decode()
             main = html[html.index("<main") : html.index("</main>")]
             text = strip_tags(re.sub(r"<(script|style)\b.*?</\1>", "", main, flags=re.S))

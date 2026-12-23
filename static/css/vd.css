@@ -3065,3 +3065,15 @@ main:focus {
   width: 22px;
   height: 22px;
 }
+
+/* Зведена таблиця орнаментів на /regions/ */
+.vd-rt { width: 100%; border-collapse: collapse; margin-top: 18px; }
+.vd-rt th, .vd-rt td { border-bottom: 1px solid var(--vd-border); padding: 12px 18px 12px 0; text-align: left; vertical-align: top; font-weight: 400; }
+.vd-rt thead th { color: var(--vd-muted); }
+.vd-rt tbody th { min-width: 150px; font-weight: 700; }
+@media (max-width: 700px) {
+  .vd-rt thead { display: none; }
+  .vd-rt tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--vd-border); }
+  .vd-rt th, .vd-rt td { display: block; border: 0; padding: 3px 0; }
+  .vd-rt td::before { content: attr(data-l) ": "; color: var(--vd-muted); }
+}

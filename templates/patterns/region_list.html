@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% load seo_tags %}
-{% load i18n static %}
+{% load i18n static region_tags %}
 
 {% block title %}{% filter brand_title %}{% translate "Карта вишиванок України: орнаменти по регіонах" %}{% endfilter %}{% endblock %}
 
@@ -17,14 +17,20 @@
 <h1>{% translate "Карта вишиванок України: вишиванки по регіонах" %}</h1>
 <p class="vd-muted mb-4">{% translate "27 регіонів України - кожен зі своєю традицією вишивки, кольорами й символікою." %}</p>
 
-<div class="mb-4" style="max-width: none;">
-  <p>{% translate "Вишиванки по регіонах України не зводяться до одного орнаменту - у кожної області своя палітра, свій характерний мотив і своя історія. Кожен регіон має власний, окремо досліджений опис символіки." %}</p>
-  <p>{% translate "Якщо цікавить конкретний орнамент вишиванки по областях, відкрийте картку регіону: там повний опис кольорів, мотивів і джерел, на які ми спираємось." %}</p>
-</div>
-
-<p>{% translate "Карта вишиванок України нижче збирає всі 27 регіонів на одному полотні, тож сусідні традиції легко порівняти між собою." %}</p>
+<p class="mb-4">{% translate "Орнаменти вишиванок відрізняються за областями: на Полтавщині вишивають білим по білому, на Тернопільщині рукави борщівських сорочок зашиті чорною вовною, на Поліссі тримаються червоної геометрії, а в Карпатах поєднують багато кольорів. Нижче - карта й таблиця, де для кожної області названо орнамент, кольори й техніки." %}</p>
 
 {% include "includes/regions_map.html" %}
+
+<section class="mb-4" id="ornamenty">
+  <h2 class="vd-section-title">{% translate "Орнаменти вишиванок по областях України" %}</h2>
+  <p>{% translate "Найпоширеніші орнаменти вишиванок - геометричні (ромби, зірки, хрести) і рослинні (калина, виноград, троянди). Який із них головний, залежить від області. Дані в таблиці взято з музейних і наукових джерел, перелічених на сторінці кожного регіону." %}</p>
+  <table class="vd-rt">
+    <thead><tr><th scope="col">{% translate "Регіон" %}</th><th scope="col">{% translate "Орнамент" %}</th><th scope="col">{% translate "Кольори" %}</th><th scope="col">{% translate "Техніки" %}</th></tr></thead>
+    <tbody>{% for group in region_groups %}{% for region in group.regions %}{% with s=region.symbolism_description|region_short %}{% if s %}
+      <tr><th scope="row"><a href="{% url 'patterns:region_detail' region.slug %}">{{ region.short_name }}</a></th><td data-l="{% translate 'Орнамент' %}">{{ s.ornament }}</td><td data-l="{% translate 'Кольори' %}">{{ s.colors }}</td><td data-l="{% translate 'Техніки' %}">{{ s.technique|default:"-" }}</td></tr>{% endif %}{% endwith %}{% endfor %}{% endfor %}
+    </tbody>
+  </table>
+</section>
 
 <section class="mb-4">
   <h2 class="vd-section-title">{% translate "Чим відрізняються вишиванки регіонів" %}</h2>

@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'schemes/fony/og.jpg' %}">
+{% inline_css "schemes/fony.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_fony %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<div class="fn-top">
+  <header class="vd-page-head">
+    <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+    <h1>{{ t.h1 }}</h1>
+    <p class="vd-page-head__lede">{{ t.lede }}</p>
+    <p><button type="button" class="vd-btn vd-btn--primary" id="fn-next" hidden>{{ t.btn_other }}</button></p>
+  </header>
+  <div class="fn-dev">
+    <div class="fn-lap"><img id="fn-hd" src="{{ hero_d.d.thumb }}" width="800" height="450" alt="{{ hero_d.alt }}, {{ t.lap_alt }}" fetchpriority="high"></div>
+    <div class="fn-base"></div>
+    <div class="fn-ph"><img id="fn-hp" src="{{ hero_p.p.thumb }}" width="400" height="867" alt="{{ hero_p.alt }}, {{ t.phone_alt }}"></div>
+  </div>
+</div>
+
+<section id="fn">
+  <h2 class="fn-h">{{ t.gal_h }}</h2>
+  <div class="fn-bar">
+    <div class="fn-chips" role="group" aria-label="{{ t.sec_label }}">{% for key, label in t.sec %}<button type="button" data-sec="{{ key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ label }}</button>{% endfor %}</div>
+    <div class="fn-chips" role="group" aria-label="{{ t.fmt_label }}">{% for key, label in t.fmt %}<button type="button" data-fmt="{{ key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ label }}</button>{% endfor %}</div>
+  </div>
+  <ul class="fn-gal" id="fn-gal">
+  {% for c in items %}<li class="fn-c fn-c--{{ c.main.key }}" id="{{ c.slug }}" data-sec="{{ c.group }}"><a href="{{ c.main.file }}" data-open="{{ forloop.counter0 }}"><img src="{{ c.main.thumb }}" width="{{ c.main.w }}" height="{{ c.main.h }}" alt="{{ c.alt }}"{% if forloop.counter > 3 %} loading="lazy"{% endif %} decoding="async"><span>{{ c.name }}</span></a></li>
+  {% endfor %}</ul>
+  <p class="fn-empty" id="fn-empty" hidden>{{ t.empty }}</p>
+</section>
+
+<section class="fn-sec" id="ramky">
+  <h2>{{ t.ram_h }}</h2>
+  <p>{{ t.ram_p }}</p>
+  <ul class="fn-ram">{% for r in ramky %}<li><a href="{{ r.file }}" download="{{ r.name }}"><img src="{{ r.thumb }}" width="{{ r.w }}" height="{{ r.h }}" alt="{{ r.alt }}" loading="lazy" decoding="async"></a><span>{{ r.alt }}</span><a class="vd-btn vd-btn--ghost" href="{{ r.file }}" download="{{ r.name }}" aria-label="{{ t.dl_png }}: {{ r.alt }}">{{ t.dl_png }}</a></li>{% endfor %}</ul>
+</section>
+
+<section class="fn-sec" id="png">
+  <h2>{{ t.png_h }}</h2>
+  <p>{{ t.png_p }}</p>
+  <ul class="fn-png">{% for r in pngs %}<li><a href="{{ r.file }}" download="{{ r.name }}" aria-label="{{ t.dl_png }}: {{ r.alt }}"><img src="{{ r.thumb }}" width="400" height="400" alt="{{ r.alt }}" loading="lazy" decoding="async"></a><span>{{ r.alt }}</span></li>{% endfor %}</ul>
+</section>
+
+<div class="vd-doc fn-doc">
+  <section>
+    <h2>{{ t.size_h }}</h2>
+    <p>{{ t.size_p }}</p>
+    <div class="fn-tab"><table><thead><tr>{% for h in t.size_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for a, b, c in t.size_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  {% for h, p, steps in t.how %}<section>
+    <h2>{{ h }}</h2>
+    <p>{{ p }}</p>
+    <ol>{% for s in steps %}<li>{{ s }}</li>{% endfor %}</ol>
+  </section>
+  {% endfor %}
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a }}</p>
+    {% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.more_h }}</h2>
+    <ul>{% for url, label in more %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>
+  </section>
+  {% include "includes/support_note.html" with text=t.support %}
+</div>
+
+<dialog class="fn-d" id="fn-d" aria-labelledby="fn-name">
+  <div class="fn-d__head"><h2 id="fn-name">{{ hero_d.name }}</h2><button type="button" class="fn-i" id="fn-prev" aria-label="←">←</button><button type="button" class="fn-i" id="fn-fwd" aria-label="→">→</button><button type="button" class="fn-i" id="fn-x" aria-label="{{ t.close }}">✕</button></div>
+  <div class="fn-dev" id="fn-dev">
+    <div class="fn-lap" id="fn-lap"><img id="fn-dd" alt=""></div><div class="fn-base" id="fn-base"></div>
+    <div class="fn-ph" id="fn-ph"><img id="fn-dp" alt=""></div>
+  </div>
+  <div class="fn-act"><a class="vd-btn vd-btn--primary" id="fn-ld">{{ t.dl_d }}</a><a class="vd-btn vd-btn--primary" id="fn-lp">{{ t.dl_p }}</a></div>
+  <p class="fn-note">{{ t.share }}</p>
+</dialog>
+{{ init|json_script:"fn-init" }}
+<script src="{% static 'schemes/fony.js' %}" defer></script>
+{% endblock %}

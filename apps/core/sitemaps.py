@@ -14,14 +14,14 @@ from apps.patterns.services.symbols import data as symbols_data
 # Коли сторінка востаннє змінилась по суті (текст, можливості), а не оформленням.
 # Змінюєш зміст - онови дату.
 UPDATED = {
-    "patterns:region_list": date(2026, 12, 21),
+    "patterns:region_list": date(2026, 12, 23),
     "blog:list": date(2026, 12, 23),
     "blog:section": date(2026, 12, 23),
     "pages:about": date(2026, 12, 13),
     "pages:sources": date(2026, 12, 23),
     "pages:faq": date(2026, 12, 13),
     "pages:contact": date(2026, 10, 19),
-    "pages:terms": date(2026, 12, 12),
+    "pages:terms": date(2026, 12, 23),
     "pages:privacy": date(2026, 12, 18),
     "blog:propose": date(2026, 10, 19),
     "games:list": date(2026, 12, 11),
@@ -29,6 +29,7 @@ UPDATED = {
     "games:game": date(2026, 12, 11),
     "schemes:tool": date(2026, 12, 23),
     "schemes:uzory": date(2026, 12, 23),
+    "schemes:fony": date(2026, 12, 23),
     "birthday:index": date(2026, 12, 22),
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),
@@ -144,14 +145,14 @@ class RegionSchemeSitemap(Sitemap):
 
 
 class UzorySitemap(ImageSitemapMixin, Sitemap):
-    """Бібліотека узорів разом із картинками."""
+    """Узори й фони разом із картинками."""
 
     i18n = True
     alternates = True
     x_default = True
 
     def items(self):
-        return ["schemes:uzory"]
+        return ["schemes:uzory", "schemes:fony"]
 
     def lastmod(self, item):
         return UPDATED[item]
@@ -162,8 +163,12 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     def image_urls(self, item):
         from django.templatetags.static import static
 
+        from apps.schemes.fony import FONY, fon_path, png_paths
         from apps.schemes.uzory import SPECS, image_path
 
+        if item == "schemes:fony":
+            fony = [static(fon_path(slug, fmt)) for slug, _, formats in FONY for fmt in formats]
+            return fony + [static(f"{path}.png") for path, _ in png_paths()]
         return [static(image_path(slug)) for slug in SPECS]
 
 

@@ -943,7 +943,7 @@ class PageSpecificMetaTests(TestCase):
         self.assertContains(regions, "<h1>Карта вишиванок України: вишиванки по регіонах</h1>")
         self.assertContains(regions, "Скільки регіонів на карті вишиванок України?")
         self.assertContains(regions, 'id="vd-map-title">Карта вишиванок України</h2>')
-        self.assertContains(regions, "<p>Карта вишиванок України нижче")
+        self.assertContains(regions, "Орнаменти вишиванок відрізняються за областями")
 
 
 class TableOfContentsTests(TestCase):

@@ -194,6 +194,9 @@ def llms_txt(request):
         f"- [Узори для вишиванки]({base}/schemes/uzory/) / [Free Ukrainian embroidery patterns]"
         f"({base}/en/schemes/uzory/): 30 легких і простих орнаментів (ромби, зірки, калина, ружа, "
         "птахи, смуги) з розмірами на канві, PNG і схемою з нитками DMC",
+        f"- [Фони з українською вишивкою]({base}/schemes/fony/) / [Free Ukrainian embroidery "
+        f"backgrounds]({base}/en/schemes/fony/): 48 шпалер для телефона, комп'ютера й презентацій, "
+        "6 рамок А4 і 27 PNG без фону, безкоштовно й без водяного знака",
         f"- [Вишиванка дня народження]({base}/birthday/) / [Birthday vyshyvanka]"
         f"({base}/en/birthday/): кожна дата 1900-2100 отримує свою розету хрестиком "
         "(73 414 днів - 73 414 різних знаків) і вишиванку регіону з нею",

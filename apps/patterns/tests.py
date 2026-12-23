@@ -1363,6 +1363,28 @@ class RegionShortTableTests(TestCase):
                     self.assertEqual(table.count(f"<td>{row}</td>"), 1, (e["slug"], row))
 
 
+class RegionsSummaryTableTests(TestCase):
+    """Зведена таблиця орнаментів на /regions/ - пряма відповідь для пошуку й ШІ."""
+
+    def test_every_region_has_a_row_in_both_languages(self):
+        from pathlib import Path
+
+        from django.conf import settings
+        from django.core.management import call_command
+
+        call_command("load_region_content", str(Path(settings.BASE_DIR) / "region_content.json"))
+        for prefix, words in (
+            ("", ("Орнаменти вишиванок по областях України</h2>", "низинка, хрестик")),
+            ("/en", ("Ukrainian embroidery patterns by region</h2>", "nyzynka, cross-stitch")),
+        ):
+            html = self.client.get(f"{prefix}/regions/").content.decode()
+            table = html.split('class="vd-rt"')[1].split("</table>")[0]
+            self.assertEqual(table.count('<th scope="row">'), 27)
+            self.assertNotIn('<td data-l=""', table)
+            for w in words:
+                self.assertIn(w, html)
+
+
 class PatternRetentionTests(TestCase):
     def setUp(self):
         self.region = make_region("Регіон К", 300)

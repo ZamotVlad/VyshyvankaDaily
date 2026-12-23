@@ -1,0 +1,824 @@
+{
+ "uk": {
+  "title": "Фони з вишивкою: 48 шпалер, рамки і вишиванка PNG",
+  "description": "Фон вишиванка для телефона, комп'ютера й презентації: 48 картинок, 6 рамок А4 і 27 PNG без фону. Завантаж безкоштовно, без реєстрації.",
+  "eyebrow": "Шпалери, рамки, PNG",
+  "crumb": "Фони з вишивкою",
+  "schemes": "Схеми для вишивки",
+  "h1": "Українські фони з вишивкою для телефона, комп'ютера і презентації",
+  "lede": "Тут 48 фонів з українською вишивкою, 6 рамок А4 і 27 картинок PNG без фону. Кожну намальовано хрестик за хрестиком. Обери, приміряй на екран і завантаж безкоштовно.",
+  "btn_other": "Приміряти інший фон",
+  "sec_label": "Настрій",
+  "sec": [
+   [
+    "all",
+    "Усі"
+   ],
+   [
+    "kra",
+    "Вишиті краєвиди"
+   ],
+   [
+    "min",
+    "Мінімалізм"
+   ],
+   [
+    "uz",
+    "Узори"
+   ],
+   [
+    "tel",
+    "Сорочка на екрані"
+   ],
+   [
+    "prez",
+    "Для презентації"
+   ]
+  ],
+  "fmt_label": "Екран",
+  "fmt": [
+   [
+    "any",
+    "Усі екрани"
+   ],
+   [
+    "d",
+    "Комп'ютер"
+   ],
+   [
+    "p",
+    "Телефон"
+   ]
+  ],
+  "gal_h": "Фон з вишивкою для екрана",
+  "empty": "У цьому розділі є лише інший розмір екрана.",
+  "lap_alt": "на екрані ноутбука",
+  "phone_alt": "на екрані телефона",
+  "close": "Закрити",
+  "dl_d": "Для комп'ютера, 1920 × 1080",
+  "dl_p": "Для телефона, 1080 × 2340",
+  "dl_png": "Завантажити PNG",
+  "open_aria": "Приміряти фон",
+  "share": "Файл JPG, без водяного знака.",
+  "ram_h": "Рамка вишиванка А4 для Word і грамот",
+  "ram_p": "Ці рамки підходять для грамоти, оголошення, запрошення чи титульної сторінки. Середина прозора, а розмір 2480 × 3508 пікселів відповідає аркушу А4 для друку.",
+  "png_h": "Вишиванка PNG без фону",
+  "png_p": "Сім сорочок і 20 вишитих картинок із прозорим фоном для листівки, плаката, відео чи презентації. Їх можна класти поверх будь-якого кольору. Сорочки намальовано за орнаментами областей України.",
+  "size_h": "Який розмір фону з вишивкою обрати",
+  "size_p": "Для монітора й презентації бери 1920 × 1080, для телефона - 1080 × 2340, для аркуша А4 - рамку PNG.",
+  "size_head": [
+   "Куди",
+   "Що завантажити",
+   "Розмір, пікселі"
+  ],
+  "size_rows": [
+   [
+    "Монітор або ноутбук",
+    "Фон для комп'ютера, JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Телефон",
+    "Фон для телефона, JPG",
+    "1080 × 2340"
+   ],
+   [
+    "PowerPoint, Google Презентації, Canva",
+    "Розділ «Для презентації», JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Zoom, Google Meet, Teams",
+    "Будь-який фон для комп'ютера, JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Грамота, оголошення, титулка у Word",
+    "Рамка А4, PNG",
+    "2480 × 3508"
+   ],
+   [
+    "Листівка, плакат, наліпка",
+    "Вишиванка або узор без фону, PNG",
+    "до 1610 по ширшому боці"
+   ]
+  ],
+  "how_h": "Як поставити фон",
+  "how": [
+   [
+    "Як поставити фон на телефон",
+    "Завантаж варіант для телефона й відкрий картинку в галереї.",
+    [
+     "На iPhone натисни «Поділитися», потім «Використати як шпалери».",
+     "На Android відкрий меню з трьома крапками й обери «Встановити як шпалери». Назва пункту залежить від моделі.",
+     "Обери екран блокування, головний або обидва."
+    ]
+   ],
+   [
+    "Як додати фон у презентацію",
+    "Візьми картинку з розділу «Для презентації»: узор там іде краєм, а місце для тексту вільне.",
+    [
+     "У PowerPoint клацни слайд правою кнопкою, обери «Формат тла», потім «Рисунок або текстура» і встав файл.",
+     "У Google Презентаціях відкрий «Слайд», «Змінити фон» і обери картинку.",
+     "Натисни «Застосувати до всіх», щоб фон з'явився на кожному слайді."
+    ]
+   ],
+   [
+    "Як вставити рамку у Word",
+    "Рамка лягає на весь аркуш, а текст пишеться поверх неї.",
+    [
+     "Відкрий «Вставлення», «Рисунки» і додай файл PNG.",
+     "У параметрах розмітки обери «За текстом».",
+     "Розтягни рамку до країв аркуша й пиши текст у середині."
+    ]
+   ]
+  ],
+  "faq_h": "Часті запитання про фони з вишивкою",
+  "faq": [
+   [
+    "Чи можна використовувати ці фони безкоштовно?",
+    "Так. Фони, рамки й PNG можна безкоштовно брати для себе, уроку, привітання, соцмереж, відео й презентації, зокрема робочої. Перепродавати самі файли або видавати їх за власні не можна. Якщо хочеш друкувати їх на товарах, спершу напиши нам."
+   ],
+   [
+    "Чи є на картинках водяний знак?",
+    "Ні. На фонах, рамках і PNG немає підписів і логотипів, а реєструватися не треба. Якщо вкажеш VyshyvankaDaily як автора, нам буде приємно, але це не обов'язково."
+   ],
+   [
+    "Який фон підійде до Дня вишиванки?",
+    "Для екрана телефона візьми одну із семи сорочок з регіональним орнаментом, для Zoom чи Teams - «Червоні ромби» або «Ружі на чорному», а для листівки - вишиванку PNG. День вишиванки у 2027 році припадає на 20 травня."
+   ],
+   [
+    "Як зробити фон зі своїм іменем?",
+    "Відкрий сторінку «Ім'я у вишиванці», введи ім'я і завантаж готову картинку з орнаментом. Кожна літера там має свій узор."
+   ],
+   [
+    "Чи можна вишити картинку з фону?",
+    "Краєвиди намальовано по клітинках, тож їх можна перевести у схему. Завантаж фон, відкрий наш редактор схем, обери «Своє фото» і отримаєш схему з нитками DMC."
+   ]
+  ],
+  "more_h": "Більше узорів і картинок",
+  "more": [
+   [
+    "schemes:uzory",
+    "Узори для вишиванки в PNG зі зміною кольорів"
+   ],
+   [
+    "name",
+    "Ім'я у вишиванці"
+   ],
+   [
+    "birthday:index",
+    "Знак дня народження"
+   ],
+   [
+    "schemes:tool",
+    "Схема для вишивки з картинки"
+   ]
+  ],
+  "support": "Фони безкоштовні, а сайт тримається на донатах.",
+  "fony": {
+   "leleka": [
+    "Лелека вдома",
+    "Вишитий лелека в гнізді на тлі великого сонця й бузкового неба"
+   ],
+   "odyn": [
+    "Один хрестик",
+    "Один великий червоний хрестик на чорному полотні"
+   ],
+   "mlyn": [
+    "Вітряк на заході сонця",
+    "Вишитий вітряк у степу на тлі сонця й рожевого неба"
+   ],
+   "kit": [
+    "Котик чекає снігу",
+    "Рудий кіт на підвіконні, вишита фіранка й зимова ніч за вікном"
+   ],
+   "khata": [
+    "Хата з мальвами",
+    "Біла хата під стріхою, тин із глечиками й червоні мальви"
+   ],
+   "pysanka": [
+    "Писанка",
+    "Вишита писанка із зірками на чорному тлі"
+   ],
+   "chervone": [
+    "Червоні ромби",
+    "Візерунок із ромбів на червоному полотні"
+   ],
+   "trembita": [
+    "Трембіта на світанку",
+    "Гуцул грає на трембіті, за ним гори й сонце"
+   ],
+   "nytka": [
+    "Серце з однієї нитки",
+    "Червона нитка з голкою складається в серце"
+   ],
+   "tserkva": [
+    "Церква в горах",
+    "Дерев'яна церква з трьома верхами взимку під зоряним небом"
+   ],
+   "leleky": [
+    "Лелеки летять",
+    "Три лелеки летять над пшеничним полем"
+   ],
+   "rozy": [
+    "Ружі на чорному",
+    "Червоні ружі із зеленим листям на чорному тлі"
+   ],
+   "karpaty": [
+    "Карпати на світанку",
+    "Вишиті хребти Карпат, смереки й світанкове небо"
+   ],
+   "vinok": [
+    "Віночок",
+    "Віночок із маків, волошок, ромашок і соняшників"
+   ],
+   "lebedi": [
+    "Лебеді на ставу",
+    "Два лебеді на ставу, очерет і сонце над водою"
+   ],
+   "zirka": [
+    "Золота зірка",
+    "Восьмикутна зірка золотими нитками на чорному тлі"
+   ],
+   "soniakhy": [
+    "Соняшникове поле",
+    "Поле соняшників під блакитним небом"
+   ],
+   "derevo": [
+    "Дерево життя",
+    "Вишите золотом дерево життя на бордовому полотні"
+   ],
+   "syne": [
+    "Сині зірки",
+    "Візерунок з восьмикутних зірок на синьому полотні"
+   ],
+   "maky": [
+    "Маки",
+    "Макове поле й блакитне небо, вишиті хрестиком"
+   ],
+   "chornobile": [
+    "Чорно-білі розети",
+    "Світлі розети на чорному полотні"
+   ],
+   "nich": [
+    "Зимова ніч",
+    "Засніжена хата, смереки й місяць у вишитій ночі"
+   ],
+   "ptashka": [
+    "Червона пташка",
+    "Вишита червона пташка на чистому полотні"
+   ],
+   "ruzha": [
+    "Ружа",
+    "Одна червона ружа на чорному тлі"
+   ],
+   "pshenytsia": [
+    "Пшениця і небо",
+    "Колоски пшениці під синім небом"
+   ],
+   "zelene": [
+    "Зелене із золотом",
+    "Золоті узори на темно-зеленому полотні"
+   ],
+   "bile": [
+    "Білим по білому",
+    "Білі узори на світлому полотні"
+   ],
+   "pivnyk": [
+    "Півник",
+    "Вишитий півник на чистому полотні"
+   ],
+   "kavun": [
+    "Кавун",
+    "Скибка кавуна, вишита хрестиком"
+   ],
+   "lystia": [
+    "Лоза",
+    "Зелена лоза з червоними квітками на чорному тлі"
+   ],
+   "maky-uzir": [
+    "Макові голівки",
+    "Візерунок із червоних маків на світлому полотні"
+   ],
+   "romb": [
+    "Ромб із ріжками",
+    "Білий ромб із ріжками на червоному полотні"
+   ],
+   "hilka": [
+    "Гілка ружі",
+    "Дві червоні ружі на гілці, чорне тло"
+   ],
+   "sorochka-chernivetska": [
+    "Сорочка з трояндами",
+    "Комір і пазуха вишиванки з трояндами, орнамент Чернівецької області"
+   ],
+   "sorochka-ternopilska": [
+    "Чорна сорочка",
+    "Комір і пазуха чорної вишиванки, орнамент Тернопільської області"
+   ],
+   "sorochka-ivano": [
+    "Карпатська сорочка",
+    "Комір і пазуха помаранчевої вишиванки, орнамент Івано-Франківської області"
+   ],
+   "sorochka-volynska": [
+    "Волинська сорочка",
+    "Комір і пазуха вишиванки з квітами, орнамент Волинської області"
+   ],
+   "sorochka-rivnenska": [
+    "Червона сорочка",
+    "Комір і пазуха червоної вишиванки з ромбами, орнамент Рівненської області"
+   ],
+   "sorochka-zakarpatska": [
+    "Закарпатська сорочка",
+    "Комір і пазуха різнобарвної вишиванки, орнамент Закарпатської області"
+   ],
+   "sorochka-poltavska": [
+    "Біла сорочка",
+    "Комір і пазуха вишиванки білим по білому, орнамент Полтавської області"
+   ],
+   "prez-1": [
+    "Смуга збоку",
+    "Світлий фон для презентації з вишитою смугою ліворуч"
+   ],
+   "prez-2": [
+    "Пташки під калиною",
+    "Світлий фон для презентації з пташками й калиною внизу"
+   ],
+   "prez-3": [
+    "Золото на чорному",
+    "Чорний фон для презентації із золотою смугою внизу"
+   ],
+   "prez-4": [
+    "Синя лоза",
+    "Світлий фон для презентації із синьою лозою вгорі"
+   ],
+   "prez-5": [
+    "Червоне полотно",
+    "Червоний фон для презентації з білою смугою внизу"
+   ],
+   "prez-6": [
+    "Баранячі ріжки",
+    "Світлий фон для презентації із чорно-червоною смугою ліворуч"
+   ],
+   "prez-7": [
+    "Синє полотно",
+    "Синій фон для презентації із золотою кривулькою вгорі"
+   ],
+   "prez-8": [
+    "Пташки біля квітки",
+    "Світлий фон для презентації з пташками біля квітки внизу"
+   ]
+  },
+  "ramky": {
+   "1": "Рамка А4 з ружами по кутах",
+   "2": "Синя рамка А4 із зірками, альбомна",
+   "3": "Золота рамка А4 з кривулькою",
+   "4": "Червоно-чорна рамка А4 із зубчиками, альбомна",
+   "5": "Зелена рамка А4 з ромбами",
+   "6": "Червоно-синя рамка А4 із зірками, альбомна"
+  },
+  "sorochky": {
+   "z-troiandamy": "Вишиванка з трояндами",
+   "chorna": "Чорна вишиванка",
+   "karpatska": "Карпатська вишиванка",
+   "volynska": "Волинська вишиванка",
+   "chervona": "Червона вишиванка",
+   "zakarpatska": "Закарпатська вишиванка",
+   "bila": "Біла вишиванка"
+  },
+  "motyvy": {
+   "leleka": "Лелека",
+   "vinok": "Віночок",
+   "pysanka": "Писанка",
+   "kit": "Кіт",
+   "ruzha": "Ружа",
+   "leleka-letyt": "Лелека летить",
+   "vosmykutna-zirka": "Восьмикутна зірка",
+   "ptashka": "Пташка",
+   "kavun": "Кавун",
+   "derevo-zhyttia": "Дерево життя",
+   "pivnyk": "Півник",
+   "mak": "Мак",
+   "hilka-ruzhi": "Гілка ружі",
+   "soniashnyk": "Соняшник",
+   "ptashky-bilia-kvitky": "Пташки біля квітки",
+   "kolosok": "Колосок",
+   "romb-iz-rizhkamy": "Ромб із ріжками",
+   "vazon": "Вазон",
+   "romb-iz-khrestykom": "Ромб",
+   "vynohrad": "Виноград"
+  }
+ },
+ "en": {
+  "title": "Ukrainian Embroidery Background: 48 Free Wallpapers",
+  "description": "Free Ukrainian embroidery backgrounds for phones, computers and slides: 48 wallpapers, 6 printable A4 borders and 27 transparent vyshyvanka PNGs.",
+  "eyebrow": "Wallpapers, borders, PNG",
+  "crumb": "Embroidery backgrounds",
+  "schemes": "Cross-stitch patterns",
+  "h1": "Free Ukrainian embroidery backgrounds for phone, computer and slides",
+  "lede": "Here are 48 Ukrainian embroidery backgrounds, 6 A4 borders and 27 transparent PNG images, each drawn stitch by stitch. Pick one, try it on a screen and download it for free.",
+  "btn_other": "Try another one",
+  "sec_label": "Mood",
+  "sec": [
+   [
+    "all",
+    "All"
+   ],
+   [
+    "kra",
+    "Embroidered scenes"
+   ],
+   [
+    "min",
+    "Minimal"
+   ],
+   [
+    "uz",
+    "Patterns"
+   ],
+   [
+    "tel",
+    "Shirt on your screen"
+   ],
+   [
+    "prez",
+    "For slides"
+   ]
+  ],
+  "fmt_label": "Screen",
+  "fmt": [
+   [
+    "any",
+    "All screens"
+   ],
+   [
+    "d",
+    "Computer"
+   ],
+   [
+    "p",
+    "Phone"
+   ]
+  ],
+  "gal_h": "Ukrainian wallpapers for your screen",
+  "empty": "This section only has the other screen size.",
+  "lap_alt": "on a laptop screen",
+  "phone_alt": "on a phone screen",
+  "close": "Close",
+  "dl_d": "For computer, 1920 × 1080",
+  "dl_p": "For phone, 1080 × 2340",
+  "dl_png": "Download PNG",
+  "open_aria": "Try the background",
+  "share": "JPG file, no watermark.",
+  "ram_h": "Ukrainian embroidery border in A4",
+  "ram_p": "Use these borders for a certificate, a notice, an invitation or a title page. The middle is transparent, and 2480 × 3508 pixels is enough to print a full A4 sheet.",
+  "png_h": "Vyshyvanka PNG with a transparent background",
+  "png_p": "Seven shirts and 20 embroidered pictures with a transparent background for a card, poster, video or slide. They work on top of any colour. The shirts follow the patterns of Ukrainian regions.",
+  "size_h": "Which background size to choose",
+  "size_p": "Take 1920 × 1080 for a monitor or slides, 1080 × 2340 for a phone, and a PNG border for an A4 page.",
+  "size_head": [
+   "Where",
+   "What to download",
+   "Size, pixels"
+  ],
+  "size_rows": [
+   [
+    "Monitor or laptop",
+    "Computer wallpaper, JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Phone",
+    "Phone wallpaper, JPG",
+    "1080 × 2340"
+   ],
+   [
+    "PowerPoint, Google Slides, Canva",
+    "\"For slides\" section, JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Zoom, Google Meet, Teams",
+    "Any computer wallpaper, JPG",
+    "1920 × 1080"
+   ],
+   [
+    "Certificate, notice, Word title page",
+    "A4 border, PNG",
+    "2480 × 3508"
+   ],
+   [
+    "Card, poster, sticker",
+    "Vyshyvanka or motif without background, PNG",
+    "up to 1610 on the longer side"
+   ]
+  ],
+  "how_h": "How to use the backgrounds",
+  "how": [
+   [
+    "How to set a wallpaper on your phone",
+    "Download the phone version and open the picture in your gallery.",
+    [
+     "On an iPhone, tap Share, then Use as Wallpaper.",
+     "On Android, open the three-dot menu and choose Set as wallpaper. The wording depends on the model.",
+     "Choose the lock screen, the home screen or both."
+    ]
+   ],
+   [
+    "How to add an embroidery background to slides",
+    "Take a picture from the \"For slides\" section: the pattern runs along the edge and leaves room for text.",
+    [
+     "In PowerPoint, right-click the slide, choose Format Background, then Picture or texture fill, and insert the file.",
+     "In Google Slides, open Slide, Change background, and choose the image.",
+     "Choose Apply to all, or Add to theme in Google Slides, to use it on every slide."
+    ]
+   ],
+   [
+    "How to insert a border in Word",
+    "The border covers the whole page and you type on top of it.",
+    [
+     "Open Insert, Pictures, and add the PNG file.",
+     "In Layout Options, choose Behind Text.",
+     "Stretch the border to the edges of the page and type in the middle."
+    ]
+   ]
+  ],
+  "faq_h": "Questions about the backgrounds",
+  "faq": [
+   [
+    "Are these Ukrainian backgrounds free to use?",
+    "Yes. You can use the backgrounds, borders and PNG images for free for yourself, a lesson, a greeting, social media, a video or slides, including slides for work. You may not resell the files or publish them as your own. If you want to print them on products, please write to us first."
+   ],
+   [
+    "Do the images have a watermark?",
+    "No. There are no captions or logos on the backgrounds, borders and PNG images, and you do not need to sign up. Credit to VyshyvankaDaily is welcome but not required."
+   ],
+   [
+    "Which background suits Vyshyvanka Day?",
+    "For a phone, take one of the seven shirts with regional patterns. For Zoom or Teams, try \"Red rhombuses\" or \"Roses on black\", and for a card use a vyshyvanka PNG. In 2027 Vyshyvanka Day is on 20 May."
+   ],
+   [
+    "How can I make a background with my name?",
+    "Open the \"Your name in Ukrainian embroidery\" page, type the name and download the picture. Each letter has its own pattern there."
+   ],
+   [
+    "Can I stitch a picture from the background?",
+    "The scenes are drawn square by square, so they can be turned into a chart. Download the background, open our pattern maker, choose Your photo, and you get a cross-stitch chart with DMC thread colours."
+   ]
+  ],
+  "more_h": "More patterns and pictures",
+  "more": [
+   [
+    "schemes:uzory",
+    "Ukrainian embroidery patterns in PNG with colour options"
+   ],
+   [
+    "name",
+    "Your name in Ukrainian embroidery"
+   ],
+   [
+    "birthday:index",
+    "Birthday sign"
+   ],
+   [
+    "schemes:tool",
+    "Cross-stitch pattern from a picture"
+   ]
+  ],
+  "support": "The backgrounds are free, and donations keep the site running.",
+  "fony": {
+   "leleka": [
+    "Stork at home",
+    "Embroidered stork in its nest against a large sun and a lilac sky"
+   ],
+   "odyn": [
+    "One stitch",
+    "One large red cross-stitch on black linen"
+   ],
+   "mlyn": [
+    "Windmill at sunset",
+    "Embroidered windmill in the steppe against the sun and a pink sky"
+   ],
+   "kit": [
+    "The cat waits for snow",
+    "Ginger cat on a windowsill, an embroidered curtain and a winter night outside"
+   ],
+   "khata": [
+    "House with hollyhocks",
+    "White Ukrainian house with a thatched roof, a wattle fence with jugs and red hollyhocks"
+   ],
+   "pysanka": [
+    "Pysanka",
+    "Embroidered Ukrainian Easter egg with stars on black"
+   ],
+   "chervone": [
+    "Red rhombuses",
+    "Rhombus pattern on red linen"
+   ],
+   "trembita": [
+    "Trembita at dawn",
+    "Hutsul playing the trembita horn with mountains and the sun behind"
+   ],
+   "nytka": [
+    "Heart from one thread",
+    "Red thread with a needle forming a heart"
+   ],
+   "tserkva": [
+    "Church in the mountains",
+    "Wooden Ukrainian church with three towers in winter under a starry sky"
+   ],
+   "leleky": [
+    "Storks in flight",
+    "Three storks flying over a wheat field"
+   ],
+   "rozy": [
+    "Roses on black",
+    "Red roses with green leaves on black"
+   ],
+   "karpaty": [
+    "Carpathians at dawn",
+    "Embroidered Carpathian ridges, spruces and a dawn sky"
+   ],
+   "vinok": [
+    "Flower wreath",
+    "Ukrainian wreath of poppies, cornflowers, daisies and sunflowers"
+   ],
+   "lebedi": [
+    "Swans on a pond",
+    "Two swans on a pond with reeds and the sun over the water"
+   ],
+   "zirka": [
+    "Golden star",
+    "Eight-pointed star in gold thread on black"
+   ],
+   "soniakhy": [
+    "Sunflower field",
+    "Field of sunflowers under a blue sky"
+   ],
+   "derevo": [
+    "Tree of life",
+    "Tree of life embroidered in gold on burgundy linen"
+   ],
+   "syne": [
+    "Blue stars",
+    "Pattern of eight-pointed stars on blue linen"
+   ],
+   "maky": [
+    "Poppies",
+    "Poppy field and blue sky in cross-stitch"
+   ],
+   "chornobile": [
+    "Black and white rosettes",
+    "Light rosettes on black linen"
+   ],
+   "nich": [
+    "Winter night",
+    "Snowy house, spruces and the moon on an embroidered night"
+   ],
+   "ptashka": [
+    "Red bird",
+    "Embroidered red bird on plain linen"
+   ],
+   "ruzha": [
+    "Rose",
+    "A single red rose on black"
+   ],
+   "pshenytsia": [
+    "Wheat and sky",
+    "Ears of wheat under a blue sky"
+   ],
+   "zelene": [
+    "Green and gold",
+    "Gold patterns on dark green linen"
+   ],
+   "bile": [
+    "White on white",
+    "White patterns on light linen"
+   ],
+   "pivnyk": [
+    "Rooster",
+    "Embroidered rooster on plain linen"
+   ],
+   "kavun": [
+    "Watermelon",
+    "Slice of watermelon in cross-stitch"
+   ],
+   "lystia": [
+    "Vine",
+    "Green vine with red flowers on black"
+   ],
+   "maky-uzir": [
+    "Poppy heads",
+    "Pattern of red poppies on light linen"
+   ],
+   "romb": [
+    "Rhombus with horns",
+    "White rhombus with curls on red linen"
+   ],
+   "hilka": [
+    "Rose branch",
+    "Two red roses on a branch, black background"
+   ],
+   "sorochka-chernivetska": [
+    "Shirt with roses",
+    "Collar and chest of a vyshyvanka with roses, Chernivtsi region pattern"
+   ],
+   "sorochka-ternopilska": [
+    "Black shirt",
+    "Collar and chest of a black vyshyvanka, Ternopil region pattern"
+   ],
+   "sorochka-ivano": [
+    "Carpathian shirt",
+    "Collar and chest of an orange vyshyvanka, Ivano-Frankivsk region pattern"
+   ],
+   "sorochka-volynska": [
+    "Volyn shirt",
+    "Collar and chest of a vyshyvanka with flowers, Volyn region pattern"
+   ],
+   "sorochka-rivnenska": [
+    "Red shirt",
+    "Collar and chest of a red vyshyvanka with rhombuses, Rivne region pattern"
+   ],
+   "sorochka-zakarpatska": [
+    "Zakarpattia shirt",
+    "Collar and chest of a multicoloured vyshyvanka, Zakarpattia region pattern"
+   ],
+   "sorochka-poltavska": [
+    "White shirt",
+    "Collar and chest of a white-on-white vyshyvanka, Poltava region pattern"
+   ],
+   "prez-1": [
+    "Side band",
+    "Light slide background with an embroidered band on the left"
+   ],
+   "prez-2": [
+    "Birds under a viburnum",
+    "Light slide background with birds and viburnum at the bottom"
+   ],
+   "prez-3": [
+    "Gold on black",
+    "Black slide background with a gold band at the bottom"
+   ],
+   "prez-4": [
+    "Blue vine",
+    "Light slide background with a blue vine at the top"
+   ],
+   "prez-5": [
+    "Red linen",
+    "Red slide background with a white band at the bottom"
+   ],
+   "prez-6": [
+    "Ram's horns",
+    "Light slide background with a black and red band on the left"
+   ],
+   "prez-7": [
+    "Blue linen",
+    "Blue slide background with a gold zigzag at the top"
+   ],
+   "prez-8": [
+    "Birds by a flower",
+    "Light slide background with birds by a flower at the bottom"
+   ]
+  },
+  "ramky": {
+   "1": "A4 border with roses in the corners",
+   "2": "Blue A4 border with stars, landscape",
+   "3": "Gold A4 border with a zigzag",
+   "4": "Red and black A4 border with teeth, landscape",
+   "5": "Green A4 border with rhombuses",
+   "6": "Red and blue A4 border with stars, landscape"
+  },
+  "sorochky": {
+   "z-troiandamy": "Vyshyvanka with roses",
+   "chorna": "Black vyshyvanka",
+   "karpatska": "Carpathian vyshyvanka",
+   "volynska": "Volyn vyshyvanka",
+   "chervona": "Red vyshyvanka",
+   "zakarpatska": "Zakarpattia vyshyvanka",
+   "bila": "White vyshyvanka"
+  },
+  "motyvy": {
+   "leleka": "Stork",
+   "vinok": "Flower wreath",
+   "pysanka": "Pysanka",
+   "kit": "Cat",
+   "ruzha": "Rose",
+   "leleka-letyt": "Flying stork",
+   "vosmykutna-zirka": "Eight-pointed star",
+   "ptashka": "Bird",
+   "kavun": "Watermelon",
+   "derevo-zhyttia": "Tree of life",
+   "pivnyk": "Rooster",
+   "mak": "Poppy",
+   "hilka-ruzhi": "Rose branch",
+   "soniashnyk": "Sunflower",
+   "ptashky-bilia-kvitky": "Birds by a flower",
+   "kolosok": "Ear of wheat",
+   "romb-iz-rizhkamy": "Rhombus with horns",
+   "vazon": "Flowerpot",
+   "romb-iz-khrestykom": "Rhombus",
+   "vynohrad": "Grapes"
+  }
+ }
+}
