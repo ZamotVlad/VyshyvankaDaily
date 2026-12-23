@@ -1575,6 +1575,15 @@ class PhotosPageTests(TestCase):
                 self.assertRegex(text["lede"], rf"\b{n}\b")
             self.assertRegex(text["description"], rf"\b{len(photos())}\b")
 
+    def test_article_about_museums_has_right_number(self):
+        from .services.photos import photos
+
+        posts = json.loads((settings.BASE_DIR / "blog_posts.json").read_text(encoding="utf-8"))
+        post = next(p for p in posts if p["slug"] == "muzei-vyshyvanky")
+        for lang in ("uk", "en"):
+            lead = post[lang]["body"].split('/photos/"')[0][-120:]
+            self.assertRegex(lead, rf"\b{len(photos())}\b")
+
     def test_snippets_and_typography(self):
         from .services.photos import DATA_FILE, data
 

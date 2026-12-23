@@ -219,11 +219,21 @@
   },
   {
     "region": "lvivska-oblast",
+    "image": "/static/regions/lvivska-oblast/lvivska-oblast-sokalska-sorochka.webp",
+    "thumbnail": "/static/regions/lvivska-oblast/lvivska-oblast-sokalska-sorochka-thumb.webp",
+    "caption_uk": "Сокальська сорочка: чорна вишивка густо вкриває рукав і пазуху. Львівщина, елемент нематеріальної культурної спадщини України.",
+    "caption_en": "A Sokal shirt: dense black embroidery on the sleeve and chest. Lviv region, an element of the intangible cultural heritage of Ukraine.",
+    "source_note": "Міністерство культури та стратегічних комунікацій України, CC BY 4.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0_%D1%81%D0%BE%D1%80%D0%BE%D1%87%D0%BA%D0%B0.jpg",
+    "order": 0
+  },
+  {
+    "region": "lvivska-oblast",
     "image": "/static/regions/lvivska-oblast/lvivska-oblast-embroidery-closeup.webp",
     "thumbnail": "/static/regions/lvivska-oblast/lvivska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Сосонка (яворівка)» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Sosonka (Yavoriv style) motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "mykolaivska-oblast",
@@ -291,11 +301,21 @@
   },
   {
     "region": "khmelnytska-oblast",
+    "image": "/static/regions/khmelnytska-oblast/khmelnytska-oblast-podilskyi-kostium-medzhybizh.webp",
+    "thumbnail": "/static/regions/khmelnytska-oblast/khmelnytska-oblast-podilskyi-kostium-medzhybizh-thumb.webp",
+    "caption_uk": "Подільський жіночий костюм із музею в Меджибожі: на сорочці темні гілки з квітами.",
+    "caption_en": "A Podillia women's costume from the museum in Medzhybizh: dark flowering branches on the shirt.",
+    "source_note": "SofoPodilska, CC BY-SA 3.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:National_costum_from_Podolya.JPG",
+    "order": 0
+  },
+  {
+    "region": "khmelnytska-oblast",
     "image": "/static/regions/khmelnytska-oblast/khmelnytska-oblast-embroidery-closeup.webp",
     "thumbnail": "/static/regions/khmelnytska-oblast/khmelnytska-oblast-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Ромб із засіяним полем» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Rhombus with a sown field motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "cherkaska-oblast",
@@ -323,11 +343,21 @@
   },
   {
     "region": "ar-krym",
+    "image": "/static/regions/ar-krym/ar-krym-krymskotatarske-vbrannia.webp",
+    "thumbnail": "/static/regions/ar-krym/ar-krym-krymskotatarske-vbrannia-thumb.webp",
+    "caption_uk": "Кримськотатарське вбрання: фес і біле покривало з вишитим орнаментом, 2021 рік.",
+    "caption_en": "Crimean Tatar dress: a fes headdress and a white embroidered veil, 2021.",
+    "source_note": "Beyé Shevkiyeva, CC BY-SA 4.0, Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crimean_tatar_girl_this_traditional_dress.jpg",
+    "order": 0
+  },
+  {
+    "region": "ar-krym",
     "image": "/static/regions/ar-krym/ar-krym-embroidery-closeup.webp",
     "thumbnail": "/static/regions/ar-krym/ar-krym-embroidery-closeup-thumb.webp",
     "caption_uk": "Ілюстрація VyshyvankaDaily: мотив «Марам (дерево життя)» у кольорах регіону, крупний план. Умовне зображення, не реконструкція конкретної вишивки.",
     "caption_en": "Illustration by VyshyvankaDaily: close-up of the Maram (tree of life) motif in the region's colours. A stylised image, not a reconstruction of a real piece.",
-    "order": 0
+    "order": 1
   },
   {
     "region": "m-kyiv",

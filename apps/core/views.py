@@ -11,6 +11,8 @@ from django.utils.http import url_has_allowed_host_and_scheme
 from django.utils.translation import check_for_language
 from django.views.decorators.cache import cache_page
 
+from apps.patterns.services.photos import photos
+
 # Префікси НЕ-дефолтних мов (де prefix_default_language=False - українська
 # без префіксу, решта з ним). Зараз лише "en", але список сам розшириться,
 # якщо колись додасться третя мова.
@@ -182,7 +184,7 @@ def llms_txt(request):
         f"- [Символи на вишиванці]({base}/symbols/) / [Ukrainian embroidery symbols]"
         f"({base}/en/symbols/): значення ромба, хреста, зірки, дерева життя й інших мотивів",
         f"- [Старовинні вишиванки на фото]({base}/photos/) / [Antique vyshyvanka photos]"
-        f"({base}/en/photos/): 25 знімків музейних сорочок і архівних фото з 13 областей, "
+        f"({base}/en/photos/): музейні сорочки й архівні знімки, {len(photos())} фото, "
         "у кожного місце, час, музей, автор і ліцензія",
         f"- [Блог]({base}/blog/) / [Blog]({base}/en/blog/)",
         f"- [Ігри]({base}/games/) / [Games]({base}/en/games/): безкоштовні браузерні ігри; "
