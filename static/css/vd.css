@@ -788,6 +788,14 @@ a.vd-card:hover {
   color: var(--vd-muted);
   font-style: italic;
 }
+.vd-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+/* Підпис під віршем */
+.vd-prose blockquote em {
+  font-size: 0.86em;
+  font-style: normal;
+}
 .vd-prose img {
   max-width: 100%;
   border-radius: var(--vd-radius);
