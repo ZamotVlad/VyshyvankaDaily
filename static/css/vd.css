@@ -835,6 +835,23 @@ a.vd-card:hover {
 .vd-footer li {
   margin-bottom: 7px;
 }
+.vd-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, auto));
+  justify-content: space-between;
+  gap: 32px 40px;
+}
+.vd-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+@media (max-width: 900px) {
+  .vd-footer__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+}
 .vd-footer__bottom {
   border-top: 1px solid var(--vd-border);
   margin-top: 30px;

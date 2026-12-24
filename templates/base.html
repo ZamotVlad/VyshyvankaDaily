@@ -157,51 +157,52 @@
 
 <footer class="vd-footer">
 <div class="container">
-  <div class="row">
-    <div class="col-md-3 mb-4">
+  <div class="vd-footer__cols">
+    <div>
       <p class="vd-footer__title">VyshyvankaDaily</p>
-      <p class="mb-0">{% translate "Щодня - новий орнамент твоєї землі." %}</p>
-    </div>
-    <div class="col-md-3 mb-4">
-      <p class="vd-footer__title">{% translate "Регіони" %}</p>
+      <p>{% translate "Щодня - новий орнамент твоєї землі." %}</p>
       <ul>
+        <li><a href="https://www.pinterest.com/vyshyvankadaily/" rel="me noopener">Pinterest</a></li>
+        <li><a href="https://t.me/addstickers/KhrestykVyshyvankaDaily" rel="noopener">{% translate "Стікери в Telegram" %}</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="vd-footer__title">{% translate "Вишиванки" %}</p>
+      <ul>
+        <li><a href="{% url 'patterns:photos' %}">{% translate "Старовинні вишиванки на фото" %}</a></li>
         <li><a href="{% url 'patterns:region_detail' 'lvivska-oblast' %}">{% translate "Львівська область" %}</a></li>
         <li><a href="{% url 'patterns:region_detail' 'poltavska-oblast' %}">{% translate "Полтавська область" %}</a></li>
         <li><a href="{% url 'patterns:region_detail' 'm-kyiv' %}">{% translate "м. Київ" %}</a></li>
         <li><a href="{% url 'patterns:region_list' %}"><strong>{% translate "Усі 27 регіонів →" %}</strong></a></li>
       </ul>
     </div>
-    <div class="col-md-3 mb-4">
-      <p class="vd-footer__title">{% translate "Проєкт" %}</p>
+    <div>
+      <p class="vd-footer__title">{% translate "Створити й пограти" %}</p>
       <ul>
-        <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
-        <li><a href="{% url 'pages:faq' %}">FAQ</a></li>
-        <li><a href="{% url 'patterns:photos' %}">{% translate "Старовинні вишиванки на фото" %}</a></li>
         <li><a href="{% url 'schemes:tool' %}">{% translate "Схеми для вишивки" %}</a></li>
         <li><a href="{% url 'schemes:uzory' %}">{% translate "Узори для вишиванки" %}</a></li>
+        <li><a href="{% url 'name' %}">{% translate "Ім'я у вишиванці" %}</a></li>
+        <li><a href="{% url 'birthday:index' %}">{% translate "Знак дня народження" %}</a></li>
         <li><a href="{% url 'schemes:fony' %}">{% translate "Фони й PNG" %}</a></li>
         <li><a href="{% url 'tattoo' %}">{% translate "Ескізи тату" %}</a></li>
         <li><a href="{% url 'games:list' %}">{% translate "Ігри" %}</a></li>
-        <li><a href="{% url 'birthday:index' %}">{% translate "Знак дня народження" %}</a></li>
-        <li><a href="{% url 'name' %}">{% translate "Ім'я у вишиванці" %}</a></li>
-        <li><a href="{% url 'pages:support' %}">{% translate "Підтримати" %}</a></li>
-        <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
-        <li><a href="https://www.pinterest.com/vyshyvankadaily/" rel="me noopener">Pinterest</a></li>
-        <li><a href="https://t.me/addstickers/KhrestykVyshyvankaDaily" rel="noopener">{% translate "Стікери в Telegram" %}</a></li>
-        <li><a href="{% url 'blog:propose' %}">{% translate "Співпраця" %}</a></li>
-        <li><a href="{% url 'pages:sources' %}">{% translate "Як ми працюємо з джерелами" %}</a></li>
       </ul>
     </div>
-    <div class="col-md-3 mb-4">
-      <p class="vd-footer__title">{% translate "Правове" %}</p>
+    <div>
+      <p class="vd-footer__title">{% translate "Проєкт" %}</p>
       <ul>
-        <li><a href="{% url 'pages:terms' %}">{% translate "Умови використання" %}</a></li>
-        <li><a href="{% url 'pages:privacy' %}">{% translate "Політика конфіденційності" %}</a></li>
+        <li><a href="{% url 'pages:about' %}">{% translate "Про нас" %}</a></li>
+        <li><a href="{% url 'pages:sources' %}">{% translate "Як ми працюємо з джерелами" %}</a></li>
+        <li><a href="{% url 'pages:faq' %}">FAQ</a></li>
+        <li><a href="{% url 'blog:propose' %}">{% translate "Співпраця" %}</a></li>
+        <li><a href="{% url 'pages:contact' %}">{% translate "Контакти" %}</a></li>
+        <li><a href="{% url 'pages:support' %}">{% translate "Підтримати" %}</a></li>
       </ul>
     </div>
   </div>
   <div class="vd-footer__bottom d-flex justify-content-between flex-wrap gap-2">
     <span>&copy; {% now "Y" %} VyshyvankaDaily · <span class="vd-muted">v{{ site_version }}</span></span>
+    <span class="vd-footer__legal"><a href="{% url 'pages:terms' %}">{% translate "Умови використання" %}</a> <a href="{% url 'pages:privacy' %}">{% translate "Політика конфіденційності" %}</a></span>
     <span class="vd-muted">{% translate "Усі права захищені" %}</span>
   </div>
 </div>

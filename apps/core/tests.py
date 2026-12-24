@@ -913,6 +913,18 @@ class PurgedBootstrapTests(TestCase):
 
 
 class SiteVersionTests(TestCase):
+    def test_footer_columns_are_balanced(self):
+        import re
+
+        for url in ("/", "/en/"):
+            html = self.client.get(url).content.decode()
+            footer = html[html.index("<footer") : html.index("</footer>")]
+            columns = re.findall(r"<ul>(.*?)</ul>", footer, re.S)
+            self.assertEqual(len(columns), 4)
+            self.assertLessEqual(max(c.count("<li>") for c in columns), 8)
+            for path in ("terms-of-use", "privacy-policy"):
+                self.assertEqual(footer.count(f'/{path}/"'), 1)
+
     def test_footer_shows_version_without_beta(self):
         html = self.client.get("/").content.decode()
         self.assertIn(f"v{settings.SITE_VERSION}", html)

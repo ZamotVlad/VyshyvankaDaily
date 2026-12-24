@@ -9408,3 +9408,6 @@ msgstr "Telegram stickers"
 #~ msgstr ""
 #~ "We may update these terms without prior notice. The current version is "
 #~ "always available on this page."
+
+msgid "Створити й пограти"
+msgstr "Create and play"
