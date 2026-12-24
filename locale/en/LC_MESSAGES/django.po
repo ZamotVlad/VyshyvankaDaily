@@ -9269,6 +9269,9 @@ msgstr ""
 "Use it as an avatar or add it to an <a href=\"%(tattoo_url)s\">embroidery-"
 "style tattoo design</a>."
 
+msgid "Стікери в Telegram"
+msgstr "Telegram stickers"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

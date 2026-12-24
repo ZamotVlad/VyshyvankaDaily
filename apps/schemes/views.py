@@ -8,8 +8,8 @@ from django.utils.translation import gettext as _
 from apps.blog.models import BlogPost
 from apps.patterns.models import Region
 
+from .fony import STICKERS_URL, fony, pngs, ramky, stickers
 from .fony import data as fony_data
-from .fony import fony, pngs, ramky
 from .seo import (
     ARTICLES,
     PHRASES,
@@ -202,6 +202,8 @@ def fony_view(request):
         "items": items,
         "ramky": ramky(lang),
         "pngs": pngs(lang),
+        "stickers": stickers(lang),
+        "stickers_url": STICKERS_URL,
         "hero_d": by_slug["leleka"],
         "hero_p": by_slug["kit"],
         "init": [{**c, "main": c["main"]["key"]} for c in items],

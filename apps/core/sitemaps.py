@@ -29,7 +29,7 @@ UPDATED = {
     "games:game": date(2026, 12, 23),
     "schemes:tool": date(2026, 12, 23),
     "schemes:uzory": date(2026, 12, 23),
-    "schemes:fony": date(2026, 12, 23),
+    "schemes:fony": date(2026, 12, 24),
     "birthday:index": date(2026, 12, 22),
     "tattoo": date(2026, 12, 23),
     "name": date(2026, 12, 22),

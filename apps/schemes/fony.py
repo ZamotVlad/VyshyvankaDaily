@@ -181,3 +181,13 @@ def pngs(lang):
         _png(f"{ROOT}vyshyvanka-{s}", 400, text["sorochky"][s], region=region)
         for s, region in SOROCHKY.items()
     ] + [_png(f"{ROOT}vyshyvka-{s}", 400, text["motyvy"][s]) for s in MOTYVY]
+
+
+STICKERS_URL = "https://t.me/addstickers/KhrestykVyshyvankaDaily"
+
+
+def stickers(lang):
+    return [
+        {"src": static(f"schemes/stikery/kit-khrestyk-{slug}.webp"), "alt": alt}
+        for slug, alt in data()[lang]["stikery"]["alts"]
+    ]

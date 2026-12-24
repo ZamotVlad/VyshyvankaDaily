@@ -293,6 +293,24 @@ class FonyTests(TestCase):
             for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
                 self.assertRegex(tag, r'type="application/(ld\+)?json"')
 
+    def test_telegram_stickers(self):
+        from .fony import STICKERS_URL, data
+
+        for prefix, lang, footer in (
+            ("", "uk", "Стікери в Telegram"),
+            ("/en", "en", "Telegram stickers"),
+        ):
+            t = data()[lang]["stikery"]
+            for slug, _ in t["alts"]:
+                path = settings.BASE_DIR / f"static/schemes/stikery/kit-khrestyk-{slug}.webp"
+                self.assertLess(path.stat().st_size, 40_000)
+            html = self.client.get(f"{prefix}/schemes/fony/").content.decode()
+            self.assertIn(t["h"], html)
+            self.assertEqual(html.count("schemes/stikery/"), 6)
+            self.assertEqual(html.count(STICKERS_URL), 2)
+            home = self.client.get(f"{prefix}/")
+            self.assertContains(home, f'<a href="{STICKERS_URL}" rel="noopener">{footer}</a>', 1)
+
     def test_linked_from_menu_sitemap_and_llms(self):
         self.assertContains(self.client.get("/en/"), 'href="/en/schemes/fony/"', 3)
         self.assertContains(self.client.get("/schemes/uzory/"), "/schemes/fony/")

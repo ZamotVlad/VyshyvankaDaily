@@ -51,6 +51,15 @@
   <ul class="fn-png">{% for r in pngs %}<li><a href="{{ r.file }}" download="{{ r.name }}" aria-label="{{ t.dl_png }}: {{ r.alt }}"><img src="{{ r.thumb }}" width="400" height="400" alt="{{ r.alt }}" loading="lazy" decoding="async"></a><span>{{ r.alt }}</span></li>{% endfor %}</ul>
 </section>
 
+<section class="fn-stk" id="stikery">
+  <div>
+    <h2>{{ t.stikery.h }}</h2>
+    <p>{{ t.stikery.p }}</p>
+    <a class="vd-btn vd-btn--primary" href="{{ stickers_url }}" rel="noopener">{{ t.stikery.btn }}</a>
+  </div>
+  <ul>{% for r in stickers %}<li><img src="{{ r.src }}" width="320" height="320" alt="{{ r.alt }}" loading="lazy" decoding="async"></li>{% endfor %}</ul>
+</section>
+
 <div class="vd-doc fn-doc">
   <section>
     <h2>{{ t.size_h }}</h2>

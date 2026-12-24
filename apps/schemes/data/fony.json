@@ -414,6 +414,37 @@
    "vazon": "Вазон",
    "romb-iz-khrestykom": "Ромб",
    "vynohrad": "Виноград"
+  },
+  "stikery": {
+   "h": "Стікери для Telegram",
+   "p": "Кіт Хрестик, вишитий хрестиком: вітається, дякує, просить кави й кличе на борщ. Набір безкоштовний.",
+   "btn": "Додати стікери в Telegram",
+   "alts": [
+    [
+     "pryvit",
+     "Стікер: кіт Хрестик махає лапою, напис «Привіт!»"
+    ],
+    [
+     "borshchyk",
+     "Стікер: кіт Хрестик з мискою борщу, напис «Борщик?»"
+    ],
+    [
+     "67",
+     "Стікер: кіт Хрестик з цифрами 6 і 7, напис «Сікс севен»"
+    ],
+    [
+     "spershu-kava",
+     "Стікер: сонний кіт Хрестик з чашкою, напис «Спершу кава»"
+    ],
+    [
+     "slava-ukraini",
+     "Стікер: кіт Хрестик у вишиванці з прапором, напис «Слава Україні!»"
+    ],
+    [
+     "heroiam-slava",
+     "Стікер: кіт Хрестик у вишиванці з прапором, напис «Героям слава!»"
+    ]
+   ]
   }
  },
  "en": {
@@ -831,6 +862,37 @@
    "vazon": "Flowerpot",
    "romb-iz-khrestykom": "Rhombus",
    "vynohrad": "Grapes"
+  },
+  "stikery": {
+   "h": "Ukrainian stickers for Telegram",
+   "p": "Khrestyk the cat, drawn in cross-stitch, says hello and thank you, asks for coffee and offers borshch. The captions are in Ukrainian, and the set is free.",
+   "btn": "Add the stickers to Telegram",
+   "alts": [
+    [
+     "pryvit",
+     "Sticker: Khrestyk the cat waves, the caption says \"Hello!\" in Ukrainian"
+    ],
+    [
+     "borshchyk",
+     "Sticker: Khrestyk the cat with a bowl of borshch, the caption says \"Borshch?\" in Ukrainian"
+    ],
+    [
+     "67",
+     "Sticker: Khrestyk the cat holds the numbers 6 and 7, the caption says \"Six seven\" in Ukrainian letters"
+    ],
+    [
+     "spershu-kava",
+     "Sticker: a sleepy Khrestyk the cat with a cup, the caption says \"Coffee first\" in Ukrainian"
+    ],
+    [
+     "slava-ukraini",
+     "Sticker: Khrestyk the cat in a vyshyvanka with a flag, the caption says \"Glory to Ukraine!\" in Ukrainian"
+    ],
+    [
+     "heroiam-slava",
+     "Sticker: Khrestyk the cat in a vyshyvanka with a flag, the caption says \"Glory to the heroes!\" in Ukrainian"
+    ]
+   ]
   }
  }
 }
