@@ -302,6 +302,11 @@ class HeadMetaTests(TestCase):
         html = self.client.get("/en/").content.decode()
         self.assertIn('<html lang="en"', html)
 
+    def test_pinterest_domain_tag_on_home(self):
+        tag = '<meta name="p:domain_verify" content="38ce39a28b2400186c959a9b900a5730">'
+        for url in ("/", "/en/"):
+            self.assertContains(self.client.get(url), tag, count=1)
+
 
 class JsonLdTests(TestCase):
     def test_homepage_emits_valid_site_jsonld(self):
