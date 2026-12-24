@@ -14,7 +14,7 @@ register = template.Library()
 
 SITE_NAME = "VyshyvankaDaily"
 CONTACT_EMAIL = "vyshyvankadaily@gmail.com"
-SAME_AS = ["https://ko-fi.com/vyshyvankadaily"]
+SAME_AS = ["https://ko-fi.com/vyshyvankadaily", "https://www.pinterest.com/vyshyvankadaily/"]
 PERSON_SOURCE_TYPES = {"academic"}
 
 

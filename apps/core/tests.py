@@ -307,6 +307,15 @@ class HeadMetaTests(TestCase):
         for url in ("/", "/en/"):
             self.assertContains(self.client.get(url), tag, count=1)
 
+    def test_pinterest_profile_in_footer_and_schema(self):
+        link = (
+            '<a href="https://www.pinterest.com/vyshyvankadaily/" rel="me noopener">Pinterest</a>'
+        )
+        for url in ("/", "/en/"):
+            response = self.client.get(url)
+            self.assertContains(response, link, count=1)
+            self.assertContains(response, '"https://www.pinterest.com/vyshyvankadaily/"', count=2)
+
 
 class JsonLdTests(TestCase):
     def test_homepage_emits_valid_site_jsonld(self):
