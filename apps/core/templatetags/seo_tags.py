@@ -536,9 +536,12 @@ def jsonld_uzory(context):
 
 @register.simple_tag(takes_context=True)
 def jsonld_fony(context):
-    """Фони, рамки й PNG: ItemList із картинок."""
+    """Фони, рамки, PNG й листівки: ItemList із картинок."""
     images = [(c["name"], c["alt"], c["main"]["file"]) for c in context["items"]]
-    images += [(c["alt"], c["alt"], c["file"]) for c in context["ramky"] + context["pngs"]]
+    images += [
+        (c["alt"], c["alt"], c["file"])
+        for c in context["ramky"] + context["pngs"] + context["cards"]
+    ]
     return _image_collection(context, images)
 
 

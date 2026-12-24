@@ -183,6 +183,30 @@ def pngs(lang):
     ] + [_png(f"{ROOT}vyshyvka-{s}", 400, text["motyvy"][s]) for s in MOTYVY]
 
 
+def card_path(slug, lang):
+    return f"{ROOT}lystivka-{slug}-{lang}"
+
+
+def cards(lang):
+    """Листівки: текст на картинці й в alt - з fony.json, малює tools/fony/cards.cjs."""
+    text = data()[lang]["lystivky"]
+    quote = "«{}»" if lang == "uk" else '"{}"'
+    items = []
+    for slug, (lines, author) in text["items"].items():
+        phrase = quote.format(" ".join(lines).replace('"', "'"))
+        alt = f"{text['card']}: {phrase}" + (f", {author}" if author else "")
+        path = card_path(slug, lang)
+        items.append(
+            {
+                "file": static(f"{path}.jpg"),
+                "name": f"{path.rsplit('/', 1)[1]}.jpg",
+                "thumb": static(f"{path}-480.webp"),
+                "alt": alt,
+            }
+        )
+    return items
+
+
 STICKERS_URL = "https://t.me/addstickers/KhrestykVyshyvankaDaily"
 
 

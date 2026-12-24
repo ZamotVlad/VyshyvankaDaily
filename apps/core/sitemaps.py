@@ -167,7 +167,7 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
 
         from apps.patterns.services.photos import image_path as photo_path
         from apps.patterns.services.photos import photos
-        from apps.schemes.fony import FONY, fon_path, png_paths
+        from apps.schemes.fony import FONY, cards, fon_path, png_paths
         from apps.schemes.tattoo import SKETCHES, thumb_path
         from apps.schemes.uzory import SPECS, image_path
 
@@ -177,7 +177,8 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
             return [static(thumb_path(slug)) for slug in SKETCHES]
         if item == "schemes:fony":
             fony = [static(fon_path(slug, fmt)) for slug, _, formats in FONY for fmt in formats]
-            return fony + [static(f"{path}.png") for path, _ in png_paths()]
+            fony += [static(f"{path}.png") for path, _ in png_paths()]
+            return fony + [c["file"] for c in cards("uk")]
         return [static(image_path(slug)) for slug in SPECS]
 
 

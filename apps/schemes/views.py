@@ -9,6 +9,7 @@ from apps.blog.models import BlogPost
 from apps.patterns.models import Region
 
 from .fony import STICKERS_URL, fony, pngs, ramky, stickers
+from .fony import cards as fony_cards
 from .fony import data as fony_data
 from .seo import (
     ARTICLES,
@@ -202,6 +203,7 @@ def fony_view(request):
         "items": items,
         "ramky": ramky(lang),
         "pngs": pngs(lang),
+        "cards": fony_cards(lang),
         "stickers": stickers(lang),
         "stickers_url": STICKERS_URL,
         "hero_d": by_slug["leleka"],

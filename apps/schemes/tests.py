@@ -288,10 +288,31 @@ class FonyTests(TestCase):
             self.assertIn(key, html)
             self.assertEqual(html.count('class="fn-c '), len(FONY))
             self.assertIn('"@type": "CollectionPage"', html)
-            self.assertIn('"numberOfItems": 83', html)
+            self.assertIn('"numberOfItems": 95', html)
             self.assertNotIn("FAQPage", html)
             for tag in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>", html):
                 self.assertRegex(tag, r'type="application/(ld\+)?json"')
+
+    def test_cards(self):
+        from PIL import Image
+
+        from .fony import card_path, cards, data
+
+        self.assertEqual(
+            list(data()["uk"]["lystivky"]["items"]), list(data()["en"]["lystivky"]["items"])
+        )
+        for prefix, lang in (("", "uk"), ("/en", "en")):
+            items = data()[lang]["lystivky"]["items"]
+            self.assertEqual(len(items), 12)
+            for slug in items:
+                path = settings.BASE_DIR / "static" / card_path(slug, lang)
+                with Image.open(f"{path}.jpg") as img:
+                    self.assertEqual(img.size, (1080, 1350))
+                self.assertLess(Path(f"{path}-480.webp").stat().st_size, 80_000)
+            html = self.client.get(f"{prefix}/schemes/fony/").content.decode()
+            section = html[html.index('id="lystivky"') : html.index('id="stikery"')]
+            self.assertEqual(section.count("download="), 12)
+            self.assertEqual(len({c["alt"] for c in cards(lang)}), 12)
 
     def test_telegram_stickers(self):
         from .fony import STICKERS_URL, data

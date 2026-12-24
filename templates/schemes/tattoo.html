@@ -35,14 +35,14 @@
   <section>
     <h2>{{ t.mean_h }}</h2>
     {% for p in t.mean_p %}<p>{{ p }}</p>{% endfor %}
-    <div class="tt-tab"><table><thead><tr>{% for h in t.mean_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <div class="tt-tab" tabindex="0" role="region" aria-label="{{ t.mean_h }}"><table><thead><tr>{% for h in t.mean_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
     <tbody>{% for a, b, c in t.mean_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
     <p>{{ t.mean_after.0 }} <a href="{% url 'patterns:symbols' %}">{{ t.mean_link }}</a>.</p>
   </section>
   <section>
     <h2>{{ t.hand_h }}</h2>
     {% for p in t.hand_p %}<p>{{ p }}</p>{% endfor %}
-    <div class="tt-tab"><table><thead><tr>{% for h in t.hand_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <div class="tt-tab" tabindex="0" role="region" aria-label="{{ t.hand_h }}"><table><thead><tr>{% for h in t.hand_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
     <tbody>{% for a, b, c in t.hand_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
     {% for h, p in t.hand_sub %}<h3>{{ h }}</h3>
     <p>{{ p }}</p>{% endfor %}

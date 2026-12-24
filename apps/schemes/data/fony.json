@@ -6,7 +6,7 @@
   "crumb": "Фони з вишивкою",
   "schemes": "Схеми для вишивки",
   "h1": "Українські фони з вишивкою для телефона, комп'ютера і презентації",
-  "lede": "Тут 48 фонів з українською вишивкою, 8 рамок А4 і 27 картинок PNG без фону. Кожну намальовано хрестик за хрестиком. Обери, приміряй на екран і завантаж безкоштовно.",
+  "lede": "Тут 48 фонів з українською вишивкою, 8 рамок А4 і 27 картинок PNG без фону, а ще листівки, які можна переслати. Кожну намальовано хрестик за хрестиком. Обери, приміряй на екран і завантаж безкоштовно.",
   "btn_other": "Приміряти інший фон",
   "sec_label": "Настрій",
   "sec": [
@@ -137,15 +137,15 @@
   "faq": [
    [
     "Чи можна використовувати ці фони безкоштовно?",
-    "Так. Фони, рамки й PNG можна безкоштовно брати для себе, уроку, привітання, соцмереж, відео й презентації, зокрема робочої. Перепродавати самі файли або видавати їх за власні не можна. Якщо хочеш друкувати їх на товарах, спершу напиши нам."
+    "Так. Фони, рамки, листівки й PNG можна безкоштовно брати для себе, уроку, привітання, соцмереж, відео й презентації, зокрема робочої. Перепродавати самі файли або видавати їх за власні не можна. Якщо хочеш друкувати їх на товарах, спершу напиши нам."
    ],
    [
     "Чи є на картинках водяний знак?",
-    "Ні. На фонах, рамках і PNG немає підписів і логотипів, а реєструватися не треба. Якщо вкажеш VyshyvankaDaily як автора, нам буде приємно, але це не обов'язково."
+    "На фонах, рамках і PNG немає підписів і логотипів. Лише на листівках унизу дрібно написано адресу сайту. Реєструватися не треба. Якщо вкажеш VyshyvankaDaily як автора, нам буде приємно, але це не обов'язково."
    ],
    [
     "Який фон підійде до Дня вишиванки?",
-    "Для екрана телефона візьми одну із семи сорочок з регіональним орнаментом, для Zoom чи Teams - «Червоні ромби» або «Ружі на чорному», а для листівки - вишиванку PNG. День вишиванки у 2027 році припадає на 20 травня."
+    "Для екрана телефона візьми одну із семи сорочок з регіональним орнаментом, для Zoom чи Teams - «Червоні ромби» або «Ружі на чорному», а щоб привітати когось, надішли готову листівку «З Днем вишиванки!». День вишиванки у 2027 році припадає на 20 травня."
    ],
    [
     "Як зробити фон зі своїм іменем?",
@@ -445,6 +445,99 @@
      "Стікер: кіт Хрестик у вишиванці з прапором, напис «Героям слава!»"
     ]
    ]
+  },
+  "lystivky": {
+   "h": "Листівки й картинки з вишиванкою",
+   "p": "Дванадцять картинок із вишивкою й коротким текстом: на добрий ранок, на добраніч, з Днем вишиванки або просто так. Є рядки Тараса Шевченка, Олени Пчілки й два наші вірші, складені за допомогою ШІ. Натисни на листівку, щоб завантажити її й надіслати.",
+   "card": "Листівка",
+   "items": {
+    "lebedi": [
+     [
+      "Добре, що ти є."
+     ],
+     ""
+    ],
+    "maky": [
+     [
+      "Хрестик, хрестик, ще один -",
+      "Вийшов мак, а з ним жасмин.",
+      "Я сорочку одягну",
+      "І піду стрічать весну."
+     ],
+     ""
+    ],
+    "pivnyk": [
+     [
+      "Доброго ранку!",
+      "Півень уже встав,",
+      "тепер твоя черга."
+     ],
+     ""
+    ],
+    "nytka": [
+     [
+      "Між нами багато кілометрів",
+      "і одна нитка."
+     ],
+     ""
+    ],
+    "leleka": [
+     [
+      "Тут тебе завжди чекають."
+     ],
+     ""
+    ],
+    "hilka": [
+     [
+      "Люблю чепуритись."
+     ],
+     "Олена Пчілка"
+    ],
+    "karpaty": [
+     [
+      "Не поспішай.",
+      "Гори почекають."
+     ],
+     ""
+    ],
+    "sorochka-chernivetska": [
+     [
+      "З Днем вишиванки!"
+     ],
+     ""
+    ],
+    "soniakhy": [
+     [
+      "Хай світлих днів у тебе буде стільки,",
+      "скільки хрестиків на цьому полі."
+     ],
+     ""
+    ],
+    "ruzha": [
+     [
+      "Мережаю, вишиваю,",
+      "У неділю погуляю."
+     ],
+     "Тарас Шевченко"
+    ],
+    "pshenytsia": [
+     [
+      "Сорочку він лишив. Сказав мені:",
+      "- Вернусь - і вдягнемо удвох на свято.",
+      "Тепер рахую хрестики, не дні,",
+      "Бо хрестиків у ній також багато."
+     ],
+     ""
+    ],
+    "kit": [
+     [
+      "Добраніч.",
+      "Решту справ доробиш завтра."
+     ],
+     ""
+    ]
+   },
+   "dl": "Завантажити листівку"
   }
  },
  "en": {
@@ -454,7 +547,7 @@
   "crumb": "Embroidery backgrounds",
   "schemes": "Cross-stitch patterns",
   "h1": "Free Ukrainian embroidery backgrounds for phone, computer and slides",
-  "lede": "Here are 48 Ukrainian embroidery backgrounds, 8 A4 borders and 27 transparent PNG images, each drawn stitch by stitch. Pick one, try it on a screen and download it for free.",
+  "lede": "Here are 48 Ukrainian embroidery backgrounds, 8 A4 borders and 27 transparent PNG images, plus cards to send. Each is drawn stitch by stitch. Pick one, try it on a screen and download it for free.",
   "btn_other": "Try another one",
   "sec_label": "Mood",
   "sec": [
@@ -585,15 +678,15 @@
   "faq": [
    [
     "Are these Ukrainian backgrounds free to use?",
-    "Yes. You can use the backgrounds, borders and PNG images for free for yourself, a lesson, a greeting, social media, a video or slides, including slides for work. You may not resell the files or publish them as your own. If you want to print them on products, please write to us first."
+    "Yes. You can use the backgrounds, borders, cards and PNG images for free for yourself, a lesson, a greeting, social media, a video or slides, including slides for work. You may not resell the files or publish them as your own. If you want to print them on products, please write to us first."
    ],
    [
     "Do the images have a watermark?",
-    "No. There are no captions or logos on the backgrounds, borders and PNG images, and you do not need to sign up. Credit to VyshyvankaDaily is welcome but not required."
+    "There are no captions or logos on the backgrounds, borders and PNG images. Only the cards carry our web address in small print at the bottom. You do not need to sign up. Credit to VyshyvankaDaily is welcome but not required."
    ],
    [
     "Which background suits Vyshyvanka Day?",
-    "For a phone, take one of the seven shirts with regional patterns. For Zoom or Teams, try \"Red rhombuses\" or \"Roses on black\", and for a card use a vyshyvanka PNG. In 2027 Vyshyvanka Day is on 20 May."
+    "For a phone, take one of the seven shirts with regional patterns. For Zoom or Teams, try \"Red rhombuses\" or \"Roses on black\", and to greet someone, send the \"Happy Vyshyvanka Day!\" card. In 2027 Vyshyvanka Day is on 20 May."
    ],
    [
     "How can I make a background with my name?",
@@ -893,6 +986,99 @@
      "Sticker: Khrestyk the cat in a vyshyvanka with a flag, the caption says \"Glory to the heroes!\" in Ukrainian"
     ]
    ]
+  },
+  "lystivky": {
+   "h": "Ukrainian embroidery cards to send",
+   "p": "Twelve embroidered pictures with a few words on each: good morning, good night, happy Vyshyvanka Day, or no reason at all. Some carry lines by Taras Shevchenko and Olena Pchilka in our translation, and two carry our own short poems, written with the help of AI. Tap a card to download it, then send it to someone.",
+   "card": "Card",
+   "items": {
+    "lebedi": [
+     [
+      "I'm glad you exist."
+     ],
+     ""
+    ],
+    "maky": [
+     [
+      "One small cross, and then one more:",
+      "There's a poppy at the door.",
+      "I will wear my shirt today",
+      "And invite the spring to stay."
+     ],
+     ""
+    ],
+    "pivnyk": [
+     [
+      "Good morning!",
+      "The rooster is already up.",
+      "Now it's your turn."
+     ],
+     ""
+    ],
+    "nytka": [
+     [
+      "Many miles between us",
+      "and one thread."
+     ],
+     ""
+    ],
+    "leleka": [
+     [
+      "You always have a home here."
+     ],
+     ""
+    ],
+    "hilka": [
+     [
+      "I love dressing up."
+     ],
+     "Olena Pchilka"
+    ],
+    "karpaty": [
+     [
+      "Take your time.",
+      "The mountains will wait."
+     ],
+     ""
+    ],
+    "sorochka-chernivetska": [
+     [
+      "Happy Vyshyvanka Day!"
+     ],
+     ""
+    ],
+    "soniakhy": [
+     [
+      "May you have as many bright days",
+      "as there are stitches in this field."
+     ],
+     ""
+    ],
+    "ruzha": [
+     [
+      "I stitch, I embroider,",
+      "On Sunday I'll go strolling."
+     ],
+     "Taras Shevchenko"
+    ],
+    "pshenytsia": [
+     [
+      "He left his shirt and told me, \"Wait for me,",
+      "We'll wear them both together on the day.\"",
+      "I count the stitches now, not days. I see",
+      "There are so many. Still, I count away."
+     ],
+     ""
+    ],
+    "kit": [
+     [
+      "Good night.",
+      "The rest can wait till tomorrow."
+     ],
+     ""
+    ]
+   },
+   "dl": "Download the card"
   }
  }
 }

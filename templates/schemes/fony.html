@@ -51,6 +51,12 @@
   <ul class="fn-png">{% for r in pngs %}<li><a href="{{ r.file }}" download="{{ r.name }}" aria-label="{{ t.dl_png }}: {{ r.alt }}"><img src="{{ r.thumb }}" width="400" height="400" alt="{{ r.alt }}" loading="lazy" decoding="async"></a><span>{{ r.alt }}</span></li>{% endfor %}</ul>
 </section>
 
+<section class="fn-sec" id="lystivky">
+  <h2>{{ t.lystivky.h }}</h2>
+  <p>{{ t.lystivky.p }}</p>
+  <ul class="fn-lys">{% for r in cards %}<li><a href="{{ r.file }}" download="{{ r.name }}" aria-label="{{ t.lystivky.dl }}: {{ r.alt }}"><img src="{{ r.thumb }}" width="480" height="600" alt="{{ r.alt }}" loading="lazy" decoding="async"></a></li>{% endfor %}</ul>
+</section>
+
 <section class="fn-stk" id="stikery">
   <div>
     <h2>{{ t.stikery.h }}</h2>
@@ -64,7 +70,7 @@
   <section>
     <h2>{{ t.size_h }}</h2>
     <p>{{ t.size_p }}</p>
-    <div class="fn-tab"><table><thead><tr>{% for h in t.size_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <div class="fn-tab" tabindex="0" role="region" aria-label="{{ t.size_h }}"><table><thead><tr>{% for h in t.size_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
     <tbody>{% for a, b, c in t.size_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
   </section>
   {% for h, p, steps in t.how %}<section>
