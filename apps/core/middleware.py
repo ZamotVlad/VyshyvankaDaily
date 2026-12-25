@@ -92,6 +92,7 @@ class ContentSecurityPolicyMiddleware:
         response["Content-Security-Policy"] = (
             "default-src 'self'; " + script_src + fonts + "img-src 'self' data:; "
             f"connect-src 'self'{analytics_connect}; "
+            "frame-src 'self' https://www.youtube-nocookie.com; "
             "object-src 'none'; "
             "base-uri 'self'; "
             # Вхід через Google: форма переадресовує на його сторінку

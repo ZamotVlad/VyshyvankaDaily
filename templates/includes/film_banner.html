@@ -1,0 +1,20 @@
+{% load i18n static %}
+<section class="vd-film" aria-labelledby="film-title">
+  <img class="vd-film__img" src="{% static 'shchedryk/banner-1400.webp' %}" srcset="{% static 'shchedryk/banner-900.webp' %} 900w, {% static 'shchedryk/banner-1400.webp' %} 1400w" sizes="(max-width: 767px) 100vw, 700px" width="1400" height="700" alt="{% translate 'Вишита ластівка з червоною ниткою летить на тлі місяця' %}" fetchpriority="high" decoding="async">
+  <div class="vd-film__body">
+    <p class="vd-film__eyebrow">{% translate "Наше відео" %}</p>
+    <p class="vd-film__title" id="film-title">{% translate "«Щедрик», вишитий хрестиком" %}</p>
+    <p class="vd-film__text">{% translate "Ластівка несе червону нитку над Україною, і кожен із 27 регіонів оживає своїм узором." %}</p>
+    <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener" data-film="x0KBVODU7Q4">
+      <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg>
+      {% translate "Дивитися відео" %} <span class="vd-film__time">1:19</span>
+    </a>
+  </div>
+  <dialog class="vd-film__dialog" aria-label="{% translate '«Щедрик», вишитий хрестиком' %}">
+    <div class="vd-film__bar">
+      <a href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener">{% translate "Відкрити на YouTube" %}</a>
+      <button type="button" class="vd-film__close" aria-label="{% translate 'Закрити' %}" autofocus>×</button>
+    </div>
+    <div class="vd-film__frame"></div>
+  </dialog>
+</section>

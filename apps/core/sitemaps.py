@@ -22,7 +22,7 @@ UPDATED = {
     "pages:faq": date(2026, 12, 13),
     "pages:contact": date(2026, 10, 19),
     "pages:terms": date(2026, 12, 23),
-    "pages:privacy": date(2026, 12, 23),
+    "pages:privacy": date(2026, 12, 25),
     "blog:propose": date(2026, 10, 19),
     "games:list": date(2026, 12, 11),
     "games:nytka": date(2026, 12, 23),

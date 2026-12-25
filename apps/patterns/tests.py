@@ -1627,3 +1627,29 @@ class PhotosPageTests(TestCase):
         menu = header.split("Вишиванки<")[1].split("</details>")[0]
         for url in ("/photos/", "/symbols/"):
             self.assertIn(f'href="{url}"', menu)
+
+
+class HomeFilmBannerTests(TestCase):
+    def setUp(self):
+        give_motif(make_region("Регіон Ф", rotation_order=54))
+
+    def test_banner_links_to_video_without_loading_player(self):
+        html = self.client.get("/").content.decode()
+        self.assertIn('href="https://www.youtube.com/watch?v=x0KBVODU7Q4"', html)
+        self.assertIn('data-film="x0KBVODU7Q4"', html)
+        self.assertNotIn("<iframe", html)
+        self.assertNotIn("youtube-nocookie", html)
+
+    def test_banner_is_translated(self):
+        html = self.client.get("/en/").content.decode()
+        self.assertIn("Shchedryk in cross-stitch", html)
+        self.assertIn("Watch the film", html)
+
+    def test_csp_allows_only_youtube_nocookie_frames(self):
+        csp = self.client.get("/")["Content-Security-Policy"]
+        self.assertIn("frame-src 'self' https://www.youtube-nocookie.com;", csp)
+        self.assertNotIn("youtube", csp.split("script-src")[1].split(";")[0])
+
+    def test_privacy_mentions_youtube(self):
+        self.assertIn("YouTube", self.client.get("/privacy-policy/").content.decode())
+        self.assertIn("privacy-enhanced", self.client.get("/en/privacy-policy/").content.decode())
