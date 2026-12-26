@@ -329,6 +329,9 @@ class JsonLdTests(TestCase):
                 types.append(node.get("@type"))
         self.assertIn("Organization", types)
         self.assertIn("WebSite", types)
+        for node in blocks[0]["@graph"]:
+            self.assertEqual(node["name"], "VyshyvankaDaily")
+            self.assertIn("Вишиванка Дейлі", node["alternateName"])
 
     def test_jsonld_escapes_angle_brackets(self):
         """Неекранований < розірвав би сам тег script."""

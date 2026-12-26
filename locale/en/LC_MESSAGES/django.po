@@ -9311,6 +9311,13 @@ msgstr "Open on YouTube"
 msgid "Календар 2027"
 msgstr "Calendar 2027"
 
+msgid ""
+"Назву VyshyvankaDaily пишемо одним словом, а читаємо «Вишиванка Дейлі»: "
+"вишиванка щодня."
+msgstr ""
+"We write the name VyshyvankaDaily as one word and read it as \"Vyshyvanka "
+"Daily\": a vyshyvanka every day."
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 

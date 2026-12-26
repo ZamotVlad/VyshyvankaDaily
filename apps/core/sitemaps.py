@@ -17,7 +17,7 @@ UPDATED = {
     "patterns:region_list": date(2026, 12, 23),
     "blog:list": date(2026, 12, 23),
     "blog:section": date(2026, 12, 23),
-    "pages:about": date(2026, 12, 13),
+    "pages:about": date(2026, 12, 26),
     "pages:sources": date(2026, 12, 23),
     "pages:faq": date(2026, 12, 13),
     "pages:contact": date(2026, 10, 19),

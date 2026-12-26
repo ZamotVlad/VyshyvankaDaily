@@ -13,6 +13,8 @@ from apps.patterns.templatetags.region_tags import region_lead
 register = template.Library()
 
 SITE_NAME = "VyshyvankaDaily"
+# Як назву набирають у пошуку; на сайті пишемо лише разом.
+ALT_NAMES = ["Vyshyvanka Daily", "Вишиванка Дейлі", "ВишиванкаДейлі"]
 CONTACT_EMAIL = "vyshyvankadaily@gmail.com"
 SAME_AS = ["https://ko-fi.com/vyshyvankadaily", "https://www.pinterest.com/vyshyvankadaily/"]
 PERSON_SOURCE_TYPES = {"academic"}
@@ -47,6 +49,7 @@ def _publisher(request):
         "@type": "Organization",
         "@id": f"{home}#organization",
         "name": SITE_NAME,
+        "alternateName": ALT_NAMES,
         "url": home,
         "logo": _logo(request),
     }
@@ -112,6 +115,7 @@ def jsonld_site(context):
                 "@id": f"{home}#website",
                 "url": home,
                 "name": SITE_NAME,
+                "alternateName": ALT_NAMES,
                 "publisher": {"@id": f"{home}#organization"},
                 "inLanguage": context.get("LANGUAGE_CODE", "uk"),
             },

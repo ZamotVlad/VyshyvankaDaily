@@ -174,6 +174,9 @@ def llms_txt(request):
         "перевірені джерела (музеї, наукові видання), а також статті про вишиванку, рушники "
         "й українську культуру. Двомовний сайт: українська (основна) і англійська (/en/).",
         "",
+        "Назва: VyshyvankaDaily, одним словом. Її також шукають як Vyshyvanka Daily, "
+        "Вишиванка Дейлі. / The name is one word, also searched as Vyshyvanka Daily.",
+        "",
         "> Ornaments of Ukrainian embroidery from 27 regions of Ukraine: symbolism, colours, "
         "techniques and verified sources (museums, academic publications), plus articles on the "
         "vyshyvanka, rushnyky and Ukrainian culture. English version under /en/.",
