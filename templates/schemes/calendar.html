@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'calendar/og.jpg' %}">
+{% inline_css "calendar/calendar.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_calendar %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<div class="cl-top">
+  <header class="vd-page-head">
+    <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+    <h1>{{ t.h1 }}</h1>
+    <p class="vd-page-head__lede">{{ t.lede }}</p>
+    <div class="cl-dl">
+      <p><a class="vd-btn vd-btn--primary" href="{{ full.url }}" download="{{ full.name }}">{{ full.label }}</a><span>{{ full.note }}</span></p>
+      <p><a class="vd-btn vd-btn--ghost" href="{{ one.url }}" download="{{ one.name }}">{{ one.label }}</a><span>{{ one.note }}</span></p>
+    </div>
+  </header>
+  <div class="cl-hero"><img src="{{ sheet.thumb }}" alt="" width="480" height="679" decoding="async"><img src="{{ cover.big }}" srcset="{{ cover.thumb }} 480w, {{ cover.big }} 800w" sizes="(max-width:820px) 56vw, 360px" alt="{{ cover.alt }}" width="800" height="1131" fetchpriority="high"></div>
+</div>
+
+<section class="cl-gal" id="cl">
+  <h2>{{ t.gal_h }}</h2>
+  <p class="cl-lead">{{ t.gal_p }}</p>
+  <ul id="cl-list">{% for m in months %}
+    <li id="{{ m.slug }}"><a href="{{ m.file }}" data-i="{{ forloop.counter0 }}" data-big="{{ m.big }}" data-title="{{ m.title }}" data-find="{{ m.find }}" aria-label="{{ m.open }}"><img src="{{ m.thumb }}" srcset="{{ m.small }} 240w, {{ m.thumb }} 480w" sizes="(max-width:560px) 44vw, (max-width:980px) 30vw, 250px" alt="{{ m.alt }}" width="480" height="679" loading="lazy" decoding="async"></a></li>{% endfor %}
+  </ul>
+</section>
+
+<div class="vd-doc cl-doc">
+  {% for s in tables %}<section>
+    <h2>{{ s.h }}</h2>
+    <p>{{ s.p }}</p>
+    <div class="cl-tab" tabindex="0" role="region" aria-label="{{ s.h }}"><table><thead><tr>{% for h in t.th %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for iso, day, week, name in s.rows %}<tr><th scope="row"><time datetime="{{ iso }}">{{ day }}</time></th><td>{{ week }}</td><td>{{ name }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  {% endfor %}
+  <section>
+    <h2>{{ t.print_h }}</h2>
+    <ol>{% for s in t.print %}<li>{{ s }}</li>{% endfor %}</ol>
+  </section>
+  <section>
+    <h2>{{ t.pic_h }}</h2>
+    <p>{{ t.pic_p }}</p>
+    <div class="cl-tab" tabindex="0" role="region" aria-label="{{ t.pic_h }}"><table><thead><tr>{% for h in t.pic_th %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for m in months %}<tr><th scope="row">{{ m.name }}</th><td>{{ m.scene }}</td><td>{% if m.link %}<a href="{{ m.link.0 }}">{{ m.link.1 }}</a>{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a }}</p>
+    {% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.more_h }}</h2>
+    <ul>{% for name, label in t.more %}<li><a href="{% url name %}">{{ label }}</a></li>{% endfor %}</ul>
+    <p class="cl-src">{{ t.sources }}</p>
+  </section>
+  {% include "includes/support_note.html" with text=t.support %}
+</div>
+
+<dialog class="cl-d" id="cl-d" aria-labelledby="cl-name">
+  <div class="cl-d__bar"><h2 id="cl-name"></h2><button type="button" id="cl-prev" aria-label="{{ t.prev }}">←</button><button type="button" id="cl-next" aria-label="{{ t.next }}">→</button><button type="button" id="cl-x" aria-label="{{ t.close }}">✕</button></div>
+  <img id="cl-img" alt="" width="800" height="1131">
+  <div class="cl-d__foot"><p><b>{{ t.find_label }}</b> <span id="cl-find"></span></p><a class="vd-btn vd-btn--primary" id="cl-dl" href="#" download>{{ t.dl_month }}</a></div>
+</dialog>
+<script src="{% static 'calendar/calendar.js' %}" defer></script>
+{% endblock %}

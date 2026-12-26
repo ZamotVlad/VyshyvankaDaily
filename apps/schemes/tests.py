@@ -405,3 +405,82 @@ class TattooTests(TestCase):
             self.assertIn('"ItemList"', html)
             self.assertEqual(html.count("<h1"), 1)
         self.assertNotRegex(html.split("<main")[1].split("</main")[0], "[А-Яа-яІіЇїЄє]")
+
+
+class CalendarTests(TestCase):
+    """Календар /calendar/."""
+
+    def test_holidays_match_the_year(self):
+        from .calendar_page import data, holidays
+
+        year = data()["year"]
+        rows = {lang: data()[lang]["days"] for lang in ("uk", "en")}
+        for lang, days in rows.items():
+            dates = [(m, d) for m, d, *_ in days]
+            self.assertEqual(dates, sorted(dates), lang)
+            self.assertEqual(len(holidays(lang, "state")), 11, lang)
+        en = [row[:3] for row in rows["en"] if row[2] != "west"]
+        self.assertEqual([row[:3] for row in rows["uk"]], en)
+        a, b, c = year % 19, year % 4, year % 7
+        d = (19 * a + 15) % 30
+        julian = date(year, 3, 22) + timedelta(days=d + (2 * b + 4 * c + 6 * d + 6) % 7)
+        easter = julian + timedelta(days=13)
+        moving = {"Великдень": 0, "Вербна неділя": -7, "Трійця, Зелені свята": 49}
+        moving |= {"Вознесіння Господнє": 39, "Початок Великого посту": -48}
+        byname = {name: date(year, m, d) for m, d, _, name, _ in rows["uk"]}
+        for name, shift in moving.items():
+            self.assertEqual(byname[name], easter + timedelta(days=shift), name)
+        vyshyvanka = byname["День вишиванки"]
+        self.assertEqual((vyshyvanka.weekday(), (vyshyvanka.day - 1) // 7), (3, 2))
+        holodomor = byname["День пам'яті жертв голодоморів"]
+        self.assertEqual((holodomor.weekday(), (holodomor.day - 1) // 7), (5, 3))
+
+    def test_files_and_texts(self):
+        from PIL import Image
+
+        from .calendar_page import ROOT, SIZE, data, page_path
+
+        static = settings.BASE_DIR / "static"
+        for lang, limit in (("uk", 140), ("en", 155)):
+            t = data()[lang]
+            for slug in t["files"]["slugs"]:
+                with Image.open(static / page_path(lang, slug)) as img:
+                    self.assertEqual(img.size, SIZE, slug)
+            for slug in [*t["files"]["slugs"], "cover", "year"]:
+                for width in (240, 480, 800):
+                    self.assertTrue((static / page_path(lang, slug, f"-{width}.webp")).exists())
+            for kind in ("full", "one"):
+                pdf = (static / ROOT / t["files"][kind]).read_bytes()
+                self.assertTrue(pdf.startswith(b"%PDF"))
+            for key in ("months", "months_gen", "find", "scenes"):
+                self.assertEqual(len(t[key]), 12, key)
+            self.assertLessEqual(len(t["title"]), 60)
+            self.assertLessEqual(len(t["description"]), limit)
+            self.assertNotRegex(json.dumps(t, ensure_ascii=False), "[—–]")
+
+    def test_page_in_both_languages(self):
+        for prefix, words in (
+            ("", ("Календар 2027", "2 травня", "Державні свята 2027")),
+            ("/en", ("Ukrainian calendar 2027", "Ukrainian Easter", "Public holidays")),
+        ):
+            html = self.client.get(f"{prefix}/calendar/").content.decode()
+            for word in words:
+                self.assertIn(word, html)
+            self.assertEqual(html.count("data-big="), 12)
+            self.assertEqual(html.count("<h1"), 1)
+            self.assertIn('"application/pdf"', html)
+        self.assertNotRegex(html.split("<main")[1].split("</main")[0], "[А-Яа-яІіЇїЄє]")
+
+    def test_links_lead_to_open_pages(self):
+        from .calendar_page import data
+
+        for lang in ("uk", "en"):
+            for path, _ in data()[lang]["links"].values():
+                if "/blog/" not in path:
+                    self.assertEqual(self.client.get(path).status_code, 200, path)
+
+    def test_home_shows_calendar(self):
+        for prefix in ("", "/en"):
+            html = self.client.get(f"{prefix}/").content.decode()
+            self.assertIn('class="vd-cal"', html)
+            self.assertIn(f'href="{prefix}/calendar/"', html)

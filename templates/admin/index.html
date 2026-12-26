@@ -55,7 +55,7 @@
   <a href="{% url "admin:core_downloadcounter_changelist" %}" class="block p-4 bg-white border rounded-default transition-colors hover:border-primary-600 dark:bg-base-900 dark:border-base-800">
     <div class="mb-2 font-semibold">Завантаження цього місяця</div>
     {% for d in vd_downloads %}
-      <div class="text-sm">{{ d.total }} · {{ d.kind }}: {{ d.file|cut:"schemes/fony/"|cut:"tattoo/tatu-vyshyvanka-" }}</div>
+      <div class="text-sm">{{ d.total }} · {{ d.kind }}: {{ d.file|cut:"schemes/fony/"|cut:"tattoo/tatu-vyshyvanka-"|cut:"calendar/" }}</div>
     {% empty %}
       <div class="text-sm text-base-500">Ще немає завантажень.</div>
     {% endfor %}

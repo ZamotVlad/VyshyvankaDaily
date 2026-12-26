@@ -1,0 +1,8 @@
+<section class="vd-cal" aria-labelledby="cal-title">
+  <a class="vd-cal__fan" href="{% url 'calendar' %}" tabindex="-1" aria-hidden="true">{% for m in fan %}<img src="{{ m.small }}" alt="" width="240" height="339" loading="lazy" decoding="async">{% endfor %}</a>
+  <div class="vd-cal__body">
+    <h2 class="vd-cal__title" id="cal-title">{{ p.title }}</h2>
+    <p class="vd-cal__text">{{ p.text }}</p>
+    <p class="vd-cal__go"><a class="vd-btn vd-btn--primary" href="{{ full.url }}" download="{{ full.name }}">{{ p.btn }}</a><a class="vd-cal__more" href="{% url 'calendar' %}">{{ p.more }} →</a></p>
+  </div>
+</section>

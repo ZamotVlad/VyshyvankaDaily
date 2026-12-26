@@ -20,7 +20,7 @@ from apps.core.views import (
     security_txt,
     set_language_view,
 )
-from apps.schemes.views import tattoo_view
+from apps.schemes.views import calendar_view, tattoo_view
 
 sitemaps = SITEMAPS
 
@@ -58,6 +58,7 @@ urlpatterns += i18n_patterns(
     path("birthday/", include("apps.birthday.urls")),
     path("name/", name_view, name="name"),
     path("tattoo/", tattoo_view, name="tattoo"),
+    path("calendar/", calendar_view, name="calendar"),
     path("", include("apps.pages.urls")),
     prefix_default_language=False,
 )

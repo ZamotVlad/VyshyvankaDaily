@@ -487,7 +487,7 @@ def jsonld_scheme_tool(context):
     return _script(data)
 
 
-def _image_collection(context, images):
+def _image_collection(context, images, extra=None):
     """CollectionPage зі списком картинок (назва, підпис, адреса) з автором і ліцензією."""
     request = context["request"]
     org = {"@type": "Organization", "name": SITE_NAME, "url": _home(request)}
@@ -525,7 +525,7 @@ def _image_collection(context, images):
             ],
         },
     }
-    return _script(data)
+    return _script(data | (extra or {}))
 
 
 @register.simple_tag(takes_context=True)
@@ -549,6 +549,25 @@ def jsonld_fony(context):
 def jsonld_tattoo(context):
     """Ескізи тату: ItemList із картинок."""
     return _image_collection(context, [(c["name"], c["alt"], c["thumb"]) for c in context["items"]])
+
+
+@register.simple_tag(takes_context=True)
+def jsonld_calendar(context):
+    """Календар: ItemList сторінок місяців і два PDF."""
+    request = context["request"]
+    files = [
+        {
+            "@type": "MediaObject",
+            "name": pdf["label"],
+            "description": pdf["note"],
+            "encodingFormat": "application/pdf",
+            "contentUrl": request.build_absolute_uri(pdf["url"]),
+        }
+        for pdf in (context["full"], context["one"])
+    ]
+    images = [(m["title"], m["alt"], m["file"]) for m in context["months"]]
+    extra = {"temporalCoverage": str(context["year"]), "associatedMedia": files}
+    return _image_collection(context, images, extra)
 
 
 @register.simple_tag(takes_context=True)

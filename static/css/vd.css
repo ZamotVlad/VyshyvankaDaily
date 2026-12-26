@@ -2961,6 +2961,78 @@ main:focus {
   }
 }
 
+/* Календар на головній */
+.vd-cal {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 12px 40px;
+  align-items: center;
+  margin: 40px 0;
+  padding: 26px 0;
+  border-block: 1px solid var(--vd-border);
+}
+.vd-cal__fan {
+  position: relative;
+  display: block;
+  height: 214px;
+}
+.vd-cal__fan img {
+  position: absolute;
+  left: 80px;
+  top: 8px;
+  width: 140px;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s;
+}
+.vd-cal__fan img:nth-child(1) {
+  transform: translateX(-66px) rotate(-9deg);
+}
+.vd-cal__fan img:nth-child(2) {
+  transform: translateX(66px) rotate(9deg);
+}
+.vd-cal__fan:hover img:nth-child(1) {
+  transform: translateX(-74px) rotate(-12deg);
+}
+.vd-cal__fan:hover img:nth-child(2) {
+  transform: translateX(74px) rotate(12deg);
+}
+.vd-cal__title {
+  margin: 0 0 8px;
+  font-family: var(--vd-font-display);
+  font-size: clamp(22px, 3vw, 30px);
+}
+.vd-cal__text {
+  max-width: 56ch;
+  margin: 0 0 16px;
+  color: var(--vd-muted);
+}
+.vd-cal__go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  margin: 0;
+}
+.vd-cal__more {
+  padding: 10px 0;
+}
+@media (max-width: 760px) {
+  .vd-cal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vd-cal__fan {
+    width: 300px;
+    margin: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vd-cal__fan img {
+    transition: none;
+  }
+}
+
 /* Знак дня народження: блок на головній */
 .vd-make {
   margin: 36px 0 40px;

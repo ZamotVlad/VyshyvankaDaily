@@ -537,6 +537,6 @@ window.vdCount = function (href) {
 document.addEventListener("click", function (e) {
   var a =
     e.target.closest &&
-    e.target.closest('a[href$=".pptx"],a[href*="/static/schemes/fony/"],a[href*="/static/tattoo/"]');
+    e.target.closest('a[href$=".pptx"],a[href*="/static/schemes/fony/"],a[href*="/static/tattoo/"],a[href*="/static/calendar/"]');
   if (a && !e.defaultPrevented) window.vdCount(a.href);
 });

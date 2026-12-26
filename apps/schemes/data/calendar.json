@@ -1,0 +1,984 @@
+{
+ "year": 2027,
+ "uk": {
+  "months": [
+   "Січень",
+   "Лютий",
+   "Березень",
+   "Квітень",
+   "Травень",
+   "Червень",
+   "Липень",
+   "Серпень",
+   "Вересень",
+   "Жовтень",
+   "Листопад",
+   "Грудень"
+  ],
+  "months_gen": [
+   "січня",
+   "лютого",
+   "березня",
+   "квітня",
+   "травня",
+   "червня",
+   "липня",
+   "серпня",
+   "вересня",
+   "жовтня",
+   "листопада",
+   "грудня"
+  ],
+  "week": [
+   "Пн",
+   "Вт",
+   "Ср",
+   "Чт",
+   "Пт",
+   "Сб",
+   "Нд"
+  ],
+  "week_long": [
+   "понеділок",
+   "вівторок",
+   "середа",
+   "четвер",
+   "п'ятниця",
+   "субота",
+   "неділя"
+  ],
+  "days": [
+   [
+    1,
+    1,
+    "state",
+    "Новий рік",
+    "Новий рік"
+   ],
+   [
+    1,
+    6,
+    "church",
+    "Водохреще (Богоявлення)",
+    "Водохреще"
+   ],
+   [
+    1,
+    22,
+    "day",
+    "День Соборності України",
+    "День Соборності"
+   ],
+   [
+    2,
+    2,
+    "church",
+    "Стрітення Господнє",
+    "Стрітення"
+   ],
+   [
+    2,
+    21,
+    "day",
+    "Міжнародний день рідної мови",
+    "День рідної мови"
+   ],
+   [
+    3,
+    8,
+    "state",
+    "Міжнародний жіночий день",
+    "Міжнародний жіночий день"
+   ],
+   [
+    3,
+    9,
+    "day",
+    "День народження Тараса Шевченка",
+    "День народження Шевченка"
+   ],
+   [
+    3,
+    15,
+    "church",
+    "Початок Великого посту",
+    ""
+   ],
+   [
+    3,
+    25,
+    "church",
+    "Благовіщення",
+    ""
+   ],
+   [
+    4,
+    25,
+    "church",
+    "Вербна неділя",
+    "Вербна неділя"
+   ],
+   [
+    4,
+    30,
+    "church",
+    "Страсна (Велика) п'ятниця",
+    "Страсна п’ятниця"
+   ],
+   [
+    5,
+    1,
+    "state",
+    "День праці",
+    "День праці"
+   ],
+   [
+    5,
+    2,
+    "state",
+    "Великдень",
+    "Великдень"
+   ],
+   [
+    5,
+    8,
+    "state",
+    "День пам'яті та перемоги над нацизмом у Другій світовій війні",
+    "День пам’яті та перемоги"
+   ],
+   [
+    5,
+    20,
+    "day",
+    "День вишиванки",
+    "День вишиванки"
+   ],
+   [
+    6,
+    10,
+    "church",
+    "Вознесіння Господнє",
+    ""
+   ],
+   [
+    6,
+    20,
+    "state",
+    "Трійця, Зелені свята",
+    "Трійця, Зелені свята"
+   ],
+   [
+    6,
+    24,
+    "church",
+    "Різдво Івана Хрестителя, Івана Купала",
+    "Різдво Івана Хрестителя, Купала"
+   ],
+   [
+    6,
+    28,
+    "state",
+    "День Конституції України",
+    "День Конституції"
+   ],
+   [
+    6,
+    29,
+    "church",
+    "День апостолів Петра і Павла",
+    ""
+   ],
+   [
+    7,
+    15,
+    "state",
+    "День Української Державності",
+    "День Української Державності"
+   ],
+   [
+    8,
+    1,
+    "church",
+    "Маковія, Медовий Спас",
+    "Маковія"
+   ],
+   [
+    8,
+    6,
+    "church",
+    "Преображення, Яблучний Спас",
+    "Преображення, Яблучний Спас"
+   ],
+   [
+    8,
+    15,
+    "church",
+    "Успіння Пресвятої Богородиці",
+    "Успіння Богородиці"
+   ],
+   [
+    8,
+    23,
+    "day",
+    "День Державного Прапора України",
+    "День Державного Прапора"
+   ],
+   [
+    8,
+    24,
+    "state",
+    "День Незалежності України",
+    "День Незалежності"
+   ],
+   [
+    9,
+    1,
+    "day",
+    "День знань",
+    "День знань"
+   ],
+   [
+    9,
+    8,
+    "church",
+    "Різдво Пресвятої Богородиці",
+    "Різдво Богородиці"
+   ],
+   [
+    9,
+    14,
+    "church",
+    "Воздвиження Чесного Хреста",
+    ""
+   ],
+   [
+    10,
+    1,
+    "state",
+    "День захисників і захисниць України; Покрова",
+    "День захисників і захисниць. Покрова"
+   ],
+   [
+    10,
+    27,
+    "day",
+    "День української писемності та мови",
+    "День писемності та мови"
+   ],
+   [
+    11,
+    21,
+    "day",
+    "День Гідності та Свободи",
+    "День Гідності та Свободи"
+   ],
+   [
+    11,
+    27,
+    "day",
+    "День пам'яті жертв голодоморів",
+    "День пам’яті жертв голодоморів"
+   ],
+   [
+    12,
+    6,
+    "church",
+    "День святого Миколая",
+    "Святого Миколая"
+   ],
+   [
+    12,
+    24,
+    "church",
+    "Святий вечір",
+    "Святий вечір"
+   ],
+   [
+    12,
+    25,
+    "state",
+    "Різдво Христове",
+    "Різдво"
+   ]
+  ],
+  "find_label": "Знайди",
+  "find": [
+   "кота, трьох снігурів, синичку в годівничці, зайця",
+   "трьох синичок, горобця, шматочок сала, кота",
+   "кота, кораблик, горобця, червону нитку",
+   "шість писанок, писачок, курку, кота",
+   "кота, трьох метеликів, чотирьох курчат, трьох ластівок",
+   "п'ять вінків, жабку, цвіт папороті, кота",
+   "кота, їжака, паляницю, вітряк",
+   "п'ять падаючих зір, трьох сонних бджіл, мед, кота",
+   "сім журавлів, павутинку, шкільний ранець, їжака, кота",
+   "п'ять гарбузів, калину, їжака, кота",
+   "двох котів, прядку, скриню, недошитий узор",
+   "дванадцять страв, солом'яного павука, пса, кота"
+  ],
+  "scenes": [
+   "Засніжений двір уночі: хата, сніговик у солом'яному брилі, санчата, снігурі на дереві",
+   "Замерзле вікно зблизька: рудий кіт, громнична свічка, синички на підвіконні",
+   "Лелеки повернулися до гнізда над хатою, на річці тане крига, цвітуть підсніжники",
+   "Стіл у саду: писанки в кошику, свічка, писачок і фарби, верба в глеку",
+   "Чотири вишиванки сохнуть на мотузці, цвіте бузок, кіт спить у кошику з білизною",
+   "Ніч на Івана Купала: вінки зі свічками на річці, кіт у човні, цвіт папороті",
+   "Пшеничне поле, копи, лелека, вітряк і кіт на стозі",
+   "Вечір із зорепадом: соняшники, прапор біля хати, кошик яблук на Спаса, мед і кавун",
+   "Яблуня з драбиною, глечики на тину, журавлиний ключ, шкільний ранець",
+   "Поріг хати: гарбузи, кукурудза, цибуля й перець під стріхою, кошик грибів",
+   "Вечір біля печі: вишивка на п'яльцях, прядка, розписна скриня, дощ за вікном",
+   "Святвечір: дідух, солом'яний павук, дванадцять страв і калач зі свічкою"
+  ],
+  "cover_title": "Одна хата,<br>дванадцять місяців",
+  "cover_text": "Вишитий календар з українськими святами. На кожній сторінці ховається рудий кіт. Знайдеш усі дванадцять разів?",
+  "legend": "Червоним - державні свята й неробочі дні. Церковні свята - за новим календарем.",
+  "one_title": "Календар 2027",
+  "files": {
+   "full": "kalendar-2027-z-ukrainskymy-sviatamy-a4.pdf",
+   "one": "kalendar-2027-na-odnomu-arkushi-a4.pdf",
+   "month": "kalendar-2027-",
+   "slugs": [
+    "sichen",
+    "liutyi",
+    "berezen",
+    "kviten",
+    "traven",
+    "cherven",
+    "lypen",
+    "serpen",
+    "veresen",
+    "zhovten",
+    "lystopad",
+    "hruden"
+   ]
+  },
+  "title": "Календар 2027 зі святами українською: роздрукувати на А4",
+  "description": "Календар 2027 українською безкоштовно: PDF для друку на А4, 12 місяців і рік на аркуші. Державні й церковні свята, Великдень 2 травня.",
+  "crumb": "Календар 2027",
+  "eyebrow": "Безкоштовно, PDF для друку на А4",
+  "h1": "Календар 2027 з українськими святами",
+  "lede": "Настінний календар на 2027 рік українською мовою: обкладинка і 12 місяців, намальованих хрестиком. Державні, церковні й пам'ятні дати вписані просто в клітинки. Завантажте PDF і роздрукуйте вдома, реєстрація не потрібна.",
+  "dl_full": "Завантажити календар",
+  "dl_full_note": "PDF, 13 сторінок А4, {mb} МБ",
+  "dl_one": "Рік на одному аркуші",
+  "dl_one_note": "PDF, 1 сторінка А4, {mb} МБ",
+  "gal_h": "Календар на 12 місяців: одна хата, цілий рік",
+  "gal_p": "Хата всюди та сама, а подвір'я живе за українським календарем: від снігурів у січні до дідуха в грудні. На кожній сторінці ховається рудий кіт. Натисніть на місяць, щоб розглянути його зблизька або завантажити окремо.",
+  "cover_alt": "Обкладинка календаря 2027: хата посеред зими, весни, літа й осені, вишита хрестиком",
+  "month_alt": "Календар на {month} 2027 зі святами. {scene}",
+  "open": "Розглянути: {month} 2027",
+  "dl_month": "Завантажити місяць",
+  "close": "Закрити",
+  "prev": "Попередній місяць",
+  "next": "Наступний місяць",
+  "state_h": "Державні свята 2027 в Україні",
+  "state_p": "У 2027 році в Україні 9 державних свят і ще 2 неробочі дні: Великдень 2 травня і Трійця 20 червня. Перелік визначає стаття 73 Кодексу законів про працю. Поки діє воєнний стан, ці дні робочі, додаткових вихідних немає.",
+  "church_h": "Церковні свята 2027 за новим календарем",
+  "church_p": "Великдень у 2027 році 2 травня, Трійця 20 червня, Різдво 25 грудня. Так святкують Православна церква України й Українська греко-католицька церква, які перейшли на новоюліанський календар 1 вересня 2023 року.",
+  "day_h": "Пам'ятні й культурні дати 2027 року",
+  "day_p": "Ці дні не вихідні, але без них український рік неповний. День вишиванки щороку припадає на третій четвер травня, у 2027 році це 20 травня.",
+  "th": [
+   "Дата",
+   "День тижня",
+   "Свято"
+  ],
+  "pic_h": "Що зображено в календарі",
+  "pic_p": "Кожен місяць показує звичаї й роботи своєї пори року. Про найцікавіше можна прочитати докладніше.",
+  "pic_th": [
+   "Місяць",
+   "Сцена",
+   "Почитати чи пограти"
+  ],
+  "links": {
+   "1": [
+    "/blog/rizdvianyi-pavuk/",
+    "Різдвяний павук"
+   ],
+   "2": [
+    "/blog/krolevetski-rushnyky/",
+    "Кролевецькі рушники"
+   ],
+   "4": [
+    "/games/pysanka/",
+    "Гра «Писанка»"
+   ],
+   "5": [
+    "/blog/na-yaki-sviata-odiahaiut-vyshyvanku/",
+    "На які свята одягають вишиванку"
+   ],
+   "6": [
+    "/games/vinochok/",
+    "Гра «Віночок»"
+   ],
+   "9": [
+    "/games/hlechyk/",
+    "Гра «Глечик»"
+   ],
+   "11": [
+    "/schemes/",
+    "Схеми для вишивки"
+   ],
+   "12": [
+    "/blog/didukh/",
+    "Дідух"
+   ]
+  },
+  "print_h": "Як роздрукувати календар 2027 на А4",
+  "print": [
+   "Завантажте PDF на 12 місяців або рік на одному аркуші.",
+   "Відкрийте файл і виберіть «Друк», розмір паперу А4, книжкова орієнтація.",
+   "Поставте масштаб «За розміром сторінки», тоді принтер не обріже краї.",
+   "Для настінного календаря візьміть щільніший папір, 120-160 г/м², і скріпіть аркуші зверху пружиною або затискачем.",
+   "Хочете більший формат - у друкарні з цього файла можна зробити А3."
+  ],
+  "faq_h": "Питання про календар на 2027 рік",
+  "faq": [
+   [
+    "Коли Великдень у 2027 році в Україні?",
+    "Великдень у 2027 році 2 травня, у неділю. Вербна неділя 25 квітня, Страсна п'ятниця 30 квітня. Католики й протестанти святкують раніше, 28 березня."
+   ],
+   [
+    "Коли Трійця у 2027 році?",
+    "Трійця, або Зелені свята, у 2027 році 20 червня, на п'ятдесятий день від Великодня. За законом це неробочий день, але він і так припадає на неділю."
+   ],
+   [
+    "Коли День вишиванки у 2027 році?",
+    "День вишиванки у 2027 році 20 травня, у четвер. Його відзначають щороку в третій четвер травня."
+   ],
+   [
+    "Скільки днів у 2027 році?",
+    "У 2027 році 365 днів, він не високосний. Рік починається в п'ятницю, 1 січня, і закінчується теж у п'ятницю, 31 грудня."
+   ],
+   [
+    "Чи безкоштовний цей календар?",
+    "Так. Календар можна безкоштовно завантажити, роздрукувати для дому, школи чи офісу й подарувати. Продавати його чи викладати як свій не можна."
+   ],
+   [
+    "Чи підійде календар для дітей і школи?",
+    "Так. Унизу кожної сторінки є завдання «Знайди»: наприклад, трьох снігурів, шість писанок або сім журавлів. Його можна дати на уроці чи розглядати вдома разом."
+   ]
+  ],
+  "more_h": "Ще безкоштовно на сайті",
+  "more": [
+   [
+    "schemes:fony",
+    "Фони для телефона й рамки з вишивкою"
+   ],
+   [
+    "schemes:uzory",
+    "Прості узори для вишиванки"
+   ],
+   [
+    "games:list",
+    "Ігри про вишиванку"
+   ],
+   [
+    "birthday:index",
+    "Знак вашого дня народження"
+   ]
+  ],
+  "sources": "Дати звірено 26 грудня 2026 року з переліком святкових і неробочих днів за статтею 73 КЗпП та церковним календарем ПЦУ на 2027 рік.",
+  "support": "Календар безкоштовний, а сайт тримається на донатах.",
+  "promo": {
+   "title": "Календар 2027",
+   "text": "Одна хата, дванадцять місяців хрестиком і всі українські свята. Роздрукуй на А4 і знайди кота на кожній сторінці.",
+   "btn": "Завантажити PDF",
+   "more": "Роздивитися всі місяці"
+  }
+ },
+ "en": {
+  "months": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "months_gen": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "week": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "week_long": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday",
+   "Sunday"
+  ],
+  "days": [
+   [
+    1,
+    1,
+    "state",
+    "New Year's Day",
+    "New Year’s Day"
+   ],
+   [
+    1,
+    6,
+    "church",
+    "Epiphany (Vodokhreshche)",
+    "Epiphany (Vodokhreshche)"
+   ],
+   [
+    1,
+    22,
+    "day",
+    "Day of Unity of Ukraine",
+    "Day of Unity of Ukraine"
+   ],
+   [
+    2,
+    2,
+    "church",
+    "Candlemas (Stritennia)",
+    "Candlemas (Stritennia)"
+   ],
+   [
+    2,
+    21,
+    "day",
+    "International Mother Language Day",
+    "Mother Language Day"
+   ],
+   [
+    3,
+    8,
+    "state",
+    "International Women's Day",
+    "International Women’s Day"
+   ],
+   [
+    3,
+    9,
+    "day",
+    "Birthday of the poet Taras Shevchenko",
+    "Taras Shevchenko’s birthday"
+   ],
+   [
+    3,
+    15,
+    "church",
+    "Great Lent begins",
+    ""
+   ],
+   [
+    3,
+    25,
+    "church",
+    "Annunciation",
+    ""
+   ],
+   [
+    3,
+    28,
+    "west",
+    "Western Easter (Catholic and Protestant)",
+    "Easter (Western)"
+   ],
+   [
+    4,
+    25,
+    "church",
+    "Palm Sunday, known in Ukraine as Willow Sunday",
+    "Palm Sunday (Ukraine)"
+   ],
+   [
+    4,
+    30,
+    "church",
+    "Good Friday",
+    "Good Friday (Ukraine)"
+   ],
+   [
+    5,
+    1,
+    "state",
+    "Labour Day",
+    "Labour Day"
+   ],
+   [
+    5,
+    2,
+    "state",
+    "Easter (Velykden)",
+    "Easter in Ukraine (Velykden)"
+   ],
+   [
+    5,
+    8,
+    "state",
+    "Day of Remembrance and Victory over Nazism in World War II",
+    "Remembrance and Victory Day"
+   ],
+   [
+    5,
+    20,
+    "day",
+    "Vyshyvanka Day",
+    "Vyshyvanka Day"
+   ],
+   [
+    6,
+    10,
+    "church",
+    "Ascension",
+    ""
+   ],
+   [
+    6,
+    20,
+    "state",
+    "Trinity Sunday, the Green Holidays",
+    "Trinity Sunday, Green Holidays"
+   ],
+   [
+    6,
+    24,
+    "church",
+    "Nativity of St John the Baptist, Ivana Kupala",
+    "Nativity of St John, Kupala"
+   ],
+   [
+    6,
+    28,
+    "state",
+    "Constitution Day",
+    "Constitution Day"
+   ],
+   [
+    6,
+    29,
+    "church",
+    "Saints Peter and Paul",
+    ""
+   ],
+   [
+    7,
+    15,
+    "state",
+    "Ukrainian Statehood Day",
+    "Ukrainian Statehood Day"
+   ],
+   [
+    8,
+    1,
+    "church",
+    "Makoviia, blessing of poppies and honey",
+    "Makoviia, blessing of poppies"
+   ],
+   [
+    8,
+    6,
+    "church",
+    "Transfiguration, the Apple Feast",
+    "Transfiguration, Apple Feast"
+   ],
+   [
+    8,
+    15,
+    "church",
+    "Dormition of the Mother of God",
+    "Dormition"
+   ],
+   [
+    8,
+    23,
+    "day",
+    "National Flag Day",
+    "National Flag Day"
+   ],
+   [
+    8,
+    24,
+    "state",
+    "Independence Day of Ukraine",
+    "Independence Day"
+   ],
+   [
+    9,
+    1,
+    "day",
+    "First day of school",
+    "First day of school"
+   ],
+   [
+    9,
+    8,
+    "church",
+    "Nativity of the Mother of God",
+    "Nativity of the Mother of God"
+   ],
+   [
+    9,
+    14,
+    "church",
+    "Exaltation of the Holy Cross",
+    ""
+   ],
+   [
+    10,
+    1,
+    "state",
+    "Defenders Day; Pokrova, the feast of the Protection of the Mother of God",
+    "Defenders Day. Pokrova"
+   ],
+   [
+    10,
+    27,
+    "day",
+    "Day of Ukrainian Writing and Language",
+    "Ukrainian Language Day"
+   ],
+   [
+    11,
+    21,
+    "day",
+    "Day of Dignity and Freedom",
+    "Day of Dignity and Freedom"
+   ],
+   [
+    11,
+    27,
+    "day",
+    "Holodomor Remembrance Day",
+    "Holodomor Remembrance Day"
+   ],
+   [
+    12,
+    6,
+    "church",
+    "St Nicholas Day",
+    "St Nicholas Day"
+   ],
+   [
+    12,
+    24,
+    "church",
+    "Christmas Eve (Sviat Vechir)",
+    "Christmas Eve (Sviat Vechir)"
+   ],
+   [
+    12,
+    25,
+    "state",
+    "Christmas Day",
+    "Christmas Day"
+   ]
+  ],
+  "find_label": "Find",
+  "find": [
+   "the cat, three bullfinches, a tit in the feeder, a hare",
+   "three tits, a sparrow, a piece of salo, the cat",
+   "the cat, a toy boat, a sparrow, a red thread",
+   "six pysanky, a pysanka stylus, a hen, the cat",
+   "the cat, three butterflies, four chicks, three swallows",
+   "five wreaths, a frog, the fern flower, the cat",
+   "the cat, a hedgehog, a loaf of bread, a windmill",
+   "five shooting stars, three sleeping bees, honey, the cat",
+   "seven cranes, a cobweb, a school bag, a hedgehog, the cat",
+   "five pumpkins, viburnum berries, a hedgehog, the cat",
+   "two cats, a spinning wheel, a painted chest, an unfinished pattern",
+   "twelve dishes, a straw spider, a dog, the cat"
+  ],
+  "scenes": [
+   "A snowy yard at night with a thatched house, a snowman in a straw hat, a sled and bullfinches in the tree",
+   "A frosted window up close: a ginger cat, a Candlemas candle and tits on the sill",
+   "Storks back at their nest above the house, melting ice on the river, snowdrops",
+   "A table in the garden: pysanky in a basket, a candle, a stylus and dyes, willow in a jug",
+   "Four embroidered shirts drying on a line, lilac in bloom, a cat asleep in the laundry basket",
+   "Kupala night: wreaths with candles on the river, a cat in a boat, the fern flower",
+   "A wheat field with sheaves, a stork, a windmill and a cat on a haystack",
+   "An evening of shooting stars: sunflowers, a flag by the house, apples, honey and a watermelon",
+   "An apple tree with a ladder, jugs on a wattle fence, a flock of cranes, a school bag",
+   "The doorstep: pumpkins, corn, onions and peppers under the thatch, a basket of mushrooms",
+   "An evening by the stove: embroidery in a hoop, a spinning wheel, a painted chest, rain outside",
+   "Christmas Eve: a didukh sheaf, a straw spider, twelve dishes and a braided loaf with a candle"
+  ],
+  "cover_title": "One house,<br>twelve months",
+  "cover_text": "A cross-stitch calendar with Ukrainian holidays. A ginger cat is hiding on every page. Can you find it all twelve times?",
+  "legend": "Red: public holidays in Ukraine. Church feasts follow the new calendar used in Ukraine.",
+  "one_title": "Calendar 2027",
+  "files": {
+   "full": "ukrainian-calendar-2027-printable-a4.pdf",
+   "one": "ukrainian-calendar-2027-one-page-a4.pdf",
+   "month": "ukrainian-calendar-2027-",
+   "slugs": [
+    "january",
+    "february",
+    "march",
+    "april",
+    "may",
+    "june",
+    "july",
+    "august",
+    "september",
+    "october",
+    "november",
+    "december"
+   ]
+  },
+  "title": "Ukrainian Calendar 2027: Free Printable PDF with Holidays",
+  "description": "Free printable 2027 calendar with Ukrainian holidays in English: 12 cross-stitch pages plus a one-page year, A4 PDF. Ukrainian Easter is on 2 May 2027.",
+  "crumb": "Calendar 2027",
+  "eyebrow": "Free printable PDF, A4",
+  "h1": "Ukrainian calendar 2027 with holidays",
+  "lede": "A free printable wall calendar for 2027 in English: a cover and 12 months drawn in cross-stitch. Ukrainian public holidays, church feasts and memorial days are written right in the day boxes. Download the PDF and print it at home, no sign-up needed.",
+  "dl_full": "Download the calendar",
+  "dl_full_note": "PDF, 13 A4 pages, {mb} MB",
+  "dl_one": "The year on one page",
+  "dl_one_note": "PDF, 1 A4 page, {mb} MB",
+  "gal_h": "All 12 months: one house, a whole year",
+  "gal_p": "The house never changes, but its yard follows the Ukrainian year, from bullfinches in January to the didukh sheaf in December. A ginger cat hides on every page. Click a month to look closer or download it on its own.",
+  "cover_alt": "Cover of the Ukrainian calendar 2027: a cross-stitch house in winter, spring, summer and autumn",
+  "month_alt": "{month} 2027 calendar page with Ukrainian holidays. {scene}",
+  "open": "Look closer: {month} 2027",
+  "dl_month": "Download this month",
+  "close": "Close",
+  "prev": "Previous month",
+  "next": "Next month",
+  "state_h": "Public holidays in Ukraine in 2027",
+  "state_p": "Ukraine has 9 public holidays in 2027 and 2 more non-working days: Easter on 2 May and Trinity Sunday on 20 June. The list is set by Article 73 of the Labour Code. While martial law is in force they are ordinary working days, with no extra days off.",
+  "church_h": "Ukrainian church holidays in 2027",
+  "church_p": "Ukrainian Easter is on 2 May 2027, Trinity Sunday on 20 June and Christmas on 25 December. These dates are kept by the Orthodox Church of Ukraine and the Ukrainian Greek Catholic Church in Ukraine, which moved to the Revised Julian calendar on 1 September 2023. Some parishes abroad still use the old calendar for fixed feasts, so check with yours.",
+  "day_h": "Memorial and cultural days in 2027",
+  "day_p": "These are not days off, but the Ukrainian year would be incomplete without them. Vyshyvanka Day falls on the third Thursday of May, which is 20 May in 2027.",
+  "th": [
+   "Date",
+   "Weekday",
+   "Holiday"
+  ],
+  "pic_h": "What the pictures show",
+  "pic_p": "Each month shows the customs and work of its season. Some of them have their own article or game here.",
+  "pic_th": [
+   "Month",
+   "Scene",
+   "Read or play"
+  ],
+  "links": {
+   "1": [
+    "/en/blog/rizdvianyi-pavuk/",
+    "Ukrainian Christmas spider"
+   ],
+   "2": [
+    "/en/blog/krolevetski-rushnyky/",
+    "Krolevets rushnyky"
+   ],
+   "4": [
+    "/en/games/pysanka/",
+    "Pysanka game"
+   ],
+   "5": [
+    "/en/blog/na-yaki-sviata-odiahaiut-vyshyvanku/",
+    "When Ukrainians wear a vyshyvanka"
+   ],
+   "6": [
+    "/en/games/vinochok/",
+    "Vinochok game"
+   ],
+   "9": [
+    "/en/games/hlechyk/",
+    "Hlechyk game"
+   ],
+   "11": [
+    "/en/schemes/",
+    "Cross-stitch patterns"
+   ],
+   "12": [
+    "/en/blog/didukh/",
+    "Didukh, the Christmas sheaf"
+   ]
+  },
+  "print_h": "How to print the 2027 calendar",
+  "print": [
+   "Download the 12-month PDF or the one-page year.",
+   "Open the file, choose Print, then A4 paper and portrait orientation. On US Letter paper pick \"Fit to page\".",
+   "Keep the scale at \"Fit to page\" so the printer does not cut the edges.",
+   "For a wall calendar use heavier paper, 120-160 gsm, and bind the sheets at the top with a coil or a clip.",
+   "For a larger size, a print shop can make an A3 copy from the same file."
+  ],
+  "faq_h": "Questions about the 2027 calendar",
+  "faq": [
+   [
+    "When is Ukrainian Easter in 2027?",
+    "Ukrainian Easter is on Sunday, 2 May 2027. Palm Sunday is 25 April and Good Friday is 30 April. Catholic and Protestant churches in the West celebrate earlier, on 28 March 2027."
+   ],
+   [
+    "When is Ukrainian Christmas in 2027?",
+    "Ukrainian Christmas is on 25 December 2027, with the Holy Supper on 24 December. Ukraine moved the holiday from 7 January to 25 December in 2023, although some parishes still keep the old date."
+   ],
+   [
+    "When is Vyshyvanka Day in 2027?",
+    "Vyshyvanka Day is on Thursday, 20 May 2027. It is held every year on the third Thursday of May."
+   ],
+   [
+    "When is the Independence Day of Ukraine?",
+    "Independence Day is on 24 August every year. In 2027 it falls on a Tuesday, one day after National Flag Day on 23 August."
+   ],
+   [
+    "Is the calendar free?",
+    "Yes. You can download it, print it for your home, school or office and give it as a gift. You may not sell it or publish it as your own."
+   ],
+   [
+    "Is it good for children and Ukrainian schools?",
+    "Yes. Every page has a small \"Find\" game at the bottom: three bullfinches, six pysanky, seven cranes. It works well in a lesson or at the kitchen table."
+   ]
+  ],
+  "more_h": "More free things on the site",
+  "more": [
+   [
+    "schemes:fony",
+    "Phone wallpapers and frames with embroidery"
+   ],
+   [
+    "schemes:uzory",
+    "Easy vyshyvanka patterns"
+   ],
+   [
+    "games:list",
+    "Games about Ukrainian embroidery"
+   ],
+   [
+    "birthday:index",
+    "Your birthday sign"
+   ]
+  ],
+  "sources": "The dates were checked on 26 December 2026 against the list of public holidays under Article 73 of the Labour Code of Ukraine and the 2027 calendar of the Orthodox Church of Ukraine.",
+  "support": "The calendar is free, and donations keep the site going.",
+  "promo": {
+   "title": "Ukrainian calendar 2027",
+   "text": "One house, twelve cross-stitch months and all the Ukrainian holidays. Print it on A4 and find the cat on every page.",
+   "btn": "Download the PDF",
+   "more": "See all the months"
+  }
+ }
+}

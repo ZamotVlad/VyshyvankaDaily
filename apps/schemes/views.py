@@ -8,6 +8,7 @@ from django.utils.translation import gettext as _
 from apps.blog.models import BlogPost
 from apps.patterns.models import Region
 
+from . import calendar_page
 from .fony import STICKERS_URL, fony, pngs, ramky, stickers
 from .fony import cards as fony_cards
 from .fony import data as fony_data
@@ -230,3 +231,27 @@ def tattoo_view(request):
         "breadcrumbs": [{"label": text["crumb"]}],
     }
     return render(request, "schemes/tattoo.html", context)
+
+
+def calendar_view(request):
+    lang = "en" if get_language() == "en" else "uk"
+    text = calendar_page.data()[lang]
+    context = {
+        "t": text,
+        "year": calendar_page.data()["year"],
+        "months": calendar_page.months(lang),
+        "cover": calendar_page.cover(lang),
+        "sheet": calendar_page.year_sheet(lang),
+        "full": calendar_page.pdf(lang, "full"),
+        "one": calendar_page.pdf(lang, "one"),
+        "tables": [
+            {
+                "h": text[f"{group}_h"],
+                "p": text[f"{group}_p"],
+                "rows": calendar_page.holidays(lang, group),
+            }
+            for group in calendar_page.KINDS
+        ],
+        "breadcrumbs": [{"label": text["crumb"]}],
+    }
+    return render(request, "schemes/calendar.html", context)

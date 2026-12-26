@@ -15,7 +15,14 @@ from django_ratelimit.decorators import ratelimit
 
 from .models import DownloadCounter
 
-PATTERNS = ("schemes/fony/*.jpg", "schemes/fony/*.png", "blog/*/*.pptx", "tattoo/*.svg")
+PATTERNS = (
+    "schemes/fony/*.jpg",
+    "schemes/fony/*.png",
+    "blog/*/*.pptx",
+    "tattoo/*.svg",
+    "calendar/*.pdf",
+    "calendar/*-*.jpg",
+)
 HASH = re.compile(r"\.[0-9a-f]{12}(?=\.\w+$)")
 
 

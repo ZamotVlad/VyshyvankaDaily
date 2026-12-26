@@ -32,6 +32,7 @@ UPDATED = {
     "schemes:fony": date(2026, 12, 24),
     "birthday:index": date(2026, 12, 22),
     "tattoo": date(2026, 12, 23),
+    "calendar": date(2026, 12, 26),
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
@@ -154,7 +155,7 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     x_default = True
 
     def items(self):
-        return ["schemes:uzory", "schemes:fony", "patterns:photos", "tattoo"]
+        return ["schemes:uzory", "schemes:fony", "patterns:photos", "tattoo", "calendar"]
 
     def lastmod(self, item):
         return UPDATED[item]
@@ -167,12 +168,15 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
 
         from apps.patterns.services.photos import image_path as photo_path
         from apps.patterns.services.photos import photos
+        from apps.schemes.calendar_page import months
         from apps.schemes.fony import FONY, cards, fon_path, png_paths
         from apps.schemes.tattoo import SKETCHES, thumb_path
         from apps.schemes.uzory import SPECS, image_path
 
         if item == "patterns:photos":
             return [static(photo_path(p["slug"])) for p in photos()]
+        if item == "calendar":
+            return [page["file"] for page in months("uk")]
         if item == "tattoo":
             return [static(thumb_path(slug)) for slug in SKETCHES]
         if item == "schemes:fony":

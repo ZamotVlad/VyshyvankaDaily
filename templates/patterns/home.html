@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load seo_tags region_tags %}
+{% load seo_tags region_tags calendar_tags %}
 {% load i18n static %}
 
 {% block title %}{% filter brand_title %}{% translate "Орнамент вишиванки різних регіонів України | VyshyvankaDaily" %}{% endfilter %}{% endblock %}
@@ -63,6 +63,8 @@
     {% endif %}
   </div>
 </section>
+
+{% calendar_promo %}
 
 {% include "includes/birthday_promo.html" %}
 

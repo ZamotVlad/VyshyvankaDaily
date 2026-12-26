@@ -9272,6 +9272,45 @@ msgstr ""
 msgid "Стікери в Telegram"
 msgstr "Telegram stickers"
 
+msgid "Створити й пограти"
+msgstr "Create and play"
+
+msgid "Вишита ластівка з червоною ниткою летить на тлі місяця"
+msgstr "An embroidered swallow carrying a red thread flies across the moon"
+
+msgid "Наше відео"
+msgstr "Our film"
+
+msgid "«Щедрик», вишитий хрестиком"
+msgstr "Shchedryk in cross-stitch"
+
+msgid ""
+"Ластівка несе червону нитку над Україною, і кожен із 27 регіонів оживає "
+"своїм узором."
+msgstr ""
+"You may know it as Carol of the Bells. A swallow carries a red thread across"
+" Ukraine, and each of its 27 regions comes alive in its own pattern."
+
+msgid "Дивитися відео"
+msgstr "Watch the film"
+
+msgid ""
+"YouTube - якщо ви вмикаєте відео на головній. До натискання кнопки сайт до "
+"YouTube не звертається, а плеєр працює в режимі підвищеної конфіденційності;"
+msgstr ""
+"YouTube, if you play the video on the home page. The site does not contact "
+"YouTube until you press the button, and the player runs in privacy-enhanced "
+"mode;"
+
+msgid "Останнє оновлення: 25 грудня 2026 року."
+msgstr "Last updated: December 25, 2026."
+
+msgid "Відкрити на YouTube"
+msgstr "Open on YouTube"
+
+msgid "Календар 2027"
+msgstr "Calendar 2027"
+
 #~ msgid "Хмельницька область"
 #~ msgstr "Khmelnytskyi Oblast"
 
@@ -9408,39 +9447,3 @@ msgstr "Telegram stickers"
 #~ msgstr ""
 #~ "We may update these terms without prior notice. The current version is "
 #~ "always available on this page."
-
-msgid "Створити й пограти"
-msgstr "Create and play"
-
-msgid "Вишита ластівка з червоною ниткою летить на тлі місяця"
-msgstr "An embroidered swallow carrying a red thread flies across the moon"
-
-msgid "Наше відео"
-msgstr "Our film"
-
-msgid "«Щедрик», вишитий хрестиком"
-msgstr "Shchedryk in cross-stitch"
-
-msgid ""
-"Ластівка несе червону нитку над Україною, і кожен із 27 регіонів оживає "
-"своїм узором."
-msgstr ""
-"You may know it as Carol of the Bells. A swallow carries a red thread across"
-" Ukraine, and each of its 27 regions comes alive in its own pattern."
-
-msgid "Дивитися відео"
-msgstr "Watch the film"
-
-msgid ""
-"YouTube - якщо ви вмикаєте відео на головній. До натискання кнопки сайт до "
-"YouTube не звертається, а плеєр працює в режимі підвищеної конфіденційності;"
-msgstr ""
-"YouTube, if you play the video on the home page. The site does not contact "
-"YouTube until you press the button, and the player runs in privacy-enhanced "
-"mode;"
-
-msgid "Останнє оновлення: 25 грудня 2026 року."
-msgstr "Last updated: December 25, 2026."
-
-msgid "Відкрити на YouTube"
-msgstr "Open on YouTube"

@@ -67,6 +67,8 @@ class DownloadCounter(models.Model):
         name = self.file.rsplit("/", 1)[-1]
         if name.endswith(".pptx"):
             return "Презентація"
+        if self.file.startswith("calendar/"):
+            return "Календар"
         if name.endswith(".svg"):
             return "Ескіз тату"
         if name.startswith("ramka-"):
