@@ -14,7 +14,7 @@ from apps.patterns.services.symbols import data as symbols_data
 # Коли сторінка востаннє змінилась по суті (текст, можливості), а не оформленням.
 # Змінюєш зміст - онови дату.
 UPDATED = {
-    "patterns:region_list": date(2026, 12, 23),
+    "patterns:region_list": date(2026, 12, 27),
     "blog:list": date(2026, 12, 23),
     "blog:section": date(2026, 12, 23),
     "pages:about": date(2026, 12, 26),
@@ -27,13 +27,13 @@ UPDATED = {
     "games:list": date(2026, 12, 11),
     "games:nytka": date(2026, 12, 23),
     "games:game": date(2026, 12, 23),
-    "schemes:tool": date(2026, 12, 23),
-    "schemes:uzory": date(2026, 12, 23),
-    "schemes:fony": date(2026, 12, 24),
+    "schemes:tool": date(2026, 12, 27),
+    "schemes:uzory": date(2026, 12, 27),
+    "schemes:fony": date(2026, 12, 27),
     "birthday:index": date(2026, 12, 22),
-    "tattoo": date(2026, 12, 23),
-    "calendar": date(2026, 12, 26),
-    "name": date(2026, 12, 22),
+    "tattoo": date(2026, 12, 27),
+    "calendar": date(2026, 12, 27),
+    "name": date(2026, 12, 27),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
     "patterns:films": date(2026, 12, 27),

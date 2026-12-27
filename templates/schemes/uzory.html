@@ -82,7 +82,7 @@
   <section>
     <h2>{{ t.faq_h }}</h2>
     {% for q, a in t.faq %}<h3>{{ q }}</h3>
-    <p>{{ a }}</p>
+    <p>{{ a|safe }}</p>
     {% endfor %}
   </section>
   <section>

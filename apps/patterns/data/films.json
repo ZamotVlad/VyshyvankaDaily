@@ -67,8 +67,8 @@
  },
  "uk": {
   "nav": "Вишиті фільми",
-  "title": "«Реве та стогне» і «Щедрик»: анімація, текст, історія",
-  "description": "Анімаційні фільми «Щедрик» і «Реве та стогне Дніпр широкий»: дивіться онлайн, читайте тексти пісень, історію й відповіді на запитання.",
+  "title": "«Щедрик»: текст, історія та анімація, «Реве та стогне»",
+  "description": "«Щедрик» Леонтовича і «Реве та стогне Дніпр широкий»: текст, історія пісень і два анімаційні фільми. Дивіться онлайн безкоштовно.",
   "h1": "Українська анімація за піснями «Реве та стогне» і «Щедрик»",
   "lede": "Два короткі анімаційні фільми VyshyvankaDaily: «Реве та стогне Дніпр широкий» за віршем Тараса Шевченка (1:41) і «Щедрик» за мотивом Миколи Леонтовича (1:19). Дивіться їх безкоштовно просто тут, а поруч - тексти, автори та історія обох пісень.",
   "toc_label": "На сторінці",
@@ -145,7 +145,7 @@
      ]
     ],
     [
-     "Про що ці рядки",
+     "Про що «Причинна» Шевченка",
      [
       "Про нічну бурю на Дніпрі: річка реве, вітер гне верби, місяць то виринає з хмар, то зникає, як човен серед хвиль.",
       "Буря готує читача до самої історії. Уночі над водою ходить дівчина, яка не тямить себе: ворожка «поробила», щоб та менше сумувала за козаком. Таку людину й називали причинною."
@@ -208,7 +208,7 @@
      ]
     ],
     [
-     "Хто написав «Щедрик»",
+     "Хто написав «Щедрик»: Леонтович і народні слова",
      [
       "Слова й наспів народні, а хоровий твір, який знає світ, створив Микола Леонтович. Він повертався до нього майже двадцять років, відомо п'ять редакцій.",
       "25 грудня 1916 року «Щедрик» виконав у Києві студентський хор університету під орудою Олександра Кошиця."
@@ -220,9 +220,16 @@
       "5 жовтня 1922 року капела Кошиця заспівала «Щедрик» у Карнеґі-хол у Нью-Йорку. А 1936 року американський диригент українського походження Петро Вільговський написав до цієї музики англійські слова про різдвяні дзвони.",
       "Так новорічна щедрівка про ластівку стала різдвяною Carol of the Bells. Мелодія та сама, а ластівки в англійських словах уже немає."
      ]
+    ],
+    [
+     "Хто такий Микола Леонтович",
+     [
+      "Микола Леонтович - композитор, хоровий диригент і педагог. Він народився 13 грудня 1877 року в селі Монастирок на Поділлі й обробив для хору понад 150 народних пісень, серед них «Щедрик» і «Дударик». Опера «На русалчин Великдень» лишилася незавершеною.",
+      "23 січня 1921 року композитора застрелив агент ЧК у батьківському домі в селі Марківка. Про перший виступ «Щедрика» в Карнеґі-хол він уже не дізнався."
+     ]
     ]
    ],
-   "text_h": "Текст «Щедрика» українською",
+   "text_h": "«Щедрик», текст пісні українською",
    "text_note": "Слова народні, у варіанті, який співають у хоровій обробці Леонтовича. Товаром тут названо худобу, а половою - відходи після молотьби."
   },
   "made_h": "Як зроблено ці фільми",
@@ -303,7 +310,7 @@
     "Радіо Свобода, дослідження Тіни Пересунько про «Щедрик»"
    ]
   ],
-  "sources_text": "Також: Forbes Україна, 2022 (Carol of the Bells); ZAXID.NET, 2017 (позивні Українського радіо); Енциклопедія Сучасної України й Mezha (Левандовський); Вікіпедія (редакції «Щедрика», Карнеґі-хол).",
+  "sources_text": "Також: Forbes Україна, 2022 (Carol of the Bells); ZAXID.NET, 2017 (позивні Українського радіо); Енциклопедія Сучасної України й Mezha (Левандовський); Велика українська енциклопедія і Encyclopedia of Ukraine (Леонтович); Вікіпедія (редакції «Щедрика», Карнеґі-хол).",
   "credits": "Вірш і обидві мелодії - суспільне надбання, аранжування VyshyvankaDaily. Рояль у «Дніпрі»: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0.",
   "mistake": "Якщо ви побачили помилку -",
   "mistake_link": "напишіть нам"
@@ -458,7 +465,7 @@
    ],
    "blocks": [
     [
-     "What Shchedryk is about and what the word means",
+     "Shchedryk meaning: what the song is about",
      [
       "Shchedryk is about a swallow that flies to a household and promises its master a generous year: lambs in the pen, healthy livestock, money and a beautiful wife. The name comes from shchedryi, \"generous\" or \"bountiful\".",
       "There are no swallows in Ukraine in winter, and that is a clue to the song's age. Researcher Tina Peresunko explains that it is pre-Christian and was sung at New Year when New Year was still marked in spring."
@@ -477,9 +484,16 @@
       "Yes. Carol of the Bells is Shchedryk with English words. The Koshyts choir sang Shchedryk at Carnegie Hall in New York on 5 October 1922, and in 1936 Peter Wilhousky, an American conductor of Ukrainian descent, wrote new lyrics about Christmas bells.",
       "So a New Year song about a swallow became a Christmas carol. The melody is the same, but the swallow is gone from the English words."
      ]
+    ],
+    [
+     "Who was Mykola Leontovych",
+     [
+      "Mykola Leontovych was a Ukrainian composer, choral conductor and teacher. He was born on 13 December 1877 in the village of Monastyrok in Podillia and arranged more than 150 folk songs for choir, Shchedryk and Dudaryk among them. His opera Na rusalchyn Velykden (On the Water Nymph's Easter) was left unfinished.",
+      "On 23 January 1921 a Cheka agent shot him at his parents' home in the village of Markivka. He never learned that Shchedryk was sung at Carnegie Hall the following year."
+     ]
     ]
    ],
-   "text_h": "Shchedryk lyrics in Ukrainian and English",
+   "text_h": "Shchedryk lyrics: Carol of the Bells in Ukrainian and English",
    "text_note": "Folk words, in the version sung in Leontovych's choral setting. This is our literal translation.",
    "translation": [
     "Shchedryk, shchedryk, a little shchedrivka,",
@@ -576,7 +590,7 @@
     "Radio Svoboda, Tina Peresunko's research on Shchedryk (in Ukrainian)"
    ]
   ],
-  "sources_text": "Also: Forbes Ukraine, 2022 (Carol of the Bells); ZAXID.NET, 2017 (the Ukrainian Radio call sign); Encyclopedia of Modern Ukraine and Mezha (Levandovskyi); Wikipedia (versions of Shchedryk, Carnegie Hall).",
+  "sources_text": "Also: Forbes Ukraine, 2022 (Carol of the Bells); ZAXID.NET, 2017 (the Ukrainian Radio call sign); Encyclopedia of Modern Ukraine and Mezha (Levandovskyi); Great Ukrainian Encyclopedia and Encyclopedia of Ukraine (Leontovych); Wikipedia (versions of Shchedryk, Carnegie Hall).",
   "credits": "The poem and both melodies are in the public domain, arranged by VyshyvankaDaily. Piano in the Dnipro film: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0.",
   "mistake": "If you notice a mistake, please",
   "mistake_link": "let us know"

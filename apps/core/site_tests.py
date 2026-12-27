@@ -1,3 +1,4 @@
+import json
 import re
 from datetime import date
 from io import StringIO
@@ -6,7 +7,7 @@ from pathlib import Path
 from django.conf import settings
 from django.contrib.staticfiles import finders
 from django.core.management import call_command
-from django.test import TestCase, override_settings
+from django.test import SimpleTestCase, TestCase, override_settings
 from django.utils import translation
 
 from apps.core.llms import html_to_markdown
@@ -291,3 +292,18 @@ class CrawlHygieneTests(TestCase):
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.S).group(1).strip()
         self.assertNotEqual(title, h1)
         self.assertIn(h1.lower(), title.lower())
+
+
+class KeywordTests(SimpleTestCase):
+    """Сторінки відповідають на запити з таблиці ключів."""
+
+    def test_regions_answer_the_embroidery_query(self):
+        regions = json.loads(Path(settings.BASE_DIR, "region_content.json").read_text("utf-8"))
+        for r in regions:
+            if r["slug"] in ("m-sevastopol", "ar-krym"):
+                continue
+            with self.subTest(r["slug"]):
+                heads = re.findall(r"<h3>(.*?)</h3>", r["symbolism_description_html"])
+                self.assertTrue(any("вишивк" in h and h.endswith("?") for h in heads))
+                heads = re.findall(r"<h3>(.*?)</h3>", r["en"]["symbolism_description_html"])
+                self.assertTrue(any("embroidery" in h and h.endswith("?") for h in heads))

@@ -9475,3 +9475,43 @@ msgstr "One moon, two films: an embroidered swallow with a red thread on the lef
 
 msgid "Вишиті фільми"
 msgstr "Embroidered films"
+
+msgid "Схеми вишивки хрестиком: вишиванки 27 регіонів, PDF"
+msgstr "Free Ukrainian Cross-Stitch Patterns and Pattern Maker"
+
+msgid "Схеми вишивки хрестиком для вишиванок"
+msgstr "Cross-stitch pattern maker with free Ukrainian patterns"
+
+msgid "Схеми вишивки хрестиком безкоштовно: вишиванки 27 регіонів України, схема з фото, нитки DMC, мотки й PDF без реєстрації."
+msgstr "Free cross-stitch pattern maker: turn a photo into a chart or use vyshyvanka patterns of 27 Ukrainian regions. DMC threads, skeins, printable PDF."
+
+msgid "Які схеми вишивки хрестиком підійдуть для початківців?"
+msgstr "Which cross-stitch patterns are good for beginners?"
+
+msgid "Для початківців беріть схему до 150 хрестиків у два-три кольори: простий ромб, хрестик-квітку чи кривульку. На канві Aida 14 хрестик добре видно, а такий узор можна закінчити швидко. Коли рука звикне, переходьте до манжета, а потім до уставки рукава."
+msgstr "Choose a chart of up to 150 stitches in two or three colours, such as the simple rhombus, the cross flower or the kryvulka zigzag. Stitches are easy to see on 14-count Aida, and a pattern like this does not take long to finish. Once you are used to it, move on to a cuff and then to a sleeve insert."
+
+msgid "Чи є схеми жіночих і чоловічих вишиванок?"
+msgstr "Are there patterns for women's and men's shirts?"
+
+msgid "Так. Кожна схема регіону складається з частин сорочки. Для жіночої вишиванки беруть уставку рукава, манжет і пазуху, для чоловічої - передусім пазуху й манжет, а комір вишивають вузькою смугою з манжета."
+msgstr "Yes. Each regional pattern comes in parts of the shirt. For a women's vyshyvanka use the sleeve insert, the cuff and the front panel; for a men's shirt use mainly the front panel and the cuff, and work the collar as a narrow strip taken from the cuff."
+
+msgid "Де взяти безкоштовні схеми квітів хрестиком?"
+msgstr "Where can I find free flower cross-stitch patterns?"
+
+#, python-format
+msgid "Квіти є серед <a href=\"%(uzory_url)s\">готових узорів</a>: мак, соняшник, ружа, гілка ружі, хрестик-квітка й квітка з листочками. Кожну схему можна перефарбувати, відкрити тут і зберегти в PDF з номерами ниток DMC."
+msgstr "Flowers are among the <a href=\"%(uzory_url)s\">ready-made patterns</a>: a poppy, a sunflower, a ruzha rose, a rose branch, a cross flower and a small flower with leaves. You can recolour each chart, open it here and save it as a PDF with DMC thread numbers."
+
+msgid "Що таке українська вишивка"
+msgstr "What is Ukrainian embroidery"
+
+msgid "Українська вишивка - це узор, який шиють ниткою по полотну на сорочках, рушниках та іншому одязі. Єдиного зразка вона не має: у кожного з 27 регіонів свої кольори, орнаменти й техніки."
+msgstr "Ukrainian embroidery is a pattern stitched in thread on shirts, rushnyk towels and other clothing. There is no single standard: each of the 27 regions has its own colours, ornaments and techniques."
+
+msgid "Найвідоміші техніки української вишивки - хрестик, низь, занизування, гладь, вирізування й мережка, а загалом викладачка Вікторія Кривоніс говорить приблизно про 250 досліджених. Хрестик, який сьогодні вважають головним, широко розійшовся лише наприкінці XIX - на початку XX століття."
+msgstr "The best-known techniques of Ukrainian embroidery are cross-stitch, nyz, nyzannia, satin stitch, cutwork and drawn-thread work, and the teacher Viktoriia Kryvonis speaks of about 250 studied ones in all. Cross-stitch, seen today as the main one, spread widely only in the late 19th and early 20th centuries."
+
+msgid "Букви українського алфавіту у вишивці: який мотив означає яку літеру"
+msgstr "The Ukrainian alphabet in embroidery: which motif stands for which letter"

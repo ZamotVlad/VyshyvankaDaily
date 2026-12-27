@@ -1,12 +1,12 @@
 {
  "uk": {
-  "title": "Узори для вишиванки: 30 легких і простих орнаментів",
-  "description": "Узори й візерунки для вишиванки: 30 легких орнаментів хрестиком. Зміни кольори, завантаж PNG або схему по клітинках безкоштовно.",
+  "title": "Український орнамент: 30 легких узорів для вишиванки",
+  "description": "Український орнамент хрестиком і по клітинках: 30 легких узорів для вишиванки. Зміни кольори, завантаж PNG або схему безкоштовно.",
   "eyebrow": "Готові орнаменти",
   "crumb": "Узори для вишиванки",
   "schemes": "Схеми для вишивки",
-  "h1": "Узори для вишиванки, легкі й прості орнаменти зі схемами",
-  "lede": "30 візерунків для вишиванки хрестиком: ромби, зірки, калина, ружа, пташки й вузькі смуги. Обери узор, зміни кольори й завантаж PNG або відкрий схему з нитками DMC. Безкоштовно і без реєстрації.",
+  "h1": "Узори для вишиванки: український орнамент по клітинках зі схемами",
+  "lede": "30 українських орнаментів для вишиванки хрестиком: ромби, зірки, калина, ружа, пташки й вузькі смуги. Обери узор, зміни кольори й завантаж PNG або відкрий схему з нитками DMC. Безкоштовно і без реєстрації.",
   "filter_label": "Які узори показати",
   "filters": [
    [
@@ -121,7 +121,7 @@
   "aida": "Аїда",
   "no_store": "Браузер не дав передати узор у схеми. Завантаж PNG.",
   "support": "Узори безкоштовні, а сайт тримається на донатах.",
-  "easy_h": "Який орнамент вишиванки легкий для початку",
+  "easy_h": "Який український орнамент легкий для початку",
   "easy_p": "Найлегше почати з хрестика-квітки, простого ромба або кривульки: у них від 25 до 66 хрестиків і два-три кольори. Простий орнамент вишиванки легко порахувати на канві, а помилку видно одразу.",
   "easy_p2": "Рівень кожного узора пораховано за кількістю хрестиків: легкий має до 150, середній від 151 до 350, складний понад 350.",
   "place_h": "Де на вишиванці розмістити узор",
@@ -164,7 +164,7 @@
     ]
    ]
   ],
-  "draw_h": "Як намалювати орнамент вишиванки по клітинках",
+  "draw_h": "Як намалювати український орнамент по клітинках",
   "draw_p": "Відкрий узор, обери «По клітинках» і перемалюй його в зошит: одна клітинка на екрані дорівнює одній клітинці на папері.",
   "draw_steps": [
    "Порахуй ширину й висоту узора. Їх підписано під кожною карткою.",
@@ -172,8 +172,8 @@
    "Зафарбовуй рядок за рядком. Симетричний візерунок можна намалювати до половини, а другу віддзеркалити.",
    "Повтори узор у рядок, щоб вийшла смуга для коміра, рукава чи рамки."
   ],
-  "kinds_h": "Геометричні та рослинні орнаменти вишиванки",
-  "kinds_p": "Геометричний орнамент складається з ромбів, хрестів, зірок і зигзагів, рослинний - із квітів, листя, калини, винограду й дерева життя.",
+  "kinds_h": "Який буває український орнамент: геометричний і рослинний",
+  "kinds_p": "Український орнамент у вишивці буває геометричний, рослинний і з птахами чи тваринами. Геометричний орнамент складається з ромбів, хрестів, зірок і зигзагів, рослинний орнамент - із квітів, листя, калини, винограду й дерева життя.",
   "kinds_p2": "Кривулька - найдавніша форма узору на Закарпатті, а назву «сосонка» записав серед подільських назв орнаментів Юхим Сіцинський. Ружа належить до брокарівської вишивки. Тлумачення кожного знака з джерелами зібрано на сторінці",
   "kinds_link": "символи на вишиванці",
   "table_h": "Усі узори з розмірами на канві",
@@ -189,6 +189,14 @@
   ],
   "faq_h": "Питання про узори для вишиванки",
   "faq": [
+   [
+    "Де взяти схеми українського орнаменту безкоштовно?",
+    "На цій сторінці: 30 орнаментів із номерами ниток DMC і розміром на канві. Натисни «Відкрити як схему», і узор можна зберегти в PDF. Орнаменти кожної з 27 областей є в розділі схем за регіонами."
+   ],
+   [
+    "Як зробити рамку з українським орнаментом?",
+    "Обери вузький узор, наприклад кривульку чи зубчики, увімкни вигляд «Смуга» і повтори її з чотирьох боків аркуша. Готові рамки А4 з українським орнаментом для Word і грамот є на <a href=\"/schemes/fony/\">сторінці фонів і рамок</a>."
+   ],
    [
     "Чи можна завантажити узор вишиванки в PNG без фону?",
     "Так. Відкрий узор, постав позначку «PNG без фону» і натисни «Завантажити PNG». Таку картинку зручно класти на листівку, презентацію чи плакат. У вигляді «Фон» узор повторюється по всій картинці."
@@ -274,7 +282,7 @@
   "crumb": "Ukrainian embroidery patterns",
   "schemes": "Cross-stitch patterns",
   "h1": "Free Ukrainian embroidery patterns for cross stitch",
-  "lede": "30 vyshyvanka patterns you can stitch today: rhombuses, stars, kalyna, roses, birds and narrow borders. Pick one, change the colours, then download a PNG or a printable PDF chart with DMC thread numbers. Free, no sign-up.",
+  "lede": "30 vyshyvanka patterns you can stitch today: rhombuses, stars, kalyna, roses, birds and narrow borders. These Ukrainian cross stitch patterns come with DMC thread numbers. Pick one, change the colours, then download a PNG or a printable PDF chart. Free, no sign-up.",
   "filter_label": "Which patterns to show",
   "filters": [
    [
@@ -542,8 +550,8 @@
    "Colour row by row. Draw half of a symmetrical motif, then mirror it.",
    "Repeat the motif in a row to get a border for a collar, a sleeve or a frame."
   ],
-  "kinds_h": "Geometric and floral Ukrainian embroidery patterns",
-  "kinds_p": "Geometric patterns are built from rhombuses, crosses, stars and zigzags. Floral ones use flowers, leaves, kalyna berries, grapes and the tree of life.",
+  "kinds_h": "Traditional Ukrainian patterns, geometric and floral",
+  "kinds_p": "Traditional Ukrainian patterns fall into geometric and floral ones, with birds and animals as a third group. Geometric patterns are built from rhombuses, crosses, stars and zigzags. Floral ones use flowers, leaves, kalyna berries, grapes and the tree of life.",
   "kinds_p2": "The kryvulka zigzag is the oldest form of pattern in Zakarpattia, and Yukhym Sitsynskyi recorded the name “sosonka” among the pattern names of Podillia. The ruzha rose belongs to Brocard embroidery. Every sign is explained with sources in our guide to",
   "kinds_link": "Ukrainian embroidery symbols",
   "table_h": "All patterns with sizes on canvas",
@@ -559,6 +567,10 @@
   ],
   "faq_h": "Questions about Ukrainian embroidery patterns",
   "faq": [
+   [
+    "Where can I find free Ukrainian cross stitch patterns?",
+    "On this page: 30 Ukrainian patterns with DMC thread numbers and sizes on Aida. Press \"Open as a chart\" to save any of them as a printable PDF. Patterns for each of the 27 regions of Ukraine are in the pattern maker."
+   ],
    [
     "Are Ukrainian embroidery patterns always cross-stitch?",
     "Cross-stitch is the most familiar technique today, but it spread widely only in the late 19th and early 20th centuries. Older shirts used nyz, a counted stitch worked from the wrong side, as well as satin stitch and cutwork. The charts on this page are made for cross-stitch."

@@ -1690,7 +1690,16 @@ class FilmsPageTests(TestCase):
     def test_page_answers_and_schema(self):
         self.client.get("/")
         for url, words in (
-            ("/films/", ("Причинна", "Карнеґі-хол", "Текст «Щедрика»", "І блідний місяць")),
+            (
+                "/films/",
+                (
+                    "Причинна",
+                    "Карнеґі-хол",
+                    "текст пісні українською",
+                    "Хто такий Микола Леонтович",
+                    "І блідний місяць",
+                ),
+            ),
             ("/en/films/", ("Is Carol of the Bells Ukrainian", "Prychynna", "a little swallow")),
         ):
             html = self.client.get(url).content.decode()
