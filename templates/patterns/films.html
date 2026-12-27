@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'films/og.jpg' %}">
+{% inline_css "films/films.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_films %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<header class="vd-page-head fl-head">
+  <h1>{{ t.h1 }}</h1>
+  <p class="vd-page-head__lede">{{ t.lede }}</p>
+  <nav class="fl-toc" aria-label="{{ t.toc_label }}">{% for id, label in t.toc %}<a href="#{{ id }}">{{ label }}</a>{% endfor %}</nav>
+</header>
+
+{% for f in films %}
+<section class="fl" id="{{ f.key }}">
+  <div class="fl-top"><div><p class="fl-eyebrow">{{ f.eyebrow }}</p><h2>{{ f.name }}</h2></div><p class="fl-intro">{{ f.intro }}</p></div>
+  <div class="fl-stage">
+    <div class="fl-screen">
+      <img src="{{ f.poster.big }}" srcset="{{ f.poster.srcset }}" sizes="(max-width: 899px) 100vw, 764px" width="1280" height="720" alt="{{ t.frame }}: {{ f.name }}" decoding="async"{% if forloop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+      <a class="fl-disc" href="{{ f.url }}" target="_blank" rel="noopener" data-film="{{ f.yt }}" data-title="{{ f.name }}" tabindex="-1" aria-hidden="true"><svg width="26" height="28" viewBox="0 0 13 14"><path d="M1 1v12l11-6z" fill="currentColor"/></svg></a>
+    </div>
+    <a class="vd-btn vd-btn--primary vd-film__play fl-play" href="{{ f.url }}" target="_blank" rel="noopener" data-film="{{ f.yt }}" data-title="{{ f.name }}"><svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg> <span data-verb data-from="{{ t.watch_from }}">{{ t.watch }}</span> <span class="vd-film__time">{{ f.time }}</span></a>
+    <ol class="fl-lines">{% for r in f.rows %}<li><button type="button" aria-pressed="false" data-sec="{{ r.sec }}" data-src="{{ r.big }}" data-srcset="{{ r.srcset }}"><span>{{ r.text }}</span><time>{{ r.time }}</time></button></li>{% endfor %}</ol>
+  </div>
+  <div class="fl-about">
+    <div>{% for h, paragraphs in f.blocks %}<h3>{{ h }}</h3>{% for p in paragraphs %}<p>{{ p }}</p>{% endfor %}{% endfor %}</div>
+    <div>
+      <dl>{% for a, b in f.facts %}<div><dt>{{ a }}</dt><dd>{{ b }}</dd></div>{% endfor %}</dl>
+      {% if not f.translation %}{% include "patterns/_film_text.html" %}{% endif %}
+    </div>
+  </div>
+  {% if f.translation %}{% include "patterns/_film_text.html" %}{% endif %}
+</section>
+{% endfor %}
+
+<section class="fl-made" id="made">
+  <h2>{{ t.made_h }}</h2>
+  <p>{{ t.made_lead }}</p>
+  <div class="fl-pair">{% for p in pair %}<figure><img src="{{ p.src }}" width="900" height="675" alt="{{ p.alt }}" loading="lazy" decoding="async"><figcaption><b>{{ p.bold }}</b> {{ p.text }}</figcaption></figure>{% endfor %}</div>
+  <p>{{ t.made_p.0 }} <a href="{% url 'patterns:home' %}">{{ t.made_p.1 }}</a> {{ t.made_p.2 }} <a href="{% url 'schemes:uzory' %}">{{ t.made_p.3 }}</a>{{ t.made_p.4 }}</p>
+  <h3>{{ t.hist_h }}</h3>
+  {% for p in t.hist %}<p>{{ p }}</p>{% endfor %}
+</section>
+
+<section class="fl-school" id="school">
+  <div><h2>{{ t.school_h }}</h2><p>{{ t.school_p }}</p><p>{{ t.school_more.0 }} <a href="{% url 'blog:detail' 'rozpovid-pro-vyshyvanku-dlia-ditei' %}">{{ t.school_more.1 }}</a> {{ t.school_more.2 }} <a href="{% url 'blog:detail' 'pisni-ta-virshi-pro-vyshyvanku' %}">{{ t.school_more.3 }}</a>{{ t.school_more.4 }}</p></div>
+  <div><h3>{{ t.ask_h }}</h3><ol>{% for q in t.ask %}<li>{{ q }}</li>{% endfor %}</ol></div>
+</section>
+
+<section class="fl-faq" id="faq">
+  <h2>{{ t.faq_h }}</h2>
+  <div>{% for q, a in t.faq %}<div><h3>{{ q }}</h3><p>{{ a }}</p></div>{% endfor %}</div>
+</section>
+
+<section class="fl-src">
+  <h2>{{ t.sources_h }}</h2>
+  <ul>{% for url, label in t.sources %}<li><a href="{{ url }}" rel="noopener" target="_blank">{{ label }}</a></li>{% endfor %}</ul>
+  <p>{{ t.sources_text }}</p>
+  <p>{{ t.credits }}</p>
+  <p>{{ t.mistake }} <a href="{% url 'pages:contact' %}">{{ t.mistake_link }}</a>.</p>
+</section>
+
+<dialog class="vd-film__dialog" aria-label="{{ t.nav }}">
+  <div class="vd-film__bar"><a href="https://www.youtube.com/@ZamotVlad" target="_blank" rel="noopener">{{ t.open_yt }}</a><button type="button" class="vd-film__close" aria-label="{{ t.close }}" autofocus>×</button></div>
+  <div class="vd-film__frame"></div>
+</dialog>
+<script src="{% static 'films/films.js' %}" defer></script>
+{% endblock %}

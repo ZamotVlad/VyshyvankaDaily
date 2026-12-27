@@ -2,6 +2,7 @@ import json
 import re
 from datetime import date, timedelta
 from io import StringIO
+from pathlib import Path
 from unittest.mock import patch
 
 from django.conf import settings
@@ -1656,3 +1657,60 @@ class HomeFilmBannerTests(TestCase):
     def test_privacy_mentions_youtube(self):
         self.assertIn("YouTube", self.client.get("/privacy-policy/").content.decode())
         self.assertIn("privacy-enhanced", self.client.get("/en/privacy-policy/").content.decode())
+
+
+class FilmsPageTests(TestCase):
+    """Вишиті фільми /films/."""
+
+    def test_data_is_complete_in_both_languages(self):
+        from PIL import Image
+
+        from .services.films import SIZES, data, frame_path
+
+        static = Path(settings.BASE_DIR) / "static"
+        for raw in data()["films"]:
+            key = raw["key"]
+            self.assertEqual(raw["starts"], sorted(set(raw["starts"])))
+            self.assertLess(raw["starts"][-1], raw["sec"])
+            for n in range(len(raw["starts"]) + 1):
+                for width in SIZES:
+                    with Image.open(static / frame_path(key, n, width)) as img:
+                        self.assertEqual(img.size, (width, width * 9 // 16))
+            for lang in ("uk", "en"):
+                self.assertEqual(len(data()[lang][key]["lines"]), len(raw["starts"]))
+            self.assertEqual(
+                len(data()["en"][key]["translation"]), len(data()["originals"][key]), key
+            )
+        for lang, limit in (("uk", 140), ("en", 155)):
+            t = data()[lang]
+            self.assertLessEqual(len(t["title"]), 60)
+            self.assertLessEqual(len(t["description"]), limit)
+            self.assertNotRegex(json.dumps(t, ensure_ascii=False), "[—–]")
+
+    def test_page_answers_and_schema(self):
+        self.client.get("/")
+        for url, words in (
+            ("/films/", ("Причинна", "Карнеґі-хол", "Текст «Щедрика»", "І блідний місяць")),
+            ("/en/films/", ("Is Carol of the Bells Ukrainian", "Prychynna", "a little swallow")),
+        ):
+            html = self.client.get(url).content.decode()
+            for word in words:
+                self.assertIn(word, html)
+            self.assertEqual(html.count("<h1"), 1)
+            self.assertEqual(html.count("data-srcset="), 16)
+            self.assertNotIn("youtube-nocookie.com/embed/x0K", html.split("</head>")[1])
+            blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+            page = next(b for b in map(json.loads, blocks) if b.get("@type") == "CollectionPage")
+            videos = [i["item"] for i in page["mainEntity"]["itemListElement"]]
+            self.assertEqual([v["duration"] for v in videos], ["PT1M41S", "PT1M19S"])
+            for video in videos:
+                self.assertTrue(video["thumbnailUrl"][0].startswith("http"))
+
+    def test_linked_from_menu_banner_sitemap_and_llms(self):
+        home = self.client.get("/").content.decode()
+        for link in ('href="/films/"', "/films/#dnipro", "/films/#shchedryk"):
+            self.assertIn(link, home)
+        sitemap = self.client.get("/sitemap.xml").content.decode()
+        self.assertIn("/films/</loc>", sitemap)
+        self.assertIn("/en/films/</loc>", sitemap)
+        self.assertIn("/films/", self.client.get("/llms.txt").content.decode())

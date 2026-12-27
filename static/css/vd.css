@@ -3262,6 +3262,13 @@ main:focus {
   letter-spacing: -0.01em;
   text-wrap: balance;
 }
+.vd-film__link {
+  color: inherit;
+  text-decoration: none;
+}
+.vd-film__link:hover {
+  text-decoration: underline;
+}
 .vd-film__play {
   display: inline-flex;
   white-space: nowrap;

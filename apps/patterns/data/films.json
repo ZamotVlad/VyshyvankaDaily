@@ -1,0 +1,584 @@
+{
+ "films": [
+  {
+   "key": "dnipro",
+   "yt": "UPu4toIprvE",
+   "sec": 101,
+   "date": "2026-12-27",
+   "starts": [
+    4,
+    16,
+    26,
+    38,
+    48,
+    59,
+    68,
+    79
+   ]
+  },
+  {
+   "key": "shchedryk",
+   "yt": "x0KBVODU7Q4",
+   "sec": 79,
+   "date": "2026-12-25",
+   "starts": [
+    0,
+    12,
+    22,
+    29,
+    36,
+    45,
+    54,
+    58
+   ]
+  }
+ ],
+ "originals": {
+  "dnipro": [
+   "Реве та стогне Дніпр широкий,",
+   "Сердитий вітер завива,",
+   "Додолу верби гне високі,",
+   "Горами хвилю підійма.",
+   "І блідний місяць на ту пору",
+   "Із хмари де-де виглядав,",
+   "Неначе човен в синім морі,",
+   "То виринав, то потопав.",
+   "Ще треті півні не співали,",
+   "Ніхто нігде не гомонів,",
+   "Сичі в гаю перекликались,",
+   "Та ясен раз у раз скрипів."
+  ],
+  "shchedryk": [
+   "Щедрик, щедрик, щедрівочка,",
+   "прилетіла ластівочка,",
+   "стала собі щебетати,",
+   "господаря викликати:",
+   "«Вийди, вийди, господарю,",
+   "подивися на кошару,",
+   "там овечки покотились,",
+   "а ягнички народились.",
+   "В тебе товар весь хороший,",
+   "будеш мати мірку грошей,",
+   "хоч не гроші, то полова:",
+   "в тебе жінка чорноброва».",
+   "Щедрик, щедрик, щедрівочка,",
+   "прилетіла ластівочка."
+  ]
+ },
+ "uk": {
+  "nav": "Вишиті фільми",
+  "title": "«Реве та стогне» і «Щедрик»: анімація, текст, історія",
+  "description": "Анімаційні фільми «Щедрик» і «Реве та стогне Дніпр широкий»: дивіться онлайн, читайте тексти пісень, історію й відповіді на запитання.",
+  "h1": "Українська анімація за піснями «Реве та стогне» і «Щедрик»",
+  "lede": "Два короткі анімаційні фільми VyshyvankaDaily: «Реве та стогне Дніпр широкий» за віршем Тараса Шевченка (1:41) і «Щедрик» за мотивом Миколи Леонтовича (1:19). Дивіться їх безкоштовно просто тут, а поруч - тексти, автори та історія обох пісень.",
+  "toc_label": "На сторінці",
+  "toc": [
+   [
+    "dnipro",
+    "Реве та стогне"
+   ],
+   [
+    "shchedryk",
+    "Щедрик"
+   ],
+   [
+    "made",
+    "Як зроблено"
+   ],
+   [
+    "school",
+    "Для уроку"
+   ],
+   [
+    "faq",
+    "Запитання"
+   ]
+  ],
+  "watch": "Дивитися фільм",
+  "watch_from": "Дивитися з цього місця",
+  "open_yt": "Відкрити на YouTube",
+  "close": "Закрити",
+  "frame": "Кадр із фільму",
+  "dnipro": {
+   "name": "Реве та стогне Дніпр широкий",
+   "eyebrow": "За віршем Тараса Шевченка",
+   "about": "Анімаційний фільм за початком балади Тараса Шевченка «Причинна»: буря на Дніпрі, човен під вишитим вітрилом і рядки вірша, які пише в небі вітер.",
+   "intro": "Буря, човен під вишитим вітрилом і слова, які пише вітер. Натисніть рядок вірша, щоб побачити його в небі.",
+   "lines": [
+    "Реве та стогне Дніпр широкий,",
+    "Сердитий вітер завива,",
+    "Додолу верби гне високі,",
+    "Горами хвилю підійма.",
+    "І блідий місяць на ту пору",
+    "Із хмари де-де виглядав,",
+    "Неначе човен в синім морі,",
+    "То виринав, то потопав."
+   ],
+   "facts": [
+    [
+     "Тривалість",
+     "1 хвилина 41 секунда"
+    ],
+    [
+     "Кадрів",
+     "2431"
+    ],
+    [
+     "Вірш",
+     "Тарас Шевченко"
+    ],
+    [
+     "Мелодія",
+     "Данило Крижанівський"
+    ],
+    [
+     "Звучать",
+     "віолончелі, скрипка, рояль"
+    ]
+   ],
+   "blocks": [
+    [
+     "З якого твору «Реве та стогне Дніпр широкий»",
+     [
+      "Це початок балади Тараса Шевченка «Причинна». Окремого вірша з такою назвою немає: рядки про бурю відкривають баладу, а згодом стали піснею.",
+      "Шевченко написав «Причинну» близько 1837 року, ще до викупу з кріпацтва. Уперше її надрукували 1841 року в альманасі «Ластівка»."
+     ]
+    ],
+    [
+     "Про що ці рядки",
+     [
+      "Про нічну бурю на Дніпрі: річка реве, вітер гне верби, місяць то виринає з хмар, то зникає, як човен серед хвиль.",
+      "Буря готує читача до самої історії. Уночі над водою ходить дівчина, яка не тямить себе: ворожка «поробила», щоб та менше сумувала за козаком. Таку людину й називали причинною."
+     ]
+    ],
+    [
+     "Хто написав музику до «Реве та стогне»",
+     [
+      "Мелодію склав Данило Крижанівський, педагог і композитор. Він присвятив пісню Марку Кропивницькому, а ноти вийшли в Одесі 1886 року.",
+      "Пісню так полюбили, що вважали народною. Ім'я автора, за даними обласної бібліотеки в Кропивницькому, встановив одеський архівіст Бачинський аж наприкінці 1950-х. Цей самий мотив став позивними Українського радіо."
+     ]
+    ]
+   ],
+   "text_h": "Текст «Реве та стогне Дніпр широкий»",
+   "text_note": "Перші дванадцять рядків балади за Повним зібранням творів Шевченка. У виданні стоїть «блідний місяць», а співають часто «блідий», так само і в нашому фільмі."
+  },
+  "shchedryk": {
+   "name": "«Щедрик», вишитий хрестиком",
+   "eyebrow": "За мотивом Миколи Леонтовича",
+   "about": "Анімаційний фільм за мотивом «Щедрика» Миколи Леонтовича: вишита хрестиком ластівка несе червону нитку над зимовою Україною.",
+   "intro": "Ластівка несе червону нитку над зимовою Україною. Натисніть сцену, щоб побачити кадр.",
+   "lines": [
+    "Голка кладе перші хрестики",
+    "Ластівка несе нитку повз місяць",
+    "З неба падають голки",
+    "Золота нитка зшиває рани",
+    "Уся Україна знову разом",
+    "Бабуся вчить онуку вишивати",
+    "Золоті хрестики стають зіркою",
+    "Узори країни на одній сорочці"
+   ],
+   "facts": [
+    [
+     "Тривалість",
+     "1 хвилина 19 секунд"
+    ],
+    [
+     "Кадрів",
+     "2373"
+    ],
+    [
+     "Слова",
+     "народні, у фільмі без співу"
+    ],
+    [
+     "Мелодія",
+     "мотив Миколи Леонтовича"
+    ],
+    [
+     "Аранжування",
+     "VyshyvankaDaily"
+    ]
+   ],
+   "blocks": [
+    [
+     "Про що «Щедрик» і чому в ньому ластівка",
+     [
+      "Ластівка прилітає до господаря й обіцяє йому щедрий рік: приплід у кошарі, добру худобу, гроші й вродливу дружину.",
+      "Узимку ластівок немає, і це підказка про вік пісні. Дослідниця Тіна Пересунько пояснює, що «Щедрик» дохристиянський: його співали на Новий рік, коли той припадав на весну."
+     ]
+    ],
+    [
+     "Хто написав «Щедрик»",
+     [
+      "Слова й наспів народні, а хоровий твір, який знає світ, створив Микола Леонтович. Він повертався до нього майже двадцять років, відомо п'ять редакцій.",
+      "25 грудня 1916 року «Щедрик» виконав у Києві студентський хор університету під орудою Олександра Кошиця."
+     ]
+    ],
+    [
+     "Як «Щедрик» став Carol of the Bells",
+     [
+      "5 жовтня 1922 року капела Кошиця заспівала «Щедрик» у Карнеґі-хол у Нью-Йорку. А 1936 року американський диригент українського походження Петро Вільговський написав до цієї музики англійські слова про різдвяні дзвони.",
+      "Так новорічна щедрівка про ластівку стала різдвяною Carol of the Bells. Мелодія та сама, а ластівки в англійських словах уже немає."
+     ]
+    ]
+   ],
+   "text_h": "Текст «Щедрика» українською",
+   "text_note": "Слова народні, у варіанті, який співають у хоровій обробці Леонтовича. Товаром тут названо худобу, а половою - відходи після молотьби."
+  },
+  "made_h": "Як зроблено ці фільми",
+  "made_lead": "Це комп'ютерна анімація, у якій світ складено з ниток. Два фільми показують два способи: мазок і хрестик.",
+  "pair": [
+   [
+    "nytka-dnipro",
+    "Вишите вітрило човна зблизька, навколо хвилі з довгих мазків",
+    "Мазок.",
+    "У «Дніпрі» хвиля, хмара й верба складені з окремих ниток, покладених, як мазки пензля. Вітрило вишите хрестиком."
+   ],
+   [
+    "nytka-shchedryk",
+    "Голка й золоті та червоні хрестики крупним планом",
+    "Хрестик.",
+    "У «Щедрику» вишито землю, хати й сорочку на все небо. Зблизька видно волокна кожної нитки."
+   ]
+  ],
+  "made_p": [
+   "Обидва світи намальовано кодом, так само як",
+   "орнамент дня",
+   "на головній. Узори зі схемами є на сторінці",
+   "готових узорів для вишиванки",
+   "."
+  ],
+  "hist_h": "Коли з'явилася українська анімація",
+  "hist": [
+   "1927 року. Першим українським анімаційним фільмом вважають «Казку про солом'яного бичка» В'ячеслава Левандовського, знятий в Одесі. Стрічка не збереглася, лишилися тільки окремі кадри, надруковані в тогочасних виданнях.",
+   "Левандовський узяв за основу народну казку. Ми через сто років узяли пісні, які українці знають напам'ять."
+  ],
+  "school_h": "Для уроку чи свята",
+  "school_p": "Фільми можна безкоштовно показувати в класі, бібліотеці, музеї чи на концерті. Просимо лише назвати VyshyvankaDaily. Разом вони тривають три хвилини.",
+  "school_more": [
+   "Ще для класу:",
+   "розповідь про вишиванку з презентаціями",
+   "і",
+   "пісні та вірші про вишиванку",
+   "."
+  ],
+  "ask_h": "Про що поговорити після перегляду",
+  "ask": [
+   "Які слова Шевченка роблять Дніпро й вітер живими?",
+   "З чим поет порівнює місяць і як це показано у фільмі?",
+   "Що у «Щедрику» зшиває золота нитка й чому саме золота?",
+   "Які узори на сорочці ви впізнали?"
+  ],
+  "faq_h": "Поширені запитання",
+  "faq": [
+   [
+    "«Щедрик» - це колядка чи щедрівка?",
+    "Щедрівка. Колядки співають на Різдво, а щедрівки - напередодні Нового року, на Щедрий вечір. Різдвяною пісня стала в англійській версії, де слова зовсім інші."
+   ],
+   [
+    "Чи підходять ці фільми дітям?",
+    "Так, їх можна дивитися з початкової школи. У «Щедрику» є сцена, де з неба падають голки й гасне світло. Це образ війни, тож молодшим дітям її варто пояснити: далі ластівка зшиває всі рани."
+   ],
+   [
+    "Чи є у фільмах слова?",
+    "Диктора й співу немає, тому їх зрозуміють усюди. У фільмі про Дніпро вісім рядків Шевченка з'являються в небі, у «Щедрику» звучить лише музика."
+   ],
+   [
+    "Де ще подивитися ці фільми?",
+    "Обидва є на YouTube у повній якості. Кнопка під кадром відкриває фільм на цій сторінці, а посилання над плеєром веде на YouTube."
+   ]
+  ],
+  "sources_h": "Джерела й автори",
+  "sources": [
+   [
+    "http://litopys.org.ua/shevchenko/shev103.htm",
+    "Тарас Шевченко. Повне зібрання творів, том 1, «Причинна»"
+   ],
+   [
+    "https://wiki.library.kr.ua/index.php?title=%D0%9A%D1%80%D0%B8%D0%B6%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%BE_%D0%AF%D0%BA%D0%BE%D0%B2%D0%B8%D1%87",
+    "Обласна бібліотека в Кропивницькому, «Крижанівський Данило Якович»"
+   ],
+   [
+    "https://www.radiosvoboda.org/a/rfe-rl-shchedryk-kapela-koshytsya-doslidzhennya/33378442.html",
+    "Радіо Свобода, дослідження Тіни Пересунько про «Щедрик»"
+   ]
+  ],
+  "sources_text": "Також: Forbes Україна, 2022 (Carol of the Bells); ZAXID.NET, 2017 (позивні Українського радіо); Енциклопедія Сучасної України й Mezha (Левандовський); Вікіпедія (редакції «Щедрика», Карнеґі-хол).",
+  "credits": "Вірш і обидві мелодії - суспільне надбання, аранжування VyshyvankaDaily. Рояль у «Дніпрі»: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0.",
+  "mistake": "Якщо ви побачили помилку -",
+  "mistake_link": "напишіть нам"
+ },
+ "en": {
+  "nav": "Embroidered films",
+  "title": "Shchedryk & Shevchenko: Ukrainian Animated Short Films",
+  "description": "Two free Ukrainian animated shorts: Shchedryk (Carol of the Bells) and Shevchenko's stormy Dnipro, with lyrics in Ukrainian and English and their history.",
+  "h1": "Ukrainian animated films based on Shchedryk and a Shevchenko poem",
+  "lede": "Two short animated films by VyshyvankaDaily: Shchedryk, the Ukrainian song behind Carol of the Bells (1:19), and The Wide Dnipro Roars and Moans, based on a poem by Taras Shevchenko (1:41). Watch both here for free and read the lyrics in Ukrainian and English.",
+  "toc_label": "On this page",
+  "toc": [
+   [
+    "dnipro",
+    "The Wide Dnipro"
+   ],
+   [
+    "shchedryk",
+    "Shchedryk"
+   ],
+   [
+    "made",
+    "How they were made"
+   ],
+   [
+    "school",
+    "For teachers"
+   ],
+   [
+    "faq",
+    "Questions"
+   ]
+  ],
+  "watch": "Watch the film",
+  "watch_from": "Watch from here",
+  "open_yt": "Open on YouTube",
+  "close": "Close",
+  "frame": "A frame from the film",
+  "dnipro": {
+   "name": "The Wide Dnipro Roars and Moans",
+   "eyebrow": "After a poem by Taras Shevchenko",
+   "about": "An animated film based on the opening of Taras Shevchenko's ballad Prychynna: a storm on the Dnipro, a boat with an embroidered sail and lines of verse written in the sky by the wind.",
+   "intro": "A storm, a boat with an embroidered sail and words written by the wind. Tap a line of the poem to see it in the sky.",
+   "lines": [
+    "The wide Dnipro roars and moans",
+    "An angry wind is howling",
+    "It bends tall willows to the ground",
+    "And lifts the waves like mountains",
+    "At times the pallid moon that night",
+    "Looked out from behind a cloud",
+    "Like a boat upon a dark blue sea",
+    "It surfaced, then went under"
+   ],
+   "facts": [
+    [
+     "Length",
+     "1 minute 41 seconds"
+    ],
+    [
+     "Frames",
+     "2,431"
+    ],
+    [
+     "Poem",
+     "Taras Shevchenko"
+    ],
+    [
+     "Melody",
+     "Danylo Kryzhanivskyi"
+    ],
+    [
+     "Instruments",
+     "cellos, violin, piano"
+    ]
+   ],
+   "blocks": [
+    [
+     "Which Shevchenko poem is Reve ta stohne from",
+     [
+      "Reve ta stohne Dnipr shyrokyi is the opening of Prychynna (The Bewitched Woman), a ballad by Taras Shevchenko. It is not a separate poem: the storm scene opens the ballad and later became a song.",
+      "Shevchenko wrote it around 1837, before he was bought out of serfdom. It was first printed in 1841 in the almanac Lastivka, which means \"swallow\"."
+     ]
+    ],
+    [
+     "What the lines are about",
+     [
+      "They describe a storm on the Dnipro at night. The river roars, the wind bends the willows, and the moon comes and goes behind the clouds like a boat among the waves.",
+      "The storm sets the mood for the story. A girl walks by the water at night, not herself, because a fortune-teller has cast a spell to ease her longing for a Cossack. Prychynna is the word for a person under such a spell."
+     ]
+    ],
+    [
+     "Who wrote the music",
+     [
+      "The melody is by Danylo Kryzhanivskyi, a teacher and composer. He dedicated the song to the actor and playwright Marko Kropyvnytskyi, and the sheet music came out in Odesa in 1886.",
+      "People loved it so much that they took it for a folk song. According to the regional library in Kropyvnytskyi, an Odesa archivist named Bachynskyi established the author only in the late 1950s. The same tune became the call sign of Ukrainian Radio."
+     ]
+    ]
+   ],
+   "text_h": "Reve ta stohne lyrics in Ukrainian and English",
+   "text_note": "The first twelve lines of the ballad, from Shevchenko's Complete Works. Our literal translation keeps the meaning, not the rhyme.",
+   "translation": [
+    "The wide Dnipro roars and moans,",
+    "An angry wind is howling,",
+    "It bends tall willows to the ground",
+    "And lifts the waves like mountains.",
+    "At times the pallid moon that night",
+    "Looked out from behind a cloud,",
+    "Like a boat upon a dark blue sea",
+    "It surfaced, then went under.",
+    "The third cocks had not crowed as yet,",
+    "No one was talking anywhere,",
+    "Owls called each other in the grove,",
+    "And now and then an ash tree creaked."
+   ]
+  },
+  "shchedryk": {
+   "name": "Shchedryk in cross-stitch",
+   "eyebrow": "After a motif by Mykola Leontovych",
+   "about": "An animated film to the motif of Shchedryk by Mykola Leontovych: a cross-stitched swallow carries a red thread over wintry Ukraine.",
+   "intro": "A swallow carries a red thread over wintry Ukraine. Tap a scene to see the frame.",
+   "lines": [
+    "A needle makes the first stitches",
+    "A swallow flies past the moon",
+    "Needles fall from the sky",
+    "A golden thread mends the wounds",
+    "All of Ukraine is whole again",
+    "Grandmother teaches her to stitch",
+    "Golden stitches turn into a star",
+    "The country's patterns on one shirt"
+   ],
+   "facts": [
+    [
+     "Length",
+     "1 minute 19 seconds"
+    ],
+    [
+     "Frames",
+     "2,373"
+    ],
+    [
+     "Lyrics",
+     "folk; no singing in the film"
+    ],
+    [
+     "Melody",
+     "motif by Mykola Leontovych"
+    ],
+    [
+     "Arrangement",
+     "VyshyvankaDaily"
+    ]
+   ],
+   "blocks": [
+    [
+     "What Shchedryk is about and what the word means",
+     [
+      "Shchedryk is about a swallow that flies to a household and promises its master a generous year: lambs in the pen, healthy livestock, money and a beautiful wife. The name comes from shchedryi, \"generous\" or \"bountiful\".",
+      "There are no swallows in Ukraine in winter, and that is a clue to the song's age. Researcher Tina Peresunko explains that it is pre-Christian and was sung at New Year when New Year was still marked in spring."
+     ]
+    ],
+    [
+     "Who wrote Shchedryk",
+     [
+      "The words and the chant are folk. The choral work the world knows was created by Mykola Leontovych, who kept returning to it for almost twenty years. Five versions are known.",
+      "On 25 December 1916 the student choir of the university in Kyiv performed it under Oleksandr Koshyts."
+     ]
+    ],
+    [
+     "Is Carol of the Bells Ukrainian",
+     [
+      "Yes. Carol of the Bells is Shchedryk with English words. The Koshyts choir sang Shchedryk at Carnegie Hall in New York on 5 October 1922, and in 1936 Peter Wilhousky, an American conductor of Ukrainian descent, wrote new lyrics about Christmas bells.",
+      "So a New Year song about a swallow became a Christmas carol. The melody is the same, but the swallow is gone from the English words."
+     ]
+    ]
+   ],
+   "text_h": "Shchedryk lyrics in Ukrainian and English",
+   "text_note": "Folk words, in the version sung in Leontovych's choral setting. This is our literal translation.",
+   "translation": [
+    "Shchedryk, shchedryk, a little shchedrivka,",
+    "a little swallow came flying,",
+    "she began to twitter",
+    "and call the master out:",
+    "\"Come out, come out, master,",
+    "look at the sheep pen,",
+    "the ewes have lambed there",
+    "and little lambs are born.",
+    "All your livestock is fine,",
+    "you will have a measure of money,",
+    "and if not money, then chaff:",
+    "you have a dark-browed wife.\"",
+    "Shchedryk, shchedryk, a little shchedrivka,",
+    "a little swallow came flying."
+   ]
+  },
+  "made_h": "How these films were made",
+  "made_lead": "This is computer animation in which the world is built from thread. The two films show two ways to do it: the brushstroke and the cross-stitch.",
+  "pair": [
+   [
+    "nytka-dnipro",
+    "The embroidered sail up close, with waves of long strokes around it",
+    "The brushstroke.",
+    "In the Dnipro film every wave, cloud and willow is made of separate threads laid like strokes of paint. The sail is cross-stitched."
+   ],
+   [
+    "nytka-shchedryk",
+    "A needle with golden and red cross-stitches in close-up",
+    "The cross-stitch.",
+    "In Shchedryk the land, the houses and a shirt as wide as the sky are embroidered. Up close you can see the fibres of each thread."
+   ]
+  ],
+  "made_p": [
+   "Both worlds are drawn with code, just like the",
+   "ornament of the day",
+   "on our home page. Patterns with charts are on the page of",
+   "free Ukrainian embroidery patterns",
+   "."
+  ],
+  "hist_h": "When Ukrainian animation began",
+  "hist": [
+   "In 1927. The Tale of the Straw Bull by Viacheslav Levandovskyi, made in Odesa, is considered the first Ukrainian animated film. The film has not survived, only a few frames printed in periodicals of the time.",
+   "Levandovskyi started from a folk tale. A hundred years later we started from songs that Ukrainians know by heart."
+  ],
+  "school_h": "For lessons and events",
+  "school_p": "You are welcome to show the films for free in a classroom, library, museum or at a concert. Please just mention VyshyvankaDaily. Together they last three minutes.",
+  "school_more": [
+   "More for the classroom:",
+   "the story of the vyshyvanka with slides",
+   "and",
+   "songs and poems about the vyshyvanka",
+   "."
+  ],
+  "ask_h": "What to talk about after watching",
+  "ask": [
+   "Which words make the Dnipro and the wind come alive?",
+   "What does the poet compare the moon to, and how does the film show it?",
+   "What does the golden thread mend in Shchedryk, and why is it golden?",
+   "Which patterns on the shirt did you recognise?"
+  ],
+  "faq_h": "Common questions",
+  "faq": [
+   [
+    "Is Shchedryk a Christmas carol or a New Year song?",
+    "A New Year song. Ukrainians sing koliadky at Christmas and shchedrivky on the eve of the New Year, and Shchedryk is a shchedrivka. It became a Christmas carol only in its English version."
+   ],
+   [
+    "Are the films suitable for children?",
+    "Yes, from primary school age. In Shchedryk there is a scene where needles fall from the sky and the lights go out. It stands for the war, so younger children may need a word of explanation: the swallow then mends every wound."
+   ],
+   [
+    "Are there any words in the films?",
+    "There is no narrator and no singing. In the Dnipro film eight lines by Shevchenko appear in the sky in Ukrainian, and Shchedryk has only music."
+   ],
+   [
+    "Where else can I watch the films?",
+    "Both are on YouTube in full quality. The button under the frame opens the film on this page, and the link above the player leads to YouTube."
+   ]
+  ],
+  "sources_h": "Sources and credits",
+  "sources": [
+   [
+    "http://litopys.org.ua/shevchenko/shev103.htm",
+    "Taras Shevchenko, Complete Works, vol. 1, Prychynna (in Ukrainian)"
+   ],
+   [
+    "https://wiki.library.kr.ua/index.php?title=%D0%9A%D1%80%D0%B8%D0%B6%D0%B0%D0%BD%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%BE_%D0%AF%D0%BA%D0%BE%D0%B2%D0%B8%D1%87",
+    "Kropyvnytskyi regional library, on Danylo Kryzhanivskyi (in Ukrainian)"
+   ],
+   [
+    "https://www.radiosvoboda.org/a/rfe-rl-shchedryk-kapela-koshytsya-doslidzhennya/33378442.html",
+    "Radio Svoboda, Tina Peresunko's research on Shchedryk (in Ukrainian)"
+   ]
+  ],
+  "sources_text": "Also: Forbes Ukraine, 2022 (Carol of the Bells); ZAXID.NET, 2017 (the Ukrainian Radio call sign); Encyclopedia of Modern Ukraine and Mezha (Levandovskyi); Wikipedia (versions of Shchedryk, Carnegie Hall).",
+  "credits": "The poem and both melodies are in the public domain, arranged by VyshyvankaDaily. Piano in the Dnipro film: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0.",
+  "mistake": "If you notice a mistake, please",
+  "mistake_link": "let us know"
+ }
+}

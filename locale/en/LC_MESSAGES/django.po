@@ -9472,3 +9472,6 @@ msgstr "Poem by Shevchenko"
 
 msgid "Один місяць на двох: зліва вишита ластівка з червоною ниткою, справа намальований мазками човен із вишитим вітрилом"
 msgstr "One moon, two films: an embroidered swallow with a red thread on the left, a painted boat with an embroidered sail on the right"
+
+msgid "Вишиті фільми"
+msgstr "Embroidered films"

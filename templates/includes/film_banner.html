@@ -7,7 +7,7 @@
   </picture>
   <div class="vd-film__item">
     <p class="vd-film__eyebrow">{% translate "За мотивом Леонтовича" %}</p>
-    <p class="vd-film__title">{{ film_one }}</p>
+    <p class="vd-film__title"><a href="{% url 'patterns:films' %}#shchedryk" class="vd-film__link">{{ film_one }}</a></p>
     <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener" data-film="x0KBVODU7Q4" data-title="{{ film_one }}" aria-label="{% translate 'Дивитися' %}: {{ film_one }}, 1:19">
       <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg>
       <span class="vd-film__verb">{% translate "Дивитися" %}</span> <span class="vd-film__time">1:19</span>
@@ -15,7 +15,7 @@
   </div>
   <div class="vd-film__item vd-film__item--right">
     <p class="vd-film__eyebrow">{% translate "За віршем Шевченка" %}</p>
-    <p class="vd-film__title">{{ film_two }}</p>
+    <p class="vd-film__title"><a href="{% url 'patterns:films' %}#dnipro" class="vd-film__link">{{ film_two }}</a></p>
     <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=UPu4toIprvE" target="_blank" rel="noopener" data-film="UPu4toIprvE" data-title="{{ film_two }}" aria-label="{% translate 'Дивитися' %}: {{ film_two }}, 1:41">
       <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg>
       <span class="vd-film__verb">{% translate "Дивитися" %}</span> <span class="vd-film__time">1:41</span>

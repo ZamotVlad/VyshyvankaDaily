@@ -22,6 +22,7 @@ from apps.blog.models import Author
 from apps.core.toc import build_toc
 from apps.patterns.models import DailyPattern, Region, SavedPattern
 from apps.patterns.region_groups import grouped_regions
+from apps.patterns.services.films import build_films_page
 from apps.patterns.services.gen2.catalog import region_tiles
 from apps.patterns.services.generation import (
     CURRENT_ALGORITHM_VERSION,
@@ -405,6 +406,13 @@ def photos_view(request):
     context = build_photos_page(lang)
     context["breadcrumbs"] = [{"label": context["t"]["nav"]}]
     return render(request, "patterns/photos.html", context)
+
+
+def films_view(request):
+    lang = "en" if request.LANGUAGE_CODE == "en" else "uk"
+    context = build_films_page(lang)
+    context["breadcrumbs"] = [{"label": context["t"]["nav"]}]
+    return render(request, "patterns/films.html", context)
 
 
 def symbols_view(request):

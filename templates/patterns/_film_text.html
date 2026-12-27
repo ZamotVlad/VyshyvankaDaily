@@ -1,0 +1,5 @@
+<div class="fl-text" id="{{ f.key }}-text">
+  <h3>{{ f.text_h }}</h3>
+  <div class="fl-verse"><p lang="uk">{% for line in f.original %}{{ line }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</p>{% if f.translation %}<p>{% for line in f.translation %}{{ line }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}</div>
+  <p class="fl-note">{{ f.text_note }}</p>
+</div>

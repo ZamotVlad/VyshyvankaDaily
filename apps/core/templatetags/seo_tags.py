@@ -619,6 +619,49 @@ def jsonld_photos(context):
 
 
 @register.simple_tag(takes_context=True)
+def jsonld_films(context):
+    """Вишиті фільми: CollectionPage з VideoObject кожного фільму."""
+    request = context["request"]
+    text = context["t"]
+    lang = context.get("LANGUAGE_CODE", "uk")
+    publisher = {"@type": "Organization", "name": SITE_NAME, "url": _home(request)}
+    page = request.build_absolute_uri(request.path)
+    items = []
+    for i, f in enumerate(context["films"], 1):
+        video = {
+            "@type": "VideoObject",
+            "@id": f"{page}#{f['key']}",
+            "name": f["name"],
+            "description": f["about"],
+            "thumbnailUrl": [request.build_absolute_uri(f["poster"]["big"])],
+            "uploadDate": f["date"],
+            "duration": f"PT{f['sec'] // 60}M{f['sec'] % 60}S",
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{f['yt']}",
+            "url": f["url"],
+            "isFamilyFriendly": True,
+            "isAccessibleForFree": True,
+            "publisher": publisher,
+        }
+        items.append({"@type": "ListItem", "position": i, "item": video})
+    data = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": text["h1"],
+        "description": text["description"],
+        "url": page,
+        "inLanguage": lang,
+        "isAccessibleForFree": True,
+        "publisher": publisher,
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(items),
+            "itemListElement": items,
+        },
+    }
+    return _script(data)
+
+
+@register.simple_tag(takes_context=True)
 def jsonld_birthday(context):
     """Знак дня народження: WebApplication."""
     request = context["request"]

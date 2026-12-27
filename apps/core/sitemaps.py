@@ -36,6 +36,7 @@ UPDATED = {
     "name": date(2026, 12, 22),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
+    "patterns:films": date(2026, 12, 27),
 }
 
 
@@ -155,7 +156,14 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     x_default = True
 
     def items(self):
-        return ["schemes:uzory", "schemes:fony", "patterns:photos", "tattoo", "calendar"]
+        return [
+            "schemes:uzory",
+            "schemes:fony",
+            "patterns:photos",
+            "patterns:films",
+            "tattoo",
+            "calendar",
+        ]
 
     def lastmod(self, item):
         return UPDATED[item]
@@ -166,6 +174,7 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
     def image_urls(self, item):
         from django.templatetags.static import static
 
+        from apps.patterns.services.films import films
         from apps.patterns.services.photos import image_path as photo_path
         from apps.patterns.services.photos import photos
         from apps.schemes.calendar_page import months
@@ -175,6 +184,8 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
 
         if item == "patterns:photos":
             return [static(photo_path(p["slug"])) for p in photos()]
+        if item == "patterns:films":
+            return [row["big"] for f in films("uk") for row in (f["poster"], *f["rows"])]
         if item == "calendar":
             return [page["file"] for page in months("uk")]
         if item == "tattoo":

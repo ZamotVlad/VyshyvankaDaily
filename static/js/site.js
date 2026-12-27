@@ -212,7 +212,9 @@ document.addEventListener("DOMContentLoaded", function () {
         frame.src =
           "https://www.youtube-nocookie.com/embed/" +
           filmLink.dataset.film +
-          "?autoplay=1&rel=0&playsinline=1&hl=" +
+          "?autoplay=1&start=" +
+          (filmLink.dataset.start || 0) +
+          "&rel=0&playsinline=1&hl=" +
           document.documentElement.lang;
         frame.title = filmLink.dataset.title;
         frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
