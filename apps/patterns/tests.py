@@ -1635,15 +1635,18 @@ class HomeFilmBannerTests(TestCase):
 
     def test_banner_links_to_video_without_loading_player(self):
         html = self.client.get("/").content.decode()
-        self.assertIn('href="https://www.youtube.com/watch?v=x0KBVODU7Q4"', html)
-        self.assertIn('data-film="x0KBVODU7Q4"', html)
+        for film in ("x0KBVODU7Q4", "UPu4toIprvE"):
+            self.assertIn(f'href="https://www.youtube.com/watch?v={film}"', html)
+            self.assertIn(f'data-film="{film}"', html)
         self.assertNotIn("<iframe", html)
         self.assertNotIn("youtube-nocookie", html)
 
     def test_banner_is_translated(self):
         html = self.client.get("/en/").content.decode()
         self.assertIn("Shchedryk in cross-stitch", html)
-        self.assertIn("Watch the film", html)
+        self.assertIn("The Mighty Dnipro Roars", html)
+        banner = html.split('class="vd-film"')[1].split("</section>")[0]
+        self.assertNotRegex(banner, "[а-яіїєґ]")
 
     def test_csp_allows_only_youtube_nocookie_frames(self):
         csp = self.client.get("/")["Content-Security-Policy"]

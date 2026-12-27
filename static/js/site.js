@@ -200,25 +200,29 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // Відео на головній: плеєр YouTube вантажиться лише після натискання
-  var filmLink = document.querySelector("[data-film]");
+  var filmLinks = document.querySelectorAll("[data-film]");
   var filmDialog = document.querySelector(".vd-film__dialog");
-  if (filmLink && filmDialog && filmDialog.showModal) {
+  if (filmLinks.length && filmDialog && filmDialog.showModal) {
     var filmFrame = filmDialog.querySelector(".vd-film__frame");
-    filmLink.addEventListener("click", function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-      e.preventDefault();
-      var frame = document.createElement("iframe");
-      frame.src =
-        "https://www.youtube-nocookie.com/embed/" +
-        filmLink.dataset.film +
-        "?autoplay=1&rel=0&playsinline=1&hl=" +
-        document.documentElement.lang;
-      frame.title = filmDialog.getAttribute("aria-label");
-      frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
-      frame.allowFullscreen = true;
-      frame.referrerPolicy = "strict-origin-when-cross-origin";
-      filmFrame.replaceChildren(frame);
-      filmDialog.showModal();
+    filmLinks.forEach(function (filmLink) {
+      filmLink.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        var frame = document.createElement("iframe");
+        frame.src =
+          "https://www.youtube-nocookie.com/embed/" +
+          filmLink.dataset.film +
+          "?autoplay=1&rel=0&playsinline=1&hl=" +
+          document.documentElement.lang;
+        frame.title = filmLink.dataset.title;
+        frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        filmDialog.setAttribute("aria-label", filmLink.dataset.title);
+        filmDialog.querySelector(".vd-film__bar a").href = filmLink.href;
+        filmFrame.replaceChildren(frame);
+        filmDialog.showModal();
+      });
     });
     filmDialog.addEventListener("click", function (e) {
       if (e.target === filmDialog || e.target.closest(".vd-film__close")) filmDialog.close();

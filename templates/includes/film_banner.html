@@ -1,16 +1,27 @@
 {% load i18n static %}
-<section class="vd-film" aria-labelledby="film-title">
-  <img class="vd-film__img" src="{% static 'shchedryk/banner-1400.webp' %}" srcset="{% static 'shchedryk/banner-900.webp' %} 900w, {% static 'shchedryk/banner-1400.webp' %} 1400w" sizes="(max-width: 767px) 100vw, 700px" width="1400" height="700" alt="{% translate 'Вишита ластівка з червоною ниткою летить на тлі місяця' %}" fetchpriority="high" decoding="async">
-  <div class="vd-film__body">
-    <p class="vd-film__eyebrow">{% translate "Наше відео" %}</p>
-    <p class="vd-film__title" id="film-title">{% translate "«Щедрик», вишитий хрестиком" %}</p>
-    <p class="vd-film__text">{% translate "Ластівка несе червону нитку над Україною, і кожен із 27 регіонів оживає своїм узором." %}</p>
-    <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener" data-film="x0KBVODU7Q4">
+{% translate "«Щедрик», вишитий хрестиком" as film_one %}{% translate "Реве та стогне Дніпр широкий" as film_two %}
+<section class="vd-film" aria-label="{% translate 'Наші фільми' %}">
+  <picture>
+    <source media="(max-width: 767px)" srcset="{% static 'films/banner-tel.webp' %}" width="900" height="524">
+    <img class="vd-film__img" src="{% static 'films/banner-1300.webp' %}" srcset="{% static 'films/banner-1300.webp' %} 1300w, {% static 'films/banner-2228.webp' %} 2228w" sizes="(max-width: 1199px) 100vw, 1114px" width="2228" height="640" alt="{% translate 'Один місяць на двох: зліва вишита ластівка з червоною ниткою, справа намальований мазками човен із вишитим вітрилом' %}" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="vd-film__item">
+    <p class="vd-film__eyebrow">{% translate "За мотивом Леонтовича" %}</p>
+    <p class="vd-film__title">{{ film_one }}</p>
+    <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener" data-film="x0KBVODU7Q4" data-title="{{ film_one }}" aria-label="{% translate 'Дивитися' %}: {{ film_one }}, 1:19">
       <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg>
-      {% translate "Дивитися відео" %} <span class="vd-film__time">1:19</span>
+      <span class="vd-film__verb">{% translate "Дивитися" %}</span> <span class="vd-film__time">1:19</span>
     </a>
   </div>
-  <dialog class="vd-film__dialog" aria-label="{% translate '«Щедрик», вишитий хрестиком' %}">
+  <div class="vd-film__item vd-film__item--right">
+    <p class="vd-film__eyebrow">{% translate "За віршем Шевченка" %}</p>
+    <p class="vd-film__title">{{ film_two }}</p>
+    <a class="vd-btn vd-btn--primary vd-film__play" href="https://www.youtube.com/watch?v=UPu4toIprvE" target="_blank" rel="noopener" data-film="UPu4toIprvE" data-title="{{ film_two }}" aria-label="{% translate 'Дивитися' %}: {{ film_two }}, 1:41">
+      <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1v12l11-6z" fill="currentColor"/></svg>
+      <span class="vd-film__verb">{% translate "Дивитися" %}</span> <span class="vd-film__time">1:41</span>
+    </a>
+  </div>
+  <dialog class="vd-film__dialog" aria-label="{{ film_one }}">
     <div class="vd-film__bar">
       <a href="https://www.youtube.com/watch?v=x0KBVODU7Q4" target="_blank" rel="noopener">{% translate "Відкрити на YouTube" %}</a>
       <button type="button" class="vd-film__close" aria-label="{% translate 'Закрити' %}" autofocus>×</button>

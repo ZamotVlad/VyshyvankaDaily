@@ -9454,3 +9454,21 @@ msgstr ""
 #~ msgstr ""
 #~ "We may update these terms without prior notice. The current version is "
 #~ "always available on this page."
+
+msgid "Реве та стогне Дніпр широкий"
+msgstr "The Mighty Dnipro Roars"
+
+msgid "Наші фільми"
+msgstr "Our films"
+
+msgid "Дивитися"
+msgstr "Watch"
+
+msgid "За мотивом Леонтовича"
+msgstr "After Leontovych"
+
+msgid "За віршем Шевченка"
+msgstr "Poem by Shevchenko"
+
+msgid "Один місяць на двох: зліва вишита ластівка з червоною ниткою, справа намальований мазками човен із вишитим вітрилом"
+msgstr "One moon, two films: an embroidered swallow with a red thread on the left, a painted boat with an embroidered sail on the right"
