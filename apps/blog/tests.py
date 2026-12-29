@@ -810,3 +810,27 @@ class BlogSectionTests(TestCase):
         post.save()
         html = self.client.get("/blog/p-0/").content.decode()
         self.assertLess(html.index("<h1>"), html.index('class="vd-article-cover"'))
+
+
+class ArticleFilmTests(TestCase):
+    """Вікно програвача є лише там, де в статті є відео."""
+
+    def _post(self, slug, body):
+        category = BlogCategory.objects.create(name="Традиції", slug=slug)
+        return BlogPost.objects.create(
+            title=slug,
+            slug=slug,
+            body=body,
+            category=category,
+            status=BlogPost.Status.PUBLISHED,
+            published_at=timezone.now(),
+        )
+
+    def test_dialog_only_with_video(self):
+        film = self._post(
+            "z-video",
+            '<figure><a href="https://www.youtube.com/watch?v=x0KBVODU7Q4">кадр</a></figure>',
+        )
+        plain = self._post("bez-video", "<p>Лише текст.</p>")
+        self.assertContains(self.client.get(film.get_absolute_url()), "vd-film__dialog")
+        self.assertNotContains(self.client.get(plain.get_absolute_url()), 'vd-film__dialog"')

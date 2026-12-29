@@ -36,7 +36,7 @@ UPDATED = {
     "name": date(2026, 12, 27),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
-    "patterns:films": date(2026, 12, 27),
+    "patterns:films": date(2026, 12, 29),
 }
 
 

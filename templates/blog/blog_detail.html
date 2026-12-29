@@ -85,5 +85,14 @@
 {% if toc|length > 1 %}<aside class="vd-with-toc__aside">{% include "includes/toc.html" %}</aside>{% endif %}
 </div>
 
+{% if post.film_url %}
+<dialog class="vd-film__dialog" aria-label="{{ post.title }}">
+  <div class="vd-film__bar">
+    <a href="{{ post.film_url }}" target="_blank" rel="noopener">{% translate "Відкрити на YouTube" %}</a>
+    <button type="button" class="vd-film__close" aria-label="{% translate 'Закрити' %}" autofocus>×</button>
+  </div>
+  <div class="vd-film__frame"></div>
+</dialog>
+{% endif %}
 {% if related_posts %}{% include "includes/related_posts.html" %}{% endif %}
 {% endblock %}

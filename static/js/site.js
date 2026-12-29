@@ -200,6 +200,11 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // Відео на головній: плеєр YouTube вантажиться лише після натискання
+  // У статтях фільм - звичайне посилання на YouTube навколо кадру
+  document.querySelectorAll('.vd-prose figure > a[href*="youtube.com/watch?v="]').forEach(function (a) {
+    a.dataset.film = new URL(a.href).searchParams.get("v");
+    a.dataset.title = a.querySelector("img").alt;
+  });
   var filmLinks = document.querySelectorAll("[data-film]");
   var filmDialog = document.querySelector(".vd-film__dialog");
   if (filmLinks.length && filmDialog && filmDialog.showModal) {

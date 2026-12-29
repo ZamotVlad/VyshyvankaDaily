@@ -204,6 +204,14 @@ class BlogPost(TimeStampedModel, SlugModel):
         return list(dict.fromkeys(found))
 
     @property
+    def film_url(self):
+        """Перше відео YouTube у тексті: шаблон додає для нього вікно плеєра."""
+        found = re.search(
+            r'href="(https://www\.youtube\.com/watch\?v=[\w-]+)"', self.localized_body or ""
+        )
+        return found[1] if found else ""
+
+    @property
     def localized_body(self):
         if (get_language() or "").startswith("en") and self.has_english:
             return self.body_en

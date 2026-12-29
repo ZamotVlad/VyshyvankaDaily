@@ -796,6 +796,42 @@ a.vd-card:hover {
   font-size: 0.86em;
   font-style: normal;
 }
+/* Слова пісні */
+.vd-prose .vd-lyrics blockquote {
+  margin: 0;
+  color: var(--vd-cream);
+  font-size: 1.14em;
+  font-style: normal;
+  line-height: 1.6;
+}
+/* Кадр, що відкриває відео */
+.vd-prose figure > a[href*="youtube.com/watch"] {
+  position: relative;
+  display: block;
+}
+.vd-prose figure > a[href*="youtube.com/watch"]::before,
+.vd-prose figure > a[href*="youtube.com/watch"]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.vd-prose figure > a[href*="youtube.com/watch"]::before {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(28, 24, 21, 0.78);
+}
+.vd-prose figure > a[href*="youtube.com/watch"]::after {
+  margin-left: 3px;
+  border-block: 11px solid transparent;
+  border-left: 18px solid var(--vd-cream);
+}
+.vd-prose figure > a[href*="youtube.com/watch"]:focus-visible {
+  outline: 3px solid var(--vd-cream);
+  outline-offset: 3px;
+}
 .vd-prose img {
   max-width: 100%;
   border-radius: var(--vd-radius);
