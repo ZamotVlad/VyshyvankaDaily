@@ -9,6 +9,7 @@ from django.utils import timezone, translation
 
 from apps.blog.models import BlogCategory, BlogPost
 from apps.core.lang import mark_ukrainian
+from apps.core.sitemaps import UPDATED
 
 
 def _ld(html):
@@ -142,3 +143,30 @@ class CollectionSchemaTests(TestCase):
             "form-action 'self' https://accounts.google.com;",
             response["Content-Security-Policy"],
         )
+
+
+class ModifiedDateSchemaTests(TestCase):
+    """Дата оновлення в розмітці така сама, як у мапі сайту."""
+
+    def test_tools_have_modified_date(self):
+        pages = {
+            "/schemes/": "schemes:tool",
+            "/schemes/uzory/": "schemes:uzory",
+            "/en/schemes/fony/": "schemes:fony",
+            "/games/": "games:list",
+            "/games/nytka/": "games:nytka",
+            "/birthday/": "birthday:index",
+            "/name/": "name",
+            "/tattoo/": "tattoo",
+            "/calendar/": "calendar",
+            "/en/films/": "patterns:films",
+            "/photos/": "patterns:photos",
+            "/regions/": "patterns:region_list",
+        }
+        for path, name in pages.items():
+            with self.subTest(path=path):
+                html = self.client.get(path).content.decode()
+                self.assertIn(f'"dateModified": "{UPDATED[name].isoformat()}"', html)
+
+    def test_blog_list_has_no_static_date(self):
+        self.assertNotIn("dateModified", self.client.get("/blog/").content.decode())

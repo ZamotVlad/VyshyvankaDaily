@@ -98,6 +98,18 @@ def _body_citations(html):
     return items
 
 
+def _modified(request):
+    """dateModified сторінки - та сама дата, що в мапі сайту."""
+    from apps.core.sitemaps import UPDATED
+
+    name = getattr(request.resolver_match, "view_name", "")
+    name = {"schemes:region": "schemes:tool", "birthday:date": "birthday:index"}.get(name, name)
+    # Блог має власну дату - найновішої статті, тут її немає.
+    if name not in UPDATED or name.startswith("blog:"):
+        return {}
+    return {"dateModified": UPDATED[name].isoformat()}
+
+
 @register.simple_tag(takes_context=True)
 def jsonld_site(context):
     """Organization + WebSite - на кожній сторінці, з base.html."""
@@ -346,6 +358,7 @@ def _collection(context, name, entries, page_type="CollectionPage"):
         {
             "@context": "https://schema.org",
             "@type": page_type,
+            **_modified(request),
             "name": name,
             "url": context.get("canonical_url") or request.build_absolute_uri(request.path),
             "inLanguage": context.get("LANGUAGE_CODE", "uk"),
@@ -437,6 +450,7 @@ def jsonld_games(context, games):
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        **_modified(request),
         "url": request.build_absolute_uri(request.path),
         "inLanguage": context.get("LANGUAGE_CODE", "uk"),
         "mainEntity": {
@@ -455,6 +469,7 @@ def jsonld_game(context, game):
     request = context["request"]
     data = {"@context": "https://schema.org", **_video_game(request, game)}
     data["inLanguage"] = context.get("LANGUAGE_CODE", "uk")
+    data.update(_modified(request))
     return _script(data)
 
 
@@ -465,6 +480,7 @@ def jsonld_scheme_tool(context):
     data = {
         "@context": "https://schema.org",
         "@type": "WebApplication",
+        **_modified(request),
         "name": context.get("scheme_name") or _("Схеми для вишивки хрестиком"),
         "url": request.build_absolute_uri(request.path),
         "applicationCategory": "DesignApplication",
@@ -500,6 +516,7 @@ def _image_collection(context, images, extra=None):
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        **_modified(request),
         "name": text["h1"],
         "description": text["description"],
         "url": request.build_absolute_uri(request.path),
@@ -603,6 +620,7 @@ def jsonld_photos(context):
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        **_modified(request),
         "name": text["h1"],
         "description": text["description"],
         "url": request.build_absolute_uri(request.path),
@@ -646,6 +664,7 @@ def jsonld_films(context):
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        **_modified(request),
         "name": text["h1"],
         "description": text["description"],
         "url": page,
@@ -668,6 +687,7 @@ def jsonld_birthday(context):
     data = {
         "@context": "https://schema.org",
         "@type": "WebApplication",
+        **_modified(request),
         "name": _("Вишиванка дня народження"),
         "url": context.get("index_url") or request.build_absolute_uri(request.path),
         "applicationCategory": "DesignApplication",
@@ -691,6 +711,7 @@ def jsonld_name(context):
     data = {
         "@context": "https://schema.org",
         "@type": "WebApplication",
+        **_modified(request),
         "name": _("Ім'я у вишиванці"),
         "url": request.build_absolute_uri(request.path),
         "applicationCategory": "DesignApplication",
