@@ -30,4 +30,4 @@ jobs:
           python-version-file: ".python-version"
           cache: "pip"
       - run: pip install pip-audit
-      - run: pip-audit -r requirements/production.txt --ignore-vuln CVE-2026-137940  # Pillow ImageMath, не використовуємо; прибрати після 13.1.0
+      - run: pip-audit -r requirements/production.txt --ignore-vuln CVE-2026-137940 --ignore-vuln GHSA-g75f-g53v-794x  # Pillow ImageMath і bleach.linkify, не використовуємо; прибрати після Pillow 13.1.0 і bleach новішого за 6.4.0
