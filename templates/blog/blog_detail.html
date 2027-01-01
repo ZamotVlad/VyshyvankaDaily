@@ -8,13 +8,13 @@
 
 {% block meta_author %}{% if post.guest_author_name %}{{ post.guest_author_name }}{% elif post.blog_author %}{{ post.blog_author.name }}{% else %}VyshyvankaDaily{% endif %}{% endblock %}
 
-{% block meta_description %}{{ post.seo_description|default:post.excerpt|truncatewords:25 }}{% endblock %}
+{% block meta_description %}{{ post.seo_description|default:post.excerpt|truncatechars:160 }}{% endblock %}
 
 {% block extra_head %}
 {% jsonld_article post %}
 {% jsonld_breadcrumbs post.breadcrumbs %}
 <meta property="og:title" content="{{ post.title }}">
-<meta property="og:description" content="{{ post.excerpt|truncatewords:25 }}">
+<meta property="og:description" content="{{ post.excerpt|truncatechars:160 }}">
 <meta property="og:image" content="{% if post.cover_image_url %}{{ post.cover_image_url }}{% else %}{{ request.scheme }}://{{ request.get_host }}{% static 'og/fallback.png' %}{% endif %}">
 <meta property="og:type" content="article">
 {% endblock %}

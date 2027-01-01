@@ -693,6 +693,24 @@ class BlogMetaVsH1Tests(TestCase):
                     self.assertLessEqual(len(data["seo_description"]), 155)
 
 
+class BlogMetaDescriptionTests(TestCase):
+    def test_description_up_to_155_chars_is_not_cut(self):
+        text = " ".join(["word"] * 30) + "."
+        post = BlogPost.objects.create(
+            title="T",
+            slug="long-description",
+            category=BlogCategory.objects.create(name="C", slug="c"),
+            excerpt=text,
+            body="<p>x</p>",
+            seo_description=text,
+            status="published",
+            published_at=timezone.now(),
+        )
+        html = self.client.get(post.get_absolute_url()).content.decode()
+        self.assertIn(f'<meta name="description" content="{text}">', html)
+        self.assertIn(f'<meta property="og:description" content="{text}">', html)
+
+
 class RelatedPostsTests(TestCase):
     def setUp(self):
         from datetime import timedelta
