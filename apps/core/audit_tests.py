@@ -161,6 +161,7 @@ class ModifiedDateSchemaTests(TestCase):
             "/calendar/": "calendar",
             "/en/films/": "patterns:films",
             "/photos/": "patterns:photos",
+            "/strii/poltavskyi/": "patterns:strii",
             "/regions/": "patterns:region_list",
         }
         for path, name in pages.items():

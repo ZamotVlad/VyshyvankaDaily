@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% load i18n static seo_tags assets_tags %}
+
+{% block title %}{% filter brand_title %}{{ t.title }}{% endfilter %}{% endblock %}
+{% block meta_description %}{{ t.description }}{% endblock %}
+
+{% block extra_head %}
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'strii/og.jpg' %}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" as="image" href="{{ figure }}" imagesrcset="{{ srcset }}" imagesizes="(max-width: 880px) 92vw, 500px" fetchpriority="high">
+{% inline_css "strii/strii.css" %}
+{% jsonld_breadcrumbs breadcrumbs %}
+{% jsonld_strii %}
+{% endblock %}
+
+{% block content %}
+{% include "includes/breadcrumbs.html" with breadcrumbs=breadcrumbs %}
+<header class="vd-page-head">
+  <span class="vd-page-head__eyebrow">{{ t.eyebrow }}</span>
+  <h1>{{ t.h1 }}</h1>
+  <p class="vd-page-head__lede">{{ t.lead }}</p>
+</header>
+
+<div class="st" id="st">
+  <div class="st-tabs" role="group" aria-label="{{ t.modes }}"><button type="button" data-m="look" aria-pressed="true">{{ t.look }}</button><button type="button" data-m="dress" aria-pressed="false">{{ t.dress }}</button><button type="button" data-m="quiz" aria-pressed="false">{{ t.quiz }}</button></div>
+  <div class="st-grid">
+    <figure class="st-vit">
+      <div class="st-stage">
+        <img src="{{ figure }}" srcset="{{ srcset }}" sizes="(max-width: 880px) 92vw, 500px" width="1024" height="1536" alt="{{ t.fig_alt }}" fetchpriority="high" decoding="async">
+        <svg viewBox="0 0 1024 1536" aria-hidden="true" focusable="false">
+          <defs><filter id="st-soft"><feGaussianBlur stdDeviation="3"/></filter><mask id="st-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536"><rect width="1024" height="1536" fill="#fff"/><g id="st-holes" filter="url(#st-soft)"></g></mask></defs>
+          <rect class="st-veil" width="1024" height="1536" mask="url(#st-mask)"/>
+          <g id="st-lines"></g>
+          <g>{% for c in items %}<path class="st-hit" d="{{ c.path }}" fill-rule="evenodd"/>{% endfor %}</g>
+        </svg>
+        {% for c in items %}<a class="st-dot" href="#{{ c.id }}" style="left:{{ c.left }}%;top:{{ c.top }}%" aria-label="{{ c.name }}">{{ c.number }}</a>{% endfor %}
+        <span class="st-tag" id="st-tag"></span>
+      </div>
+      <figcaption>{{ t.fig_note }}</figcaption>
+    </figure>
+    <div class="st-side">
+      <nav class="st-chips" aria-label="{{ t.nav }}">{% for c in items %}<a href="#{{ c.id }}">{{ c.name }}</a>{% endfor %}</nav>
+      <div class="st-bar" aria-hidden="true"><i id="st-bar"></i></div>
+      <div class="st-cards" aria-live="polite">
+        <div class="st-card st-intro is-on" id="st-intro">
+          <h2>{{ t.intro_h }}</h2>
+          <p>{{ t.intro_p }}</p>
+          <button type="button" class="vd-btn vd-btn--primary" data-go="dress">{{ t.intro_btn }}</button>
+        </div>
+        {% for c in items %}
+        <article class="st-card" id="{{ c.id }}">
+          <p class="st-num"><span class="st-num__word">{{ t.js.item }}</span> {{ c.number }} {{ t.js.of }} {{ items|length }}</p>
+          <h2>{{ c.name }}</h2>
+          <p class="st-also">{{ t.also }}: {{ c.also }}</p>
+          <p>{{ c.lead }}</p>
+          <dl><dt>{{ t.how }}</dt><dd>{{ c.how }}</dd><dt>{{ t.fact }}</dt><dd>{{ c.fact }}</dd></dl>
+          <div class="st-shots">
+            <figure><img src="{{ c.img }}" width="{{ c.w }}" height="{{ c.h }}" alt="{{ c.alt }}" loading="lazy" decoding="async"><figcaption>{{ t.close }}</figcaption></figure>
+            {% if c.photo %}<figure><img src="{{ c.photo.src }}" width="{{ c.photo.w }}" height="{{ c.photo.h }}" alt="{{ c.photo.name }}" loading="lazy" decoding="async"><figcaption>{{ t.real }}, {{ c.photo.date }}. {{ t.photo_credit }}: <a href="{{ c.photo.source_url }}" rel="noopener" target="_blank">{{ c.photo.author }}</a>, <a href="{{ c.photo.license_url }}" rel="license noopener" target="_blank">{{ c.photo.license }}</a></figcaption></figure>{% endif %}
+          </div>
+          <p class="st-sub">{{ t.museum }}</p>
+          <ul class="st-mus">{% for m in c.museum %}<li><a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }} ↗</a><span>{{ t.ext }}, {{ m.kn }}</span></li>{% endfor %}</ul>
+          <p><a class="st-more" href="{{ c.article.url }}">{{ c.article.label }} →</a></p>
+        </article>
+        {% endfor %}
+        <div class="st-card st-quiz" id="st-quiz">
+          <p class="st-num" id="st-qn"></p>
+          <h2 id="st-qt"></h2>
+          <p id="st-qp"></p>
+          <p class="st-fb" id="st-fb"></p>
+          <p class="st-end" id="st-end" hidden><button type="button" class="vd-btn vd-btn--ghost" data-go="look">{{ t.js.look }}</button> <button type="button" class="vd-btn vd-btn--primary" data-go="quiz">{{ t.js.retry }}</button></p>
+        </div>
+      </div>
+      <div class="st-nav" hidden><button type="button" id="st-prev">{{ t.js.prev }}</button><button type="button" id="st-next">{{ t.js.next }}</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="vd-doc st-doc">
+  <section>
+    <h2>{{ t.table_h }}</h2>
+    <div class="st-tab" tabindex="0" role="region" aria-label="{{ t.table_h }}"><table><thead><tr><th scope="col">{{ t.th_item }}</th><th scope="col">{{ t.th_what }}</th><th scope="col">{{ t.th_who }}</th></tr></thead>
+    <tbody>{% for c in items %}<tr><th scope="row"><a href="#{{ c.id }}" data-jump>{{ c.name }}</a></th><td>{{ c.lead }}</td><td>{{ c.who }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.head_h }}</h2>
+    <p>{{ t.head_p }}</p>
+    <div class="st-tab" tabindex="0" role="region" aria-label="{{ t.head_h }}"><table><thead><tr><td></td>{% for h in t.head_th %}{% if not forloop.first %}<th scope="col">{{ h }}</th>{% endif %}{% endfor %}</tr></thead>
+    <tbody>{% for a, b, c in t.head_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td><td>{{ c }}</td></tr>{% endfor %}</tbody></table></div>
+    <p>{{ t.head_after }}</p>
+  </section>
+  <section>
+    <h2>{{ t.warm_h }}</h2>
+    <p>{{ t.warm_p }}</p>
+    {% for h, p, links in warm %}<h3>{{ h }}</h3>
+    <p>{{ p }}{% for m in links %} <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }} ↗</a>{% if not forloop.last %};{% endif %}{% endfor %}</p>{% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.men_h }}</h2>
+    <p>{{ t.men_p }}</p>
+    <ul>{% for li in t.men %}<li>{{ li }}</li>{% endfor %}</ul>
+    <p><a href="{{ men_link.url }}" target="_blank" rel="noopener">{{ men_link.title }} ↗</a> ({{ t.ext }}, {{ men_link.kn }})</p>
+  </section>
+  <section>
+    <h2>{{ t.comp_h }}</h2>
+    <p>{{ t.comp_p }}</p>
+    <div class="st-tab" tabindex="0" role="region" aria-label="{{ t.comp_h }}"><table><thead><tr>{% for h in t.comp_th %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for a, b in t.comp_rows %}<tr><th scope="row">{{ a }}</th><td>{{ b }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section>
+    <h2>{{ t.set_h }}</h2>
+    <p>{{ t.set_p }}</p>
+    <ol>{% for li in t.set %}<li>{{ li }}</li>{% endfor %}</ol>
+    <p><a href="{{ set_link.url }}" target="_blank" rel="noopener">{{ set_link.title }} ↗</a> ({{ t.ext }}, {{ set_link.kn }})</p>
+  </section>
+  <section>
+    <h2>{{ t.gloss_h }}</h2>
+    <dl class="st-gloss">{% for term, text in t.gloss %}<div><dt>{{ term }}</dt><dd>{{ text }}</dd></div>{% endfor %}</dl>
+  </section>
+  <section>
+    <h2>{{ t.see_h }}</h2>
+    <ul>{% for name, text in t.see %}<li><strong>{{ name }}</strong> - {{ text }}</li>{% endfor %}</ul>
+  </section>
+  <section>
+    <h2>{{ t.faq_h }}</h2>
+    {% for q, a in t.faq %}<h3>{{ q }}</h3>
+    <p>{{ a }}</p>
+    {% endfor %}
+  </section>
+  <section>
+    <h2>{{ t.src_h }}</h2>
+    <ul>{% for s in t.sources %}<li>{{ s }}</li>{% endfor %}</ul>
+    <p>{{ t.error }} - <a href="{% url 'pages:contact' %}">{{ t.error_link }}</a>.</p>
+  </section>
+</div>
+{{ init|json_script:"st-init" }}
+<script src="{% static 'strii/strii.js' %}" defer></script>
+{% endblock %}

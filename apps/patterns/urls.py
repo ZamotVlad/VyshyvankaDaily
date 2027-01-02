@@ -19,6 +19,7 @@ urlpatterns = [
     path("films/", views.films_view, name="films"),
     path("photos/", views.photos_view, name="photos"),
     path("symbols/", views.symbols_view, name="symbols"),
+    path("strii/poltavskyi/", views.strii_view, name="strii"),
     path("regions/<slug:slug>/", views.region_detail_view, name="region_detail"),
     path("patterns/debug/all-regions/", views.debug_all_regions_view, name="debug_all_regions"),
     path("patterns/debug/<str:iso_date>/", views.debug_pattern_view, name="debug_pattern"),

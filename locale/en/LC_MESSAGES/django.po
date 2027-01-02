@@ -9515,3 +9515,7 @@ msgstr "The best-known techniques of Ukrainian embroidery are cross-stitch, nyz,
 
 msgid "Букви українського алфавіту у вишивці: який мотив означає яку літеру"
 msgstr "The Ukrainian alphabet in embroidery: which motif stands for which letter"
+
+#: templates/base.html
+msgid "Полтавський стрій"
+msgstr "Poltava costume"

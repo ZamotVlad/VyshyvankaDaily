@@ -36,6 +36,7 @@ UPDATED = {
     "name": date(2026, 12, 27),
     "pages:support": date(2026, 12, 9),
     "patterns:photos": date(2026, 12, 23),
+    "patterns:strii": date(2027, 1, 2),
     "patterns:films": date(2026, 12, 29),
 }
 
@@ -161,6 +162,7 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
             "schemes:fony",
             "patterns:photos",
             "patterns:films",
+            "patterns:strii",
             "tattoo",
             "calendar",
         ]
@@ -177,11 +179,16 @@ class UzorySitemap(ImageSitemapMixin, Sitemap):
         from apps.patterns.services.films import films
         from apps.patterns.services.photos import image_path as photo_path
         from apps.patterns.services.photos import photos
+        from apps.patterns.services.strii import data as strii_data
+        from apps.patterns.services.strii import detail_path, figure_path
         from apps.schemes.calendar_page import months
         from apps.schemes.fony import FONY, cards, fon_path, png_paths
         from apps.schemes.tattoo import SKETCHES, thumb_path
         from apps.schemes.uzory import SPECS, image_path
 
+        if item == "patterns:strii":
+            crops = [detail_path(i["id"]) for i in strii_data()["items"]]
+            return [static(path) for path in [figure_path(), *crops]]
         if item == "patterns:photos":
             return [static(photo_path(p["slug"])) for p in photos()]
         if item == "patterns:films":

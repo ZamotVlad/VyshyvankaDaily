@@ -592,6 +592,64 @@ def jsonld_calendar(context):
 
 
 @register.simple_tag(takes_context=True)
+def jsonld_strii(context):
+    """Стрій: стаття з малюнком, часті питання й словничок."""
+    request = context["request"]
+    text = context["t"]
+    url = request.build_absolute_uri(request.path)
+    lang = context.get("LANGUAGE_CODE", "uk")
+    terms = request.build_absolute_uri(reverse("pages:terms"))
+    figure = {
+        "@type": "ImageObject",
+        "contentUrl": request.build_absolute_uri(context["figure"]),
+        "caption": text["fig_alt"],
+        "width": 1024,
+        "height": 1536,
+        "creator": _publisher(request),
+        "creditText": SITE_NAME,
+        "copyrightNotice": SITE_NAME,
+        "license": terms,
+        "acquireLicensePage": terms,
+    }
+    article = {
+        "@type": "Article",
+        "@id": f"{url}#article",
+        "headline": text["h1"],
+        "description": text["description"],
+        "url": url,
+        "mainEntityOfPage": url,
+        "inLanguage": lang,
+        "isAccessibleForFree": True,
+        "datePublished": "2027-01-02",
+        **_modified(request),
+        "image": figure,
+        "author": _publisher(request),
+        "publisher": _publisher(request),
+        "citation": text["sources"],
+    }
+    faq = {
+        "@type": "FAQPage",
+        "@id": f"{url}#faq",
+        "inLanguage": lang,
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in text["faq"]
+        ],
+    }
+    glossary = {
+        "@type": "DefinedTermSet",
+        "@id": f"{url}#glossary",
+        "name": text["gloss_h"],
+        "inLanguage": lang,
+        "hasDefinedTerm": [
+            {"@type": "DefinedTerm", "name": term, "description": desc}
+            for term, desc in text["gloss"]
+        ],
+    }
+    return _script({"@context": "https://schema.org", "@graph": [article, faq, glossary]})
+
+
+@register.simple_tag(takes_context=True)
 def jsonld_photos(context):
     """Старовинні вишиванки: ItemList фото з власним автором і ліцензією кожного."""
     request = context["request"]

@@ -1,0 +1,936 @@
+{
+ "items": [
+  {
+   "id": "sorochka",
+   "dot": [
+    318,
+    470
+   ],
+   "path": "M622,1218 524,1220 523,1235 527,1240 615,1239 622,1233ZM415,1218 415,1234 421,1236 422,1239 426,1241 484,1243 505,1240 512,1232 511,1220 442,1220ZM635,346 637,384 634,437 639,443 639,453 635,469 636,476 633,480 634,491 632,494 634,516 632,524 632,549 636,572 641,584 641,598 644,601 644,608 652,617 665,679 674,696 676,715 678,717 683,741 688,750 699,756 702,764 706,767 707,773 734,766 741,770 739,755 752,749 770,732 774,723 773,708 739,607 733,576 710,508 696,457 672,391 659,361 644,348ZM383,344 373,346 366,350 355,361 346,378 336,404 314,474 273,643 252,707 251,726 269,747 294,759 292,768 294,776 295,771 299,768 321,773 324,771 330,776 336,755 339,753 349,754 358,747 386,642 390,605 390,585 394,579 395,570 394,546 402,500 398,496 402,466 401,457 404,436 404,417 399,381 392,359ZM463,300 471,308 492,321 514,329 534,332 544,322 554,299 564,293 562,285 552,290 535,318 517,313 490,292 465,283Z",
+   "size": [
+    560,
+    560
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/3178",
+     "uk": "Жіноча сорочка, вишита білим, II половина XIX ст.",
+     "en": "Women’s shirt embroidered in white, second half of the 19th century",
+     "kn": "КН-4291"
+    }
+   ],
+   "article": [
+    "region",
+    "poltavska-oblast"
+   ],
+   "photo": "myrhorodshchyna-bila-sorochka",
+   "uk": {
+    "name": "Сорочка",
+    "also": "додільна сорочка",
+    "lead": "Сорочка - основа всього строю. Жіноча додільна сорочка скроєна одним полотнищем до самого низу.",
+    "how": "Її одягали першою. Поділ лишається на видноті з-під плахти.",
+    "fact": "За Енциклопедією історії України, сорочка була водночас і нижнім, і верхнім одягом. Полтавщина славиться вишивкою білим по білому.",
+    "who": "дівчата й заміжні жінки",
+    "alt": "Білі вишиті рукави й поділ жіночої сорочки на малюнку"
+   },
+   "en": {
+    "name": "Sorochka (shirt)",
+    "also": "full-length shirt",
+    "lead": "The shirt is the base of the whole outfit. A woman’s full-length shirt was cut in one piece of cloth down to the hem.",
+    "how": "It went on first. The hem stays visible below the plakhta.",
+    "fact": "According to the Encyclopedia of History of Ukraine, the shirt served as both underwear and outerwear. The Poltava region is known for white-on-white embroidery.",
+    "who": "girls and married women",
+    "alt": "White embroidered sleeves and hem of the woman’s shirt in the drawing"
+   }
+  },
+  {
+   "id": "plakhta",
+   "dot": [
+    352,
+    1040
+   ],
+   "path": "M336,924 308,1183 308,1197 358,1209 412,1218 528,1219 631,1213 694,1202 712,1197 691,936 686,936 682,933 659,934 655,932 637,932 649,1099 647,1101 416,1104 414,1102 419,926 417,928 404,928 392,921Z",
+   "size": [
+    560,
+    427
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2833",
+     "uk": "Плахта ткана, II половина XIX ст., Дігтярі",
+     "en": "Woven plakhta, second half of the 19th century, Dihtiari",
+     "kn": "КН-1231"
+    }
+   ],
+   "article": [
+    "blog",
+    "plakhta"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Плахта",
+    "also": "незшитий поясний одяг",
+    "lead": "Плахта - дві довгі пілки з вовняної пряжі, зшиті спеціальним «плахтовим швом» на дві третини довжини.",
+    "how": "Складали вдвоє упоперек шва й обгортали стан ззаду. Спереду кінці розходилися.",
+    "fact": "Музей Івана Гончара називає плахту з миргородського весільного комплекту «зірчаткою».",
+    "who": "дівчата й заміжні жінки",
+    "alt": "Картата плахта із зірками внизу малюнка"
+   },
+   "en": {
+    "name": "Plakhta",
+    "also": "unsewn wrap skirt",
+    "lead": "The plakhta is two long woollen panels joined for two thirds of their length with a special decorative seam.",
+    "how": "It was folded in two across the seam and wrapped around the waist from behind. The ends parted at the front.",
+    "fact": "The Ivan Honchar Museum calls the plakhta of a Myrhorod wedding outfit a “zirchatka”, after its star pattern.",
+    "who": "girls and married women",
+    "alt": "Checked plakhta with stars at the bottom of the drawing"
+   }
+  },
+  {
+   "id": "zapaska",
+   "dot": [
+    470,
+    1000
+   ],
+   "path": "M490,591 488,622 485,918 482,921 451,919 420,920 415,1102 453,1103 647,1100 648,1093 636,931 629,929 596,930 594,928 597,911 597,866 595,845 547,844 545,842 549,800 551,677 556,598 551,596Z",
+   "size": [
+    420,
+    832
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2957",
+     "uk": "Запаска вовняна вишита, кінець XIX ст., Правдюки",
+     "en": "Embroidered woollen zapaska, late 19th century, Pravdiuky",
+     "kn": "КН-25942"
+    }
+   ],
+   "article": [
+    "blog",
+    "plakhta"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Запаска",
+    "also": "попередниця, фартух",
+    "lead": "Запаска - фартух спереду. Його також називали попередницею.",
+    "how": "Прикривала сорочку там, де передні кінці плахти розходилися.",
+    "fact": "Запаски бували білі лляні з червоним узором, вовняні й парчеві. У миргородському весільному комплекті вона парчева.",
+    "who": "дівчата й заміжні жінки",
+    "alt": "Біла запаска з ажурними смугами спереду"
+   },
+   "en": {
+    "name": "Zapaska",
+    "also": "front apron",
+    "lead": "The zapaska is an apron worn at the front. It was also called a poperednytsia.",
+    "how": "It covered the shirt where the front ends of the plakhta parted.",
+    "fact": "Zapaskas could be white linen with a red pattern, woollen or brocade. The one in the Myrhorod wedding outfit is brocade.",
+    "who": "girls and married women",
+    "alt": "White apron with openwork bands at the front"
+   }
+  },
+  {
+   "id": "poias",
+   "dot": [
+    604,
+    600
+   ],
+   "path": "M431,556 431,581 487,590 551,595 557,598 552,677 550,800 546,842 595,843 598,841 601,843 602,883 595,926 596,929 652,926 653,923 646,883 642,815 631,701 614,587 612,561 582,567 525,560ZM596,777 599,779 601,835 598,837 595,835 593,779Z",
+   "size": [
+    420,
+    674
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2567",
+     "uk": "Пояс плетений жіночий, кінець XIX ст., Миргородщина",
+     "en": "Braided women’s sash, late 19th century, Myrhorod area",
+     "kn": "КН-24679"
+    }
+   ],
+   "article": [
+    "blog",
+    "ukrainskyi-natsionalnyi-odiah"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Пояс",
+    "also": "крайка",
+    "lead": "Пояс завжди був частиною поясного одягу: ним підперізували плахту. Пояси бували плетені, ткані, шкіряні й фабричні.",
+    "how": "Зав’язували поверх плахти: він і тримав її на стані. На малюнку пояс показано поверх керсетки, щоб його було видно; на музейному манекені керсетка його повністю закриває.",
+    "fact": "Чоловічі ткані пояси були зазвичай ширші за жіночі, а кінці тканих і плетених поясів прикрашали китицями.",
+    "who": "усі",
+    "alt": "Червоний тканий пояс із китицями"
+   },
+   "en": {
+    "name": "Sash",
+    "also": "poias",
+    "lead": "A sash was always part of the waist garment: it held the plakhta in place. Sashes could be braided, woven, leather or factory-made.",
+    "how": "It was tied over the plakhta and held it at the waist. The drawing shows the sash over the kersetka so that you can see it; on the museum mannequin the kersetka covers it completely.",
+    "fact": "Men’s woven sashes were usually wider than women’s, and the ends of woven and braided sashes were finished with tassels.",
+    "who": "everyone",
+    "alt": "Red woven sash with tassels"
+   }
+  },
+  {
+   "id": "kersetka",
+   "dot": [
+    384,
+    700
+   ],
+   "path": "M596,778 594,779 595,820 598,836 600,835 598,779ZM390,337 384,344 393,359 398,374 405,415 405,436 402,458 403,466 399,496 403,500 395,546 395,599 391,603 386,647 368,710 362,740 359,747 351,754 341,754 336,758 332,779 327,783 330,807 328,820 324,830 324,852 321,863 321,870 326,873 324,879 325,886 322,888 319,887 316,890 316,899 310,924 372,922 389,918 404,927 417,927 419,925 419,919 422,917 482,920 484,918 487,622 489,591 431,582 429,580 429,557 431,555 525,559 582,566 611,559 613,561 615,587 631,692 643,815 647,883 654,923 652,927 634,929 637,931 655,931 659,933 682,932 686,935 702,935 718,928 725,922 724,915 720,910 719,888 715,882 715,878 720,874 719,864 722,859 719,851 717,828 710,811 709,799 707,797 708,783 704,781 702,777 705,767 701,764 696,754 692,754 687,750 682,741 677,717 675,715 673,696 664,679 651,620 648,617 648,612 643,608 643,601 640,598 640,584 632,558 631,524 633,509 631,504 631,494 633,491 632,474 635,468 635,460 631,455 634,429 636,384 635,359 632,344 628,340 614,335 610,329 594,328 586,323 574,323 580,348 580,401 562,442 535,458 514,448 488,421 465,384 447,313 442,313 429,321 418,324 413,328Z",
+   "size": [
+    560,
+    808
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2754",
+     "uk": "Керсетка плисова, I половина XX ст., Котельва",
+     "en": "Velveteen kersetka, first half of the 20th century, Kotelva",
+     "kn": "КН-20989"
+    }
+   ],
+   "article": [
+    "blog",
+    "ukrainskyi-natsionalnyi-odiah"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Керсетка",
+    "also": "безрукавка",
+    "lead": "Керсетка - приталена безрукавка, розширена донизу вусами чи глибокими складками.",
+    "how": "Вдягали поверх сорочки. У полтавському вбранні талія ззаду завищена.",
+    "fact": "За Енциклопедією історії України, керсетка поширилася наприкінці XIX - на початку XX століття; найстаріші шили з доморобного сукна.",
+    "who": "дівчата й заміжні жінки",
+    "alt": "Бордова керсетка з чорним оксамитовим оздобленням"
+   },
+   "en": {
+    "name": "Kersetka",
+    "also": "sleeveless jacket",
+    "lead": "The kersetka is a fitted sleeveless jacket that flares towards the bottom with inserted gores or deep pleats.",
+    "how": "It was worn over the shirt. In Poltava dress the back waistline sits high.",
+    "fact": "According to the Encyclopedia of History of Ukraine, the kersetka spread in the late 19th and early 20th century; the oldest ones were sewn from homemade woollen cloth.",
+    "who": "girls and married women",
+    "alt": "Dark red kersetka with black velvet trim"
+   }
+  },
+  {
+   "id": "namysto",
+   "dot": [
+    566,
+    318
+   ],
+   "path": "M458,297 449,308 449,314 460,365 466,384 489,421 514,447 535,457 560,443 579,401 579,348 570,309 565,296 562,295 555,299 545,322 534,333 514,330 492,322 471,309Z",
+   "size": [
+    420,
+    467
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2826",
+     "uk": "Намисто коралове, середина XIX ст.",
+     "en": "Coral necklace, mid 19th century",
+     "kn": "КН-20566"
+    },
+    {
+     "url": "https://honchar.org.ua/collections/detail/2811",
+     "uk": "Дукач з бантом, середина XIX ст.",
+     "en": "Dukach with a bow, mid 19th century",
+     "kn": "КН-24686"
+    }
+   ],
+   "article": [
+    "blog",
+    "ukrainski-prykrasy"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Намисто й дукач",
+    "also": "корали, дукач",
+    "lead": "Головна жіноча прикраса - червоні корали кількома разками. Дукач - монета або медальйон під металевим бантом.",
+    "how": "Разки коралів передавали з покоління в покоління, і вони збагачували дівочий посаг.",
+    "fact": "Кому корали були не по кишені, носили «червоне камінне намисто» з пасти чи скла.",
+    "who": "дівчата й заміжні жінки",
+    "alt": "Кілька разків червоних коралів і монета-дукач"
+   },
+   "en": {
+    "name": "Coral necklaces and dukach",
+    "also": "korali, dukach",
+    "lead": "The main women’s ornament was red coral worn in several strands. A dukach is a coin or medallion hung under a metal bow.",
+    "how": "Strands of coral were passed down the generations and added to a girl’s dowry.",
+    "fact": "Those who could not afford coral wore “red stone beads” made of paste or glass.",
+    "who": "girls and married women",
+    "alt": "Several strands of red coral with a coin pendant"
+   }
+  },
+  {
+   "id": "vinok",
+   "dot": [
+    642,
+    80
+   ],
+   "path": "M565,37 556,43 552,40 538,39 530,31 525,35 507,36 503,34 498,38 487,38 477,33 473,36 471,35 469,41 446,51 442,47 438,51 434,49 433,51 436,53 434,62 423,73 419,73 417,79 415,80 412,78 408,82 404,82 401,86 395,88 396,94 392,101 396,105 395,110 397,115 404,118 403,125 400,127 403,130 403,136 399,143 400,148 398,150 407,162 406,168 403,171 404,185 410,186 418,193 415,199 421,207 420,212 425,219 432,216 436,218 429,245 400,328 401,331 431,319 442,312 446,312 450,300 454,297 461,284 459,278 455,274 453,264 457,248 465,238 461,225 456,225 450,220 447,210 447,201 450,194 449,189 446,186 445,166 449,154 449,147 455,140 455,137 460,135 471,124 472,118 475,115 480,115 484,112 489,113 498,108 502,109 505,107 510,110 515,105 523,105 536,113 543,113 554,122 562,124 565,127 565,134 568,137 568,140 574,145 576,158 580,162 576,171 578,183 570,192 572,203 571,215 565,224 559,226 555,244 559,251 559,258 563,265 565,276 570,281 570,286 586,302 588,313 598,323 609,322 597,270 581,221 585,218 588,219 595,212 594,209 598,202 598,191 603,189 605,185 616,176 612,172 612,168 616,163 617,154 620,151 621,145 619,139 616,137 614,114 615,110 621,106 612,100 612,85 614,83 608,83 595,68 593,61 587,56 585,57 580,53 578,54 567,47Z",
+   "size": [
+    560,
+    614
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2834",
+     "uk": "Весільний вінок, I половина XX ст.",
+     "en": "Wedding wreath, first half of the 20th century",
+     "kn": "НДФ-4776"
+    },
+    {
+     "url": "https://honchar.org.ua/collections/detail/2683",
+     "uk": "Очіпок заміжньої жінки, початок XX ст.",
+     "en": "Married woman’s ochipok, early 20th century",
+     "kn": "КН-1002"
+    }
+   ],
+   "article": [
+    "blog",
+    "ukrainska-khustka"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Вінок і стрічки",
+    "also": "вінок, кісник",
+    "lead": "Вінок - головний убір дівчини. Заміжня жінка ховала волосся під очіпок і намітку чи хустку.",
+    "how": "Дівчина зачісувала волосся на прямий проділ, заплітала одну чи дві коси й вплітала кольорову стрічку, «кісник».",
+    "fact": "Під час весілля молодій покривали голову очіпком на знак того, що вона стала жінкою.",
+    "who": "дівчата",
+    "alt": "Вінок із червоних маків і білих квітів зі стрічками"
+   },
+   "en": {
+    "name": "Wreath and ribbons",
+    "also": "vinok",
+    "lead": "The wreath was a girl’s headdress. A married woman hid her hair under an ochipok cap and a namitka cloth or a kerchief.",
+    "how": "A girl parted her hair in the middle, braided one or two plaits and wove a coloured ribbon, a kisnyk, into the end.",
+    "fact": "At the wedding the bride’s head was covered with an ochipok as a sign that she had become a woman.",
+    "who": "girls",
+    "alt": "Wreath of red poppies and white flowers with ribbons"
+   }
+  },
+  {
+   "id": "choboty",
+   "dot": [
+    634,
+    1385
+   ],
+   "path": "M419,1247 441,1397 435,1437 436,1492 469,1494 501,1493 500,1422 503,1388 504,1335 509,1274 512,1272 515,1274 516,1299 515,1443 522,1492 524,1496 588,1500 589,1439 571,1384 588,1321 596,1248Z",
+   "size": [
+    420,
+    444
+   ],
+   "museum": [
+    {
+     "url": "https://honchar.org.ua/collections/detail/2988",
+     "uk": "Черевики на шнурівці з сап’яну, I половина XX ст., Лютенька",
+     "en": "Lace-up morocco shoes, first half of the 20th century, Liutenka",
+     "kn": "КН-9260"
+    }
+   ],
+   "article": [
+    "blog",
+    "ukrainskyi-natsionalnyi-odiah"
+   ],
+   "photo": null,
+   "uk": {
+    "name": "Чоботи",
+    "also": "черевики",
+    "lead": "Серед селян чоботи поширилися наприкінці XVIII - у XIX столітті.",
+    "how": "Святкові, особливо для дівчат і молодиць, шили з кольорового сап’яну: червоного, зеленого, жовтого. На малюнку вони чорні.",
+    "fact": "Мали високі підбори, «корки», і мідні підківки. До черевиків одягали панчохи.",
+    "who": "усі",
+    "alt": "Чорні шкіряні чоботи"
+   },
+   "en": {
+    "name": "Boots",
+    "also": "choboty",
+    "lead": "Among peasants, boots became common in the late 18th and 19th century.",
+    "how": "Festive ones, especially for girls and young wives, were made of coloured morocco leather: red, green, yellow. In the drawing they are black.",
+    "fact": "They had high heels, called korky, and small copper heel plates. Stockings were worn with shoes.",
+    "who": "everyone",
+    "alt": "Black leather boots"
+   }
+  }
+ ],
+ "uk": {
+  "title": "Полтавський стрій і костюм: 8 речей жіночого вбрання",
+  "description": "З чого складається полтавський жіночий стрій: сорочка, плахта, запаска, пояс, керсетка, намисто, вінок, чоботи. Натискай і роздивляйся.",
+  "nav": "Полтавський стрій",
+  "eyebrow": "Народний одяг Полтавщини",
+  "h1": "Полтавський жіночий стрій: з чого він складається",
+  "lead": "Полтавський жіночий стрій - це довга вишита сорочка, плахта, запаска, пояс і керсетка, а до них намисто, головний убір і взуття. Натисни на будь-яку річ на малюнку.",
+  "fig_alt": "Дівчина в полтавському святковому строї: вінок, біла вишита сорочка, коралове намисто, бордова керсетка, червоний пояс, біла запаска, картата плахта й чоботи",
+  "fig_note": "Малюнок створено за допомогою ШІ за музейними описами; це узагальнений образ, а не конкретний комплект.",
+  "modes": "Режим",
+  "look": "Роздивитися",
+  "dress": "Одягни по черзі",
+  "quiz": "Перевір себе",
+  "intro_h": "Почни з будь-якої речі",
+  "intro_p": "Натисни на річ на малюнку або на її назву. Вона засвітиться, а тут з’явиться, що це, як це носили і де подивитися справжнє.",
+  "intro_btn": "Одягнути по черзі",
+  "how": "Як носили",
+  "fact": "Цікаво",
+  "also": "Ще називали",
+  "museum": "Справжні експонати в музеї",
+  "ext": "Музей Івана Гончара",
+  "article_region": "Орнаменти Полтавщини",
+  "article_plakhta": "Стаття про плахту",
+  "article_odiah": "Український національний одяг",
+  "article_prykrasy": "Українські прикраси",
+  "article_khustka": "Хустка і намітка",
+  "close": "Крупний план з малюнка",
+  "real": "Справжня сорочка з Миргородщини",
+  "photo_credit": "Фото",
+  "table_h": "Вісім речей полтавського строю коротко",
+  "th_item": "Річ",
+  "th_what": "Що це",
+  "th_who": "Хто носив",
+  "head_h": "Чим відрізнявся стрій дівчини й заміжньої жінки",
+  "head_p": "Найпомітніша різниця - голова. Дівчина ходила з косою, вінком чи стрічкою, а заміжня жінка обов’язково ховала волосся.",
+  "head_th": [
+   "",
+   "Дівчина",
+   "Заміжня жінка"
+  ],
+  "head_rows": [
+   [
+    "Волосся",
+    "прямий проділ, одна чи дві коси",
+    "сховане під очіпок"
+   ],
+   [
+    "На голові",
+    "вінок, стрічка, кісник у косі",
+    "очіпок, поверх нього намітка чи хустка"
+   ],
+   [
+    "Коли змінювалося",
+    "до весілля",
+    "від обряду «покривання» на весіллі"
+   ]
+  ],
+  "head_after": "Намітка - довге біле полотно, яке обвивали навколо голови; старші жінки зав’язували її так, щоб вона закривала низ підборіддя.",
+  "warm_h": "Що одягали восени й узимку",
+  "warm_p": "Поверх строю в холодну пору носили свиту, юпку або кожух. Це ті речі, яких на малюнку немає.",
+  "warm": [
+   [
+    "Свита з вусами",
+    "На Полтавщині й Слобожанщині поширеною була «свита до вусів»: приталена, з клинами-вусами внизу. Святкові жіночі свитки здебільшого робили з білого сукна.",
+    []
+   ],
+   [
+    "Юпка",
+    "Наприкінці XIX століття з купованих тканин з’явилися легші укорочені свитки з рукавами, юпки. На Київщині й Полтавщині носили байові юпки на три вуси з нашитими «перчиками», вовняними хвостиками.",
+    [
+     {
+      "url": "https://honchar.org.ua/collections/detail/2924",
+      "uk": "Юпка з доморобного сукна, поч. XX ст.",
+      "en": "Homemade-cloth yupka, early 20th century",
+      "kn": "КН-7025"
+     },
+     {
+      "url": "https://honchar.org.ua/collections/detail/2910",
+      "uk": "Юпка з жакардової тканини, кін. XIX ст.",
+      "en": "Jacquard yupka, late 19th century",
+      "kn": "КН-356"
+     }
+    ]
+   ],
+   [
+    "Кожух і сіряк",
+    "У мороз носили кожух із овчини. Лівобережний сіряк, довгий сукняний одяг із капюшоном, накидали поверх свити чи кожуха.",
+    [
+     {
+      "url": "https://honchar.org.ua/collections/detail/2899",
+      "uk": "Кожух вишитий, поч. XX ст., Котельва",
+      "en": "Embroidered sheepskin coat, early 20th century, Kotelva",
+      "kn": "КН-10249"
+     }
+    ]
+   ]
+  ],
+  "men_h": "А чоловічий стрій Полтавщини?",
+  "men_p": "Чоловіче святкове вбрання кінця XIX - початку XX століття Музей Івана Гончара показує так (комплект характерний для Полтавщини, а походить із Золотоніського району Черкаської області):",
+  "men": [
+   "вишита сорочка з геометричним нагрудником і вишитою смужкою на комірі;",
+   "широкі темно-сірі штани типу шароварів із крамної тканини;",
+   "вовняний мануфактурний пояс, зав’язаний великим бантом;",
+   "синя сукняна свита «чемерка» з дрібними складками на спині;",
+   "шапка із сірого смушку;",
+   "високі шкіряні чоботи."
+  ],
+  "men_link": {
+   "url": "https://honchar.org.ua/collections/detail/3092",
+   "uk": "Чоловіче святкове вбрання",
+   "en": "Men’s festive outfit",
+   "kn": "КН-21605"
+  },
+  "comp_h": "Чим полтавський стрій відрізняється від інших",
+  "comp_p": "За Енциклопедією історії України, для подільського, середньоподніпровського й полтавського вбрання характерні стегновий одяг, що облягає стан, і безрукавка, яка переважно не фіксує лінію талії: позаду вона завищена.",
+  "comp_th": [
+   "Край",
+   "Що вирізняє"
+  ],
+  "comp_rows": [
+   [
+    "Полтавщина",
+    "плахта й керсетка, завищена позаду талія"
+   ],
+   [
+    "Середнє Подніпров’я",
+    "теж плахта й керсетка, але власне оздоблення й колорит вишивки"
+   ],
+   [
+    "Поділля",
+    "опинки з домотканих тканин, стриманий колорит сорочок, чорний із червоним"
+   ],
+   [
+    "Волинь і Галичина",
+    "широка спідниця й приталена безрукавка"
+   ],
+   [
+    "Слобожанщина",
+    "поєднує ознаки кількох типів, є «парочка»: кофта й спідниця з ситцю"
+   ]
+  ],
+  "set_h": "Справжнє весільне вбрання з Миргородщини",
+  "set_p": "Музей Івана Гончара зберігає жіноче весільне вбрання кінця XIX - початку XX століття з Миргородського району. За його описом, комплект складається з таких речей:",
+  "set": [
+   "додільна вишита сорочка;",
+   "плахта «зірчатка»;",
+   "парчева запаска з квітковим узором;",
+   "плетений пояс;",
+   "керсетка з оксамитовою аплікацією;",
+   "коралове намисто, намиста з монетами й дукач з бантом;",
+   "хустка з тафти та вінок з вовняних кульок із шовковими стрічками."
+  ],
+  "set_link": {
+   "url": "https://honchar.org.ua/collections/detail/3091",
+   "uk": "Жіноче весільне вбрання на манекені",
+   "en": "Women’s wedding outfit on a mannequin",
+   "kn": "КН-20088"
+  },
+  "gloss_h": "Словничок строю",
+  "gloss": [
+   [
+    "Стрій",
+    "повний комплект народного вбрання"
+   ],
+   [
+    "Плахта",
+    "незшитий до кінця поясний одяг із двох вовняних пілок"
+   ],
+   [
+    "Запаска (попередниця)",
+    "фартух, що прикривав сорочку спереду"
+   ],
+   [
+    "Керсетка",
+    "приталена безрукавка, розширена донизу"
+   ],
+   [
+    "Вуса",
+    "клини, якими розширювали свиту, юпку чи керсетку"
+   ],
+   [
+    "Юпка",
+    "коротша й легша свита з рукавами з купованої тканини"
+   ],
+   [
+    "Дукач",
+    "монета або медальйон під металевим бантом"
+   ],
+   [
+    "Кісник",
+    "кольорова стрічка, яку вплітали в кінець коси"
+   ],
+   [
+    "Очіпок",
+    "шапочка, під яку заміжня жінка ховала волосся"
+   ],
+   [
+    "Намітка",
+    "довгий платовий головний убір заміжньої жінки"
+   ],
+   [
+    "Лиштва",
+    "білий шов настилом, одна з основ полтавської вишивки"
+   ],
+   [
+    "Корки",
+    "високі підбори святкового взуття"
+   ]
+  ],
+  "see_h": "Де побачити полтавський стрій наживо",
+  "see": [
+   [
+    "Національний центр народної культури «Музей Івана Гончара», Київ",
+    "зберігає повні комплекти й окремі речі з Полтавщини, зокрема ті, на які є посилання вище."
+   ],
+   [
+    "Полтавський краєзнавчий музей імені Василя Кричевського",
+    "має колекцію виробів, вишитих білим, від XIX до початку XXI століття."
+   ]
+  ],
+  "faq_h": "Питання про полтавський стрій",
+  "faq": [
+   [
+    "З чого складається полтавський жіночий стрій?",
+    "Полтавський жіночий стрій складається з довгої вишитої сорочки, плахти, запаски, пояса й керсетки. Його доповнюють коралове намисто з дукачем, головний убір і взуття."
+   ],
+   [
+    "Чим плахта відрізняється від спідниці?",
+    "Плахту не зшивали по колу: дві вовняні пілки з’єднували на дві третини, складали вдвоє, обгортали стан і підперізували поясом."
+   ],
+   [
+    "Що таке керсетка?",
+    "Керсетка - це приталена безрукавка, розширена донизу вусами чи складками. Її вдягали поверх сорочки; поширилася наприкінці XIX століття."
+   ],
+   [
+    "Якого кольору полтавська вишивка?",
+    "Полтавщина найвідоміша вишивкою білим по білому: узор видно за рельєфом і тінню. У пізніших сорочках є також червоні, сірі й блакитні нитки."
+   ],
+   [
+    "Що носили на голові дівчина й заміжня жінка?",
+    "Дівчина носила вінок або стрічку й заплітала косу. Заміжня жінка ховала волосся під очіпок і пов’язувала намітку чи хустку."
+   ],
+   [
+    "Чи є у Полтавського строю весільний варіант?",
+    "Так. Музей Івана Гончара зберігає весільне вбрання з Миргородщини: додільна сорочка, плахта «зірчатка», парчева запаска, пояс, керсетка, намисто з дукачем, хустка з тафти й вінок."
+   ],
+   [
+    "Який чоловічий стрій носили на Полтавщині?",
+    "Святковий чоловічий комплект кінця XIX - початку XX століття: вишита сорочка, широкі штани, пояс, свита-«чемерка», смушкова шапка й чоботи."
+   ]
+  ],
+  "src_h": "Джерела",
+  "sources": [
+   "Косміна О. Одяг. Енциклопедія історії України.",
+   "Музей Івана Гончара: вбрання жіноче весільне КН-20088, вбрання чоловіче святкове КН-21605 та окремі експонати, номери вказані біля посилань.",
+   "Тексти сторінки регіону «Полтавська область» і статей VyshyvankaDaily про плахту, народний одяг, прикраси й хустку."
+  ],
+  "error": "Якщо ви побачили помилку",
+  "error_link": "напишіть нам",
+  "js": {
+   "step": "Крок",
+   "item": "Річ",
+   "of": "з",
+   "prev": "← Назад",
+   "next": "Далі →",
+   "toquiz": "Перевір себе",
+   "q": "Запитання",
+   "tap": "Торкнися потрібної речі на малюнку.",
+   "right": "Так, це",
+   "wrong": "Ні, це",
+   "again": "Спробуй ще.",
+   "done": "Стрій зібрано",
+   "nomiss": "Жодної помилки.",
+   "miss": "Помилок",
+   "look": "Роздивитися",
+   "retry": "Ще раз"
+  },
+  "questions": {
+   "sorochka": "Що одягали найпершим?",
+   "plakhta": "Дві вовняні пілки, зшиті лише частково. Де вони?",
+   "zapaska": "Що прикривало сорочку там, де розходилися кінці плахти?",
+   "poias": "Що тримало плахту на стані?",
+   "kersetka": "Знайди безрукавку, розширену донизу.",
+   "namysto": "Де корали й дукач?",
+   "vinok": "Що носила на голові дівчина, а заміжня жінка вже ні?",
+   "choboty": "Святкові бували червоні, зелені й жовті. Що це?"
+  }
+ },
+ "en": {
+  "title": "Poltava folk costume: 8 pieces of women’s dress",
+  "description": "What makes up the Poltava women’s costume: shirt, plakhta, apron, sash, jacket, coral necklaces, wreath and boots. Tap each piece to explore it.",
+  "nav": "Poltava costume",
+  "eyebrow": "Folk dress of the Poltava region",
+  "h1": "The Poltava women’s costume, piece by piece",
+  "lead": "The Poltava women’s costume is a long embroidered shirt, a plakhta wrap skirt, an apron, a sash and a kersetka jacket, with necklaces, headdress and footwear. Tap any piece in the drawing.",
+  "fig_alt": "A girl in Poltava festive dress: wreath, white embroidered shirt, coral necklaces, dark red kersetka, red sash, white apron, checked plakhta and boots",
+  "fig_note": "The drawing was made with AI after museum descriptions; it is a generalised image, not one particular outfit.",
+  "modes": "Mode",
+  "look": "Explore",
+  "dress": "Dress step by step",
+  "quiz": "Test yourself",
+  "intro_h": "Start with any piece",
+  "intro_p": "Tap a piece in the drawing or its name. It lights up, and here you will see what it is, how it was worn and where to see a real one.",
+  "intro_btn": "Dress step by step",
+  "how": "How it was worn",
+  "fact": "Worth knowing",
+  "also": "Also called",
+  "museum": "Real pieces in the museum",
+  "ext": "Ivan Honchar Museum",
+  "article_region": "Poltava embroidery patterns",
+  "article_plakhta": "Article about the plakhta",
+  "article_odiah": "Ukrainian national dress",
+  "article_prykrasy": "Ukrainian jewelry",
+  "article_khustka": "Kerchief and namitka",
+  "close": "Close-up from the drawing",
+  "real": "A real shirt from the Myrhorod area",
+  "photo_credit": "Photo",
+  "table_h": "The eight pieces at a glance",
+  "th_item": "Piece",
+  "th_what": "What it is",
+  "th_who": "Who wore it",
+  "head_h": "How a girl’s dress differed from a married woman’s",
+  "head_p": "The clearest difference was the head. A girl wore a braid with a wreath or ribbon, while a married woman always covered her hair.",
+  "head_th": [
+   "",
+   "Girl",
+   "Married woman"
+  ],
+  "head_rows": [
+   [
+    "Hair",
+    "middle parting, one or two braids",
+    "hidden under the ochipok"
+   ],
+   [
+    "On the head",
+    "wreath, ribbon, kisnyk in the braid",
+    "ochipok, with a namitka or kerchief over it"
+   ],
+   [
+    "When it changed",
+    "before the wedding",
+    "from the covering rite at the wedding"
+   ]
+  ],
+  "head_after": "The namitka is a long white cloth wound around the head; older women tied it so that it covered the bottom of the chin.",
+  "warm_h": "What was worn in autumn and winter",
+  "warm_p": "In the cold season a svyta coat, a yupka or a sheepskin coat went over the outfit. These are the pieces the drawing does not show.",
+  "warm": [
+   [
+    "Svyta with gores",
+    "In the Poltava and Sloboda regions the “svyta do vusiv” was common: a fitted coat with inserted gores at the bottom. Women’s festive coats were mostly made of white woollen cloth.",
+    []
+   ],
+   [
+    "Yupka",
+    "In the late 19th century lighter, shorter coats with sleeves, yupkas, appeared in bought fabrics. In the Kyiv and Poltava regions women wore flannel yupkas with three gores and small woollen tails sewn on.",
+    [
+     {
+      "url": "https://honchar.org.ua/collections/detail/2924",
+      "uk": "Юпка з доморобного сукна, поч. XX ст.",
+      "en": "Homemade-cloth yupka, early 20th century",
+      "kn": "КН-7025"
+     },
+     {
+      "url": "https://honchar.org.ua/collections/detail/2910",
+      "uk": "Юпка з жакардової тканини, кін. XIX ст.",
+      "en": "Jacquard yupka, late 19th century",
+      "kn": "КН-356"
+     }
+    ]
+   ],
+   [
+    "Sheepskin coat and siriak",
+    "In frost people wore a sheepskin coat. The left-bank siriak, a long hooded woollen cloak, was thrown over a svyta or a sheepskin.",
+    [
+     {
+      "url": "https://honchar.org.ua/collections/detail/2899",
+      "uk": "Кожух вишитий, поч. XX ст., Котельва",
+      "en": "Embroidered sheepskin coat, early 20th century, Kotelva",
+      "kn": "КН-10249"
+     }
+    ]
+   ]
+  ],
+  "men_h": "And the men’s costume of the Poltava region?",
+  "men_p": "The Ivan Honchar Museum shows a men’s festive outfit of the late 19th and early 20th century like this (the set is typical of the Poltava region and comes from the Zolotonosha district of today’s Cherkasy oblast):",
+  "men": [
+   "an embroidered shirt with a geometric bib and an embroidered band on the collar;",
+   "wide dark grey trousers of bought fabric, similar to sharovary;",
+   "a factory-made woollen sash tied in a large bow;",
+   "a blue woollen “chemerka” coat with fine gathers at the back;",
+   "a hat of grey lambskin;",
+   "tall leather boots."
+  ],
+  "men_link": {
+   "url": "https://honchar.org.ua/collections/detail/3092",
+   "uk": "Чоловіче святкове вбрання",
+   "en": "Men’s festive outfit",
+   "kn": "КН-21605"
+  },
+  "comp_h": "What sets the Poltava costume apart",
+  "comp_p": "According to the Encyclopedia of History of Ukraine, Podillia, Middle Dnipro and Poltava dress share a waist garment that fits close to the body and a sleeveless jacket that mostly does not mark the waistline: at the back it sits high.",
+  "comp_th": [
+   "Region",
+   "What stands out"
+  ],
+  "comp_rows": [
+   [
+    "Poltava",
+    "plakhta and kersetka, a high back waistline"
+   ],
+   [
+    "Middle Dnipro",
+    "also plakhta and kersetka, with its own decoration and embroidery colours"
+   ],
+   [
+    "Podillia",
+    "opynka wrap skirts of homespun, restrained shirts, black with red"
+   ],
+   [
+    "Volyn and Galicia",
+    "a wide skirt and a fitted sleeveless jacket"
+   ],
+   [
+    "Sloboda Ukraine",
+    "mixes features of several types, including a blouse and skirt set of cotton print"
+   ]
+  ],
+  "set_h": "A real wedding outfit from the Myrhorod area",
+  "set_p": "The Ivan Honchar Museum keeps a women’s wedding outfit of the late 19th and early 20th century from the Myrhorod district. According to its description, the set includes:",
+  "set": [
+   "a full-length embroidered shirt;",
+   "a “zirchatka” plakhta;",
+   "a brocade apron with a floral pattern;",
+   "a braided sash;",
+   "a kersetka with velvet appliqué;",
+   "a coral necklace, coin necklaces and a dukach with a bow;",
+   "a taffeta kerchief and a wreath of woollen balls with silk ribbons."
+  ],
+  "set_link": {
+   "url": "https://honchar.org.ua/collections/detail/3091",
+   "uk": "Жіноче весільне вбрання на манекені",
+   "en": "Women’s wedding outfit on a mannequin",
+   "kn": "КН-20088"
+  },
+  "gloss_h": "Glossary",
+  "gloss": [
+   [
+    "Strii",
+    "a complete set of folk dress"
+   ],
+   [
+    "Plakhta",
+    "a partly unsewn waist garment of two woollen panels"
+   ],
+   [
+    "Zapaska (poperednytsia)",
+    "an apron covering the shirt at the front"
+   ],
+   [
+    "Kersetka",
+    "a fitted sleeveless jacket, flaring towards the bottom"
+   ],
+   [
+    "Vusa",
+    "gores that widened a coat or jacket"
+   ],
+   [
+    "Yupka",
+    "a shorter, lighter coat with sleeves of bought fabric"
+   ],
+   [
+    "Dukach",
+    "a coin or medallion under a metal bow"
+   ],
+   [
+    "Kisnyk",
+    "a coloured ribbon woven into the end of a braid"
+   ],
+   [
+    "Ochipok",
+    "a cap under which a married woman hid her hair"
+   ],
+   [
+    "Namitka",
+    "a long head cloth of a married woman"
+   ],
+   [
+    "Lyshtva",
+    "white satin stitch, a basis of Poltava embroidery"
+   ],
+   [
+    "Korky",
+    "high heels of festive footwear"
+   ]
+  ],
+  "see_h": "Where to see the Poltava costume",
+  "see": [
+   [
+    "National Centre of Folk Culture “Ivan Honchar Museum”, Kyiv",
+    "keeps complete outfits and single pieces from the Poltava region, including those linked above."
+   ],
+   [
+    "Vasyl Krychevsky Poltava Museum of Local Lore",
+    "has a collection of white-embroidered textiles from the 19th to the early 21st century."
+   ]
+  ],
+  "faq_h": "Questions about the Poltava costume",
+  "faq": [
+   [
+    "What does the Poltava women’s costume consist of?",
+    "The Poltava women’s costume consists of a long embroidered shirt, a plakhta, an apron, a sash and a kersetka. Coral necklaces with a dukach, a headdress and footwear complete it."
+   ],
+   [
+    "How is a plakhta different from a skirt?",
+    "A plakhta was not sewn into a tube: two woollen panels were joined for two thirds, folded in two, wrapped around the waist and held with a sash."
+   ],
+   [
+    "What is a kersetka?",
+    "A kersetka is a fitted sleeveless jacket that flares with gores or pleats. It was worn over the shirt and spread in the late 19th century."
+   ],
+   [
+    "What colour is Poltava embroidery?",
+    "The Poltava region is best known for white-on-white embroidery, where relief and shadow show the pattern. Later shirts also use red, grey and blue threads."
+   ],
+   [
+    "What did girls and married women wear on their heads?",
+    "A girl wore a wreath or ribbon and a braid. A married woman hid her hair under an ochipok and tied a namitka or kerchief."
+   ],
+   [
+    "Is there a wedding version of the Poltava costume?",
+    "Yes. The Ivan Honchar Museum keeps a wedding outfit from the Myrhorod area: a full-length shirt, a “zirchatka” plakhta, a brocade apron, a sash, a kersetka, necklaces with a dukach, a taffeta kerchief and a wreath."
+   ],
+   [
+    "What did men wear in the Poltava region?",
+    "A festive men’s set of the late 19th and early 20th century: an embroidered shirt, wide trousers, a sash, a chemerka coat, a lambskin hat and boots."
+   ]
+  ],
+  "src_h": "Sources",
+  "sources": [
+   "Косміна О. Одяг. Енциклопедія історії України.",
+   "Музей Івана Гончара: вбрання жіноче весільне КН-20088, вбрання чоловіче святкове КН-21605 та окремі експонати, номери вказані біля посилань.",
+   "Тексти сторінки регіону «Полтавська область» і статей VyshyvankaDaily про плахту, народний одяг, прикраси й хустку."
+  ],
+  "error": "If you notice a mistake, please",
+  "error_link": "let us know",
+  "js": {
+   "step": "Step",
+   "item": "Piece",
+   "of": "of",
+   "prev": "← Back",
+   "next": "Next →",
+   "toquiz": "Test yourself",
+   "q": "Question",
+   "tap": "Tap the right piece in the drawing.",
+   "right": "Yes, that is",
+   "wrong": "No, that is",
+   "again": "Try again.",
+   "done": "The costume is complete",
+   "nomiss": "No mistakes.",
+   "miss": "Mistakes",
+   "look": "Explore",
+   "retry": "Play again"
+  },
+  "questions": {
+   "sorochka": "What was put on first?",
+   "plakhta": "Two woollen panels, only partly joined. Where are they?",
+   "zapaska": "What covered the shirt where the plakhta ends parted?",
+   "poias": "What held the plakhta at the waist?",
+   "kersetka": "Find the sleeveless jacket that flares out.",
+   "namysto": "Where are the corals and the dukach?",
+   "vinok": "What did a girl wear on her head and a married woman did not?",
+   "choboty": "Festive ones could be red, green or yellow. What are they?"
+  }
+ }
+}

@@ -34,6 +34,7 @@ from apps.patterns.services.pattern_builder import build_svg_for_date
 from apps.patterns.services.photos import build_photos_page
 from apps.patterns.services.region_map import build_region_map
 from apps.patterns.services.rotation import get_region_for_date
+from apps.patterns.services.strii import build_strii_page
 from apps.patterns.services.symbols import build_page as build_symbols_page
 from apps.patterns.templatetags.region_tags import region_lead
 
@@ -413,6 +414,13 @@ def films_view(request):
     context = build_films_page(lang)
     context["breadcrumbs"] = [{"label": context["t"]["nav"]}]
     return render(request, "patterns/films.html", context)
+
+
+def strii_view(request):
+    lang = "en" if request.LANGUAGE_CODE == "en" else "uk"
+    context = build_strii_page(lang)
+    context["breadcrumbs"] = [{"label": context["t"]["nav"]}]
+    return render(request, "patterns/strii.html", context)
 
 
 def symbols_view(request):
